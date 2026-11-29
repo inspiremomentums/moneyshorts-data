@@ -1,6 +1,113 @@
 [
   {
     "v": 3,
+    "cat": "IPO",
+    "tk": "SVATANTRA",
+    "title": "Svatantra Microfin receives SEBI observations on Rs 3,000 crore IPO",
+    "summary": "SEBI issued observations on 27 November 2026 on Svatantra Microfin's draft prospectus for an IPO of up to Rs 3,000 crore, split between a fresh issue and an offer for sale.",
+    "source": "Oquilia",
+    "published": "2026-11-29T04:25:14.781000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Standard regulatory process for proposed IPO.",
+    "url": "https://www.oquilia.com/news/svatantra-microfin-sebi-observations-rs-3000-crore-ipo",
+    "chips": {
+      "IPO Size": "Rs 3,000 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Svatantra Microfin receives SEBI observations on Rs 3,000 crore IPO",
+    "src_summary": "SEBI issued observations on 27 November 2026 on Svatantra Microfin's draft prospectus for an IPO of up to Rs 3,000 crore, split between a fresh issue and an offer for sale.",
+    "title_hi": "Svatantra Microfin को 3,000 करोड़ रुपये के IPO पर SEBI के अवलोकन मिले",
+    "summary_hi": "SEBI ने 27 नवंबर 2026 को Svatantra Microfin के 3,000 करोड़ रुपये तक के IPO के ड्राफ्ट प्रॉस्पेक्टस पर अवलोकन जारी किए, जिसे फ्रेश इश्यू और ऑफर फॉर सेल में विभाजित किया गया है।",
+    "why_hi": "प्रस्तावित IPO के लिए मानक विनियामक प्रक्रिया।",
+    "chips_hi": {
+      "IPO आकार": "3,000 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Rabi crop insurance: PMFBY caps farmers' premium at 1.5% for foodgrain and oilseeds",
+    "summary": "Under PMFBY, farmers pay at most 1.5% of the sum insured for rabi foodgrain and oilseed crops, a PIB backgrounder says; Bihar joins from Rabi 2026-27.",
+    "source": "Oquilia",
+    "published": "2026-11-29T03:16:34.064000+00:00",
+    "ago": "5h",
+    "impact": "Positive",
+    "why": "Capped premium helps farmers reduce risk.",
+    "url": "https://www.oquilia.com/news/rabi-crop-insurance-pmfby-premium-explained",
+    "chips": {
+      "Premium cap": "1.5%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Rabi crop insurance: PMFBY caps farmers' premium at 1.5% for foodgrain and oilseeds",
+    "src_summary": "Under PMFBY, farmers pay at most 1.5% of the sum insured for rabi foodgrain and oilseed crops, a PIB backgrounder says; Bihar joins from Rabi 2026-27.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Form 114 replaces Form 10BE: the donation certificate your NGO must issue by 31 May under the new Act",
+    "summary": "Under the Income-tax Act 2025, Form 113 replaces Form 10BD and Form 114 replaces Form 10BE. Both are due by 31 May after the tax year. How Pre-ARNs, revisions and donor deductions work.",
+    "source": "Oquilia",
+    "published": "2026-11-29T00:40:51.743000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Procedural tax compliance update for NGOs.",
+    "url": "https://www.oquilia.com/news/oquilia-research-form-114-donation-certificate-form-113-pre-arn-31-may-2025-act",
+    "chips": {
+      "New Form": "Form 114",
+      "Replaces": "Form 10BE",
+      "Deadline": "31 May"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Form 114 replaces Form 10BE: the donation certificate your NGO must issue by 31 May under the new Act",
+    "src_summary": "Under the Income-tax Act 2025, Form 113 replaces Form 10BD and Form 114 replaces Form 10BE. Both are due by 31 May after the tax year. How Pre-ARNs, revisions and donor deductions work.",
+    "title_hi": "नए अधिनियम के तहत एनजीओ दान के लिए Form 10BE की जगह Form 114 आया",
+    "summary_hi": "Income-tax Act 2025 के तहत, Form 113 ने Form 10BD की जगह ली है और Form 114 ने Form 10BE की जगह ली है। दोनों टैक्स वर्ष के बाद 31 मई तक देय हैं। Pre-ARNs, संशोधन और डोनर कटौती कैसे काम करती हैं।",
+    "why_hi": "एनजीओ के लिए प्रक्रियात्मक टैक्स अनुपालन अपडेट।",
+    "chips_hi": {
+      "नया फॉर्म": "Form 114",
+      "स्थान लेता है": "Form 10BE",
+      "समय सीमा": "31 May"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
     "title": "DGGI Patna alleges Rs 88 crore GST refund fraud by tobacco syndicate",
@@ -35,7 +142,9 @@
     "chips_hi": {
       "GST रिफंड": "88 करोड़ रुपये",
       "सिगरेट": "150 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -66,7 +175,8 @@
     "verbatim": false,
     "src_title": "Who picks the pension fund in your company NPS? PFRDA's November 2025 'mutual agreement' rules for corporate co-contribution",
     "src_summary": "PFRDA's 7 November 2025 circular says pension fund and scheme choice in co-contributed corporate NPS accounts must be set by formal mutual agreement. What it means, how exits are taxed, and a worked drawdown.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -97,7 +207,8 @@
     "verbatim": false,
     "src_title": "SNRR account overhaul: what RBI's Deposit (Sixth Amendment) Regulations 2026 change for non-residents",
     "src_summary": "RBI's 18 June 2026 FEMA deposit amendment lets any non-resident open an SNRR account, including at an IFSC branch, and allows NRO-to-NRE transfers within the USD 1 million limit.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -128,7 +239,7 @@
     "verbatim": false,
     "src_title": "Banks closed on 28 November 2026, the month's fourth Saturday, under RBI holiday rules",
     "src_summary": "Banks across India are shut on Saturday, 28 November 2026: under a 2015 government notification, every second and fourth Saturday is a public holiday for banks, the RBI says.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -278,7 +389,7 @@
     "verbatim": false,
     "src_title": "ITAT Jaipur upholds denial of 12AB and 80G approval to trust without state registration",
     "src_summary": "The ITAT Jaipur bench on 26 November 2026 upheld the tax department's refusal of 12AB registration and 80G approval to a charitable trust that did not produce its state trust registration.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1383,128 +1494,6 @@
       "शुद्ध लाभ वृद्धि": "81.5%",
       "शुद्ध लाभ": "652.5 करोड़ रुपये",
       "लाभांश": "12 रुपये प्रति शेयर"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 1.85% higher at 25,819.25 as FMCG leads and smallcaps slip",
-    "summary": "The Nifty 50 rose 469.60 points or 1.85% to close at 25,819.25 on 25 November 2026, but declines beat advances on NSE by 1,560 to 1,183, with 31 unchanged.",
-    "source": "Oquilia",
-    "published": "2026-11-25T13:38:53.870000+00:00",
-    "ago": "9h",
-    "impact": "Positive",
-    "why": "Nifty 50 index rose significantly.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-25-november-2026",
-    "chips": {
-      "Nifty 50": "25,819.25",
-      "Gain": "1.85%",
-      "Points": "469.60"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 1.85% higher at 25,819.25 as FMCG leads and smallcaps slip",
-    "src_summary": "The Nifty 50 rose 469.60 points or 1.85% to close at 25,819.25 on 25 November 2026, but declines beat advances on NSE by 1,560 to 1,183, with 31 unchanged.",
-    "title_hi": "Nifty 50 ने 1.85% बढ़कर 25,819.25 पर बंद किया, FMCG आगे और स्मॉलकैप गिरे",
-    "summary_hi": "Nifty 50 25 नवंबर 2026 को 469.60 अंक या 1.85% बढ़कर 25,819.25 पर बंद हुआ, लेकिन NSE पर बढ़त के मुकाबले गिरावट वाले शेयर 1,560 से 1,183 रहे, और 31 अपरिवर्तित रहे।",
-    "why_hi": "Nifty 50 इंडेक्स में भारी बढ़त।",
-    "chips_hi": {
-      "Nifty 50": "25,819.25",
-      "बढ़त": "1.85%",
-      "अंक": "469.60"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT Ahmedabad lets Rasna exit insolvency after Rs 71.27 lakh settlement",
-    "summary": "The NCLT Ahmedabad bench on 17 November 2026 allowed the insolvency process against Rasna Private Limited to be withdrawn after it settled an operational creditor's claim of Rs 71,27,442.",
-    "source": "Oquilia",
-    "published": "2026-11-25T13:37:38.189000+00:00",
-    "ago": "9h",
-    "impact": "Positive",
-    "why": "Insolvency withdrawal relieves financial distress.",
-    "url": "https://www.oquilia.com/news/nclt-ahmedabad-lets-rasna-exit-insolvency-after-settlement",
-    "chips": {
-      "Settlement": "Rs 71.27 lakh",
-      "Date": "17 Nov 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Ahmedabad lets Rasna exit insolvency after Rs 71.27 lakh settlement with creditor",
-    "src_summary": "The NCLT Ahmedabad bench on 17 November 2026 allowed the insolvency process against Rasna Private Limited to be withdrawn after it settled an operational creditor's claim of Rs 71,27,442.",
-    "hi_tries": 1,
-    "hi_ver": 2,
-    "title_hi": "NCLT अहमदाबाद ने 71.27 लाख रुपये के समझौते के बाद Rasna को दिवालियापन से बाहर निकलने की अनुमति दी",
-    "summary_hi": "NCLT अहमदाबाद बेंच ने 17 नवंबर 2026 को Rasna Private Limited के खिलाफ दिवालियापन की प्रक्रिया को वापस लेने की अनुमति दे दी, क्योंकि उसने एक ऑपरेशनल लेनदार के 71,27,442 रुपये के दावे का निपटारा कर दिया था।",
-    "why_hi": "दिवालियापन वापस लेने से वित्तीय संकट कम होता है।",
-    "chips_hi": {
-      "समझौता": "71.27 लाख रुपये",
-      "तारीख": "17 नव 2026"
-    }
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SULABH",
-    "title": "NCLT Mumbai admits Sulabh Pharmaceutical into insolvency",
-    "summary": "The NCLT Mumbai bench admitted Sulabh Pharmaceutical Pvt. Ltd. into the corporate insolvency resolution process on 23 November 2026, on the company's own plea over Rs 17.40 crore of debt.",
-    "source": "Oquilia",
-    "published": "2026-11-25T13:35:27.101000+00:00",
-    "ago": "9h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency over debt.",
-    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-sulabh-pharmaceutical-into-insolvency",
-    "chips": {
-      "Debt": "Rs 17.40 crore",
-      "Date": "23 November 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Mumbai admits Sulabh Pharmaceutical into insolvency on its own application",
-    "src_summary": "The NCLT Mumbai bench admitted Sulabh Pharmaceutical Pvt. Ltd. into the corporate insolvency resolution process on 23 November 2026, on the company's own plea over Rs 17.40 crore of debt.",
-    "title_hi": "NCLT मुंबई ने Sulabh Pharmaceutical को दिवालियापन में स्वीकार किया",
-    "summary_hi": "NCLT मुंबई बेंच ने 23 नवंबर 2026 को 17.40 करोड़ रुपये के कर्ज पर कंपनी की खुद की याचिका पर Sulabh Pharmaceutical Pvt. Ltd. को कॉर् कॉर्पोरेट दिवालियापन समाधान प्रक्रिया में स्वीकार कर लिया।",
-    "why_hi": "कंपनी कर्ज के कारण दिवालियापन में स्वीकार।",
-    "chips_hi": {
-      "कर्ज": "Rs 17.40 crore",
-      "तारीख": "23 November 2026"
     },
     "hi_tries": 0,
     "hi_ver": 2
