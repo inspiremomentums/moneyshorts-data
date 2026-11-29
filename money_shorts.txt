@@ -1,6 +1,119 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "NRI seafarers can now open NPS Tier I with CDC or shipping contract as address proof: PFRDA",
+    "summary": "PFRDA's 13 November 2026 circular lets NRI seafarers use a valid shipping contract or a CDC stamped within 6 months as address proof for NPS Tier I. What it changes, the tax rules and a drawdown.",
+    "source": "Oquilia",
+    "published": "2026-11-29T10:33:27.892000+00:00",
+    "ago": "7h",
+    "impact": "Positive",
+    "why": "Eases NPS access for NRI seafarers.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nps-nri-seafarer-kyc-address-proof-cdc-employment-contract",
+    "chips": {
+      "Date": "13 November 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NRI seafarers can now open NPS Tier I with a CDC or shipping contract as address proof: PFRDA's November 2026 KYC change",
+    "src_summary": "PFRDA's 13 November 2026 circular lets NRI seafarers use a valid shipping contract or a CDC stamped within 6 months as address proof for NPS Tier I. What it changes, the tax rules and a drawdown.",
+    "hi_tries": 1,
+    "title_hi": "PFRDA: NRI नाविक अब CDC या शिपिंग कॉन्ट्रैक्ट को एड्रेस प्रूफ के रूप में इस्तेमाल करके खोल सकते हैं NPS Tier I",
+    "summary_hi": "PFRDA के 13 November 2026 के सर्कुलर के अनुसार, NRI नाविक NPS Tier I के लिए एड्रेस प्रूफ के रूप में वैध शिपिंग कॉन्ट्रैक्ट या 6 महीने के भीतर स्टैम्प किए गए CDC का उपयोग कर सकते हैं। इससे क्या बदलता है, टैक्स नियम और एक ड्रॉडाउन।",
+    "why_hi": "NRI नाविकों के लिए NPS तक पहुंच को आसान बनाता है।",
+    "chips_hi": {
+      "तारीख": "13 November 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "8th Pay Commission: cabinet terms of reference on timing",
+    "summary": "The Union Cabinet's release on the 8th Central Pay Commission says its recommendations would normally be expected to take effect from 1 January 2026, and sets an 18-month deadline.",
+    "source": "Oquilia",
+    "published": "2026-11-29T09:17:04.549000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Policy update without direct fundamental impact.",
+    "url": "https://www.oquilia.com/news/8th-pay-commission-terms-of-reference-timing-explained",
+    "chips": {
+      "Effective date": "1 January 2026",
+      "Deadline": "18-month"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "8th Pay Commission: what the Cabinet's terms of reference say about timing",
+    "src_summary": "The Union Cabinet's release on the 8th Central Pay Commission says its recommendations would normally be expected to take effect from 1 January 2026, and sets an 18-month deadline.",
+    "title_hi": "8th Pay Commission: समय सीमा पर कैबिनेट के निर्देश",
+    "summary_hi": "8वें केंद्रीय वेतन आयोग पर केंद्रीय कैबिनेट की विज्ञप्ति में कहा गया है कि इसकी सिफारिशें सामान्य रूप से 1 जनवरी 2026 से प्रभावी होने की उम्मीद है, और 18 महीने की समय सीमा निर्धारित की गई है।",
+    "why_hi": "प्रत्यक्ष मूलभूत प्रभाव के बिना नीतिगत अपडेट।",
+    "chips_hi": {
+      "प्रभावी तिथि": "1 जनवरी 2026",
+      "समय सीमा": "18 महीने"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "NRI stock and mutual fund investing: RBI's 2026 rewrite of Schedule III payment and LEC reporting rules",
+    "summary": "RBI's FEMA.395(4)/2026-RB of 13 June 2026 rewrites how NRIs and OCIs pay for and repatriate shares, mutual funds and NPS, with a designated account and Form LEC (IFI) bank reporting.",
+    "source": "Oquilia",
+    "published": "2026-11-29T09:05:01.233000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Regulatory update for NRI investments.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nri-pis-payment-rules-fema-395-amendment-2026",
+    "chips": {
+      "Rule": "FEMA.395(4)/2026-RB",
+      "Date": "13 June 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NRI stock and mutual fund investing: RBI's 2026 rewrite of Schedule III payment and LEC reporting rules",
+    "src_summary": "RBI's FEMA.395(4)/2026-RB of 13 June 2026 rewrites how NRIs and OCIs pay for and repatriate shares, mutual funds and NPS, with a designated account and Form LEC (IFI) bank reporting.",
+    "title_hi": "NRI stock और mutual fund investing के लिए RBI का Schedule III payment और LEC reporting नियमों का 2026 का संशोधन",
+    "summary_hi": "RBI का 13 June 2026 का FEMA.395(4)/2026-RB NRI और OCI द्वारा shares, mutual funds और NPS के भुगतान और प्रत्यावर्तन के तरीके को बदलता है, जिसमें designated account और Form LEC (IFI) बैंक रिपोर्टिंग शामिल है।",
+    "why_hi": "NRI निवेश के लिए विनियामक अपडेट।",
+    "chips_hi": {
+      "नियम": "FEMA.395(4)/2026-RB",
+      "तारीख": "13 June 2026"
+    }
+  },
+  {
+    "v": 3,
     "cat": "IPO",
     "tk": "SVATANTRA",
     "title": "Svatantra Microfin receives SEBI observations on Rs 3,000 crore IPO",
@@ -33,7 +146,9 @@
     "why_hi": "प्रस्तावित IPO के लिए मानक विनियामक प्रक्रिया।",
     "chips_hi": {
       "IPO आकार": "3,000 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -64,7 +179,8 @@
     "verbatim": false,
     "src_title": "Rabi crop insurance: PMFBY caps farmers' premium at 1.5% for foodgrain and oilseeds",
     "src_summary": "Under PMFBY, farmers pay at most 1.5% of the sum insured for rabi foodgrain and oilseed crops, a PIB backgrounder says; Bihar joins from Rabi 2026-27.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -104,7 +220,9 @@
       "नया फॉर्म": "Form 114",
       "स्थान लेता है": "Form 10BE",
       "समय सीमा": "31 May"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -175,7 +293,7 @@
     "verbatim": false,
     "src_title": "Who picks the pension fund in your company NPS? PFRDA's November 2025 'mutual agreement' rules for corporate co-contribution",
     "src_summary": "PFRDA's 7 November 2025 circular says pension fund and scheme choice in co-contributed corporate NPS accounts must be set by formal mutual agreement. What it means, how exits are taxed, and a worked drawdown.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -207,7 +325,7 @@
     "verbatim": false,
     "src_title": "SNRR account overhaul: what RBI's Deposit (Sixth Amendment) Regulations 2026 change for non-residents",
     "src_summary": "RBI's 18 June 2026 FEMA deposit amendment lets any non-resident open an SNRR account, including at an IFSC branch, and allows NRO-to-NRE transfers within the USD 1 million limit.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1380,120 +1498,6 @@
     "chips_hi": {
       "Nifty 50": "25,819.25",
       "बढ़ت": "1.85%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "ESPO DEVELOPERS",
-    "title": "NCLAT stays insolvency process against ESPO Developers in Omkara ARC case",
-    "summary": "The NCLAT has stayed the insolvency process of ESPO Developers that the NCLT started on Omkara Assets Reconstruction's plea, saying the debt and default are not free from substantial doubt.",
-    "source": "Oquilia",
-    "published": "2026-11-26T01:35:44.302000+00:00",
-    "ago": "8h",
-    "impact": "Positive",
-    "why": "Insolvency process stayed by NCLAT",
-    "url": "https://www.oquilia.com/news/nclat-stays-insolvency-espo-developers-omkara-arc",
-    "chips": {},
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLAT stays insolvency process against ESPO Developers in Omkara ARC case",
-    "src_summary": "The NCLAT has stayed the insolvency process of ESPO Developers that the NCLT started on Omkara Assets Reconstruction's plea, saying the debt and default are not free from substantial doubt.",
-    "title_hi": "Omkara ARC मामले में NCLAT ने ESPO Developers के खिलाफ दिवाला प्रक्रिया पर रोक लगाई",
-    "summary_hi": "NCLAT ने Omkara Assets Reconstruction की याचिका पर NCLT द्वारा शुरू की गई ESPO Developers की दिवाला प्रक्रिया पर रोक लगा दी है, यह कहते हुए कि ऋण और डिफ़ॉल्ट में काफी संदेह है।",
-    "why_hi": "NCLAT द्वारा दिवाला प्रक्रिया पर रोक",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Form 2 under the new Act: how infra funds and PSUs apply to get a zero coupon bond notified",
-    "summary": "Form 2 lets infrastructure capital companies, funds, debt funds and PSUs seek Gazette notification of a zero coupon bond under section 2(112), at least three months before issue, DSC only.",
-    "source": "Oquilia",
-    "published": "2026-11-26T00:41:11.180000+00:00",
-    "ago": "9h",
-    "impact": "Neutral",
-    "why": "Regulatory process update with no direct financial impact.",
-    "url": "https://www.oquilia.com/news/oquilia-research-form-2-zero-coupon-bond-notification-section-2-112",
-    "chips": {
-      "Section": "2(112)"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Form 2 under the new Act: how infra funds and PSUs apply to get a zero coupon bond notified under section 2(112)",
-    "src_summary": "Form 2 lets infrastructure capital companies, funds, debt funds and PSUs seek Gazette notification of a zero coupon bond under section 2(112), at least three months before issue, DSC only.",
-    "title_hi": "नए अधिनियम के तहत Form 2: इंफ्रा फंड और PSU ज़ीरो कूपन बॉन्ड अधिसूचित कराने के लिए कैसे आवेदन करते हैं",
-    "summary_hi": "Form 2 इंफ्रास्ट्रक्चर कैपिटल कंपनियों, फंड्स, डेट फंड्स और PSU को जारी होने से कम से कम तीन महीने पहले, केवल DSC के माध्यम से धारा 2(112) के तहत ज़ीरो कूपन बॉन्ड की गजट अधिसूचना मांगने की अनुमति देता है।",
-    "why_hi": "नियामक प्रक्रिया अपडेट।",
-    "chips_hi": {
-      "धारा": "2(112)"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Earnings",
-    "tk": "SIEMENS ENERGY",
-    "title": "Siemens Energy India Q4 net profit rises 81.5% to Rs 652.5 crore",
-    "summary": "Siemens Energy India said in its NSE filing that net profit for the quarter ended 30 September 2026 rose 81.5% to Rs 652.5 crore, and recommended a Rs 12 per share dividend.",
-    "source": "Oquilia",
-    "published": "2026-11-25T15:46:55.389000+00:00",
-    "ago": "6h",
-    "impact": "Positive",
-    "why": "Strong profit growth and dividend recommendation.",
-    "url": "https://www.oquilia.com/news/siemens-energy-india-q4-results-net-profit-rises-81-percent",
-    "chips": {
-      "Net Profit Rise": "81.5%",
-      "Net Profit": "Rs 652.5 crore",
-      "Dividend": "Rs 12 per share"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Siemens Energy India Q4 results: net profit rises 81.5% to Rs 652.5 crore",
-    "src_summary": "Siemens Energy India said in its NSE filing that net profit for the quarter ended 30 September 2026 rose 81.5% to Rs 652.5 crore, and recommended a Rs 12 per share dividend.",
-    "title_hi": "Siemens Energy India का Q4 शुद्ध लाभ 81.5% बढ़कर 652.5 करोड़ रुपये हुआ",
-    "summary_hi": "Siemens Energy India ने अपने NSE फाइलिंग में कहा कि 30 सितंबर 2026 को समाप्त तिमाही के लिए शुद्ध लाभ 81.5% बढ़कर 652.5 करोड़ रुपये हो गया, और प्रति शेयर 12 रुपये के लाभांश की सिफारिश की।",
-    "why_hi": "मजबूत लाभ वृद्धि और लाभांश सिफारिश।",
-    "chips_hi": {
-      "शुद्ध लाभ वृद्धि": "81.5%",
-      "शुद्ध लाभ": "652.5 करोड़ रुपये",
-      "लाभांश": "12 रुपये प्रति शेयर"
     },
     "hi_tries": 0,
     "hi_ver": 2
