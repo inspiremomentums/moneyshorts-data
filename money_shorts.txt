@@ -1,6 +1,375 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "ZYDUS",
+    "title": "Zydus Lifesciences to buy Swiss injectables maker Sintetica for Rs 2,152.7 crore",
+    "summary": "Zydus Lifesciences told the National Stock Exchange its UK subsidiary will acquire Switzerland's Sintetica SA for Rs 2,152.7 crore in cash, with closing expected in early 2027.",
+    "source": "Oquilia",
+    "published": "2026-11-30T09:46:19.402000+00:00",
+    "ago": "18m",
+    "impact": "Positive",
+    "why": "Acquisition expands global injectables business.",
+    "url": "https://www.oquilia.com/news/zydus-lifesciences-acquire-sintetica-swiss-injectables-maker",
+    "chips": {
+      "Deal Value": "Rs 2,152.7 crore",
+      "Closing": "Early 2027"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Zydus Lifesciences to buy Swiss injectables maker Sintetica for Rs 2,152.7 crore",
+    "src_summary": "Zydus Lifesciences told the National Stock Exchange its UK subsidiary will acquire Switzerland's Sintetica SA for Rs 2,152.7 crore in cash, with closing expected in early 2027.",
+    "title_hi": "Zydus Lifesciences Swiss injectables maker Sintetica को Rs 2,152.7 crore में खरीदेगी",
+    "summary_hi": "Zydus Lifesciences ने National Stock Exchange को बताया कि इसकी UK सहायक कंपनी स्विट्जरलैंड की Sintetica SA का Rs 2,152.7 crore में नकद अधिग्रहण करेगी, जिसकी डील early 2027 में पूरी होने की उम्मीद है।",
+    "why_hi": "अधिग्रहण से ग्लोबल बिजनेस का विस्तार।",
+    "chips_hi": {
+      "डील वैल्यू": "Rs 2,152.7 crore",
+      "क्लोजिंग": "Early 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Lending to family in India: RBI's 2026 rule on rupee loans from NRIs and OCI relatives",
+    "summary": "RBI's 9 February 2026 amendment lets resident individuals borrow rupees from NRIs or OCI-cardholder relatives, funded from abroad or NRE/NRO accounts, with all repayments to the NRO account.",
+    "source": "Oquilia",
+    "published": "2026-11-30T09:05:46.247000+00:00",
+    "ago": "59m",
+    "impact": "Neutral",
+    "why": "New remittance rules for relatives.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nri-oci-relative-rupee-loans-to-residents-fema-3r-2026",
+    "chips": {
+      "Date": "9 February 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Lending to family in India: RBI's 2026 rule on rupee loans from NRIs and OCI-cardholder relatives",
+    "src_summary": "RBI's 9 February 2026 amendment lets resident individuals borrow rupees from NRIs or OCI-cardholder relatives, funded from abroad or NRE/NRO accounts, with all repayments to the NRO account.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "MT EDUCARE",
+    "title": "MT Educare discloses loan default to Axis Bank and Prudence ARC",
+    "summary": "MT Educare, which is in insolvency, told the National Stock Exchange it has defaulted on principal and interest owed to Axis Bank and an asset reconstruction company.",
+    "source": "Oquilia",
+    "published": "2026-11-30T07:46:53.800000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Loan default indicates severe financial distress.",
+    "url": "https://www.oquilia.com/news/mt-educare-discloses-loan-default-axis-bank-prudence-arc",
+    "chips": {},
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "MT Educare discloses loan default to Axis Bank and Prudence ARC",
+    "src_summary": "MT Educare, which is in insolvency, told the National Stock Exchange it has defaulted on principal and interest owed to Axis Bank and an asset reconstruction company.",
+    "title_hi": "MT Educare ने Axis Bank और Prudence ARC को लोन डिफॉल्ट की जानकारी दी",
+    "summary_hi": "इंसॉल्वेंसी में चल रही MT Educare ने नेशनल स्टॉक एक्सचेंज को बताया कि उसने Axis Bank और एक एसेट रिकंस्ट्रक्शन कंपनी को मूलधन और ब्याज चुकाने में डिफॉल्ट किया है।",
+    "why_hi": "लोन डिफॉल्ट गंभीर वित्तीय संकट को दर्शाता है।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Policyholders won 17 of 23 claim disputes with insurers",
+    "summary": "Policyholders won 17 of 23 consumer commission orders against insurers in a month, including all 5 the NCDRC passed; insurers won 4 and 2 were partly allowed.",
+    "source": "Oquilia",
+    "published": "2026-11-30T06:53:06.073000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Higher payouts expected for insurers.",
+    "url": "https://www.oquilia.com/news/policyholders-won-17-of-23-insurer-disputes-ncdrc-all-5-30-november-2026",
+    "chips": {
+      "Disputes Won": "17 of 23",
+      "NCDRC Cases": "5"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Policyholders won 17 of 23 claim disputes with insurers, including all 5 at the NCDRC",
+    "src_summary": "Policyholders won 17 of 23 consumer commission orders against insurers in a month, including all 5 the NCDRC passed; insurers won 4 and 2 were partly allowed.",
+    "title_hi": "पॉलिसीधारकों ने बीमाकर्ताओं के साथ 23 में से 17 क्विम विवाद जीते",
+    "summary_hi": "पॉलिसीधारकों ने एक महीने में बीमाकर्ताओं के खिलाफ उपभोक्ता आयोग के 23 में से 17 आदेश जीते, जिसमें NCDRC द्वारा पारित सभी 5 आदेश शामिल हैं; बीमाकर्ता 4 जीते और 2 आंशिक रूप से मंजूर किए गए।",
+    "why_hi": "बीमाकर्ताओं के लिए अधिक भुगतान की उम्मीद।",
+    "chips_hi": {
+      "विवाद जीते": "23 में से 17",
+      "NCDRC मामले": "5"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Meesho says an independent director and a nominee director have resigned",
+    "summary": "Meesho Limited said in a filing with the National Stock Exchange that an independent director and a non-executive nominee director resigned from its board on 30 November 2026.",
+    "source": "Oquilia",
+    "published": "2026-11-30T06:46:37.482000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Routine board resignations without financial impact.",
+    "url": "https://www.oquilia.com/news/meesho-independent-director-nominee-director-resign",
+    "chips": {
+      "Resignation Date": "30 November 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Meesho says an independent director and a nominee director have resigned",
+    "src_summary": "Meesho Limited said in a filing with the National Stock Exchange that an independent director and a non-executive nominee director resigned from its board on 30 November 2026.",
+    "title_hi": "Meesho का कहना है कि एक स्वतंत्र निदेशक और एक नामित निदेशक ने इस्तीफा दे दिया है",
+    "summary_hi": "Meesho Limited ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा कि एक स्वतंत्र निदेशक और एक गैर-कार्यकारी नामित निदेशक ने 30 November 2026 को अपने बोर्ड से इस्तीफा दे दिया।",
+    "why_hi": "नियमित बोर्ड इस्तीफे।",
+    "chips_hi": {
+      "इस्तीफे की तारीख": "30 November 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "BEML",
+    "title": "BEML says it received Rs 320 crore Coal India order for mining dumpers",
+    "summary": "BEML Limited told the National Stock Exchange it has received a Letter of Award valued at around Rs 320 crore from Coal India Limited for 190 tonne mining dumpers along with maintenance.",
+    "source": "Oquilia",
+    "published": "2026-11-30T05:45:58.361000+00:00",
+    "ago": "4h",
+    "impact": "Positive",
+    "why": "New order worth Rs 320 crore received.",
+    "url": "https://www.oquilia.com/news/beml-rs-320-crore-coal-india-mining-dumpers-order",
+    "chips": {
+      "Order Value": "Rs 320 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "BEML says it received Rs 320 crore Coal India order for mining dumpers",
+    "src_summary": "BEML Limited told the National Stock Exchange it has received a Letter of Award valued at around Rs 320 crore from Coal India Limited for 190 tonne mining dumpers along with maintenance.",
+    "title_hi": "BEML ने कहा कि उसे माइनिंग डंपर के लिए Coal India से 320 करोड़ रुपये का ऑर्डर मिला",
+    "summary_hi": "BEML Limited ने National Stock Exchange को बताया कि उसे Coal India Limited से 190 टन माइनिंग डंपर और रखरखाव के लिए लगभग 320 करोड़ रुपये का आवंटन पत्र मिला है।",
+    "why_hi": "320 करोड़ रुपये का नया ऑर्डर मिला।",
+    "chips_hi": {
+      "ऑर्डर मूल्य": "320 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Finance Ministry says public sector banks' net NPA fell to 0.33% at end-September",
+    "summary": "The Finance Ministry said public sector banks' net NPA ratio was 0.33% and their capital adequacy 16.9% on 30 September 2026, with about Rs 8 lakh crore of net profit over five and a half years.",
+    "source": "Oquilia",
+    "published": "2026-11-30T05:34:36.507000+00:00",
+    "ago": "4h",
+    "impact": "Positive",
+    "why": "Lower NPAs and high capital adequacy.",
+    "url": "https://www.oquilia.com/news/public-sector-banks-net-npa-capital-adequacy-september-2026",
+    "chips": {
+      "Net NPA": "0.33%",
+      "Capital Adequacy": "16.9%",
+      "Net Profit": "Rs 8 lakh crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Finance Ministry says public sector banks' net NPA fell to 0.33% at end-September",
+    "src_summary": "The Finance Ministry said public sector banks' net NPA ratio was 0.33% and their capital adequacy 16.9% on 30 September 2026, with about Rs 8 lakh crore of net profit over five and a half years.",
+    "title_hi": "वित्त मंत्रालय ने कहा कि सितंबर के अंत में सार्वजनिक क्षेत्र के बैंकों का शुद्ध एनपीए गिरकर 0.33% हुआ",
+    "summary_hi": "वित्त मंत्रालय ने कहा कि 30 सितंबर 2026 को सार्वजनिक क्षेत्र के बैंकों का शुद्ध एनपीए अनुपात 0.33% और उनकी पूंजी पर्याप्तता 16.9% थी, जिसमें साढ़े पाँच वर्षों में लगभग 8 लाख करोड़ रुपये का शुद्ध लाभ हुआ।",
+    "why_hi": "कम एनपीए और उच्च पूंजी पर्याप्तता।",
+    "chips_hi": {
+      "शुद्ध एनपीए": "0.33%",
+      "पूंजी पर्याप्तता": "16.9%",
+      "शुद्ध लाभ": "8 लाख करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "SWARA BABY",
+    "title": "Swara Baby Products files RHP for Rs 800 crore IPO opening December 2",
+    "summary": "Diaper maker Swara Baby Products has filed its RHP for an IPO of up to Rs 800 crore, a Rs 500 crore fresh issue plus a Rs 300 crore offer for sale, open from December 2 to 4.",
+    "source": "Oquilia",
+    "published": "2026-11-30T04:23:22.278000+00:00",
+    "ago": "5h",
+    "impact": "Positive",
+    "why": "Fundraising for business growth and expansion.",
+    "url": "https://www.oquilia.com/news/swara-baby-products-rhp-rs-800-crore-ipo-opens-december-2",
+    "chips": {
+      "IPO size": "Rs 800 cr",
+      "Fresh issue": "Rs 500 cr",
+      "OFS": "Rs 300 cr"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Swara Baby Products files RHP for Rs 800 crore IPO opening December 2",
+    "src_summary": "Diaper maker Swara Baby Products has filed its RHP for an IPO of up to Rs 800 crore, a Rs 500 crore fresh issue plus a Rs 300 crore offer for sale, open from December 2 to 4.",
+    "hi_tries": 1,
+    "title_hi": "Swara Baby Products ने 800 करोड़ रुपये के IPO के लिए RHP दाखिल किया, जो 2 दिसंबर को खुलेगा",
+    "summary_hi": "डाइपर निर्माता Swara Baby Products ने 800 करोड़ रुपये तक के IPO के लिए अपना RHP दाखिल कर दिया है। इसमें 500 करोड़ रुपये का फ्रेश इश्यू और 300 करोड़ रुपये की ऑफर फॉर सेल (OFS) शामिल है, जो 2 से 4 दिसंबर तक खुला रहेगा।",
+    "why_hi": "व्यापारिक विकास और विस्तार के लिए फंड जुटाना।",
+    "chips_hi": {
+      "IPO साइज़": "Rs 800 cr",
+      "फ्रेश इश्यू": "Rs 500 cr",
+      "OFS": "Rs 300 cr"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 starts the week at 25,607.2 after a 1.07% Friday fall",
+    "summary": "The Nifty 50 closed at 25,607.2 on Friday, down 1.07%, but advances beat declines 1,566 to 1,181 as midcaps and smallcaps rose and IT stocks led the losses.",
+    "source": "Oquilia",
+    "published": "2026-11-30T02:33:27.480000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Routine market update with mixed trends.",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-30-november-2026",
+    "chips": {
+      "Nifty 50": "25,607.2",
+      "Fall": "1.07%",
+      "Advances": "1,566"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 starts the week at 25,607.2 after a 1.07% Friday fall",
+    "src_summary": "The Nifty 50 closed at 25,607.2 on Friday, down 1.07%, but advances beat declines 1,566 to 1,181 as midcaps and smallcaps rose and IT stocks led the losses.",
+    "title_hi": "प्री-मार्केट: Nifty 50 शुक्रवार को 1.07% की गिरावट के बाद 25,607.2 पर सप्ताह की शुरुआत करता है",
+    "summary_hi": "Nifty 50 शुक्रवार को 25,607.2 पर बंद हुआ, जो 1.07% नीचे था, लेकिन बढ़त ने 1,566 से 1,181 की गिरावट को मात दी क्योंकि मिडकैप और स्मॉलकैप बढ़े और IT शेयरों में सबसे ज्यादा गिरावट आई।",
+    "why_hi": "मिश्रित रुझानों के साथ नियमित बाजार अपडेट।",
+    "chips_hi": {
+      "Nifty 50": "25,607.2",
+      "गिरावट": "1.07%",
+      "बढ़त": "1,566"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "CHECKMATE",
+    "title": "Deposited staff PF or ESI late? Why Checkmate Services denies deduction",
+    "summary": "Supreme Court in Checkmate Services (12 Oct 2022): employees' PF and ESI share deposited after the EPF/ESI due date is not deductible, even if paid before the ITR due date.",
+    "source": "Oquilia",
+    "published": "2026-11-30T00:41:00.018000+00:00",
+    "ago": "9h",
+    "impact": "Negative",
+    "why": "Late PF or ESI deposits lose deductions.",
+    "url": "https://www.oquilia.com/news/oquilia-research-checkmate-services-sc-2022-late-deposit-employee-pf-esi-no-deduction",
+    "chips": {
+      "Date": "12 Oct 2022"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Deposited staff PF or ESI late? Why Checkmate Services (SC, 2022) denies the deduction even if paid before the ITR due date",
+    "src_summary": "Supreme Court in Checkmate Services (12 Oct 2022): employees' PF and ESI share deposited after the EPF/ESI due date is not deductible, even if paid before the ITR due date.",
+    "hi_tries": 1,
+    "title_hi": "कर्मचारियों का PF या ESI लेट जमा किया? Checkmate Services ने कटौती से क्यों इनकार किया",
+    "summary_hi": "सुप्रीम कोर्ट ने Checkmate Services (12 अक्टूबर 2022) के मामले में कहा है कि EPF/ESI की समय-सीमा के बाद जमा किया गया कर्मचारियों का PF और ESI हिस्सा कटौती योग्य नहीं है, भले ही इसे ITR की समय-सीमा से पहले भुगतान किया गया हो।",
+    "why_hi": "देर से PF या ESI जमा करने पर डिडक्शन का लाभ नहीं मिलता है।",
+    "chips_hi": {
+      "तारीख": "12 अक्टूबर 2022"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
     "title": "NRI seafarers can now open NPS Tier I with CDC or shipping contract as address proof: PFRDA",
@@ -28,13 +397,14 @@
     "verbatim": false,
     "src_title": "NRI seafarers can now open NPS Tier I with a CDC or shipping contract as address proof: PFRDA's November 2026 KYC change",
     "src_summary": "PFRDA's 13 November 2026 circular lets NRI seafarers use a valid shipping contract or a CDC stamped within 6 months as address proof for NPS Tier I. What it changes, the tax rules and a drawdown.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "PFRDA: NRI नाविक अब CDC या शिपिंग कॉन्ट्रैक्ट को एड्रेस प्रूफ के रूप में इस्तेमाल करके खोल सकते हैं NPS Tier I",
     "summary_hi": "PFRDA के 13 November 2026 के सर्कुलर के अनुसार, NRI नाविक NPS Tier I के लिए एड्रेस प्रूफ के रूप में वैध शिपिंग कॉन्ट्रैक्ट या 6 महीने के भीतर स्टैम्प किए गए CDC का उपयोग कर सकते हैं। इससे क्या बदलता है, टैक्स नियम और एक ड्रॉडाउन।",
     "why_hi": "NRI नाविकों के लिए NPS तक पहुंच को आसान बनाता है।",
     "chips_hi": {
       "तारीख": "13 November 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -72,7 +442,9 @@
     "chips_hi": {
       "प्रभावी तिथि": "1 जनवरी 2026",
       "समय सीमा": "18 महीने"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -110,7 +482,9 @@
     "chips_hi": {
       "नियम": "FEMA.395(4)/2026-RB",
       "तारीख": "13 June 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -179,7 +553,7 @@
     "verbatim": false,
     "src_title": "Rabi crop insurance: PMFBY caps farmers' premium at 1.5% for foodgrain and oilseeds",
     "src_summary": "Under PMFBY, farmers pay at most 1.5% of the sum insured for rabi foodgrain and oilseed crops, a PIB backgrounder says; Bihar joins from Rabi 2026-27.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1137,369 +1511,5 @@
       "तारीख": "1 December 2026",
       "फॉर्म": "RFD-01"
     }
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.25% higher at 25,884.50 as Nifty IT jumps 3.66%",
-    "summary": "The Nifty 50 closed at 25,884.50 on 26 November 2026, up 65.25 points or 0.25%, as 1,497 NSE stocks advanced and 1,244 declined; Nifty IT rose 3.66%.",
-    "source": "Oquilia",
-    "published": "2026-11-26T13:38:45.041000+00:00",
-    "ago": "8h",
-    "impact": "Positive",
-    "why": "Market indices closed higher with IT gains.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-26-november-2026",
-    "chips": {
-      "Nifty 50": "25,884.50",
-      "Change": "0.25%",
-      "Nifty IT": "3.66%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.25% higher at 25,884.50 as Nifty IT jumps 3.66%",
-    "src_summary": "The Nifty 50 closed at 25,884.50 on 26 November 2026, up 65.25 points or 0.25%, as 1,497 NSE stocks advanced and 1,244 declined; Nifty IT rose 3.66%.",
-    "title_hi": "Nifty 50 0.25% की बढ़त के साथ 25,884.50 पर बंद, Nifty IT में 3.66% की तेजी",
-    "summary_hi": "Nifty 50 26 नवंबर 2026 को 65.25 अंक या 0.25% बढ़कर 25,884.50 पर बंद हुआ, क्योंकि NSE के 1,497 शेयर चढ़े और 1,244 गिरे; Nifty IT 3.66% चढ़ा।",
-    "why_hi": "IT तेजी के साथ बाजार बढ़त पर बंद।",
-    "chips_hi": {
-      "Nifty 50": "25,884.50",
-      "बदलाव": "0.25%",
-      "Nifty IT": "3.66%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT Mumbai admits Neelamber Agrotech into insolvency over invoice-finance loan",
-    "summary": "The Mumbai bench of the National Company Law Tribunal has admitted Neelamber Agrotech Private Limited into insolvency, holding that an unpaid invoice-financing loan is a financial debt.",
-    "source": "Oquilia",
-    "published": "2026-11-26T13:36:14.503000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Insolvency admission pressures company fundamentals.",
-    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-neelamber-agrotech-into-insolvency-invoice-finance",
-    "chips": {},
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Mumbai admits Neelamber Agrotech into insolvency over invoice-finance loan",
-    "src_summary": "The Mumbai bench of the National Company Law Tribunal has admitted Neelamber Agrotech Private Limited into insolvency, holding that an unpaid invoice-financing loan is a financial debt.",
-    "title_hi": "NCLT Mumbai ने Neelamber Agrotech को इनवॉल्वेंसी लोन पर दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "National Company Law Tribunal की मुंबई बेंच ने Neelamber Agrotech Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया है, यह मानते हुए कि एक unpaid invoice-financing लोन एक वित्तीय कर्ज है।",
-    "why_hi": "दिवालिया प्रक्रिया से फंडामेंटल्स पर दबाव।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "ENKI GLASS",
-    "title": "NCLT Mumbai admits Enki Glass Industry into insolvency",
-    "summary": "The Mumbai bench of the National Company Law Tribunal has admitted Enki Glass Industry Private Limited into insolvency, holding that it defaulted on a lender's dues of Rs 18.73 crore.",
-    "source": "Oquilia",
-    "published": "2026-11-26T13:35:34.923000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Insolvency admission indicates severe financial distress.",
-    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-enki-glass-industry-into-insolvency",
-    "chips": {
-      "Default Dues": "Rs 18.73 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Mumbai admits Enki Glass Industry into insolvency after settlement default",
-    "src_summary": "The Mumbai bench of the National Company Law Tribunal has admitted Enki Glass Industry Private Limited into insolvency, holding that it defaulted on a lender's dues of Rs 18.73 crore.",
-    "title_hi": "NCLT मुंबई ने Enki Glass Industry को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "National Company Law Tribunal की मुंबई पीठ ने Enki Glass Industry Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया है, यह मानते हुए कि इसने एक ऋणदाता के 18.73 करोड़ रुपये के बकाया का भुगतान नहीं किया है।",
-    "why_hi": "दिवालिया प्रक्रिया से गंभीर वित्तीय संकट झलकता है।",
-    "chips_hi": {
-      "बकाया राशि": "Rs 18.73 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "ANUH PHARMA",
-    "title": "Anuh Pharma discloses Maharashtra GST search at offices and plants",
-    "summary": "Anuh Pharma said in an NSE filing that Maharashtra GST officials began an inspection and search at its offices and plants on 26 November 2026. It expects no material impact.",
-    "source": "Oquilia",
-    "published": "2026-11-26T12:46:32.741000+00:00",
-    "ago": "9h",
-    "impact": "Negative",
-    "why": "GST search at offices and plants",
-    "url": "https://www.oquilia.com/news/anuh-pharma-discloses-maharashtra-gst-search-offices-plants",
-    "chips": {
-      "Date": "26 November 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Anuh Pharma discloses Maharashtra GST search at its offices and plants",
-    "src_summary": "Anuh Pharma said in an NSE filing that Maharashtra GST officials began an inspection and search at its offices and plants on 26 November 2026. It expects no material impact.",
-    "title_hi": "Anuh Pharma ने दफ्तरों और प्लांटों पर महाराष्ट्र GST सर्च की जानकारी दी",
-    "summary_hi": "Anuh Pharma ने एक NSE फाइलिंग में कहा कि महाराष्ट्र GST अधिकारियों ने 26 नवंबर 2026 को उसके दफ्तरों और प्लांटों पर निरीक्षण और तलाशी शुरू की। कंपनी को किसी बड़े असर की उम्मीद नहीं है।",
-    "why_hi": "दफ्तरों और प्लांटों पर GST सर्च",
-    "chips_hi": {
-      "तारीख": "26 नवंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SEBI passes interim order against Le Lavoir and 14 others over alleged price rigging",
-    "summary": "SEBI has passed an ex-parte interim order against BSE-listed Le Lavoir Limited and 14 others, saying it prima facie found a scheme to manipulate the company's share price.",
-    "source": "Oquilia",
-    "published": "2026-11-26T12:35:21.432000+00:00",
-    "ago": "9h",
-    "impact": "Negative",
-    "why": "SEBI order over alleged price rigging.",
-    "url": "https://www.oquilia.com/news/sebi-interim-order-le-lavoir-price-manipulation",
-    "chips": {},
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI passes interim order against Le Lavoir and 14 others over alleged price rigging",
-    "src_summary": "SEBI has passed an ex-parte interim order against BSE-listed Le Lavoir Limited and 14 others, saying it prima facie found a scheme to manipulate the company's share price.",
-    "title_hi": "SEBI ने कथित मूल्य हेराफेरी पर Le Lavoir और 14 अन्य के खिलाफ अंतरिम आदेश पारित किया",
-    "summary_hi": "SEBI ने BSE-सूचीबद्ध Le Lavoir Limited और 14 अन्य के खिलाफ एक पक्षीय अंतरिम आदेश पारित किया है, जिसमें कहा गया है कि उसे प्रथम दृष्टя कंपनी के शेयर मूल्य में हेराफेरी करने की योजना मिली है।",
-    "why_hi": "कथित मूल्य हेराफेरी पर SEBI आदेश।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "IRDAI panel forms two study groups on health insurance claim transparency",
-    "summary": "An IRDAI sub-committee on health insurance has formed two study groups to propose standard claim metrics, common reasons for rejections and deductions, and real-time tracking of claims.",
-    "source": "Oquilia",
-    "published": "2026-11-26T10:36:09.259000+00:00",
-    "ago": "11h",
-    "impact": "Neutral",
-    "why": "Regulatory study on health insurance claims.",
-    "url": "https://www.oquilia.com/news/irdai-study-groups-health-insurance-claim-transparency",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRDAI panel forms two study groups on health insurance claim transparency",
-    "src_summary": "An IRDAI sub-committee on health insurance has formed two study groups to propose standard claim metrics, common reasons for rejections and deductions, and real-time tracking of claims.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "ONGC",
-    "title": "Supreme Court on penal rent deduction from gratuity in ONGC v. Warrier",
-    "summary": "In ONGC v. Warrier (2005), the Supreme Court let ONGC take a retiree's entire Rs 1 lakh gratuity for loan dues and penal rent, because a statutory rule allowed it. What it means for you.",
-    "source": "Oquilia",
-    "published": "2026-11-26T10:33:43.745000+00:00",
-    "ago": "11h",
-    "impact": "Neutral",
-    "why": "Legal precedent on retirement dues and penal rent.",
-    "url": "https://www.oquilia.com/news/oquilia-research-gratuity-deduction-penal-rent-retiree-quarters-ongc-warrier",
-    "chips": {
-      "Gratuity": "Rs 1 lakh"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Overstayed the company flat after retirement? When penal rent can be deducted from gratuity, per the Supreme Court in ONGC v. Warrier",
-    "src_summary": "In ONGC v. Warrier (2005), the Supreme Court let ONGC take a retiree's entire Rs 1 lakh gratuity for loan dues and penal rent, because a statutory rule allowed it. What it means for you.",
-    "hi_tries": 0,
-    "title_hi": "ONGC v. Warrier मामले में ग्रेच्युटी से दंडात्मक किराए की कटौती पर सुप्रीम कोर्ट",
-    "summary_hi": "ONGC v. Warrier (2005) में, सुप्रीम कोर्ट ने ONGC को लोन बकाया और दंडात्मक किराए के लिए एक सेवानिवृत्त कर्मचारी की पूरी Rs 1 lakh ग्रेच्युटी लेने की अनुमति दी, क्योंकि एक वैधानिक नियम इसकी अनुमति देता था। इसका आपके लिए क्या अर्थ है।",
-    "why_hi": "सेवानिवृत्ति बकाया और दंडात्मक किराए पर कानूनी मिसाल।",
-    "chips_hi": {
-      "ग्रेच्युटी": "Rs 1 lakh"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Lending rupees to an NRI relative: seven LRS conditions",
-    "summary": "RBI's LRS FAQ lets a resident lend rupees interest-free to an NRI or PIO close relative: one-year minimum term, credit to NRO, no remittance abroad, within USD 2,50,000 a year.",
-    "source": "Oquilia",
-    "published": "2026-11-26T09:05:05.747000+00:00",
-    "ago": "39m",
-    "impact": "Neutral",
-    "why": "Regulatory guidelines for resident rupee loans to NRIs.",
-    "url": "https://www.oquilia.com/news/oquilia-research-interest-free-rupee-loan-resident-to-nri-relative-lrs-conditions",
-    "chips": {
-      "Limit": "USD 2,50,000"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Lending rupees to an NRI son or sister: the seven LRS conditions for an interest-free loan credited to the NRO account",
-    "src_summary": "RBI's LRS FAQ lets a resident lend rupees interest-free to an NRI or PIO close relative: one-year minimum term, credit to NRO, no remittance abroad, within USD 2,50,000 a year.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SEBI eases KYC for investors: name change via PAN and Aadhaar, portable KYC records",
-    "summary": "SEBI has changed its KYC rules so investors can change their name with PAN and Aadhaar alone and reuse verified KYC records across brokers and mutual funds, from 24 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-11-26T06:35:17.103000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Reduces compliance friction for investors.",
-    "url": "https://www.oquilia.com/news/sebi-eases-kyc-name-change-pan-aadhaar-portable-kyc-records",
-    "chips": {
-      "Effective Date": "24 December 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI eases KYC for investors: name change via PAN and Aadhaar, portable KYC records",
-    "src_summary": "SEBI has changed its KYC rules so investors can change their name with PAN and Aadhaar alone and reuse verified KYC records across brokers and mutual funds, from 24 December 2026.",
-    "title_hi": "SEBI ने निवेशकों के लिए PAN और Aadhaar के जरिए नाम बदलने और पोर्टेबल रिकॉर्ड के साथ KYC आसान किया",
-    "summary_hi": "SEBI ने KYC नियमों में बदलाव किया है ताकि निवेशक 24 दिसंबर 2026 से केवल PAN और Aadhaar के साथ अपना नाम बदल सकें और सत्यापित KYC रिकॉर्ड को ब्रोकरों तथा म्यूचुअल फंडों में दोबारा इस्तेमाल कर सकें।",
-    "why_hi": "निवेशकों के लिए अनुपालन में आसानी।",
-    "chips_hi": {
-      "प्रभावी तिथि": "24 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 at 25,819 after a 1.85% gain on narrow breadth",
-    "summary": "The Nifty 50 closed at 25,819.25 on Wednesday, up 1.85%, but 1,560 stocks fell against 1,183 that rose and the NIFTY Smallcap 100 slipped 0.44%.",
-    "source": "Oquilia",
-    "published": "2026-11-26T02:33:35.289000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Mixed market breadth despite index gains.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-26-november-2026",
-    "chips": {
-      "Nifty 50": "25,819.25",
-      "Gain": "1.85%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,819 after a 1.85% gain on narrow breadth",
-    "src_summary": "The Nifty 50 closed at 25,819.25 on Wednesday, up 1.85%, but 1,560 stocks fell against 1,183 that rose and the NIFTY Smallcap 100 slipped 0.44%.",
-    "title_hi": "Pre-market: narrow breadth पर 1.85% बढ़त के बाद Nifty 50 25,819 पर",
-    "summary_hi": "Nifty 50 बुधवार को 25,819.25 पर बंद हुआ, जो 1.85% ऊपर था, लेकिन 1,183 शेयरों के मुकाबले 1,560 शेयर गिरे और NIFTY Smallcap 100 0.44% फिसल गया।",
-    "why_hi": "इंडेक्स लाभ के बावजूद मिश्रित बाजार।",
-    "chips_hi": {
-      "Nifty 50": "25,819.25",
-      "बढ़ت": "1.85%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
   }
 ]
