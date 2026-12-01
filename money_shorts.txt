@@ -2,6 +2,377 @@
   {
     "v": 3,
     "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 at 26,150.55 after a 2.12% Monday rally led by banks",
+    "summary": "The Nifty 50 rose 543.35 points, or 2.12%, to 26,150.55 on Monday, 30 November, as Nifty Bank gained 2.77% and 1,586 NSE stocks advanced against 1,170 that declined.",
+    "source": "Oquilia",
+    "published": "2026-12-01T02:33:28.715000+00:00",
+    "ago": "1h",
+    "impact": "Positive",
+    "why": "Market rose with strong banking gains.",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-01-december-2026",
+    "chips": {
+      "Nifty 50": "26,150.55",
+      "Gain": "2.12%",
+      "Nifty Bank": "2.77%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 26,150.55 after a 2.12% Monday rally led by banks",
+    "src_summary": "The Nifty 50 rose 543.35 points, or 2.12%, to 26,150.55 on Monday, 30 November, as Nifty Bank gained 2.77% and 1,586 NSE stocks advanced against 1,170 that declined.",
+    "title_hi": "प्री-मार्केट: बैंकों की अगुवाई में सोमवार को 2.12% की तेजी के बाद Nifty 50, 26,150.55 पर",
+    "summary_hi": "Nifty 50 सोमवार, 30 नवंबर को 543.35 अंक या 2.12% बढ़कर 26,150.55 पर पहुंच गया, क्योंकि Nifty Bank में 2.77% की बढ़त हुई और NSE के 1,170 शेयरों में गिरावट के मुकाबले 1,586 शेयर चढ़े।",
+    "why_hi": "मजबूत बैंकिंग बढ़त के साथ बाजार चढ़ा।",
+    "chips_hi": {
+      "Nifty 50": "26,150.55",
+      "बढ़ت": "2.12%",
+      "Nifty Bank": "2.77%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Centre fiscal deficit reaches 56.3% of 2026-2027 target by October",
+    "summary": "The Union government's fiscal deficit for April to October 2026 was Rs 9,54,370 crore, or 56.3% of the budget estimate for 2026-2027, against 52.6% a year earlier, provisional CGA accounts show.",
+    "source": "Oquilia",
+    "published": "2026-12-01T02:16:54.222000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Data reflects normal budgetary fiscal progress.",
+    "url": "https://www.oquilia.com/news/centre-fiscal-deficit-april-october-56-percent-of-fy27-target",
+    "chips": {
+      "Fiscal Deficit": "56.3%",
+      "Deficit Amount": "Rs 9,54,370 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Centre's fiscal deficit reaches 56.3% of 2026-2027 target by October, CGA data show",
+    "src_summary": "The Union government's fiscal deficit for April to October 2026 was Rs 9,54,370 crore, or 56.3% of the budget estimate for 2026-2027, against 52.6% a year earlier, provisional CGA accounts show.",
+    "title_hi": "केंद्र का राजकोषीय घाटा अक्टूबर तक 2026-2027 के लक्ष्य का 56.3% पहुंचा",
+    "summary_hi": "अस्थाई CGA खातों के अनुसार, अप्रैल से अक्टूबर 2026 के लिए केंद्र सरकार का राजकोषीय घाटा Rs 9,54,370 करोड़ या 2026-2027 के बजट अनुमान का 56.3% था, जो एक साल पहले 52.6% था।",
+    "why_hi": "डेटा सामान्य बजटीय प्रगति को दर्शाता है।",
+    "chips_hi": {
+      "राजकोषीय घाटा": "56.3%",
+      "घाटा राशि": "Rs 9,54,370 करोड़"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Instant e-PAN now needs DigiLocker",
+    "summary": "The e-Filing portal's free Instant e-PAN now fetches date-of-birth proof from DigiLocker. Here are the 5 accepted documents, the eligibility rules, OTP limits and the errors that stop a request.",
+    "source": "Oquilia",
+    "published": "2026-12-01T00:40:15.828000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Procedural update without fundamental business impact.",
+    "url": "https://www.oquilia.com/news/oquilia-research-instant-e-pan-digilocker-date-of-birth-proof-free-aadhaar",
+    "chips": {
+      "Accepted documents": "5"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Instant e-PAN now needs DigiLocker: the five date-of-birth documents the portal accepts for a free PAN",
+    "src_summary": "The e-Filing portal's free Instant e-PAN now fetches date-of-birth proof from DigiLocker. Here are the 5 accepted documents, the eligibility rules, OTP limits and the errors that stop a request.",
+    "title_hi": "इंस्टेंट ई-पैन के लिए अब डिजीलॉकर जरूरी",
+    "summary_hi": "ई-फाइलिंग पोर्टल का मुफ्त इंस्टेंट ई-पैन अब डिजीलॉकर से जन्मतिथि का प्रमाण प्राप्त करता है। यहाँ 5 स्वीकार्य दस्तावेज, पात्रता नियम, ओटीपी सीमाएं और अनुरोध रोकने वाली त्रुटियां हैं।",
+    "why_hi": "व्यावसायिक प्रभाव के बिना प्रक्रियात्मक अपडेट।",
+    "chips_hi": {
+      "स्वीकृत दस्तावेज": "5"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Alkem says forensic audit found Rs 15.81 crore vendor payments to ex-CISO accounts",
+    "summary": "Alkem Laboratories said in an NSE filing that a Grant Thornton forensic audit identified about Rs 15.81 crore paid by vendors into accounts linked to its former security chief.",
+    "source": "Oquilia",
+    "published": "2026-11-30T15:47:01.222000+00:00",
+    "ago": "12h",
+    "impact": "Negative",
+    "why": "Forensic audit reveals suspicious vendor payments.",
+    "url": "https://www.oquilia.com/news/alkem-forensic-audit-vendor-payments-former-ciso",
+    "chips": {
+      "Vendor payments": "Rs 15.81 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Alkem says forensic audit found Rs 15.81 crore vendor payments to ex-CISO accounts",
+    "src_summary": "Alkem Laboratories said in an NSE filing that a Grant Thornton forensic audit identified about Rs 15.81 crore paid by vendors into accounts linked to its former security chief.",
+    "title_hi": "Alkem कहती है कि फ़ोरेंसिक ऑडिट में पूर्व CISO खातों में 15.81 करोड़ रुपये के विक्रेता भुगतान मिले",
+    "summary_hi": "Alkem Laboratories ने NSE फ़ाइलिंग में कहा कि Grant Thornton फ़ोरेंसिक ऑडिट में इसके पूर्व सुरक्षा प्रमुख से जुड़े खातों में विक्रेताओं द्वारा भुगतान किए गए लगभग 15.81 करोड़ रुपये की पहचान हुई।",
+    "why_hi": "फ़ोरेंसिक ऑडिट में संदिग्ध विक्रेता भुगतान सामने आए।",
+    "chips_hi": {
+      "विक्रेता भुगतान": "Rs 15.81 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "BOSCH",
+    "title": "Bosch fixes record date for share split and bonus issue",
+    "summary": "Bosch Limited has set 23 December 2026 as the record date for splitting each Rs 10 share into five Rs 2 shares and a 3:1 bonus issue, subject to a postal ballot closing on 17 December.",
+    "source": "Oquilia",
+    "published": "2026-11-30T15:16:26.395000+00:00",
+    "ago": "12h",
+    "impact": "Positive",
+    "why": "Share split and bonus issue announced.",
+    "url": "https://www.oquilia.com/news/bosch-record-date-share-split-bonus-issue",
+    "chips": {
+      "Record Date": "23 December 2026",
+      "Bonus Issue": "3:1"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Bosch fixes 23 December 2026 record date for share split and 3:1 bonus issue",
+    "src_summary": "Bosch Limited has set 23 December 2026 as the record date for splitting each Rs 10 share into five Rs 2 shares and a 3:1 bonus issue, subject to a postal ballot closing on 17 December.",
+    "title_hi": "Bosch ने शेयर विभाजन और बोनस इश्यू के लिए रिकॉर्ड तारीख तय की",
+    "summary_hi": "Bosch Limited ने 17 दिसंबर को समाप्त होने वाले पोस्टल बैलेट के अधीन, प्रत्येक 10 रुपये के शेयर को पांच 2 रुपये के शेयरों में विभाजित करने और 3:1 बोनस इश्यू के लिए 23 दिसंबर 2026 को रिकॉर्ड तारीख तय की है।",
+    "why_hi": "शेयर विभाजन और बोनस इश्यू की घोषणा।",
+    "chips_hi": {
+      "रिकॉर्ड तारीख": "23 December 2026",
+      "बोनस इश्यू": "3:1"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SI GROUP INDIA",
+    "title": "NCLT Mumbai admits SI Group India into insolvency",
+    "summary": "The NCLT's Mumbai bench admitted SI Group - India into insolvency over Rs 2.92 crore of unpaid phenol bills, holding that its US sanctions defence was not a genuine pre-existing dispute.",
+    "source": "Oquilia",
+    "published": "2026-11-30T14:37:50.990000+00:00",
+    "ago": "13h",
+    "impact": "Negative",
+    "why": "Insolvency admission harms company fundamentals.",
+    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-si-group-india-insolvency-us-sanctions-defence",
+    "chips": {
+      "Unpaid bills": "Rs 2.92 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Mumbai admits SI Group India into insolvency, rejects US sanctions defence",
+    "src_summary": "The NCLT's Mumbai bench admitted SI Group - India into insolvency over Rs 2.92 crore of unpaid phenol bills, holding that its US sanctions defence was not a genuine pre-existing dispute.",
+    "hi_tries": 1,
+    "title_hi": "NCLT मुंबई ने SI Group India को दिवालिया प्रक्रिया में शामिल किया",
+    "summary_hi": "NCLT की मुंबई बेंच ने 2.92 करोड़ रुपये के अप्रदत्त phenol बिलों को लेकर SI Group - India को दिवालिया प्रक्रिया में शामिल कर लिया, यह मानते हुए कि इसका अमेरिकी प्रतिबंधों से जुड़ा बचाव कोई वास्तविक पूर्व-मौजूदा विवाद नहीं था।",
+    "why_hi": "दिवालिया प्रक्रिया में शामिल होना कंपनी के फंडामेंटल्स को नुकसान पहुँचाता है।",
+    "chips_hi": {
+      "अप्रदत्त बिल": "Rs 2.92 करोड़"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "KONARK RAJHANS",
+    "title": "NCLT Chandigarh admits developer Konark Rajhans Estates into insolvency",
+    "summary": "The NCLT's Chandigarh bench admitted Konark Rajhans Estates into insolvency on a Rs 174.59 crore claim under a corporate guarantee, rejecting its plea that homebuyers would be hurt.",
+    "source": "Oquilia",
+    "published": "2026-11-30T14:37:18.950000+00:00",
+    "ago": "13h",
+    "impact": "Negative",
+    "why": "Insolvency admission pressures the company's operations.",
+    "url": "https://www.oquilia.com/news/nclt-chandigarh-admits-konark-rajhans-estates-insolvency",
+    "chips": {
+      "Claim": "Rs 174.59 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Chandigarh admits developer Konark Rajhans Estates into insolvency",
+    "src_summary": "The NCLT's Chandigarh bench admitted Konark Rajhans Estates into insolvency on a Rs 174.59 crore claim under a corporate guarantee, rejecting its plea that homebuyers would be hurt.",
+    "title_hi": "NCLT चंडीगढ़ ने डेवलपर Konark Rajhans Estates को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की चंडीगढ़ बेंच ने कॉर्पोरेट गारंटी के तहत 174.59 करोड़ रुपये के दावे पर Konark Rajhans Estates को दिवालिया प्रक्रिया में स्वीकार कर लिया है, और घर खरीदारों के प्रभावित होने की उसकी याचिका को खारिज कर दिया है।",
+    "why_hi": "दिवालिया स्वीकार होने से परिचालन पर दबाव।",
+    "chips_hi": {
+      "दावा": "Rs 174.59 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "LYKA LABS",
+    "title": "SEBI closes Lyka Labs insider trading case against six without penalty",
+    "summary": "SEBI's adjudicating officer held that insider-trading charges in Lyka Labs shares against the company's managing director, his relatives and a lender were not established, and imposed no penalty.",
+    "source": "Oquilia",
+    "published": "2026-11-30T14:36:46.789000+00:00",
+    "ago": "13h",
+    "impact": "Positive",
+    "why": "Clearance of insider trading charges relieves pressure.",
+    "url": "https://www.oquilia.com/news/sebi-closes-lyka-labs-insider-trading-case-without-penalty",
+    "chips": {},
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI closes Lyka Labs insider trading case against six without penalty",
+    "src_summary": "SEBI's adjudicating officer held that insider-trading charges in Lyka Labs shares against the company's managing director, his relatives and a lender were not established, and imposed no penalty.",
+    "title_hi": "SEBI ने Lyka Labs के खिलाफ छह लोगों का insider trading का मामला बिना जुर्माने के बंद किया",
+    "summary_hi": "SEBI के adjudicating officer ने कहा कि कंपनी के प्रबंध निदेशक, उनके रिश्तेदारों और एक ऋणदाता के खिलाफ Lyka Labs के शेयरों में insider-trading के आरोप साबित नहीं हुए, और कोई जुर्माना नहीं लगाया गया।",
+    "why_hi": "आरोपों से राहत से दबाव कम हुआ।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 jumps 2.12% to 26,150.55 as Nifty Bank leads a broad rally",
+    "summary": "The Nifty 50 closed at 26,150.55 on 30 November 2026, up 543.35 points or 2.12%, as 1,586 NSE stocks advanced and 1,170 declined, led by Nifty Bank's 2.77% gain.",
+    "source": "Oquilia",
+    "published": "2026-11-30T13:38:26.039000+00:00",
+    "ago": "14h",
+    "impact": "Positive",
+    "why": "Broad market rally with strong gains",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-30-november-2026",
+    "chips": {
+      "Nifty 50": "26,150.55",
+      "Change": "2.12%",
+      "Nifty Bank": "2.77%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 jumps 2.12% to 26,150.55 as Nifty Bank leads a broad rally",
+    "src_summary": "The Nifty 50 closed at 26,150.55 on 30 November 2026, up 543.35 points or 2.12%, as 1,586 NSE stocks advanced and 1,170 declined, led by Nifty Bank's 2.77% gain.",
+    "title_hi": "Nifty Bank की अगुवाई में व्यापक तेजी के बीच Nifty 50 2.12% उछलकर 26,150.55 पर पहुंचा",
+    "summary_hi": "30 November 2026 को Nifty 50 543.35 अंक या 2.12% की बढ़त के साथ 26,150.55 पर बंद हुआ, क्योंकि Nifty Bank में 2.77% की तेजी के बीच 1,586 NSE शेयर चढ़े और 1,170 गिरे।",
+    "why_hi": "व्यापक बाजार तेजी और मजबूत लाभ",
+    "chips_hi": {
+      "Nifty 50": "26,150.55",
+      "बदलाव": "2.12%",
+      "Nifty Bank": "2.77%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "RBL BANK",
+    "title": "RBI moves Emirates NBD India branches merger with RBL Bank to 1 April 2027",
+    "summary": "The RBI has pushed back the date on which the Indian branches of Emirates NBD Bank become branches of RBL Bank, from 1 December 2026 to 1 April 2027, at the banks' request.",
+    "source": "Oquilia",
+    "published": "2026-11-30T13:35:41.701000+00:00",
+    "ago": "14h",
+    "impact": "Neutral",
+    "why": "Merger date delayed at banks' request",
+    "url": "https://www.oquilia.com/news/rbi-moves-emirates-nbd-rbl-bank-amalgamation-date-april-2027",
+    "chips": {
+      "New Date": "1 April 2027",
+      "Old Date": "1 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI moves Emirates NBD India branches' merger with RBL Bank to 1 April 2027",
+    "src_summary": "The RBI has pushed back the date on which the Indian branches of Emirates NBD Bank become branches of RBL Bank, from 1 December 2026 to 1 April 2027, at the banks' request.",
+    "title_hi": "RBI ने Emirates NBD India branches का RBL Bank के साथ merger 1 April 2027 तक बढ़ाया",
+    "summary_hi": "RBI ने Emirates NBD Bank की भारतीय शाखाओं के RBL Bank की शाखाओं में बदलने की तारीख 1 December 2026 से बढ़ाकर 1 April 2027 कर दी है, जिसे बैंकों के अनुरोध पर किया गया।",
+    "why_hi": "बैंकों के अनुरोध पर merger की तारीख बढ़ी",
+    "chips_hi": {
+      "नई तारीख": "1 April 2027",
+      "पुरानी तारीख": "1 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
     "tk": "ZYDUS",
     "title": "Zydus Lifesciences to buy Swiss injectables maker Sintetica for Rs 2,152.7 crore",
     "summary": "Zydus Lifesciences told the National Stock Exchange its UK subsidiary will acquire Switzerland's Sintetica SA for Rs 2,152.7 crore in cash, with closing expected in early 2027.",
@@ -35,7 +406,9 @@
     "chips_hi": {
       "डील वैल्यू": "Rs 2,152.7 crore",
       "क्लोजिंग": "Early 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -66,7 +439,8 @@
     "verbatim": false,
     "src_title": "Lending to family in India: RBI's 2026 rule on rupee loans from NRIs and OCI-cardholder relatives",
     "src_summary": "RBI's 9 February 2026 amendment lets resident individuals borrow rupees from NRIs or OCI-cardholder relatives, funded from abroad or NRE/NRO accounts, with all repayments to the NRO account.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -98,7 +472,9 @@
     "title_hi": "MT Educare ने Axis Bank और Prudence ARC को लोन डिफॉल्ट की जानकारी दी",
     "summary_hi": "इंसॉल्वेंसी में चल रही MT Educare ने नेशनल स्टॉक एक्सचेंज को बताया कि उसने Axis Bank और एक एसेट रिकंस्ट्रक्शन कंपनी को मूलधन और ब्याज चुकाने में डिफॉल्ट किया है।",
     "why_hi": "लोन डिफॉल्ट गंभीर वित्तीय संकट को दर्शाता है।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -136,7 +512,9 @@
     "chips_hi": {
       "विवाद जीते": "23 में से 17",
       "NCDRC मामले": "5"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -172,7 +550,9 @@
     "why_hi": "नियमित बोर्ड इस्तीफे।",
     "chips_hi": {
       "इस्तीफे की तारीख": "30 November 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -208,7 +588,9 @@
     "why_hi": "320 करोड़ रुपये का नया ऑर्डर मिला।",
     "chips_hi": {
       "ऑर्डर मूल्य": "320 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -248,7 +630,9 @@
       "शुद्ध एनपीए": "0.33%",
       "पूंजी पर्याप्तता": "16.9%",
       "शुद्ध लाभ": "8 लाख करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -281,7 +665,7 @@
     "verbatim": false,
     "src_title": "Swara Baby Products files RHP for Rs 800 crore IPO opening December 2",
     "src_summary": "Diaper maker Swara Baby Products has filed its RHP for an IPO of up to Rs 800 crore, a Rs 500 crore fresh issue plus a Rs 300 crore offer for sale, open from December 2 to 4.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Swara Baby Products ने 800 करोड़ रुपये के IPO के लिए RHP दाखिल किया, जो 2 दिसंबर को खुलेगा",
     "summary_hi": "डाइपर निर्माता Swara Baby Products ने 800 करोड़ रुपये तक के IPO के लिए अपना RHP दाखिल कर दिया है। इसमें 500 करोड़ रुपये का फ्रेश इश्यू और 300 करोड़ रुपये की ऑफर फॉर सेल (OFS) शामिल है, जो 2 से 4 दिसंबर तक खुला रहेगा।",
     "why_hi": "व्यापारिक विकास और विस्तार के लिए फंड जुटाना।",
@@ -289,7 +673,8 @@
       "IPO साइज़": "Rs 800 cr",
       "फ्रेश इश्यू": "Rs 500 cr",
       "OFS": "Rs 300 cr"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -329,7 +714,9 @@
       "Nifty 50": "25,607.2",
       "गिरावट": "1.07%",
       "बढ़त": "1,566"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -360,13 +747,14 @@
     "verbatim": false,
     "src_title": "Deposited staff PF or ESI late? Why Checkmate Services (SC, 2022) denies the deduction even if paid before the ITR due date",
     "src_summary": "Supreme Court in Checkmate Services (12 Oct 2022): employees' PF and ESI share deposited after the EPF/ESI due date is not deductible, even if paid before the ITR due date.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "कर्मचारियों का PF या ESI लेट जमा किया? Checkmate Services ने कटौती से क्यों इनकार किया",
     "summary_hi": "सुप्रीम कोर्ट ने Checkmate Services (12 अक्टूबर 2022) के मामले में कहा है कि EPF/ESI की समय-सीमा के बाद जमा किया गया कर्मचारियों का PF और ESI हिस्सा कटौती योग्य नहीं है, भले ही इसे ITR की समय-सीमा से पहले भुगतान किया गया हो।",
     "why_hi": "देर से PF या ESI जमा करने पर डिडक्शन का लाभ नहीं मिलता है।",
     "chips_hi": {
       "तारीख": "12 अक्टूबर 2022"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1123,393 +1511,5 @@
     },
     "hi_tries": 0,
     "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SEBI lets FPIs trade physically settled non-farm commodity derivatives from June 2027",
-    "summary": "SEBI has allowed foreign portfolio investors to trade physically settled non-agricultural commodity derivatives, with rules that make them exit before the delivery period, from 1 June 2027.",
-    "source": "Oquilia",
-    "published": "2026-11-27T12:35:46.462000+00:00",
-    "ago": "9h",
-    "impact": "Neutral",
-    "why": "Long-term policy change with delayed implementation.",
-    "url": "https://www.oquilia.com/news/sebi-allows-fpis-physically-settled-non-farm-commodity-derivatives",
-    "chips": {
-      "Date": "1 June 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI lets FPIs trade physically settled non-farm commodity derivatives from June 2027",
-    "src_summary": "SEBI has allowed foreign portfolio investors to trade physically settled non-agricultural commodity derivatives, with rules that make them exit before the delivery period, from 1 June 2027.",
-    "title_hi": "SEBI ने जून 2027 से FPIs को फिजिकली सेटल्ड नॉन-फार्म कमोडिटी डेरिवेटिव्स में ट्रेड करने की अनुमति दी",
-    "summary_hi": "SEBI ने फॉरेन पोर्टफोलियो इन्वेस्टर्स को फिजिकली सेटल्ड नॉन-एग्रीकल्चरल कमोडिटी डेरिवेटिव्स में ट्रेड करने की अनुमति दी है, जिसमें ऐसे नियम हैं जो उन्हें 1 जून 2027 से डिलीवरी अवधि से पहले बाहर निकलने के लिए कहते हैं।",
-    "why_hi": "देरी से लागू होने वाला नीतिगत बदलाव।",
-    "chips_hi": {
-      "तारीख": "1 June 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SEPC",
-    "title": "SEPC says independent director resigned citing professional commitments",
-    "summary": "SEPC Limited said in a filing with the National Stock Exchange that a non-executive independent director has resigned, citing additional professional commitments.",
-    "source": "Oquilia",
-    "published": "2026-11-27T10:45:58.917000+00:00",
-    "ago": "11h",
-    "impact": "Neutral",
-    "why": "Routine independent director resignation without business im",
-    "url": "https://www.oquilia.com/news/sepc-independent-director-resigns-professional-commitments",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEPC says independent director resigned citing professional commitments",
-    "src_summary": "SEPC Limited said in a filing with the National Stock Exchange that a non-executive independent director has resigned, citing additional professional commitments.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Form 41 under the Income Tax Act, 2025: how a non-resident furnishes DTAA details online",
-    "summary": "Form 41 under the Income-tax Act, 2025 is how a non-resident furnishes DTAA relief details online. What the e-Filing manual requires, the NR ID route without a PAN, and the 16 steps.",
-    "source": "Oquilia",
-    "published": "2026-11-27T09:05:35.258000+00:00",
-    "ago": "44m",
-    "impact": "Neutral",
-    "why": "Procedural tax guidelines update for non-residents.",
-    "url": "https://www.oquilia.com/news/oquilia-research-form-41-income-tax-act-2025-dtaa-relief-nr-id-filing",
-    "chips": {
-      "Act": "Income Tax Act, 2025",
-      "Form": "Form 41",
-      "Steps": "16 steps"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Form 41 under the Income Tax Act, 2025: how a non-resident furnishes DTAA details online, including without a PAN",
-    "src_summary": "Form 41 under the Income-tax Act, 2025 is how a non-resident furnishes DTAA relief details online. What the e-Filing manual requires, the NR ID route without a PAN, and the 16 steps.",
-    "title_hi": "Income Tax Act, 2025 के तहत Form 41: एक गैर-निवासी ऑनलाइन DTAA विवरण कैसे प्रस्तुत करता है",
-    "summary_hi": "Income Tax Act, 2025 के तहत Form 41 वह तरीका है जिससे एक गैर-निवासी ऑनलाइन DTAA राहत विवरण प्रस्तुत करता है। ई-फाइलिंग मैनुअल क्या मांगता है, PAN के बिना NR ID रूट, और 16 चरण।",
-    "why_hi": "गैर-निवासियों के लिए प्रक्रियात्मक कर दिशा-निर्देश।",
-    "chips_hi": {
-      "Act": "Income Tax Act, 2025",
-      "Form": "Form 41",
-      "Steps": "16 steps"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Shyam Metalics unit takes 95.15% of Ramsarup Industries in Rs 98 crore allotment",
-    "summary": "Shyam Metalics and Energy said in an NSE filing that its subsidiary was allotted shares worth Rs 98 crore in Ramsarup Industries, lifting the group's stake in the step-down subsidiary to 98.06%.",
-    "source": "Oquilia",
-    "published": "2026-11-27T05:46:15.541000+00:00",
-    "ago": "4h",
-    "impact": "Positive",
-    "why": "Subsidiary stake increased via share allotment",
-    "url": "https://www.oquilia.com/news/shyam-metalics-unit-ramsarup-industries-rs-98-crore-allotment",
-    "chips": {
-      "Stake": "95.15%",
-      "Amount": "Rs 98 crore",
-      "Total Stake": "98.06%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Shyam Metalics unit takes 95.15% of Ramsarup Industries in Rs 98 crore allotment",
-    "src_summary": "Shyam Metalics and Energy said in an NSE filing that its subsidiary was allotted shares worth Rs 98 crore in Ramsarup Industries, lifting the group's stake in the step-down subsidiary to 98.06%.",
-    "title_hi": "Shyam Metalics unit ने Rs 98 crore के allotment में Ramsarup Industries का 95.15% हिस्सा लिया",
-    "summary_hi": "Shyam Metalics and Energy ने NSE filing में कहा कि उसकी subsidiary को Ramsarup Industries में Rs 98 crore के shares allotment किए गए, जिससे step-down subsidiary में group की हिस्सेदारी बढ़कर 98.06% हो गई।",
-    "why_hi": "शेयर आवंटन के जरिए सहायक कंपनी की हिस्सेदारी बढ़ी",
-    "chips_hi": {
-      "हिस्सेदारी": "95.15%",
-      "राशि": "Rs 98 crore",
-      "कुल हिस्सेदारी": "98.06%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "MAHANADI",
-    "title": "Mahanadi Coalfields lists today after Rs 8,981 crore IPO priced at Rs 136",
-    "summary": "Coal India's Odisha unit priced its offer for sale at Rs 136, the top of the Rs 129-136 band, per the prospectus filed with SEBI. Shares are set to list on November 27.",
-    "source": "Oquilia",
-    "published": "2026-11-27T04:24:50.687000+00:00",
-    "ago": "5h",
-    "impact": "Positive",
-    "why": "Successful IPO listing aids Coal India.",
-    "url": "https://www.oquilia.com/news/mahanadi-coalfields-ipo-priced-rs-136-listing-nse-bse",
-    "chips": {
-      "IPO Size": "Rs 8,981 crore",
-      "Price": "Rs 136"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Mahanadi Coalfields lists today after Rs 8,981 crore IPO priced at Rs 136",
-    "src_summary": "Coal India's Odisha unit priced its offer for sale at Rs 136, the top of the Rs 129-136 band, per the prospectus filed with SEBI. Shares are set to list on November 27.",
-    "title_hi": "Mahanadi Coalfields लिस्ट आज Rs 8,981 करोड़ IPO के बाद Rs 136 पर priced",
-    "summary_hi": "Coal India की ओडिशा यूनिट ने SEBI में दाखिल प्रॉस्पेक्टस के अनुसार अपना ऑफर फॉर सेल Rs 136 पर प्राइस किया, जो Rs 129-136 के बैंड का ऊपरी स्तर है। शेयर 27 नवंबर को लिस्ट होने वाले हैं।",
-    "why_hi": "सफल IPO लिस्टिंग से Coal India को फायदा।",
-    "chips_hi": {
-      "IPO साइज़": "Rs 8,981 करोड़",
-      "कीमत": "Rs 136"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "ITAT Jaipur allows Bundi co-op bank's Rs 1.4 crore gratuity deduction for LIC scheme",
-    "summary": "The Income Tax Appellate Tribunal allowed The Bundi Central Cooperative Bank to deduct Rs 1,39,90,419 paid to LIC for staff gratuity, though the scheme's approval came later.",
-    "source": "Oquilia",
-    "published": "2026-11-27T02:35:44.784000+00:00",
-    "ago": "7h",
-    "impact": "Positive",
-    "why": "Tax deduction allowed for gratuity payment.",
-    "url": "https://www.oquilia.com/news/itat-jaipur-allows-bundi-co-op-bank-gratuity-deduction-lic-scheme",
-    "chips": {
-      "Gratuity deduction": "Rs 1,39,90,419"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "ITAT Jaipur allows Bundi co-op bank's Rs 1.4 crore gratuity deduction for LIC scheme",
-    "src_summary": "The Income Tax Appellate Tribunal allowed The Bundi Central Cooperative Bank to deduct Rs 1,39,90,419 paid to LIC for staff gratuity, though the scheme's approval came later.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 at 25,884.5 after IT stocks lead gains",
-    "summary": "The Nifty 50 closed at 25,884.5 on Thursday, up 0.25%, as Nifty IT rose 3.66%, India VIX fell 4.73% and 1,497 stocks advanced against 1,244 decliners on NSE.",
-    "source": "Oquilia",
-    "published": "2026-11-27T02:33:32.323000+00:00",
-    "ago": "7h",
-    "impact": "Positive",
-    "why": "Market indices and IT stocks rose.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-27-november-2026",
-    "chips": {
-      "Nifty 50": "25,884.5",
-      "Gain": "0.25%",
-      "Nifty IT": "3.66%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,884.5 after IT stocks lead a Thursday gain",
-    "src_summary": "The Nifty 50 closed at 25,884.5 on Thursday, up 0.25%, as Nifty IT rose 3.66%, India VIX fell 4.73% and 1,497 stocks advanced against 1,244 decliners on NSE.",
-    "title_hi": "IT शेयरों की तेजी के बाद Nifty 50 25,884.5 पर",
-    "summary_hi": "गुरुवार को Nifty 50 0.25% बढ़कर 25,884.5 पर बंद हुआ, क्योंकि Nifty IT 3.66% चढ़ा, India VIX 4.73% गिरा और NSE पर 1,497 शेयर चढ़े जबकि 1,244 गिरे।",
-    "why_hi": "बाजार के सूचकांक और IT शेयर बढ़े।",
-    "chips_hi": {
-      "Nifty 50": "25,884.5",
-      "बढ़त": "0.25%",
-      "Nifty IT": "3.66%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Form 19: notification of semiconductor wafer fab as specified business under section 46 deduction",
-    "summary": "Form No. 19 gets a semiconductor wafer fab notified under section 46(11)(d)(xiii) of the Income-tax Act, 2025. Rule 36(6) conditions, the five panels, a worked example and common mistakes.",
-    "source": "Oquilia",
-    "published": "2026-11-27T00:47:56.298000+00:00",
-    "ago": "9h",
-    "impact": "Positive",
-    "why": "Tax deduction benefits semiconductor wafer fabs.",
-    "url": "https://www.oquilia.com/news/oquilia-research-form-19-semiconductor-wafer-unit-specified-business-section-46",
-    "chips": {
-      "Form": "19",
-      "Section": "46(11)(d)(xiii)",
-      "Rule": "36(6)"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Form 19: how a semiconductor wafer fab gets notified as a specified business for the section 46 deduction",
-    "src_summary": "Form No. 19 gets a semiconductor wafer fab notified under section 46(11)(d)(xiii) of the Income-tax Act, 2025. Rule 36(6) conditions, the five panels, a worked example and common mistakes.",
-    "hi_tries": 0,
-    "title_hi": "फॉर्म 19: सेक्शन 46 कटौती के तहत निर्दिष्ट व्यवसाय के रूप में सेमीकंडक्टर वेफर फैब की अधिसूचना",
-    "summary_hi": "फॉर्म नंबर 19 इनकम-टैक्स एक्ट, 2025 के सेक्शन 46(11)(d)(xiii) के तहत सेमीकंडक्टर वेफर फैब को अधिसूचित करता है। रूल 36(6) की शर्तें, पांच पैनल, एक हल किया गया उदाहरण और आम गलतियाँ।",
-    "why_hi": "टैक्स कटौती से सेमीकंडक्टर वेफर फैब को लाभ होता है।",
-    "chips_hi": {
-      "फॉर्म": "19",
-      "सेक्शन": "46(11)(d)(xiii)",
-      "रूल": "36(6)"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "TATA MOTORS",
-    "title": "Tata Motors says Automobile Corporation of Goa is now its subsidiary",
-    "summary": "Tata Motors said in an NSE filing that its stake in Automobile Corporation of Goa rose from 48.98% to 50.17% after the company's buyback, making it a subsidiary.",
-    "source": "Oquilia",
-    "published": "2026-11-26T15:46:00.857000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Stake increase via buyback is routine.",
-    "url": "https://www.oquilia.com/news/tata-motors-automobile-corporation-of-goa-becomes-subsidiary",
-    "chips": {
-      "New stake": "50.17%",
-      "Prior stake": "48.98%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Tata Motors says Automobile Corporation of Goa is now its subsidiary",
-    "src_summary": "Tata Motors said in an NSE filing that its stake in Automobile Corporation of Goa rose from 48.98% to 50.17% after the company's buyback, making it a subsidiary.",
-    "title_hi": "Tata Motors ने कहा Automobile Corporation of Goa अब इसकी सहायक कंपनी है",
-    "summary_hi": "Tata Motors ने NSE फाइलिंग में कहा कि कंपनी के बायबैक के बाद Automobile Corporation of Goa में इसकी हिस्सेदारी 48.98% से बढ़कर 50.17% हो गई, जिससे यह सहायक कंपनी बन गई।",
-    "why_hi": "बायबैक से हिस्सेदारी बढ़ना एक सामान्य प्रक्रिया है।",
-    "chips_hi": {
-      "नई हिस्सेदारी": "50.17%",
-      "पुरानी हिस्सेदारी": "48.98%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "GSTN revamps refund form RFD-01 from 1 December 2026, adds two refund categories",
-    "summary": "The GST Network said a revised refund application, FORM GST RFD-01, goes live on the GST portal on 1 December 2026, with two new refund categories and new statement columns.",
-    "source": "Oquilia",
-    "published": "2026-11-26T15:34:15.655000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Administrative update for GST refunds.",
-    "url": "https://www.oquilia.com/news/gstn-revamps-refund-form-rfd-01-two-new-refund-categories",
-    "chips": {
-      "Date": "1 December 2026",
-      "Form": "RFD-01"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "GSTN revamps refund form RFD-01 from 1 December 2026, adds two refund categories",
-    "src_summary": "The GST Network said a revised refund application, FORM GST RFD-01, goes live on the GST portal on 1 December 2026, with two new refund categories and new statement columns.",
-    "hi_tries": 1,
-    "hi_ver": 2,
-    "title_hi": "GSTN ने 1 December 2026 से रिफंड फॉर्म RFD-01 को बदला, दो नई रिफंड श्रेणियां जोड़ीं",
-    "summary_hi": "GST नेटवर्क ने कहा कि संशोधित रिफंड आवेदन, FORM GST RFD-01, 1 December 2026 को GST पोर्टल पर लाइव होगा, जिसमें दो नई रिफंड श्रेणियां और नए स्टेटमेंट कॉलम होंगे।",
-    "why_hi": "GST रिफंड के लिए प्रशासनिक अपडेट।",
-    "chips_hi": {
-      "तारीख": "1 December 2026",
-      "फॉर्म": "RFD-01"
-    }
   }
 ]
