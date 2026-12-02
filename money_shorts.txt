@@ -1,6 +1,356 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Crompton Greaves Consumer says its group CFO has resigned",
+    "summary": "Crompton Greaves Consumer Electricals told the NSE its Group CFO has resigned to pursue other career opportunities. An interim finance head takes charge from 14 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-02T17:46:45.241000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "CFO resignation is a routine corporate change.",
+    "url": "https://www.oquilia.com/news/crompton-greaves-consumer-group-cfo-resigns",
+    "chips": {
+      "Date": "14 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Crompton Greaves Consumer says its group CFO has resigned",
+    "src_summary": "Crompton Greaves Consumer Electricals told the NSE its Group CFO has resigned to pursue other career opportunities. An interim finance head takes charge from 14 December 2026.",
+    "title_hi": "Crompton Greaves Consumer ने कहा कि उसके ग्रुप CFO ने इस्तीफा दे दिया है",
+    "summary_hi": "Crompton Greaves Consumer Electricals ने NSE को बताया कि अन्य करियर अवसरों को आगे बढ़ाने के लिए उसके ग्रुप CFO ने इस्तीफा दे दिया है। एक अंतरिम वित्त प्रमुख 14 December 2026 से कार्यभार संभालेंगे।",
+    "why_hi": "CFO का इस्तीफा एक सामान्य कॉर्पोरिट बदलाव है।",
+    "chips_hi": {
+      "तारीख": "14 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "SEBI warns investors: no protection for foreign shares bought on overseas platforms",
+    "summary": "SEBI said on 2 December 2026 that some Indian investors lost money in foreign securities after a suspected data breach, and that such overseas trades fall outside its jurisdiction.",
+    "source": "Oquilia",
+    "published": "2026-12-02T16:34:32.165000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "General regulatory warning with no specific company impact.",
+    "url": "https://www.oquilia.com/news/sebi-warns-investors-foreign-securities-overseas-platforms-no-protection",
+    "chips": {
+      "Date": "2 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI warns investors: no protection for foreign shares bought on overseas platforms",
+    "src_summary": "SEBI said on 2 December 2026 that some Indian investors lost money in foreign securities after a suspected data breach, and that such overseas trades fall outside its jurisdiction.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI proposes raising wilful defaulter threshold to Rs 50 lakh",
+    "summary": "RBI has released draft rules for commercial banks that would raise the threshold for classifying a borrower as a wilful defaulter from Rs 25 lakh to Rs 50 lakh from 1 April 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-02T15:34:37.423000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Draft regulation change without direct impact.",
+    "url": "https://www.oquilia.com/news/rbi-proposes-raising-wilful-defaulter-threshold-to-rs-50-lakh",
+    "chips": {
+      "New threshold": "Rs 50 lakh",
+      "Old threshold": "Rs 25 lakh",
+      "Effective date": "1 April 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI proposes raising wilful defaulter threshold to Rs 50 lakh from Rs 25 lakh",
+    "src_summary": "RBI has released draft rules for commercial banks that would raise the threshold for classifying a borrower as a wilful defaulter from Rs 25 lakh to Rs 50 lakh from 1 April 2027.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI seeks comments on draft rules for NBFC and HFC deposits",
+    "summary": "The Reserve Bank of India released draft amendments on 2 December 2026 to review deposit rules for NBFCs and housing finance companies, and invited public comments till 24 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-02T14:35:07.777000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Regulatory review for NBFCs and HFCs.",
+    "url": "https://www.oquilia.com/news/rbi-draft-rules-nbfc-hfc-deposits-public-comments",
+    "chips": {
+      "Deadline": "24 December"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI seeks comments on draft rules for NBFC and HFC deposits, deadline 24 December",
+    "src_summary": "The Reserve Bank of India released draft amendments on 2 December 2026 to review deposit rules for NBFCs and housing finance companies, and invited public comments till 24 December 2026.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.86% lower at 25,670.00 as Nifty IT sheds 2.24%",
+    "summary": "The Nifty 50 closed at 25,670.00 on 2 December 2026, down 223.25 points or 0.86%, as 1,855 NSE stocks fell and 898 rose; Nifty IT dropped 2.24%.",
+    "source": "Oquilia",
+    "published": "2026-12-02T13:38:34.362000+00:00",
+    "ago": "9h",
+    "impact": "Neutral",
+    "why": "Broader market decline led by IT sector.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-02-december-2026",
+    "chips": {
+      "Nifty 50": "25,670.00",
+      "Decline": "0.86%",
+      "Nifty IT": "-2.24%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.86% lower at 25,670.00 as Nifty IT sheds 2.24%",
+    "src_summary": "The Nifty 50 closed at 25,670.00 on 2 December 2026, down 223.25 points or 0.86%, as 1,855 NSE stocks fell and 898 rose; Nifty IT dropped 2.24%.",
+    "title_hi": "Nifty 50 0.86% गिरकर 25,670.00 पर बंद, Nifty IT में 2.24% की गिरावट",
+    "summary_hi": "Nifty 50 2 दिसंबर 2026 को 223.25 अंक या 0.86% की गिरावट के साथ 25,670.00 पर बंद हुआ, क्योंकि NSE के 1,855 शेयर गिरे और 898 चढ़े; Nifty IT 2.24% लुढ़का।",
+    "why_hi": "IT सेक्टर के नेतृत्व में बाजार में गिरावट।",
+    "chips_hi": {
+      "Nifty 50": "25,670.00",
+      "गिरावट": "0.86%",
+      "Nifty IT": "-2.24%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "NCLT admits Bhavyabharat Infrastructure into insolvency on Canara Bank's petition",
+    "summary": "The NCLT's New Delhi bench admitted Bhavyabharat Infrastructure & Construction into insolvency on 26 November 2026 after Canara Bank claimed a Rs 7.96 crore default.",
+    "source": "Oquilia",
+    "published": "2026-12-02T13:35:45.560000+00:00",
+    "ago": "9h",
+    "impact": "Negative",
+    "why": "Company faces insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/nclt-admits-bhavyabharat-infrastructure-insolvency-canara-bank",
+    "chips": {
+      "Default amount": "Rs 7.96 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Bhavyabharat Infrastructure into insolvency on Canara Bank's petition",
+    "src_summary": "The NCLT's New Delhi bench admitted Bhavyabharat Infrastructure & Construction into insolvency on 26 November 2026 after Canara Bank claimed a Rs 7.96 crore default.",
+    "title_hi": "NCLT ने Canara Bank की याचिका पर Bhavyabharat Infrastructure को दिवालियापन में स्वीकार किया",
+    "summary_hi": "NCLT की नई दिल्ली पीठ ने 26 November 2026 को Bhavyabharat Infrastructure & Construction को दिवालियापन में स्वीकार कर लिया, जब Canara Bank ने 7.96 करोड़ रुपये के डिफ़ॉल्ट का दावा किया।",
+    "why_hi": "कंपनी को दिवालियापन कार्यवाही का सामना करना पड़ रहा है।",
+    "chips_hi": {
+      "डिफ़ॉल्ट राशि": "7.96 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SSSC ESCATICS",
+    "title": "NCLT admits Mumbai realty firm SSSC Escatics into insolvency over Rs 80.84 crore claim",
+    "summary": "The NCLT's Mumbai bench admitted SSSC Escatics Private Limited into insolvency on 30 November 2026 on a petition over a loan now held by an asset reconstruction company.",
+    "source": "Oquilia",
+    "published": "2026-12-02T13:35:13.562000+00:00",
+    "ago": "9h",
+    "impact": "Negative",
+    "why": "Insolvency admission indicates severe financial distress.",
+    "url": "https://www.oquilia.com/news/nclt-admits-sssc-escatics-insolvency-mumbai-realty",
+    "chips": {
+      "Claim": "Rs 80.84 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Mumbai realty firm SSSC Escatics into insolvency over Rs 80.84 crore claim",
+    "src_summary": "The NCLT's Mumbai bench admitted SSSC Escatics Private Limited into insolvency on 30 November 2026 on a petition over a loan now held by an asset reconstruction company.",
+    "title_hi": "NCLT ने मुंबई की रियल्टी फर्म SSSC Escatics को दिवालिया घोषित किया",
+    "summary_hi": "NCLT की मुंबई बेंच ने एक एसेट रिकंस्ट्रक्शन कंपनी के पास मौजूद लोन याचिका पर 30 November 2026 को SSSC Escatics Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया।",
+    "why_hi": "दिवालिया प्रक्रिया से गंभीर वित्तीय संकट का संकेत मिलता है।",
+    "chips_hi": {
+      "दावा": "Rs 80.84 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Dollar Climbs to 92.98 Rupees, Up 0.53% Dec. 2",
+    "summary": "The U.S. dollar traded at 92.98 Indian rupees on Dec. 2, up 0.53% on the day as of 11:17 UTC, a spot exchange rate, delayed. The pair also rose 0.77% over the past week, though it had slipped over the trailing month. USD/INR was up 3.31% year to date and 3.40% over the past 12 months. USD/INR is the spot exchange rate between the U.S. dollar and the Indian rupee, expressing how many rupees are needed to buy one dollar. A rise in the pair means the dollar buys more rupees, while a decline means the dollar buys fewer. The pair is tracked alongside a set of other dollar crosses, including USDAED (UAE dirham), USDBDT (Bangladeshi taka), USDHKD (Hong Kong dollar), USDIDR (Indonesian rupiah), USDILS (Israeli shekel), USDJOD (Jordanian dinar), USDKRW (South Korean won) and USDKWD (Kuwaiti dinar), all grouped as related currency pairs. Among those related pairs on Dec. 2, USDIDR, the dollar's rate against the Indonesian rupiah, rose 0.52%. USDHKD, the dollar's rate against the Hong Kong dollar, was little changed, down 0.04%. An analysis titled \"USD/INR Analysis: Rupee Tests 92.50 Before the Fed,\" published Dec. 1, said USD/INR traded near 92 and tested the 92.50 level, laying out three scenarios and dates that could move the pair, according to InvestingCube. This story was written by AI and published automatically after automated accuracy, compliance and risk checks; it was not reviewed by a human editor before publication. Figures come from public data as of the dates shown and may contain errors. It is general financial information, not investment advice: verify figures against primary sources before relying on them. Originally reported by Capital Data Wire: https://capitaldatawire.com/stories/dollar-climbs-to-92-98-rupees-up-0-53-dec-2",
+    "source": "Capital Data Wire",
+    "published": "2026-12-02T12:25:17+00:00",
+    "ago": "10h",
+    "impact": "Neutral",
+    "why": "Macro currency movement lacks specific corporate impact.",
+    "url": "https://capitaldatawire.com/stories/dollar-climbs-to-92-98-rupees-up-0-53-dec-2",
+    "chips": {
+      "Dollar Rate": "92.98 Rupees",
+      "Daily Change": "0.53%",
+      "Date": "Dec. 2"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": true,
+    "src_title": "Dollar Climbs to 92.98 Rupees, Up 0.53% Dec. 2",
+    "src_summary": "The U.S. dollar traded at 92.98 Indian rupees on Dec. 2, up 0.53% on the day as of 11:17 UTC, a spot exchange rate, delayed. The pair also rose 0.77% over the past week, though it had slipped over the trailing month. USD/INR was up 3.31% year to date and 3.40% over the past 12 months. USD/INR is the spot exchange rate between the U.S. dollar and the Indian rupee, expressing how many rupees are needed to buy one dollar. A rise in the pair means the dollar buys more rupees, while a decline means the dollar buys fewer. The pair is tracked alongside a set of other dollar crosses, including USDAED ",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "VEEGALAND",
+    "title": "Veegaland Developers discloses court attachment of Rs 4.26 crore property",
+    "summary": "Veegaland Developers said in an NSE filing that a Thiruvananthapuram court has provisionally attached its Green Capitol project land, valued at about Rs 4.26 crore, in a dispute between two third parties.",
+    "source": "Oquilia",
+    "published": "2026-12-02T11:46:41.303000+00:00",
+    "ago": "11h",
+    "impact": "Negative",
+    "why": "Court attachment of company project land.",
+    "url": "https://www.oquilia.com/news/veegaland-developers-court-attachment-green-capitol-property",
+    "chips": {
+      "Property Value": "Rs 4.26 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Veegaland Developers discloses court attachment of Rs 4.26 crore property",
+    "src_summary": "Veegaland Developers said in an NSE filing that a Thiruvananthapuram court has provisionally attached its Green Capitol project land, valued at about Rs 4.26 crore, in a dispute between two third parties.",
+    "title_hi": "Veegaland Developers ने 4.26 करोड़ रुपये की संपत्ति की कोर्ट कुर्की का खुलासा किया",
+    "summary_hi": "Veegaland Developers ने NSE फाइलिंग में कहा कि Thiruvananthapuram की अदालत ने दो तीसरे पक्षों के बीच विवाद में उसकी Green Capitol प्रोजेक्ट की जमीन को अस्थायी रूप से कुर्क किया है, जिसका मूल्य लगभग 4.26 करोड़ रुपये है।",
+    "why_hi": "कंपनी की प्रोजेक्ट जमीन की कोर्ट कुर्की।",
+    "chips_hi": {
+      "संपत्ति मूल्य": "4.26 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "SEBI allows IFSC-based FPIs to take up to 100% contribution from NRIs, OCIs and resident Indians",
+    "summary": "SEBI's 27 June 2024 circular lets IFSC-based FPIs take up to 100% of their corpus from NRIs, OCIs and resident Indians. The PAN, look-through and diversification conditions explained.",
+    "source": "Oquilia",
+    "published": "2026-12-02T09:04:37.560000+00:00",
+    "ago": "13h",
+    "impact": "Positive",
+    "why": "Easier foreign portfolio investments via GIFT City.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nri-oci-100-percent-ifsc-fpi-sebi-circular-2024-89",
+    "chips": {
+      "Date": "27 June 2024",
+      "Contribution": "100%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NRIs and OCIs in GIFT City FPIs: SEBI's route to 100% aggregate contribution and its conditions",
+    "src_summary": "SEBI's 27 June 2024 circular lets IFSC-based FPIs take up to 100% of their corpus from NRIs, OCIs and resident Indians. The PAN, look-through and diversification conditions explained.",
+    "title_hi": "SEBI ने IFSC-आधारित FPIs को NRI, OCI और निवासी भारतीयों से 100% योगदान लेने की अनुमति दी",
+    "summary_hi": "SEBI के 27 जून 2024 के सर्कुलर के अनुसार IFSC-आधारित FPIs NRI, OCI और निवासी भारतीयों से अपने कॉर्पस का 100% तक ले सकते हैं। PAN, लुक-थ्रू और विविधीकरण की शर्तें समझाई गईं।",
+    "why_hi": "GIFT City के माध्यम से आसान FPI निवेश।",
+    "chips_hi": {
+      "तारीख": "27 जून 2024",
+      "योगदान": "100%"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
     "title": "SecureKloud discloses default on Rs 21.03 lakh interest to Indian Bank",
@@ -35,7 +385,9 @@
     "chips_hi": {
       "चूक राशि": "21.03 लाख रुपये",
       "नियत तारीख": "30 नवंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -71,7 +423,9 @@
     "why_hi": "प्रक्रियागत अपडेट",
     "chips_hi": {
       "समय सीमा": "3 days"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -102,7 +456,8 @@
     "verbatim": false,
     "src_title": "GSTN enables electronic processing of GST registration cancellation requests",
     "src_summary": "The GST Network said on 1 December 2026 that the GST portal will now process cancellation of registration applications electronically, whatever the taxpayer's output tax liability, if conditions under Rule 20 are met.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -142,7 +497,9 @@
       "Nifty 50": "25,893.25",
       "गिरावट": "0.98%",
       "अंक": "-257.30"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -178,7 +535,9 @@
     "why_hi": "दिवालिया प्रक्रिया स्वीकार होना वित्तीय संकट दर्शाता है।",
     "chips_hi": {
       "समझौता राशि": "Rs 3.10 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -214,7 +573,9 @@
     "why_hi": "कंपनी दिवालिया प्रक्रिया में दाखिल।",
     "chips_hi": {
       "दावा तिथि": "14 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -252,7 +613,9 @@
     "chips_hi": {
       "अंतिम तिथि": "11 दिसंबर 2026",
       "तारीख": "27 नवंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -284,14 +647,15 @@
     "verbatim": false,
     "src_title": "SEBI fines Apoorva Leasing and six directors over independent director lapses",
     "src_summary": "SEBI has fined Apoorva Leasing Finance and Investment Company Rs 2 lakh and six of its directors Rs 1 lakh each, finding that two independent directors stayed on without shareholder approval.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "SEBI ने Apoorva Leasing और छह निदेशकों पर स्वतंत्र निदेशक की चूकों के लिए जुर्माना लगाया",
     "summary_hi": "SEBI ने Apoorva Leasing Finance and Investment Company पर 2 लाख रुपये और इसके छह निदेशकों में से प्रत्येक पर 1 लाख रुपये का जुर्माना लगाया है, यह पाते हुए कि दो स्वतंत्र निदेशक शेयरधारक की मंजूरी के बिना पद पर बने रहे।",
     "why_hi": "SEBI ने चूकों के लिए कंपनी और निदेशकों पर जुर्माना लगाया।",
     "chips_hi": {
       "कंपनी का जुर्माना": "Rs 2 लाख",
       "निदेशकों का जुर्माना": "Rs 1 लाख"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -320,7 +684,8 @@
     "verbatim": false,
     "src_title": "Three foreign portfolio investors settle SEBI case on investment limit breach",
     "src_summary": "Augusta Investments I, Marina IV LP and Marina V Holdings LP paid SEBI settlement amounts over alleged breaches of foreign portfolio investor rules, without admitting or denying the findings, per a SEBI order.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -356,7 +721,9 @@
     "why_hi": "दोष स्वीकार किए बिना छोटा समझौता।",
     "chips_hi": {
       "समझौता राशि": "Rs 21.94 लाख"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1132,372 +1499,6 @@
     "chips_hi": {
       "तारीख": "12 अक्टूबर 2022"
     },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "NRI seafarers can now open NPS Tier I with CDC or shipping contract as address proof: PFRDA",
-    "summary": "PFRDA's 13 November 2026 circular lets NRI seafarers use a valid shipping contract or a CDC stamped within 6 months as address proof for NPS Tier I. What it changes, the tax rules and a drawdown.",
-    "source": "Oquilia",
-    "published": "2026-11-29T10:33:27.892000+00:00",
-    "ago": "7h",
-    "impact": "Positive",
-    "why": "Eases NPS access for NRI seafarers.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nps-nri-seafarer-kyc-address-proof-cdc-employment-contract",
-    "chips": {
-      "Date": "13 November 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NRI seafarers can now open NPS Tier I with a CDC or shipping contract as address proof: PFRDA's November 2026 KYC change",
-    "src_summary": "PFRDA's 13 November 2026 circular lets NRI seafarers use a valid shipping contract or a CDC stamped within 6 months as address proof for NPS Tier I. What it changes, the tax rules and a drawdown.",
-    "hi_tries": 0,
-    "title_hi": "PFRDA: NRI नाविक अब CDC या शिपिंग कॉन्ट्रैक्ट को एड्रेस प्रूफ के रूप में इस्तेमाल करके खोल सकते हैं NPS Tier I",
-    "summary_hi": "PFRDA के 13 November 2026 के सर्कुलर के अनुसार, NRI नाविक NPS Tier I के लिए एड्रेस प्रूफ के रूप में वैध शिपिंग कॉन्ट्रैक्ट या 6 महीने के भीतर स्टैम्प किए गए CDC का उपयोग कर सकते हैं। इससे क्या बदलता है, टैक्स नियम और एक ड्रॉडाउन।",
-    "why_hi": "NRI नाविकों के लिए NPS तक पहुंच को आसान बनाता है।",
-    "chips_hi": {
-      "तारीख": "13 November 2026"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "8th Pay Commission: cabinet terms of reference on timing",
-    "summary": "The Union Cabinet's release on the 8th Central Pay Commission says its recommendations would normally be expected to take effect from 1 January 2026, and sets an 18-month deadline.",
-    "source": "Oquilia",
-    "published": "2026-11-29T09:17:04.549000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Policy update without direct fundamental impact.",
-    "url": "https://www.oquilia.com/news/8th-pay-commission-terms-of-reference-timing-explained",
-    "chips": {
-      "Effective date": "1 January 2026",
-      "Deadline": "18-month"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "8th Pay Commission: what the Cabinet's terms of reference say about timing",
-    "src_summary": "The Union Cabinet's release on the 8th Central Pay Commission says its recommendations would normally be expected to take effect from 1 January 2026, and sets an 18-month deadline.",
-    "title_hi": "8th Pay Commission: समय सीमा पर कैबिनेट के निर्देश",
-    "summary_hi": "8वें केंद्रीय वेतन आयोग पर केंद्रीय कैबिनेट की विज्ञप्ति में कहा गया है कि इसकी सिफारिशें सामान्य रूप से 1 जनवरी 2026 से प्रभावी होने की उम्मीद है, और 18 महीने की समय सीमा निर्धारित की गई है।",
-    "why_hi": "प्रत्यक्ष मूलभूत प्रभाव के बिना नीतिगत अपडेट।",
-    "chips_hi": {
-      "प्रभावी तिथि": "1 जनवरी 2026",
-      "समय सीमा": "18 महीने"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "NRI stock and mutual fund investing: RBI's 2026 rewrite of Schedule III payment and LEC reporting rules",
-    "summary": "RBI's FEMA.395(4)/2026-RB of 13 June 2026 rewrites how NRIs and OCIs pay for and repatriate shares, mutual funds and NPS, with a designated account and Form LEC (IFI) bank reporting.",
-    "source": "Oquilia",
-    "published": "2026-11-29T09:05:01.233000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Regulatory update for NRI investments.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nri-pis-payment-rules-fema-395-amendment-2026",
-    "chips": {
-      "Rule": "FEMA.395(4)/2026-RB",
-      "Date": "13 June 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NRI stock and mutual fund investing: RBI's 2026 rewrite of Schedule III payment and LEC reporting rules",
-    "src_summary": "RBI's FEMA.395(4)/2026-RB of 13 June 2026 rewrites how NRIs and OCIs pay for and repatriate shares, mutual funds and NPS, with a designated account and Form LEC (IFI) bank reporting.",
-    "title_hi": "NRI stock और mutual fund investing के लिए RBI का Schedule III payment और LEC reporting नियमों का 2026 का संशोधन",
-    "summary_hi": "RBI का 13 June 2026 का FEMA.395(4)/2026-RB NRI और OCI द्वारा shares, mutual funds और NPS के भुगतान और प्रत्यावर्तन के तरीके को बदलता है, जिसमें designated account और Form LEC (IFI) बैंक रिपोर्टिंग शामिल है।",
-    "why_hi": "NRI निवेश के लिए विनियामक अपडेट।",
-    "chips_hi": {
-      "नियम": "FEMA.395(4)/2026-RB",
-      "तारीख": "13 June 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "SVATANTRA",
-    "title": "Svatantra Microfin receives SEBI observations on Rs 3,000 crore IPO",
-    "summary": "SEBI issued observations on 27 November 2026 on Svatantra Microfin's draft prospectus for an IPO of up to Rs 3,000 crore, split between a fresh issue and an offer for sale.",
-    "source": "Oquilia",
-    "published": "2026-11-29T04:25:14.781000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Standard regulatory process for proposed IPO.",
-    "url": "https://www.oquilia.com/news/svatantra-microfin-sebi-observations-rs-3000-crore-ipo",
-    "chips": {
-      "IPO Size": "Rs 3,000 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Svatantra Microfin receives SEBI observations on Rs 3,000 crore IPO",
-    "src_summary": "SEBI issued observations on 27 November 2026 on Svatantra Microfin's draft prospectus for an IPO of up to Rs 3,000 crore, split between a fresh issue and an offer for sale.",
-    "title_hi": "Svatantra Microfin को 3,000 करोड़ रुपये के IPO पर SEBI के अवलोकन मिले",
-    "summary_hi": "SEBI ने 27 नवंबर 2026 को Svatantra Microfin के 3,000 करोड़ रुपये तक के IPO के ड्राफ्ट प्रॉस्पेक्टस पर अवलोकन जारी किए, जिसे फ्रेश इश्यू और ऑफर फॉर सेल में विभाजित किया गया है।",
-    "why_hi": "प्रस्तावित IPO के लिए मानक विनियामक प्रक्रिया।",
-    "chips_hi": {
-      "IPO आकार": "3,000 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Rabi crop insurance: PMFBY caps farmers' premium at 1.5% for foodgrain and oilseeds",
-    "summary": "Under PMFBY, farmers pay at most 1.5% of the sum insured for rabi foodgrain and oilseed crops, a PIB backgrounder says; Bihar joins from Rabi 2026-27.",
-    "source": "Oquilia",
-    "published": "2026-11-29T03:16:34.064000+00:00",
-    "ago": "5h",
-    "impact": "Positive",
-    "why": "Capped premium helps farmers reduce risk.",
-    "url": "https://www.oquilia.com/news/rabi-crop-insurance-pmfby-premium-explained",
-    "chips": {
-      "Premium cap": "1.5%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Rabi crop insurance: PMFBY caps farmers' premium at 1.5% for foodgrain and oilseeds",
-    "src_summary": "Under PMFBY, farmers pay at most 1.5% of the sum insured for rabi foodgrain and oilseed crops, a PIB backgrounder says; Bihar joins from Rabi 2026-27.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Form 114 replaces Form 10BE: the donation certificate your NGO must issue by 31 May under the new Act",
-    "summary": "Under the Income-tax Act 2025, Form 113 replaces Form 10BD and Form 114 replaces Form 10BE. Both are due by 31 May after the tax year. How Pre-ARNs, revisions and donor deductions work.",
-    "source": "Oquilia",
-    "published": "2026-11-29T00:40:51.743000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Procedural tax compliance update for NGOs.",
-    "url": "https://www.oquilia.com/news/oquilia-research-form-114-donation-certificate-form-113-pre-arn-31-may-2025-act",
-    "chips": {
-      "New Form": "Form 114",
-      "Replaces": "Form 10BE",
-      "Deadline": "31 May"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Form 114 replaces Form 10BE: the donation certificate your NGO must issue by 31 May under the new Act",
-    "src_summary": "Under the Income-tax Act 2025, Form 113 replaces Form 10BD and Form 114 replaces Form 10BE. Both are due by 31 May after the tax year. How Pre-ARNs, revisions and donor deductions work.",
-    "title_hi": "नए अधिनियम के तहत एनजीओ दान के लिए Form 10BE की जगह Form 114 आया",
-    "summary_hi": "Income-tax Act 2025 के तहत, Form 113 ने Form 10BD की जगह ली है और Form 114 ने Form 10BE की जगह ली है। दोनों टैक्स वर्ष के बाद 31 मई तक देय हैं। Pre-ARNs, संशोधन और डोनर कटौती कैसे काम करती हैं।",
-    "why_hi": "एनजीओ के लिए प्रक्रियात्मक टैक्स अनुपालन अपडेट।",
-    "chips_hi": {
-      "नया फॉर्म": "Form 114",
-      "स्थान लेता है": "Form 10BE",
-      "समय सीमा": "31 May"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "DGGI Patna alleges Rs 88 crore GST refund fraud by tobacco syndicate",
-    "summary": "The Patna unit of the Directorate General of GST Intelligence says a syndicate wrongly obtained GST refunds of over Rs 88 crore in two years, and has placed cigarettes worth over Rs 150 crore under prohibition.",
-    "source": "Oquilia",
-    "published": "2026-11-28T10:34:29.550000+00:00",
-    "ago": "7h",
-    "impact": "Negative",
-    "why": "GST fraud allegations against tobacco syndicate.",
-    "url": "https://www.oquilia.com/news/dggi-patna-gst-refund-fraud-tobacco-syndicate-88-crore",
-    "chips": {
-      "GST refund": "Rs 88 crore",
-      "Cigarettes": "Rs 150 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "DGGI Patna alleges Rs 88 crore GST refund fraud by tobacco syndicate",
-    "src_summary": "The Patna unit of the Directorate General of GST Intelligence says a syndicate wrongly obtained GST refunds of over Rs 88 crore in two years, and has placed cigarettes worth over Rs 150 crore under prohibition.",
-    "title_hi": "DGGI Patna ने तंबाकू सिंडिकेट द्वारा 88 करोड़ रुपये के GST रिफंड धोखाधड़ी का आरोप लगाया",
-    "summary_hi": "डायरेक्टरेट जनरल ऑफ GST इंटेलिजेंस की पटना यूनिट का कहना है कि एक सिंडिकेट ने दो साल में 88 करोड़ रुपये से अधिक का GST रिफंड गलत तरीके से प्राप्त किया, और 150 करोड़ रुपये से अधिक मूल्य की सि सिगरेट को प्रतिबंध के दायरे में रखा है।",
-    "why_hi": "तंबाकू सिंडिकेट पर GST धोखाधड़ी के आरोप",
-    "chips_hi": {
-      "GST रिफंड": "88 करोड़ रुपये",
-      "सिगरेट": "150 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "PFRDA's November 2025 mutual agreement rules for corporate NPS",
-    "summary": "PFRDA's 7 November 2025 circular says pension fund and scheme choice in co-contributed corporate NPS accounts must be set by formal mutual agreement. What it means, how exits are taxed, and a worked drawdown.",
-    "source": "Oquilia",
-    "published": "2026-11-28T10:33:35.119000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Administrative rules for corporate NPS funds",
-    "url": "https://www.oquilia.com/news/oquilia-research-corporate-nps-pension-fund-choice-mutual-agreement-nov-2025",
-    "chips": {
-      "Date": "November 2025"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Who picks the pension fund in your company NPS? PFRDA's November 2025 'mutual agreement' rules for corporate co-contribution",
-    "src_summary": "PFRDA's 7 November 2025 circular says pension fund and scheme choice in co-contributed corporate NPS accounts must be set by formal mutual agreement. What it means, how exits are taxed, and a worked drawdown.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI amends deposit regulations for non-resident SNRR accounts",
-    "summary": "RBI's 18 June 2026 FEMA deposit amendment lets any non-resident open an SNRR account, including at an IFSC branch, and allows NRO-to-NRE transfers within the USD 1 million limit.",
-    "source": "Oquilia",
-    "published": "2026-11-28T09:04:56.823000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Regulatory update on non-resident accounts.",
-    "url": "https://www.oquilia.com/news/oquilia-research-snrr-account-overhaul-fema-deposit-sixth-amendment-2026",
-    "chips": {
-      "Limit": "USD 1 million"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SNRR account overhaul: what RBI's Deposit (Sixth Amendment) Regulations 2026 change for non-residents",
-    "src_summary": "RBI's 18 June 2026 FEMA deposit amendment lets any non-resident open an SNRR account, including at an IFSC branch, and allows NRO-to-NRE transfers within the USD 1 million limit.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Banks closed on 28 November 2026 under RBI holiday rules",
-    "summary": "Banks across India are shut on Saturday, 28 November 2026: under a 2015 government notification, every second and fourth Saturday is a public holiday for banks, the RBI says.",
-    "source": "Oquilia",
-    "published": "2026-11-28T06:17:06.016000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Routine bank holiday.",
-    "url": "https://www.oquilia.com/news/banks-closed-28-november-2026-fourth-saturday-rbi-holiday-rules",
-    "chips": {
-      "Date": "28 November 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Banks closed on 28 November 2026, the month's fourth Saturday, under RBI holiday rules",
-    "src_summary": "Banks across India are shut on Saturday, 28 November 2026: under a 2015 government notification, every second and fourth Saturday is a public holiday for banks, the RBI says.",
-    "hi_tries": 2,
     "hi_ver": 2
   }
 ]
