@@ -3,6 +3,365 @@
     "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
+    "title": "SecureKloud discloses default on Rs 21.03 lakh interest to Indian Bank",
+    "summary": "SecureKloud Technologies said in a filing with the National Stock Exchange that it defaulted on Rs 21.03 lakh of interest on a cash credit facility from Indian Bank, due on 30 November 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-01T15:46:22.823000+00:00",
+    "ago": "8h",
+    "impact": "Negative",
+    "why": "Company defaulted on bank interest payment.",
+    "url": "https://www.oquilia.com/news/securekloud-discloses-default-on-interest-to-indian-bank",
+    "chips": {
+      "Default Amount": "Rs 21.03 lakh",
+      "Due Date": "30 November 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SecureKloud discloses default on Rs 21.03 lakh interest to Indian Bank",
+    "src_summary": "SecureKloud Technologies said in a filing with the National Stock Exchange that it defaulted on Rs 21.03 lakh of interest on a cash credit facility from Indian Bank, due on 30 November 2026.",
+    "title_hi": "SecureKloud ने Indian Bank के 21.03 लाख रुपये के ब्याज भुगतान में चूक की जानकारी दी",
+    "summary_hi": "SecureKloud Technologies ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि उसने Indian Bank की कैश क्रेडिट सुविधा पर 30 नवंबर 2026 को देय 21.03 लाख रुपये के ब्याज का भुगतान करने में चूक की है।",
+    "why_hi": "कंपनी ने बैंक ब्याज भुगतान में चूक की।",
+    "chips_hi": {
+      "चूक राशि": "21.03 लाख रुपये",
+      "नियत तारीख": "30 नवंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "GSTN changes how Rule 14A taxpayers amend their principal place of business",
+    "summary": "The GST Network said on 1 December 2026 that taxpayers registered under Rule 14A must now complete OTP verification within 3 days to amend their principal place of business, after which approval is deemed.",
+    "source": "Oquilia",
+    "published": "2026-12-01T14:35:04.638000+00:00",
+    "ago": "9h",
+    "impact": "Neutral",
+    "why": "Procedural update without financial impact.",
+    "url": "https://www.oquilia.com/news/gstn-rule-14a-taxpayers-principal-place-of-business-amendment",
+    "chips": {
+      "Deadline": "3 days"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "GSTN changes how Rule 14A taxpayers amend their principal place of business",
+    "src_summary": "The GST Network said on 1 December 2026 that taxpayers registered under Rule 14A must now complete OTP verification within 3 days to amend their principal place of business, after which approval is deemed.",
+    "title_hi": "GSTN ने बदला Rule 14A के करदाताओं के मुख्य व्यवसाय स्थल में संशोधन का तरीका",
+    "summary_hi": "GST नेटवर्क ने 1 दिसंबर 2026 को कहा कि Rule 14A के तहत पंजीकृत करदाताओं को अपने मुख्य व्यवसाय स्थल में संशोधन के लिए अब 3 दिनों के भीतर OTP सत्यापन पूरा करना होगा, जिसके बाद अनुमोदन मान लिया जाएगा।",
+    "why_hi": "प्रक्रियागत अपडेट",
+    "chips_hi": {
+      "समय सीमा": "3 days"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "GSTN enables electronic processing of GST registration cancellation requests",
+    "summary": "The GST Network said on 1 December 2026 that the GST portal will now process cancellation of registration applications electronically, whatever the taxpayer's output tax liability, if conditions under Rule 20 are met.",
+    "source": "Oquilia",
+    "published": "2026-12-01T14:34:36.870000+00:00",
+    "ago": "9h",
+    "impact": "Neutral",
+    "why": "Procedural update for GST registration cancellations.",
+    "url": "https://www.oquilia.com/news/gstn-electronic-processing-gst-registration-cancellation",
+    "chips": {
+      "Date": "1 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "GSTN enables electronic processing of GST registration cancellation requests",
+    "src_summary": "The GST Network said on 1 December 2026 that the GST portal will now process cancellation of registration applications electronically, whatever the taxpayer's output tax liability, if conditions under Rule 20 are met.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.98% lower at 25,893.25 as smallcaps buck the fall",
+    "summary": "The Nifty 50 closed at 25,893.25 on 1 December 2026, down 257.30 points or 0.98%, while 1,712 NSE stocks advanced against 1,041 declines and 38 unchanged.",
+    "source": "Oquilia",
+    "published": "2026-12-01T13:39:22.354000+00:00",
+    "ago": "10h",
+    "impact": "Neutral",
+    "why": "Broad market trend shows mixed movement.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-01-december-2026",
+    "chips": {
+      "Nifty 50": "25,893.25",
+      "Decline": "0.98%",
+      "Points": "-257.30"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.98% lower at 25,893.25 as smallcaps buck the fall",
+    "src_summary": "The Nifty 50 closed at 25,893.25 on 1 December 2026, down 257.30 points or 0.98%, while 1,712 NSE stocks advanced against 1,041 declines and 38 unchanged.",
+    "title_hi": "Nifty 50 0.98% गिरकर 25,893.25 पर बंद, smallcaps में तेजी",
+    "summary_hi": "Nifty 50 1 दिसंबर 2026 को 25,893.25 पर बंद हुआ, जो 257.30 अंक या 0.98% नीचे था, जबकि 1,712 NSE शेयरों में तेजी आई और 1,041 में गिरावट तथा 38 अपरिवर्तित रहे।",
+    "why_hi": "व्यापक बाजार में मिलाजुला रुख।",
+    "chips_hi": {
+      "Nifty 50": "25,893.25",
+      "गिरावट": "0.98%",
+      "अंक": "-257.30"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "ENKI GLASS",
+    "title": "NCLT Mumbai admits Enki Glass Industry into insolvency after missed settlement",
+    "summary": "The NCLT Mumbai on 23 November 2026 admitted Enki Glass Industry into insolvency on a lender's plea, after the company failed to pay under a Rs 3.10 crore settlement, the order records.",
+    "source": "Oquilia",
+    "published": "2026-12-01T13:36:31.044000+00:00",
+    "ago": "10h",
+    "impact": "Negative",
+    "why": "Insolvency admission indicates financial distress.",
+    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-enki-glass-industry-insolvency",
+    "chips": {
+      "Settlement amount": "Rs 3.10 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Mumbai admits Enki Glass Industry into insolvency after missed settlement",
+    "src_summary": "The NCLT Mumbai on 23 November 2026 admitted Enki Glass Industry into insolvency on a lender's plea, after the company failed to pay under a Rs 3.10 crore settlement, the order records.",
+    "title_hi": "NCLT Mumbai ने चूके समझौते के बाद Enki Glass Industry को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT Mumbai ने 23 नवंबर 2026 को एक ऋणदाता के अनुरोध पर Enki Glass Industry को दिवालिया प्रक्रिया में स्वीकार कर लिया, क्योंकि कंपनी 3.10 करोड़ रुपये के समझौते के तहत भुगतान करने में विफल रही, आदेश में दर्ज है।",
+    "why_hi": "दिवालिया प्रक्रिया स्वीकार होना वित्तीय संकट दर्शाता है।",
+    "chips_hi": {
+      "समझौता राशि": "Rs 3.10 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "MSV DIES &",
+    "title": "Chennai firm MSV Dies & Moulds enters insolvency; creditors must claim by 14 December",
+    "summary": "The NCLT has ordered an insolvency process for Chennai-based MSV Dies & Moulds from 20 November 2026, an IBBI public announcement says. Creditors must file claims by 14 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-01T13:35:29.640000+00:00",
+    "ago": "10h",
+    "impact": "Negative",
+    "why": "Company enters insolvency process.",
+    "url": "https://www.oquilia.com/news/msv-dies-moulds-insolvency-creditors-claims",
+    "chips": {
+      "Claim date": "14 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Chennai firm MSV Dies & Moulds enters insolvency; creditors must claim by 14 December",
+    "src_summary": "The NCLT has ordered an insolvency process for Chennai-based MSV Dies & Moulds from 20 November 2026, an IBBI public announcement says. Creditors must file claims by 14 December 2026.",
+    "title_hi": "चेन्नई की फर्म MSV Dies & Moulds दिवालिया प्रक्रिया में दाखिल",
+    "summary_hi": "NCLT ने IBBI की सार्वजनिक घोषणा के अनुसार, 20 नवंबर 2026 से चेन्नई स्थित MSV Dies & Moulds के लिए दिवालिया प्रक्रिया का आदेश दिया है। लेनदारों को 14 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी दिवालिया प्रक्रिया में दाखिल।",
+    "chips_hi": {
+      "दावा तिथि": "14 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "KONARK RAJHANS",
+    "title": "Panchkula builder Konark Rajhans Estates enters insolvency; homebuyers must claim by 11 Dec",
+    "summary": "The NCLT Chandigarh has admitted Konark Rajhans Estates into insolvency from 27 November 2026, according to an IBBI public announcement. Creditors, including homebuyers, must file claims by 11 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-01T13:35:01.390000+00:00",
+    "ago": "10h",
+    "impact": "Negative",
+    "why": "Builder insolvency negatively impacts homebuyer claims.",
+    "url": "https://www.oquilia.com/news/konark-rajhans-estates-insolvency-homebuyers-claims",
+    "chips": {
+      "Deadline": "11 Dec 2026",
+      "Date": "27 Nov 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Panchkula builder Konark Rajhans Estates enters insolvency; homebuyers must claim by 11 Dec",
+    "src_summary": "The NCLT Chandigarh has admitted Konark Rajhans Estates into insolvency from 27 November 2026, according to an IBBI public announcement. Creditors, including homebuyers, must file claims by 11 December 2026.",
+    "title_hi": "पंचकूला बिल्डर Konark Rajhans Estates दिवालिया प्रक्रिया में दाखिल; घर खरीदार 11 दिसंबर तक कर सकते हैं दावा",
+    "summary_hi": "IBBI की सार्वजनिक घोषणा के अनुसार, NCLT चंडीगढ़ ने 27 नवंबर 2026 से Konark Rajhans Estates को दिवालिया प्रक्रिया में स्वीकार कर लिया है। घर खरीदारों सहित लेनदारों को 11 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "बिल्डर के दिवालिया होने से खरीदारों पर नकारात्मक असर।",
+    "chips_hi": {
+      "अंतिम तिथि": "11 दिसंबर 2026",
+      "तारीख": "27 नवंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "SEBI fines Apoorva Leasing and six directors over independent director lapses",
+    "summary": "SEBI has fined Apoorva Leasing Finance and Investment Company Rs 2 lakh and six of its directors Rs 1 lakh each, finding that two independent directors stayed on without shareholder approval.",
+    "source": "Oquilia",
+    "published": "2026-12-01T12:36:06.862000+00:00",
+    "ago": "11h",
+    "impact": "Negative",
+    "why": "SEBI fines company and directors for lapses.",
+    "url": "https://www.oquilia.com/news/sebi-fines-apoorva-leasing-directors-independent-director-lapses",
+    "chips": {
+      "Company Fine": "Rs 2 lakh",
+      "Directors Fine": "Rs 1 lakh"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI fines Apoorva Leasing and six directors over independent director lapses",
+    "src_summary": "SEBI has fined Apoorva Leasing Finance and Investment Company Rs 2 lakh and six of its directors Rs 1 lakh each, finding that two independent directors stayed on without shareholder approval.",
+    "hi_tries": 1,
+    "title_hi": "SEBI ने Apoorva Leasing और छह निदेशकों पर स्वतंत्र निदेशक की चूकों के लिए जुर्माना लगाया",
+    "summary_hi": "SEBI ने Apoorva Leasing Finance and Investment Company पर 2 लाख रुपये और इसके छह निदेशकों में से प्रत्येक पर 1 लाख रुपये का जुर्माना लगाया है, यह पाते हुए कि दो स्वतंत्र निदेशक शेयरधारक की मंजूरी के बिना पद पर बने रहे।",
+    "why_hi": "SEBI ने चूकों के लिए कंपनी और निदेशकों पर जुर्माना लगाया।",
+    "chips_hi": {
+      "कंपनी का जुर्माना": "Rs 2 लाख",
+      "निदेशकों का जुर्माना": "Rs 1 लाख"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Three foreign portfolio investors settle SEBI case on investment limit breach",
+    "summary": "Augusta Investments I, Marina IV LP and Marina V Holdings LP paid SEBI settlement amounts over alleged breaches of foreign portfolio investor rules, without admitting or denying the findings, per a SEBI order.",
+    "source": "Oquilia",
+    "published": "2026-12-01T12:35:35.698000+00:00",
+    "ago": "11h",
+    "impact": "Neutral",
+    "why": "Regulatory settlement for alleged rules breach.",
+    "url": "https://www.oquilia.com/news/foreign-portfolio-investors-settle-sebi-case-investment-limit",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Three foreign portfolio investors settle SEBI case on investment limit breach",
+    "src_summary": "Augusta Investments I, Marina IV LP and Marina V Holdings LP paid SEBI settlement amounts over alleged breaches of foreign portfolio investor rules, without admitting or denying the findings, per a SEBI order.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "VARUN BEVERAGES",
+    "title": "Varun Beverages pays Rs 21.94 lakh to settle SEBI case on delayed disclosures",
+    "summary": "Varun Beverages has paid Rs 21,94,075 to settle SEBI proceedings that alleged delayed and inadequate disclosures to the stock exchange, without admitting or denying the findings, per a SEBI order.",
+    "source": "Oquilia",
+    "published": "2026-12-01T12:35:05.177000+00:00",
+    "ago": "11h",
+    "impact": "Neutral",
+    "why": "Small settlement without admission of guilt.",
+    "url": "https://www.oquilia.com/news/varun-beverages-settles-sebi-case-delayed-disclosures",
+    "chips": {
+      "Settlement Amount": "Rs 21.94 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Varun Beverages pays Rs 21.94 lakh to settle SEBI case on delayed disclosures",
+    "src_summary": "Varun Beverages has paid Rs 21,94,075 to settle SEBI proceedings that alleged delayed and inadequate disclosures to the stock exchange, without admitting or denying the findings, per a SEBI order.",
+    "title_hi": "Varun Beverages ने देरी से खुलासे के SEBI मामले को निपटाने के लिए 21.94 लाख रुपये चुकाए",
+    "summary_hi": "Varun Beverages ने स्टॉक एक्सचेंज को देरी से और अपर्याप्त खुलासे करने के SEBI के आरोपों वाली कार्यवाही को निपटाने के लिए 21,94,075 रुपये का भुगतान कर दिया है, बिना निष्कर्षों को स्वीकार या नकारे, SEBI के आदेश के अनुसार।",
+    "why_hi": "दोष स्वीकार किए बिना छोटा समझौता।",
+    "chips_hi": {
+      "समझौता राशि": "Rs 21.94 लाख"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
     "title": "Pre-market: Nifty 50 at 26,150.55 after a 2.12% Monday rally led by banks",
     "summary": "The Nifty 50 rose 543.35 points, or 2.12%, to 26,150.55 on Monday, 30 November, as Nifty Bank gained 2.77% and 1,586 NSE stocks advanced against 1,170 that declined.",
     "source": "Oquilia",
@@ -37,7 +396,9 @@
       "Nifty 50": "26,150.55",
       "बढ़ت": "2.12%",
       "Nifty Bank": "2.77%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -75,7 +436,9 @@
     "chips_hi": {
       "राजकोषीय घाटा": "56.3%",
       "घाटा राशि": "Rs 9,54,370 करोड़"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -111,7 +474,9 @@
     "why_hi": "व्यावसायिक प्रभाव के बिना प्रक्रियात्मक अपडेट।",
     "chips_hi": {
       "स्वीकृत दस्तावेज": "5"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -147,7 +512,9 @@
     "why_hi": "फ़ोरेंसिक ऑडिट में संदिग्ध विक्रेता भुगतान सामने आए।",
     "chips_hi": {
       "विक्रेता भुगतान": "Rs 15.81 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -185,7 +552,9 @@
     "chips_hi": {
       "रिकॉर्ड तारीख": "23 December 2026",
       "बोनस इश्यू": "3:1"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -216,13 +585,14 @@
     "verbatim": false,
     "src_title": "NCLT Mumbai admits SI Group India into insolvency, rejects US sanctions defence",
     "src_summary": "The NCLT's Mumbai bench admitted SI Group - India into insolvency over Rs 2.92 crore of unpaid phenol bills, holding that its US sanctions defence was not a genuine pre-existing dispute.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NCLT मुंबई ने SI Group India को दिवालिया प्रक्रिया में शामिल किया",
     "summary_hi": "NCLT की मुंबई बेंच ने 2.92 करोड़ रुपये के अप्रदत्त phenol बिलों को लेकर SI Group - India को दिवालिया प्रक्रिया में शामिल कर लिया, यह मानते हुए कि इसका अमेरिकी प्रतिबंधों से जुड़ा बचाव कोई वास्तविक पूर्व-मौजूदा विवाद नहीं था।",
     "why_hi": "दिवालिया प्रक्रिया में शामिल होना कंपनी के फंडामेंटल्स को नुकसान पहुँचाता है।",
     "chips_hi": {
       "अप्रदत्त बिल": "Rs 2.92 करोड़"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -258,7 +628,9 @@
     "why_hi": "दिवालिया स्वीकार होने से परिचालन पर दबाव।",
     "chips_hi": {
       "दावा": "Rs 174.59 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -290,7 +662,9 @@
     "title_hi": "SEBI ने Lyka Labs के खिलाफ छह लोगों का insider trading का मामला बिना जुर्माने के बंद किया",
     "summary_hi": "SEBI के adjudicating officer ने कहा कि कंपनी के प्रबंध निदेशक, उनके रिश्तेदारों और एक ऋणदाता के खिलाफ Lyka Labs के शेयरों में insider-trading के आरोप साबित नहीं हुए, और कोई जुर्माना नहीं लगाया गया।",
     "why_hi": "आरोपों से राहत से दबाव कम हुआ।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -330,7 +704,9 @@
       "Nifty 50": "26,150.55",
       "बदलाव": "2.12%",
       "Nifty Bank": "2.77%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -368,7 +744,9 @@
     "chips_hi": {
       "नई तारीख": "1 April 2027",
       "पुरानी तारीख": "1 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -439,7 +817,7 @@
     "verbatim": false,
     "src_title": "Lending to family in India: RBI's 2026 rule on rupee loans from NRIs and OCI-cardholder relatives",
     "src_summary": "RBI's 9 February 2026 amendment lets resident individuals borrow rupees from NRIs or OCI-cardholder relatives, funded from abroad or NRE/NRO accounts, with all repayments to the NRO account.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1120,396 +1498,6 @@
     "src_title": "Banks closed on 28 November 2026, the month's fourth Saturday, under RBI holiday rules",
     "src_summary": "Banks across India are shut on Saturday, 28 November 2026: under a 2015 government notification, every second and fourth Saturday is a public holiday for banks, the RBI says.",
     "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "HERITAGE FOODS",
-    "title": "Heritage Foods CEO resigns for personal reasons, exit on 31 December",
-    "summary": "Heritage Foods said in an NSE filing that its chief executive officer has resigned, citing personal reasons, and will be relieved on 31 December 2026. The filing names no successor.",
-    "source": "Oquilia",
-    "published": "2026-11-28T05:46:38.729000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "CEO resignation without immediate named successor.",
-    "url": "https://www.oquilia.com/news/heritage-foods-ceo-resigns-personal-reasons-exit-31-december",
-    "chips": {
-      "Exit Date": "31 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Heritage Foods CEO resigns for personal reasons, exit on 31 December",
-    "src_summary": "Heritage Foods said in an NSE filing that its chief executive officer has resigned, citing personal reasons, and will be relieved on 31 December 2026. The filing names no successor.",
-    "title_hi": "Heritage Foods के CEO ने व्यक्तिगत कारणों से इस्तीफा दिया, 31 दिसंबर को होंगे कार्यमुक्त",
-    "summary_hi": "Heritage Foods ने NSE को दी गई जानकारी में बताया कि उसके मुख्य कार्यकारी अधिकारी ने व्यक्तिगत कारणों से इस्तीफा दे दिया है और उन्हें 31 दिसंबर 2026 को कार्यमुक्त किया जाएगा। फाइलिंग में किसी उत्तराधिकारी का नाम नहीं है।",
-    "why_hi": "CEO का इस्तीफा, नया उत्तराधिकारी घोषित नहीं।",
-    "chips_hi": {
-      "कार्यमुक्त तिथि": "31 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Stock market this week: Nifty 50 falls 0.75% as IT gains, Nifty Bank drops 2.47%",
-    "summary": "The Nifty 50 fell 0.75% to 25,607.20 in the week to 27 November 2026 as 1,559 NSE stocks declined against 1,056 advances; Nifty IT rose 4.58% while Nifty Bank lost 2.47%.",
-    "source": "Oquilia",
-    "published": "2026-11-28T04:40:27.394000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Mixed sectoral movements in the stock market.",
-    "url": "https://www.oquilia.com/news/stock-market-this-week-27-november-2026",
-    "chips": {
-      "Nifty 50": "25,607.20",
-      "Nifty IT": "+4.58%",
-      "Nifty Bank": "-2.47%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Stock market this week: Nifty 50 falls 0.75% as IT gains, Nifty Bank drops 2.47%",
-    "src_summary": "The Nifty 50 fell 0.75% to 25,607.20 in the week to 27 November 2026 as 1,559 NSE stocks declined against 1,056 advances; Nifty IT rose 4.58% while Nifty Bank lost 2.47%.",
-    "hi_tries": 0,
-    "title_hi": "इस सप्ताह शेयर बाजार: IT में तेजी के बीच Nifty 50 में 0.75% की गिरावट, Nifty Bank 2.47% लुढ़का",
-    "summary_hi": "27 नवंबर 2026 को समाप्त सप्ताह में Nifty 50 0.75% गिरकर 25,607.20 पर आ गया, क्योंकि NSE पर 1,559 शेयरों में गिरावट आई जबकि 1,056 में तेजी रही; Nifty IT 4.58% चढ़ा जबकि Nifty Bank को 2.47% का नुकसान हुआ।",
-    "why_hi": "शेयर बाजार में मिले-जुले क्षेत्रीय उतार-चढ़ाव।",
-    "chips_hi": {
-      "Nifty 50": "25,607.20",
-      "Nifty IT": "+4.58%",
-      "Nifty Bank": "-2.47%"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "KEC",
-    "title": "KEC International says it has won new orders worth Rs 1,407 crore",
-    "summary": "KEC International said in a filing with the National Stock Exchange that it has secured new orders worth Rs 1,407 crore across its transmission, railway and cables businesses.",
-    "source": "Oquilia",
-    "published": "2026-11-28T03:46:23.117000+00:00",
-    "ago": "5h",
-    "impact": "Positive",
-    "why": "Secured new orders worth Rs 1,407 crore.",
-    "url": "https://www.oquilia.com/news/kec-international-new-orders-rs-1407-crore",
-    "chips": {
-      "Order Value": "Rs 1,407 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "KEC International says it has won new orders worth Rs 1,407 crore",
-    "src_summary": "KEC International said in a filing with the National Stock Exchange that it has secured new orders worth Rs 1,407 crore across its transmission, railway and cables businesses.",
-    "title_hi": "KEC International का कहना है कि उसे Rs 1,407 करोड़ के नए ऑर्डर मिले हैं",
-    "summary_hi": "KEC International ने National Stock Exchange को दी गई जानकारी में कहा है कि उसने अपने ट्रांसमिशन, रेलवे और केबल व्यवसायों में Rs 1,407 करोड़ के नए ऑर्डर हासिल किए हैं।",
-    "why_hi": "Rs 1,407 करोड़ के नए ऑर्डर मिले।",
-    "chips_hi": {
-      "ऑर्डर मूल्य": "Rs 1,407 करोड़"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "ITAT Jaipur upholds denial of 12AB and 80G approval to trust without state registration",
-    "summary": "The ITAT Jaipur bench on 26 November 2026 upheld the tax department's refusal of 12AB registration and 80G approval to a charitable trust that did not produce its state trust registration.",
-    "source": "Oquilia",
-    "published": "2026-11-28T02:35:42.576000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Tax ruling on a trust.",
-    "url": "https://www.oquilia.com/news/itat-jaipur-upholds-denial-of-12ab-80g-approval-to-trust",
-    "chips": {
-      "Date": "26 November 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "ITAT Jaipur upholds denial of 12AB and 80G approval to trust without state registration",
-    "src_summary": "The ITAT Jaipur bench on 26 November 2026 upheld the tax department's refusal of 12AB registration and 80G approval to a charitable trust that did not produce its state trust registration.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Paid tax under wrong year or head? E-filing challan correction window is 7 days for year, 30 days for head",
-    "summary": "The e-Filing portal lets PAN holders fix a challan's assessment year within 7 days and its major or minor head within 30 days, once per challan. Conditions, steps and pitfalls.",
-    "source": "Oquilia",
-    "published": "2026-11-28T00:41:18.522000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Tax correction process details for taxpayers.",
-    "url": "https://www.oquilia.com/news/oquilia-research-challan-correction-request-e-filing-7-day-30-day-window",
-    "chips": {
-      "Year correction": "7 days",
-      "Head correction": "30 days"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Paid tax under the wrong year or head? The e-filing challan correction window is 7 days for year, 30 days for head",
-    "src_summary": "The e-Filing portal lets PAN holders fix a challan's assessment year within 7 days and its major or minor head within 30 days, once per challan. Conditions, steps and pitfalls.",
-    "title_hi": "गलत वर्ष या हेड के तहत टैक्स भर दिया? ई-फाइलिंग चालान सुधार विंडो वर्ष के लिए 7 दिन और हेड के लिए 30 दिन है",
-    "summary_hi": "ई-फाइलिंग पोर्टल PAN धारकों को प्रति चालान एक बार, चालान के असेसमेंट ईयर को 7 दिनों के भीतर और इसके मेजर या माइनर हेड को 30 दिनों के भीतर ठीक करने की अनुमति देता है। शर्तें, कदम और कमियां।",
-    "why_hi": "करदाताओं के लिए कर सुधार प्रक्रिया विवरण।",
-    "chips_hi": {
-      "वर्ष सुधार": "7 दिन",
-      "हेड सुधार": "30 दिन"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 1.07% lower at 25,607.20 as IT slides",
-    "summary": "The Nifty 50 closed at 25,607.20 on 27 November 2026, down 277.30 points or 1.07%, while 1,566 NSE stocks advanced against 1,181 that declined.",
-    "source": "Oquilia",
-    "published": "2026-11-27T13:38:31.560000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Market index movement with mixed sector trends.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-27-november-2026",
-    "chips": {
-      "Nifty 50": "25,607.20",
-      "Decline": "1.07%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 1.07% lower at 25,607.20 as IT slides and smallcaps gain",
-    "src_summary": "The Nifty 50 closed at 25,607.20 on 27 November 2026, down 277.30 points or 1.07%, while 1,566 NSE stocks advanced against 1,181 that declined.",
-    "title_hi": "Nifty 50, IT शेयरों में गिरावट के साथ 25,607.20 पर 1.07% गिरकर बंद हुआ",
-    "summary_hi": "Nifty 50 27 नवंबर 2026 को 25,607.20 पर बंद हुआ, जो 277.30 अंक या 1.07% नीचे था, जबकि 1,566 NSE शेयरों में तेजी आई और 1,181 में गिरावट आई।",
-    "why_hi": "मिश्रित सेक्टर रुझानों के साथ बाजार सूचकांक गति।",
-    "chips_hi": {
-      "Nifty 50": "25,607.20",
-      "गिरावट": "1.07%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "TURNREST",
-    "title": "NCLT sends back Rs 11 crore plan for Turnrest Resources",
-    "summary": "The NCLT's Ahmedabad bench on 25 November 2026 sent a Rs 11 crore resolution plan for Turnrest Resources back to creditors, citing gaps in valuation and financial information.",
-    "source": "Oquilia",
-    "published": "2026-11-27T13:37:34.269000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Resolution plan sent back for review",
-    "url": "https://www.oquilia.com/news/nclt-sends-back-turnrest-resources-resolution-plan-creditors",
-    "chips": {
-      "Plan Value": "Rs 11 crore",
-      "Claims": "Rs 227.57 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT sends back Rs 11 crore plan for Turnrest Resources against Rs 227.57 crore claims",
-    "src_summary": "The NCLT's Ahmedabad bench on 25 November 2026 sent a Rs 11 crore resolution plan for Turnrest Resources back to creditors, citing gaps in valuation and financial information.",
-    "title_hi": "NCLT ने Turnrest Resources के लिए 11 करोड़ रुपये की योजना वापस भेजी",
-    "summary_hi": "NCLT की अहमदाबाद बेंच ने 25 नवंबर 2026 को मूल्यांकन और वित्तीय जानकारी में कमियों का हवाला देते हुए Turnrest Resources के लिए 11 करोड़ रुपये की समाधान योजना लेनदारों को वापस भेज दी।",
-    "why_hi": "समाधान योजना समीक्षा के लिए वापस भेजी गई",
-    "chips_hi": {
-      "योजना मूल्य": "Rs 11 crore",
-      "दावे": "Rs 227.57 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "MIRADOR",
-    "title": "NCLT admits Thane developer Mirador Construction into insolvency",
-    "summary": "The NCLT's Mumbai bench admitted Mirador Construction into insolvency on 26 November 2026 on a petition by 15 investors who said Rs 6,58,66,874 was due under 21% interest agreements.",
-    "source": "Oquilia",
-    "published": "2026-11-27T13:36:55.022000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Insolvency admission negatively impacts the developer.",
-    "url": "https://www.oquilia.com/news/nclt-admits-mirador-construction-insolvency-investors-plea",
-    "chips": {
-      "Investors": "15",
-      "Amount Due": "Rs 6,58,66,874",
-      "Interest": "21%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Thane developer Mirador Construction into insolvency on investors' plea",
-    "src_summary": "The NCLT's Mumbai bench admitted Mirador Construction into insolvency on 26 November 2026 on a petition by 15 investors who said Rs 6,58,66,874 was due under 21% interest agreements.",
-    "title_hi": "NCLT ने ठाणे के डेवलपर Mirador Construction को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की मुंबई बेंच ने 26 नवंबर 2026 को 15 निवेशकों की याचिका पर Mirador Construction को दिवालिया प्रक्रिया में स्वीकार किया, जिन्होंने कहा था कि 21% ब्याज समझौतों के तहत 6,58,66,874 रुपये बकाया थे।",
-    "why_hi": "दिवालिया प्रक्रिया स्वीकार होने से डेवलपर पर नकारात्मक प्रभाव।",
-    "chips_hi": {
-      "निवेशक": "15",
-      "बकाया राशि": "Rs 6,58,66,874",
-      "ब्याज": "21%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "BOMBAY RAYON",
-    "title": "NCLT approves KVN Enterprises' resolution plan for Bombay Rayon Clothing",
-    "summary": "The NCLT's Mumbai bench approved KVN Enterprises LLP's resolution plan for Bombay Rayon Clothing Limited on 26 November 2026, after creditors backed it with 100% of the vote.",
-    "source": "Oquilia",
-    "published": "2026-11-27T13:35:35.618000+00:00",
-    "ago": "8h",
-    "impact": "Positive",
-    "why": "Resolution plan approved by NCLT.",
-    "url": "https://www.oquilia.com/news/nclt-approves-kvn-enterprises-resolution-plan-bombay-rayon-clothing",
-    "chips": {
-      "Vote": "100%",
-      "Date": "26 November 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT approves KVN Enterprises' resolution plan for Bombay Rayon Clothing",
-    "src_summary": "The NCLT's Mumbai bench approved KVN Enterprises LLP's resolution plan for Bombay Rayon Clothing Limited on 26 November 2026, after creditors backed it with 100% of the vote.",
-    "title_hi": "NCLT ने Bombay Rayon Clothing के लिए KVN Enterprises की समाधान योजना को मंजूरी दी",
-    "summary_hi": "NCLT की मुंबई बेंच ने 26 November 2026 को 100% वोट के साथ लेनदारों के समर्थन के बाद Bombay Rayon Clothing Limited के लिए KVN Enterprises LLP की समाधान योजना को मंजूरी दी।",
-    "why_hi": "NCLT द्वारा समाधान योजना मंजूर।",
-    "chips_hi": {
-      "वोट": "100%",
-      "तारीख": "26 November 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SI GROUP-INDIA",
-    "title": "NCLT admits SI Group-India into insolvency over Rs 2.92 crore phenol dues",
-    "summary": "The NCLT's Mumbai bench admitted SI Group-India Private Limited into insolvency on 26 November 2026, rejecting its plea that US sanctions stopped it paying a chemicals supplier.",
-    "source": "Oquilia",
-    "published": "2026-11-27T13:34:58.906000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency over dues.",
-    "url": "https://www.oquilia.com/news/nclt-admits-si-group-india-insolvency-phenol-dues-us-sanctions",
-    "chips": {
-      "Dues": "Rs 2.92 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits SI Group-India into insolvency over Rs 2.92 crore phenol dues",
-    "src_summary": "The NCLT's Mumbai bench admitted SI Group-India Private Limited into insolvency on 26 November 2026, rejecting its plea that US sanctions stopped it paying a chemicals supplier.",
-    "title_hi": "NCLT ने 2.92 करोड़ रुपये के फिनोल बकाए पर SI Group-India को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की मुंबई बेंच ने 26 नवंबर 2026 को SI Group-India Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया, और इसके उस दावे को खारिज कर दिया कि अमेरिकी प्रतिबंधों के कारण यह केमिकल सप्लायर का भुगतान नहीं कर सका।",
-    "why_hi": "बकाए के कारण कंपनी दिवालिया प्रक्रिया में शामिल।",
-    "chips_hi": {
-      "बकाया": "Rs 2.92 करोड़"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
