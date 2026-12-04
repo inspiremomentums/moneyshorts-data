@@ -1,6 +1,374 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Dispute Resolution Committee route under section 379 for additions below Rs 10 lakh",
+    "summary": "Section 379 of the Income Tax Act, 2025 keeps the Dispute Resolution Committee for additions below Rs 10 lakh and returned income below Rs 50 lakh. Who qualifies, and which Act applies.",
+    "source": "Oquilia",
+    "published": "2026-12-04T00:40:28.586000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Procedural tax rule with no fundamental change.",
+    "url": "https://www.oquilia.com/news/oquilia-research-dispute-resolution-committee-section-379-small-taxpayers-10-lakh-50-lakh",
+    "chips": {
+      "Addition limit": "Rs 10 lakh",
+      "Income limit": "Rs 50 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Dispute Resolution Committee: the small-taxpayer route under section 379 if the addition is below Rs 10 lakh",
+    "src_summary": "Section 379 of the Income Tax Act, 2025 keeps the Dispute Resolution Committee for additions below Rs 10 lakh and returned income below Rs 50 lakh. Who qualifies, and which Act applies.",
+    "title_hi": "10 लाख रुपये से कम की additions के लिए section 379 के तहत Dispute Resolution Committee रूट",
+    "summary_hi": "Income Tax Act, 2025 का section 379, 10 लाख रुपये से कम की additions और 50 लाख रुपये से कम की returned income के लिए Dispute Resolution Committee को बनाए रखता है। कौन योग्य है और कौन सा Act लागू होता है।",
+    "why_hi": "बुनियादी बदलाव के बिना प्रक्रियात्मक कर नियम।",
+    "chips_hi": {
+      "Addition सीमा": "Rs 10 lakh",
+      "Income सीमा": "Rs 50 lakh"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "ADINATH PORT AND",
+    "title": "NCLT Kolkata admits Adinath Port and Logistics into insolvency on Srei plea",
+    "summary": "The NCLT's Kolkata bench has admitted Adinath Port and Logistics into insolvency on Srei Equipment Finance's plea over a default of about Rs 352.14 crore, the tribunal's 26 November 2026 order shows.",
+    "source": "Oquilia",
+    "published": "2026-12-03T14:35:53.560000+00:00",
+    "ago": "11h",
+    "impact": "Negative",
+    "why": "Insolvency admission pressures the company.",
+    "url": "https://www.oquilia.com/news/nclt-kolkata-admits-adinath-port-logistics-insolvency-srei",
+    "chips": {
+      "Default": "Rs 352.14 crore",
+      "Date": "26 November 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Kolkata admits Adinath Port and Logistics into insolvency on Srei plea",
+    "src_summary": "The NCLT's Kolkata bench has admitted Adinath Port and Logistics into insolvency on Srei Equipment Finance's plea over a default of about Rs 352.14 crore, the tribunal's 26 November 2026 order shows.",
+    "title_hi": "NCLT कोलकाता ने Srei की याचिका पर Adinath Port and Logistics को दिवालिया घोषित किया",
+    "summary_hi": "ट्रिब्यूनल के 26 नवंबर 2026 के आदेश के अनुसार, NCLT की कोलकाता बेंच ने Srei Equipment Finance की याचिका पर Adinath Port and Logistics को लगभग 352.14 करोड़ रुपये के डिफॉल्ट पर दिवालिया प्रक्रिया में स्वीकार कर लिया है।",
+    "why_hi": "दिवालिया प्रक्रिया से कंपनी पर दबाव।",
+    "chips_hi": {
+      "डिफॉल्ट": "Rs 352.14 करोड़",
+      "तारीख": "26 नवंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SRS REAL ESTATE",
+    "title": "SRS Real Estate's Palwal housing project enters insolvency, claims due 11 December",
+    "summary": "According to an IBBI public announcement, the NCLT has started insolvency proceedings against SRS Real Estate limited to its Palwal affordable housing project. Creditors must file claims by 11 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-03T14:35:24.366000+00:00",
+    "ago": "11h",
+    "impact": "Negative",
+    "why": "Insolvency proceedings started against real estate project.",
+    "url": "https://www.oquilia.com/news/srs-real-estate-palwal-housing-project-insolvency-claims",
+    "chips": {
+      "Deadline": "11 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SRS Real Estate's Palwal housing project enters insolvency, claims due 11 December",
+    "src_summary": "According to an IBBI public announcement, the NCLT has started insolvency proceedings against SRS Real Estate limited to its Palwal affordable housing project. Creditors must file claims by 11 December 2026.",
+    "title_hi": "SRS Real Estate का पलवल हाउसिंग प्रोजेक्ट दिवालिया प्रक्रिया में गया",
+    "summary_hi": "IBBI की सार्वजनिक घोषणा के अनुसार, NCLT ने SRS Real Estate के पलवल किफायती आवास प्रोजेक्ट के खिलाफ दिवालिया प्रक्रिया शुरू कर दी है। लेनदारों को 11 December 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "रियल एस्टेट प्रोजेक्ट के खिलाफ दिवालिया प्रक्रिया शुरू।",
+    "chips_hi": {
+      "अंतिम तिथि": "11 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.08% lower at 25,648.50 as healthcare gains 1.7%",
+    "summary": "The Nifty 50 closed at 25,648.50 on 3 December 2026, down 21.50 points or 0.08%, as 1,495 NSE stocks fell and 1,245 rose. Healthcare led; PSU banks lagged.",
+    "source": "Oquilia",
+    "published": "2026-12-03T13:38:29.999000+00:00",
+    "ago": "12h",
+    "impact": "Neutral",
+    "why": "Minor market movement",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-03-december-2026",
+    "chips": {
+      "Nifty 50": "25,648.50",
+      "Change": "-0.08%",
+      "Healthcare": "+1.7%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.08% lower at 25,648.50 as healthcare gains 1.7%",
+    "src_summary": "The Nifty 50 closed at 25,648.50 on 3 December 2026, down 21.50 points or 0.08%, as 1,495 NSE stocks fell and 1,245 rose. Healthcare led; PSU banks lagged.",
+    "title_hi": "Nifty 50, 25,648.50 पर 0.08% की गिरावट के साथ बंद हुआ, जबकि healthcare में 1.7% की तेजी रही",
+    "summary_hi": "Nifty 50, 3 December 2026 को 25,648.50 पर बंद हुआ, जो 21.50 अंक या 0.08% नीचे था, क्योंकि NSE के 1,495 शेयर गिरे और 1,245 चढ़े। Healthcare सबसे आगे रहा; PSU banks पीछे रहे।",
+    "why_hi": "मामूली बाजार हलचल",
+    "chips_hi": {
+      "Nifty 50": "25,648.50",
+      "बदलाव": "-0.08%",
+      "Healthcare": "+1.7%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "KARTIKEYA PAPER",
+    "title": "Lucknow's Kartikeya Paper Distributor enters insolvency; claims due by 15 December",
+    "summary": "The NCLT's Allahabad Bench ordered insolvency proceedings against Kartikeya Paper Distributor from 27 November 2026, an IBBI notice says. Creditors must file claims by 15 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-03T13:36:57.570000+00:00",
+    "ago": "12h",
+    "impact": "Negative",
+    "why": "Company faces insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/kartikeya-paper-distributor-insolvency-creditors-claims-deadline",
+    "chips": {
+      "Claim Deadline": "15 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Lucknow's Kartikeya Paper Distributor enters insolvency; claims due by 15 December",
+    "src_summary": "The NCLT's Allahabad Bench ordered insolvency proceedings against Kartikeya Paper Distributor from 27 November 2026, an IBBI notice says. Creditors must file claims by 15 December 2026.",
+    "title_hi": "Lucknow का Kartikeya Paper Distributor इंसॉल्वेंसी में गया",
+    "summary_hi": "NCLT की इलाहाबाद बेंच ने IBBI के नोटिस के अनुसार 27 नवंबर 2026 से Kartikeya Paper Distributor के खिलाफ इंसॉल्वेंसी कार्यवाही का आदेश दिया है। लेनदारों को 15 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी को इंसॉल्वेंसी कार्यवाही का सामना करना पड़ा।",
+    "chips_hi": {
+      "दावा समय सीमा": "15 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "MIRADOR",
+    "title": "Mirador Construction enters insolvency; homebuyers must file claims by 10 December",
+    "summary": "The NCLT ordered insolvency proceedings against Mumbai's Mirador Construction from 26 November 2026, an IBBI notice says. Creditors, including homebuyers, must file claims by 10 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-03T13:36:10.447000+00:00",
+    "ago": "12h",
+    "impact": "Negative",
+    "why": "Company faces insolvency proceedings and claims deadline.",
+    "url": "https://www.oquilia.com/news/mirador-construction-insolvency-homebuyers-claims-deadline",
+    "chips": {
+      "Deadline": "10 December"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Mirador Construction enters insolvency; homebuyers must file claims by 10 December",
+    "src_summary": "The NCLT ordered insolvency proceedings against Mumbai's Mirador Construction from 26 November 2026, an IBBI notice says. Creditors, including homebuyers, must file claims by 10 December 2026.",
+    "title_hi": "Mirador Construction दिवालियापन प्रक्रिया में; homebuyers को 10 दिसंबर तक दावे करने होंगे",
+    "summary_hi": "NCLT ने 26 नवंबर 2026 से मुंबई की Mirador Construction के खिलाफ दिवालियापन कार्यवाही का आदेश दिया, IBBI नोटिस कहता है। Homebuyers सहित लेनदारों को 10 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी दिवालियापन कार्यवाही और दावों की समयसीमा का सामना कर रही है।",
+    "chips_hi": {
+      "अंतिम तिथि": "10 दिसंबर"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "NCLT admits International Amusement to insolvency on Rs 1,004.95 crore claim",
+    "summary": "The NCLT's Principal Bench on 1 December 2026 admitted International Amusement Limited into insolvency on a petition by NARCL, which claims Rs 1,004.95 crore under a loan guarantee.",
+    "source": "Oquilia",
+    "published": "2026-12-03T13:35:36.539000+00:00",
+    "ago": "12h",
+    "impact": "Negative",
+    "why": "Admitted to insolvency over large debt claim.",
+    "url": "https://www.oquilia.com/news/nclt-admits-international-amusement-insolvency-narcl-claim",
+    "chips": {
+      "Claim": "Rs 1,004.95 crore",
+      "Date": "1 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits International Amusement to insolvency on Rs 1,004.95 crore claim",
+    "src_summary": "The NCLT's Principal Bench on 1 December 2026 admitted International Amusement Limited into insolvency on a petition by NARCL, which claims Rs 1,004.95 crore under a loan guarantee.",
+    "title_hi": "NCLT ने 1,004.95 करोड़ रुपये के दावे पर International Amusement को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT कीPrincipal Bench ने 1 दिसंबर 2026 को NARCL की याचिका पर International Amusement Limited को लोन गारंटी के तहत 1,004.95 करोड़ रुपये के दावे पर दिवालिया प्रक्रिया में स्वीकार कर लिया।",
+    "why_hi": "बड़े कर्ज दावे पर दिवालिया प्रक्रिया शुरू।",
+    "chips_hi": {
+      "दावा": "1,004.95 करोड़ रुपये",
+      "तारीख": "1 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "BRIGHTCOM GROUP",
+    "title": "SEBI keeps freeze on Brightcom Group shares after allottee's death",
+    "summary": "SEBI has ordered that its restraint on Brightcom Group shares held by a deceased allottee continues against her legal representative, though the shares may be transmitted subject to the freeze.",
+    "source": "Oquilia",
+    "published": "2026-12-03T12:37:25.908000+00:00",
+    "ago": "13h",
+    "impact": "Neutral",
+    "why": "Regulatory action on shares without immediate fundamental im",
+    "url": "https://www.oquilia.com/news/sebi-brightcom-share-freeze-continues-against-legal-heir",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI keeps freeze on Brightcom Group shares after allottee's death, binds legal heir",
+    "src_summary": "SEBI has ordered that its restraint on Brightcom Group shares held by a deceased allottee continues against her legal representative, though the shares may be transmitted subject to the freeze.",
+    "title_hi": "SEBI ने ऑलॉटी की मौत के बाद Brightcom Group के शेयरों पर रोक जारी रखी",
+    "summary_hi": "SEBI ने आदेश दिया है कि एक मृत ऑलॉटी के पास मौजूद Brightcom Group के शेयरों पर उसका प्रतिबंध उसके कानूनी प्रतिनिधि के खिलाफ जारी रहेगा, हालांकि शेयरों को रोक के अधीन स्थानांतरित किया जा सकता है।",
+    "why_hi": "नियामक कार्रवाई का कोई सीधा असर नहीं।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "NCLT admits Basuti Sales and Trading into insolvency; claims due by 15 December",
+    "summary": "The NCLT Mumbai bench has admitted Basuti Sales and Trading Private Limited into insolvency from 1 December 2026, per an IBBI announcement; creditors must file claims by 15 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-03T12:36:30.124000+00:00",
+    "ago": "13h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/nclt-admits-basuti-sales-and-trading-insolvency-claims",
+    "chips": {
+      "Date": "1 December 2026",
+      "Deadline": "15 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Basuti Sales and Trading into insolvency; claims due by 15 December",
+    "src_summary": "The NCLT Mumbai bench has admitted Basuti Sales and Trading Private Limited into insolvency from 1 December 2026, per an IBBI announcement; creditors must file claims by 15 December 2026.",
+    "title_hi": "NCLT ने Basuti Sales and Trading को दिवालिया घोषित किया",
+    "summary_hi": "IBBI की घोषणा के अनुसार, NCLT मुंबई बेंच ने Basuti Sales and Trading Private Limited को 1 दिसंबर 2026 से दिवालिया घोषित कर दिया है; लेनदारों को 15 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल।",
+    "chips_hi": {
+      "तारीख": "1 दिसंबर 2026",
+      "अंतिम तिथि": "15 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "SEBI eases approval for InvIT conversion and revises sponsor-change exit offer",
+    "summary": "SEBI now counts the 75% unitholder approval for converting a private listed InvIT into a public one against votes cast, and limits sponsor-change exit offers to those who vote against.",
+    "source": "Oquilia",
+    "published": "2026-12-03T12:35:59.599000+00:00",
+    "ago": "13h",
+    "impact": "Positive",
+    "why": "Regulatory easing supports InvIT conversions and exits.",
+    "url": "https://www.oquilia.com/news/sebi-invit-conversion-approval-votes-cast-exit-offer",
+    "chips": {
+      "Approval": "75%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI eases 75% approval for InvIT conversion, revises sponsor-change exit offer",
+    "src_summary": "SEBI now counts the 75% unitholder approval for converting a private listed InvIT into a public one against votes cast, and limits sponsor-change exit offers to those who vote against.",
+    "title_hi": "SEBI ने InvIT कन्वर्जन की मंजूरी आसान की और स्पॉन्सर-बदलाव एग्जिट ऑफर में संशोधन किया",
+    "summary_hi": "SEBI अब प्राइवेट लिस्टेड InvIT को पब्लिक में बदलने के लिए 75% यूनिटधारक की मंजूरी को डाले गए वोटों के आधार पर गिनता है, और स्पॉन्सर-बदलाव एग्जिट ऑफर को विरोध में वोट करने वालों तक सीमित करता है।",
+    "why_hi": "नियामक ढील से InvIT कन्वर्जन को समर्थन मिलता है।",
+    "chips_hi": {
+      "मंजूरी": "75%"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Companies",
     "tk": "COMPANIES",
     "title": "Crompton Greaves Consumer says its group CFO has resigned",
@@ -33,7 +401,9 @@
     "why_hi": "CFO का इस्तीफा एक सामान्य कॉर्पोरिट बदलाव है।",
     "chips_hi": {
       "तारीख": "14 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -64,7 +434,8 @@
     "verbatim": false,
     "src_title": "SEBI warns investors: no protection for foreign shares bought on overseas platforms",
     "src_summary": "SEBI said on 2 December 2026 that some Indian investors lost money in foreign securities after a suspected data breach, and that such overseas trades fall outside its jurisdiction.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -97,7 +468,8 @@
     "verbatim": false,
     "src_title": "RBI proposes raising wilful defaulter threshold to Rs 50 lakh from Rs 25 lakh",
     "src_summary": "RBI has released draft rules for commercial banks that would raise the threshold for classifying a borrower as a wilful defaulter from Rs 25 lakh to Rs 50 lakh from 1 April 2027.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -128,7 +500,8 @@
     "verbatim": false,
     "src_title": "RBI seeks comments on draft rules for NBFC and HFC deposits, deadline 24 December",
     "src_summary": "The Reserve Bank of India released draft amendments on 2 December 2026 to review deposit rules for NBFCs and housing finance companies, and invited public comments till 24 December 2026.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -168,7 +541,9 @@
       "Nifty 50": "25,670.00",
       "गिरावट": "0.86%",
       "Nifty IT": "-2.24%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -204,7 +579,9 @@
     "why_hi": "कंपनी को दिवालियापन कार्यवाही का सामना करना पड़ रहा है।",
     "chips_hi": {
       "डिफ़ॉल्ट राशि": "7.96 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -240,7 +617,9 @@
     "why_hi": "दिवालिया प्रक्रिया से गंभीर वित्तीय संकट का संकेत मिलता है।",
     "chips_hi": {
       "दावा": "Rs 80.84 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -273,7 +652,8 @@
     "verbatim": true,
     "src_title": "Dollar Climbs to 92.98 Rupees, Up 0.53% Dec. 2",
     "src_summary": "The U.S. dollar traded at 92.98 Indian rupees on Dec. 2, up 0.53% on the day as of 11:17 UTC, a spot exchange rate, delayed. The pair also rose 0.77% over the past week, though it had slipped over the trailing month. USD/INR was up 3.31% year to date and 3.40% over the past 12 months. USD/INR is the spot exchange rate between the U.S. dollar and the Indian rupee, expressing how many rupees are needed to buy one dollar. A rise in the pair means the dollar buys more rupees, while a decline means the dollar buys fewer. The pair is tracked alongside a set of other dollar crosses, including USDAED ",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -309,7 +689,9 @@
     "why_hi": "कंपनी की प्रोजेक्ट जमीन की कोर्ट कुर्की।",
     "chips_hi": {
       "संपत्ति मूल्य": "4.26 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -347,7 +729,9 @@
     "chips_hi": {
       "तारीख": "27 जून 2024",
       "योगदान": "100%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -456,7 +840,7 @@
     "verbatim": false,
     "src_title": "GSTN enables electronic processing of GST registration cancellation requests",
     "src_summary": "The GST Network said on 1 December 2026 that the GST portal will now process cancellation of registration applications electronically, whatever the taxpayer's output tax liability, if conditions under Rule 20 are met.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -684,7 +1068,7 @@
     "verbatim": false,
     "src_title": "Three foreign portfolio investors settle SEBI case on investment limit breach",
     "src_summary": "Augusta Investments I, Marina IV LP and Marina V Holdings LP paid SEBI settlement amounts over alleged breaches of foreign portfolio investor rules, without admitting or denying the findings, per a SEBI order.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1113,392 +1497,6 @@
       "पुरानी तारीख": "1 December 2026"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "ZYDUS",
-    "title": "Zydus Lifesciences to buy Swiss injectables maker Sintetica for Rs 2,152.7 crore",
-    "summary": "Zydus Lifesciences told the National Stock Exchange its UK subsidiary will acquire Switzerland's Sintetica SA for Rs 2,152.7 crore in cash, with closing expected in early 2027.",
-    "source": "Oquilia",
-    "published": "2026-11-30T09:46:19.402000+00:00",
-    "ago": "18m",
-    "impact": "Positive",
-    "why": "Acquisition expands global injectables business.",
-    "url": "https://www.oquilia.com/news/zydus-lifesciences-acquire-sintetica-swiss-injectables-maker",
-    "chips": {
-      "Deal Value": "Rs 2,152.7 crore",
-      "Closing": "Early 2027"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Zydus Lifesciences to buy Swiss injectables maker Sintetica for Rs 2,152.7 crore",
-    "src_summary": "Zydus Lifesciences told the National Stock Exchange its UK subsidiary will acquire Switzerland's Sintetica SA for Rs 2,152.7 crore in cash, with closing expected in early 2027.",
-    "title_hi": "Zydus Lifesciences Swiss injectables maker Sintetica को Rs 2,152.7 crore में खरीदेगी",
-    "summary_hi": "Zydus Lifesciences ने National Stock Exchange को बताया कि इसकी UK सहायक कंपनी स्विट्जरलैंड की Sintetica SA का Rs 2,152.7 crore में नकद अधिग्रहण करेगी, जिसकी डील early 2027 में पूरी होने की उम्मीद है।",
-    "why_hi": "अधिग्रहण से ग्लोबल बिजनेस का विस्तार।",
-    "chips_hi": {
-      "डील वैल्यू": "Rs 2,152.7 crore",
-      "क्लोजिंग": "Early 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Lending to family in India: RBI's 2026 rule on rupee loans from NRIs and OCI relatives",
-    "summary": "RBI's 9 February 2026 amendment lets resident individuals borrow rupees from NRIs or OCI-cardholder relatives, funded from abroad or NRE/NRO accounts, with all repayments to the NRO account.",
-    "source": "Oquilia",
-    "published": "2026-11-30T09:05:46.247000+00:00",
-    "ago": "59m",
-    "impact": "Neutral",
-    "why": "New remittance rules for relatives.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nri-oci-relative-rupee-loans-to-residents-fema-3r-2026",
-    "chips": {
-      "Date": "9 February 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Lending to family in India: RBI's 2026 rule on rupee loans from NRIs and OCI-cardholder relatives",
-    "src_summary": "RBI's 9 February 2026 amendment lets resident individuals borrow rupees from NRIs or OCI-cardholder relatives, funded from abroad or NRE/NRO accounts, with all repayments to the NRO account.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "MT EDUCARE",
-    "title": "MT Educare discloses loan default to Axis Bank and Prudence ARC",
-    "summary": "MT Educare, which is in insolvency, told the National Stock Exchange it has defaulted on principal and interest owed to Axis Bank and an asset reconstruction company.",
-    "source": "Oquilia",
-    "published": "2026-11-30T07:46:53.800000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Loan default indicates severe financial distress.",
-    "url": "https://www.oquilia.com/news/mt-educare-discloses-loan-default-axis-bank-prudence-arc",
-    "chips": {},
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "MT Educare discloses loan default to Axis Bank and Prudence ARC",
-    "src_summary": "MT Educare, which is in insolvency, told the National Stock Exchange it has defaulted on principal and interest owed to Axis Bank and an asset reconstruction company.",
-    "title_hi": "MT Educare ने Axis Bank और Prudence ARC को लोन डिफॉल्ट की जानकारी दी",
-    "summary_hi": "इंसॉल्वेंसी में चल रही MT Educare ने नेशनल स्टॉक एक्सचेंज को बताया कि उसने Axis Bank और एक एसेट रिकंस्ट्रक्शन कंपनी को मूलधन और ब्याज चुकाने में डिफॉल्ट किया है।",
-    "why_hi": "लोन डिफॉल्ट गंभीर वित्तीय संकट को दर्शाता है।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Policyholders won 17 of 23 claim disputes with insurers",
-    "summary": "Policyholders won 17 of 23 consumer commission orders against insurers in a month, including all 5 the NCDRC passed; insurers won 4 and 2 were partly allowed.",
-    "source": "Oquilia",
-    "published": "2026-11-30T06:53:06.073000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Higher payouts expected for insurers.",
-    "url": "https://www.oquilia.com/news/policyholders-won-17-of-23-insurer-disputes-ncdrc-all-5-30-november-2026",
-    "chips": {
-      "Disputes Won": "17 of 23",
-      "NCDRC Cases": "5"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Policyholders won 17 of 23 claim disputes with insurers, including all 5 at the NCDRC",
-    "src_summary": "Policyholders won 17 of 23 consumer commission orders against insurers in a month, including all 5 the NCDRC passed; insurers won 4 and 2 were partly allowed.",
-    "title_hi": "पॉलिसीधारकों ने बीमाकर्ताओं के साथ 23 में से 17 क्विम विवाद जीते",
-    "summary_hi": "पॉलिसीधारकों ने एक महीने में बीमाकर्ताओं के खिलाफ उपभोक्ता आयोग के 23 में से 17 आदेश जीते, जिसमें NCDRC द्वारा पारित सभी 5 आदेश शामिल हैं; बीमाकर्ता 4 जीते और 2 आंशिक रूप से मंजूर किए गए।",
-    "why_hi": "बीमाकर्ताओं के लिए अधिक भुगतान की उम्मीद।",
-    "chips_hi": {
-      "विवाद जीते": "23 में से 17",
-      "NCDRC मामले": "5"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Meesho says an independent director and a nominee director have resigned",
-    "summary": "Meesho Limited said in a filing with the National Stock Exchange that an independent director and a non-executive nominee director resigned from its board on 30 November 2026.",
-    "source": "Oquilia",
-    "published": "2026-11-30T06:46:37.482000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Routine board resignations without financial impact.",
-    "url": "https://www.oquilia.com/news/meesho-independent-director-nominee-director-resign",
-    "chips": {
-      "Resignation Date": "30 November 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Meesho says an independent director and a nominee director have resigned",
-    "src_summary": "Meesho Limited said in a filing with the National Stock Exchange that an independent director and a non-executive nominee director resigned from its board on 30 November 2026.",
-    "title_hi": "Meesho का कहना है कि एक स्वतंत्र निदेशक और एक नामित निदेशक ने इस्तीफा दे दिया है",
-    "summary_hi": "Meesho Limited ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा कि एक स्वतंत्र निदेशक और एक गैर-कार्यकारी नामित निदेशक ने 30 November 2026 को अपने बोर्ड से इस्तीफा दे दिया।",
-    "why_hi": "नियमित बोर्ड इस्तीफे।",
-    "chips_hi": {
-      "इस्तीफे की तारीख": "30 November 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "BEML",
-    "title": "BEML says it received Rs 320 crore Coal India order for mining dumpers",
-    "summary": "BEML Limited told the National Stock Exchange it has received a Letter of Award valued at around Rs 320 crore from Coal India Limited for 190 tonne mining dumpers along with maintenance.",
-    "source": "Oquilia",
-    "published": "2026-11-30T05:45:58.361000+00:00",
-    "ago": "4h",
-    "impact": "Positive",
-    "why": "New order worth Rs 320 crore received.",
-    "url": "https://www.oquilia.com/news/beml-rs-320-crore-coal-india-mining-dumpers-order",
-    "chips": {
-      "Order Value": "Rs 320 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "BEML says it received Rs 320 crore Coal India order for mining dumpers",
-    "src_summary": "BEML Limited told the National Stock Exchange it has received a Letter of Award valued at around Rs 320 crore from Coal India Limited for 190 tonne mining dumpers along with maintenance.",
-    "title_hi": "BEML ने कहा कि उसे माइनिंग डंपर के लिए Coal India से 320 करोड़ रुपये का ऑर्डर मिला",
-    "summary_hi": "BEML Limited ने National Stock Exchange को बताया कि उसे Coal India Limited से 190 टन माइनिंग डंपर और रखरखाव के लिए लगभग 320 करोड़ रुपये का आवंटन पत्र मिला है।",
-    "why_hi": "320 करोड़ रुपये का नया ऑर्डर मिला।",
-    "chips_hi": {
-      "ऑर्डर मूल्य": "320 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Finance Ministry says public sector banks' net NPA fell to 0.33% at end-September",
-    "summary": "The Finance Ministry said public sector banks' net NPA ratio was 0.33% and their capital adequacy 16.9% on 30 September 2026, with about Rs 8 lakh crore of net profit over five and a half years.",
-    "source": "Oquilia",
-    "published": "2026-11-30T05:34:36.507000+00:00",
-    "ago": "4h",
-    "impact": "Positive",
-    "why": "Lower NPAs and high capital adequacy.",
-    "url": "https://www.oquilia.com/news/public-sector-banks-net-npa-capital-adequacy-september-2026",
-    "chips": {
-      "Net NPA": "0.33%",
-      "Capital Adequacy": "16.9%",
-      "Net Profit": "Rs 8 lakh crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Finance Ministry says public sector banks' net NPA fell to 0.33% at end-September",
-    "src_summary": "The Finance Ministry said public sector banks' net NPA ratio was 0.33% and their capital adequacy 16.9% on 30 September 2026, with about Rs 8 lakh crore of net profit over five and a half years.",
-    "title_hi": "वित्त मंत्रालय ने कहा कि सितंबर के अंत में सार्वजनिक क्षेत्र के बैंकों का शुद्ध एनपीए गिरकर 0.33% हुआ",
-    "summary_hi": "वित्त मंत्रालय ने कहा कि 30 सितंबर 2026 को सार्वजनिक क्षेत्र के बैंकों का शुद्ध एनपीए अनुपात 0.33% और उनकी पूंजी पर्याप्तता 16.9% थी, जिसमें साढ़े पाँच वर्षों में लगभग 8 लाख करोड़ रुपये का शुद्ध लाभ हुआ।",
-    "why_hi": "कम एनपीए और उच्च पूंजी पर्याप्तता।",
-    "chips_hi": {
-      "शुद्ध एनपीए": "0.33%",
-      "पूंजी पर्याप्तता": "16.9%",
-      "शुद्ध लाभ": "8 लाख करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "SWARA BABY",
-    "title": "Swara Baby Products files RHP for Rs 800 crore IPO opening December 2",
-    "summary": "Diaper maker Swara Baby Products has filed its RHP for an IPO of up to Rs 800 crore, a Rs 500 crore fresh issue plus a Rs 300 crore offer for sale, open from December 2 to 4.",
-    "source": "Oquilia",
-    "published": "2026-11-30T04:23:22.278000+00:00",
-    "ago": "5h",
-    "impact": "Positive",
-    "why": "Fundraising for business growth and expansion.",
-    "url": "https://www.oquilia.com/news/swara-baby-products-rhp-rs-800-crore-ipo-opens-december-2",
-    "chips": {
-      "IPO size": "Rs 800 cr",
-      "Fresh issue": "Rs 500 cr",
-      "OFS": "Rs 300 cr"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Swara Baby Products files RHP for Rs 800 crore IPO opening December 2",
-    "src_summary": "Diaper maker Swara Baby Products has filed its RHP for an IPO of up to Rs 800 crore, a Rs 500 crore fresh issue plus a Rs 300 crore offer for sale, open from December 2 to 4.",
-    "hi_tries": 0,
-    "title_hi": "Swara Baby Products ने 800 करोड़ रुपये के IPO के लिए RHP दाखिल किया, जो 2 दिसंबर को खुलेगा",
-    "summary_hi": "डाइपर निर्माता Swara Baby Products ने 800 करोड़ रुपये तक के IPO के लिए अपना RHP दाखिल कर दिया है। इसमें 500 करोड़ रुपये का फ्रेश इश्यू और 300 करोड़ रुपये की ऑफर फॉर सेल (OFS) शामिल है, जो 2 से 4 दिसंबर तक खुला रहेगा।",
-    "why_hi": "व्यापारिक विकास और विस्तार के लिए फंड जुटाना।",
-    "chips_hi": {
-      "IPO साइज़": "Rs 800 cr",
-      "फ्रेश इश्यू": "Rs 500 cr",
-      "OFS": "Rs 300 cr"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 starts the week at 25,607.2 after a 1.07% Friday fall",
-    "summary": "The Nifty 50 closed at 25,607.2 on Friday, down 1.07%, but advances beat declines 1,566 to 1,181 as midcaps and smallcaps rose and IT stocks led the losses.",
-    "source": "Oquilia",
-    "published": "2026-11-30T02:33:27.480000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Routine market update with mixed trends.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-30-november-2026",
-    "chips": {
-      "Nifty 50": "25,607.2",
-      "Fall": "1.07%",
-      "Advances": "1,566"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 starts the week at 25,607.2 after a 1.07% Friday fall",
-    "src_summary": "The Nifty 50 closed at 25,607.2 on Friday, down 1.07%, but advances beat declines 1,566 to 1,181 as midcaps and smallcaps rose and IT stocks led the losses.",
-    "title_hi": "प्री-मार्केट: Nifty 50 शुक्रवार को 1.07% की गिरावट के बाद 25,607.2 पर सप्ताह की शुरुआत करता है",
-    "summary_hi": "Nifty 50 शुक्रवार को 25,607.2 पर बंद हुआ, जो 1.07% नीचे था, लेकिन बढ़त ने 1,566 से 1,181 की गिरावट को मात दी क्योंकि मिडकैप और स्मॉलकैप बढ़े और IT शेयरों में सबसे ज्यादा गिरावट आई।",
-    "why_hi": "मिश्रित रुझानों के साथ नियमित बाजार अपडेट।",
-    "chips_hi": {
-      "Nifty 50": "25,607.2",
-      "गिरावट": "1.07%",
-      "बढ़त": "1,566"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "CHECKMATE",
-    "title": "Deposited staff PF or ESI late? Why Checkmate Services denies deduction",
-    "summary": "Supreme Court in Checkmate Services (12 Oct 2022): employees' PF and ESI share deposited after the EPF/ESI due date is not deductible, even if paid before the ITR due date.",
-    "source": "Oquilia",
-    "published": "2026-11-30T00:41:00.018000+00:00",
-    "ago": "9h",
-    "impact": "Negative",
-    "why": "Late PF or ESI deposits lose deductions.",
-    "url": "https://www.oquilia.com/news/oquilia-research-checkmate-services-sc-2022-late-deposit-employee-pf-esi-no-deduction",
-    "chips": {
-      "Date": "12 Oct 2022"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Deposited staff PF or ESI late? Why Checkmate Services (SC, 2022) denies the deduction even if paid before the ITR due date",
-    "src_summary": "Supreme Court in Checkmate Services (12 Oct 2022): employees' PF and ESI share deposited after the EPF/ESI due date is not deductible, even if paid before the ITR due date.",
-    "hi_tries": 0,
-    "title_hi": "कर्मचारियों का PF या ESI लेट जमा किया? Checkmate Services ने कटौती से क्यों इनकार किया",
-    "summary_hi": "सुप्रीम कोर्ट ने Checkmate Services (12 अक्टूबर 2022) के मामले में कहा है कि EPF/ESI की समय-सीमा के बाद जमा किया गया कर्मचारियों का PF और ESI हिस्सा कटौती योग्य नहीं है, भले ही इसे ITR की समय-सीमा से पहले भुगतान किया गया हो।",
-    "why_hi": "देर से PF या ESI जमा करने पर डिडक्शन का लाभ नहीं मिलता है।",
-    "chips_hi": {
-      "तारीख": "12 अक्टूबर 2022"
-    },
     "hi_ver": 2
   }
 ]
