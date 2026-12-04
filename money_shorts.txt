@@ -1,6 +1,316 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "SATYAM DESIGNERS",
+    "title": "NCLT Ahmedabad admits Satyam Designers into insolvency process",
+    "summary": "The National Company Law Tribunal's Ahmedabad bench has admitted Satyam Designers Pvt Ltd into the corporate insolvency resolution process on a plea by an operational creditor.",
+    "source": "Oquilia",
+    "published": "2026-12-04T13:36:31.318000+00:00",
+    "ago": "29m",
+    "impact": "Negative",
+    "why": "Company faces corporate insolvency resolution process.",
+    "url": "https://www.oquilia.com/news/nclt-ahmedabad-admits-satyam-designers-insolvency",
+    "chips": {},
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Ahmedabad admits Surat-based Satyam Designers into insolvency process",
+    "src_summary": "The National Company Law Tribunal's Ahmedabad bench has admitted Satyam Designers Pvt Ltd into the corporate insolvency resolution process on a plea by an operational creditor.",
+    "title_hi": "NCLT अहमदाबाद ने सूरत की Satyam Designers को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "National Company Law Tribunal की अहमदाबाद बेंच ने एक परिचालन लेनदार की याचिका पर Satyam Designers Pvt Ltd को कॉर्पोरेट दिवालिया समाधान प्रक्रिया में स्वीकार कर लिया है।",
+    "why_hi": "कंपनी को दिवालिया प्रक्रिया का सामना करना पड़ रहा है।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "CAG finds Rs 34,672 crore cost overrun on five hydro projects",
+    "summary": "The CAG found that five under-construction hydro projects of central power companies had a cost overrun of Rs 34,672.53 crore and were 114 to 192 months behind schedule.",
+    "source": "Oquilia",
+    "published": "2026-12-04T10:34:35.743000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Significant cost overruns and project delays reported.",
+    "url": "https://www.oquilia.com/news/cag-cost-overrun-hydro-projects-nhpc-sjvn-thdc-ntpc-neepco",
+    "chips": {
+      "Cost overrun": "Rs 34,672.53 crore",
+      "Delay": "114 to 192 months"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "CAG finds Rs 34,672 crore cost overrun on five hydro projects of power CPSEs",
+    "src_summary": "The CAG found that five under-construction hydro projects of central power companies had a cost overrun of Rs 34,672.53 crore and were 114 to 192 months behind schedule.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "PFRDA revised NPS onboarding rules allowing account opening with CKYC number or bank KYC",
+    "summary": "PFRDA's 17 October 2025 circular lets you open an NPS account with a 14-digit CKYC number or bank KYC and no extra documents. The 11 KYC routes, the short SRF and exit tax explained.",
+    "source": "Oquilia",
+    "published": "2026-12-04T10:33:03.395000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Process change for opening NPS accounts.",
+    "url": "https://www.oquilia.com/news/oquilia-research-open-nps-account-ckyc-number-bank-kyc-video-kyc-routes-pfrda",
+    "chips": {
+      "Date": "17 October 2025",
+      "CKYC": "14-digit",
+      "Routes": "11"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Opening an NPS account with just your CKYC number or bank KYC: PFRDA's revised onboarding rules and the new short SRF",
+    "src_summary": "PFRDA's 17 October 2025 circular lets you open an NPS account with a 14-digit CKYC number or bank KYC and no extra documents. The 11 KYC routes, the short SRF and exit tax explained.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "RBM INFRACON",
+    "title": "RBM Infracon auditor quits citing lack of explanation on certain transactions",
+    "summary": "RBM Infracon said in an NSE filing that its statutory auditor resigned, citing the management's failure to explain certain transactions, and that it has appointed a new auditor.",
+    "source": "Oquilia",
+    "published": "2026-12-04T09:46:21.723000+00:00",
+    "ago": "4h",
+    "impact": "Negative",
+    "why": "Auditor resignation raises corporate governance concerns.",
+    "url": "https://www.oquilia.com/news/rbm-infracon-statutory-auditor-resigns-citing-unexplained-transactions",
+    "chips": {},
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBM Infracon auditor quits citing lack of explanation on certain transactions",
+    "src_summary": "RBM Infracon said in an NSE filing that its statutory auditor resigned, citing the management's failure to explain certain transactions, and that it has appointed a new auditor.",
+    "title_hi": "RBM Infracon के ऑडिटर ने कुछ लेनदेन पर स्पष्टीकरण की कमी का हवाला देते हुए इस्तीफा दिया",
+    "summary_hi": "RBM Infracon ने एक NSE फाइलिंग में कहा कि उसके वैधानिक ऑडिटर ने प्रबंधन द्वारा कुछ लेनदेन स्पष्ट करने में विफलता का हवाला देते हुए इस्तीफा दे दिया है, और उसने एक नए ऑडिटर की नियुक्ति की है।",
+    "why_hi": "ऑडिटर का इस्तीफा कॉर्पोरेट प्रशासन चिंताएं बढ़ाता है।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI adds Currency Declaration Form to FEMA rules in 2026",
+    "summary": "RBI's FEMA 6 (R)/(5)/2026-RB added the Currency Declaration Form to FEMA rules from February 24, 2026. NRIs carrying over US$ 5,000 in notes or US$ 10,000 in all must declare.",
+    "source": "Oquilia",
+    "published": "2026-12-04T09:05:30.291000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Regulatory update for foreign currency carriers.",
+    "url": "https://www.oquilia.com/news/oquilia-research-currency-declaration-form-annex-fema-6r-2026",
+    "chips": {
+      "Notes limit": "US$ 5,000",
+      "Total limit": "US$ 10,000"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Landing in India with dollars: the Currency Declaration Form RBI wrote into FEMA rules in 2026",
+    "src_summary": "RBI's FEMA 6 (R)/(5)/2026-RB added the Currency Declaration Form to FEMA rules from February 24, 2026. NRIs carrying over US$ 5,000 in notes or US$ 10,000 in all must declare.",
+    "title_hi": "RBI ने 2026 के FEMA नियमों में Currency Declaration Form जोड़ा",
+    "summary_hi": "RBI के FEMA 6 (R)/(5)/2026-RB ने 24 फरवरी 2026 से FEMA नियमों में Currency Declaration Form जोड़ दिया है। 5,000 अमेरिकी डॉलर से अधिक नोट या कुल 10,000 अमेरिकी डॉलर ले जाने वाले NRI को घोषणा करनी होगी।",
+    "why_hi": "विदेशी मुद्रा वाहकों के लिए विनियामक अपडेट।",
+    "chips_hi": {
+      "नोट्स सीमा": "US$ 5,000",
+      "कुल सीमा": "US$ 10,000"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Onion wholesale prices fall about 41% in a month as kharif crop arrives: Centre",
+    "summary": "The all-India average mandi price of onion fell from Rs 4,656 to Rs 2,745 per quintal over the past month, the Consumer Affairs Ministry said on 4 December 2026, as fresh kharif onions reached markets.",
+    "source": "Oquilia",
+    "published": "2026-12-04T08:35:03.472000+00:00",
+    "ago": "5h",
+    "impact": "Positive",
+    "why": "Lower onion prices reduce food inflation pressures.",
+    "url": "https://www.oquilia.com/news/onion-wholesale-prices-fall-41-percent-kharif-arrivals",
+    "chips": {
+      "Price Fall": "41%",
+      "Current Price": "Rs 2,745/quintal"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Onion wholesale prices fall about 41% in a month as kharif crop arrives: Centre",
+    "src_summary": "The all-India average mandi price of onion fell from Rs 4,656 to Rs 2,745 per quintal over the past month, the Consumer Affairs Ministry said on 4 December 2026, as fresh kharif onions reached markets.",
+    "hi_tries": 1,
+    "title_hi": "खरीफ फसल के आने से एक महीने में प्याज के थोक भाव लगभग 41% गिरे: केंद्र",
+    "summary_hi": "उपभोक्ता मामलों के मंत्रालय ने 4 दिसंबर 2026 को बताया कि ताजे खरीफ प्याज के बाजारों में पहुंचने से पिछले एक महीने में प्याज की अखिल भारतीय औसत मंडी कीमत 4,656 रुपये से घटकर 2,745 रुपये प्रति क्विंटल हो गई है।",
+    "why_hi": "प्याज की कम कीमतें खाद्य मुद्रास्फीति के दबाव को कम करती हैं।",
+    "chips_hi": {
+      "मूलме में गिरावट": "41%",
+      "वर्तमान कीमत": "Rs 2,745/quintal"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "VESUVIUS INDIA",
+    "title": "Vesuvius India managing director resigns, citing personal reasons",
+    "summary": "Vesuvius India said in a filing with the National Stock Exchange that its managing director has resigned with effect from 31 December 2026, citing personal reasons, and named a successor.",
+    "source": "Oquilia",
+    "published": "2026-12-04T07:46:27.577000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Leadership change with a successor already named.",
+    "url": "https://www.oquilia.com/news/vesuvius-india-managing-director-resigns-personal-reasons",
+    "chips": {
+      "Effective Date": "31 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Vesuvius India managing director resigns, citing personal reasons",
+    "src_summary": "Vesuvius India said in a filing with the National Stock Exchange that its managing director has resigned with effect from 31 December 2026, citing personal reasons, and named a successor.",
+    "title_hi": "Vesuvius India के प्रबंध निदेशक ने व्यक्तिगत कारणों का हवाला देते हुए इस्तीफा दिया",
+    "summary_hi": "Vesuvius India ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा कि उसके प्रबंध निदेशक ने 31 दिसंबर 2026 से व्यक्तिगत कारणों का हवाला देते हुए इस्तीफा दे दिया है और एक उत्तराधिकारी की घोषणा की है।",
+    "why_hi": "नेतृत्व में बदलाव और उत्तराधिकारी की घोषणा।",
+    "chips_hi": {
+      "प्रभावी तिथि": "31 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI lets NRIs and OCIs invest in all FPI-eligible corporate bonds without limits",
+    "summary": "The RBI said on 4 December 2026 that NRIs and OCIs will be able to invest in all corporate debt securities eligible for foreign portfolio investors, without investment limits.",
+    "source": "Oquilia",
+    "published": "2026-12-04T05:34:51.844000+00:00",
+    "ago": "8h",
+    "impact": "Positive",
+    "why": "Boosts foreign capital inflow into corporate bonds.",
+    "url": "https://www.oquilia.com/news/rbi-lets-nris-ocis-invest-in-corporate-bonds-without-limits",
+    "chips": {
+      "Date": "4 December 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": true,
+    "src_title": "RBI lets NRIs and OCIs invest in all FPI-eligible corporate bonds without limits",
+    "src_summary": "The RBI said on 4 December 2026 that NRIs and OCIs will be able to invest in all corporate debt securities eligible for foreign portfolio investors, without investment limits.",
+    "title_hi": "RBI ने NRIs और OCIs को बिना किसी सीमा के सभी FPI-योग्य कॉर्पोरेट बॉन्ड में निवेश करने की अनुमति दी",
+    "summary_hi": "RBI ने 4 December 2026 को कहा कि NRIs और OCIs निवेश सीमा के बिना, विदेशी पोर्टफोलियो निवेशकों के लिए योग्य सभी कॉर्पोरेट ऋण प्रतिभूतियों में निवेश करने में सक्षम होंगे।",
+    "why_hi": "कॉर्पोरेट बॉन्ड में विदेशी पूंजी का प्रवाह बढ़ता है।",
+    "chips_hi": {
+      "तारीख": "4 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI raises repo rate by 50 basis points to 6%",
+    "summary": "The RBI's Monetary Policy Committee raised the repo rate by 50 basis points to 6.00 per cent on 4 December 2026 and kept its stance of calibrated tightening.",
+    "source": "Oquilia",
+    "published": "2026-12-04T05:33:59.968000+00:00",
+    "ago": "8h",
+    "impact": "Negative",
+    "why": "Higher interest rates increase borrowing costs.",
+    "url": "https://www.oquilia.com/news/rbi-raises-repo-rate-50-basis-points-to-6-per-cent",
+    "chips": {
+      "Repo Rate": "6%",
+      "Rate Hike": "50 bps"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI raises repo rate by 50 basis points to 6% as inflation crosses 6%",
+    "src_summary": "The RBI's Monetary Policy Committee raised the repo rate by 50 basis points to 6.00 per cent on 4 December 2026 and kept its stance of calibrated tightening.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
     "title": "Dispute Resolution Committee route under section 379 for additions below Rs 10 lakh",
@@ -35,7 +345,9 @@
     "chips_hi": {
       "Addition सीमा": "Rs 10 lakh",
       "Income सीमा": "Rs 50 lakh"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -73,7 +385,9 @@
     "chips_hi": {
       "डिफॉल्ट": "Rs 352.14 करोड़",
       "तारीख": "26 नवंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -109,7 +423,9 @@
     "why_hi": "रियल एस्टेट प्रोजेक्ट के खिलाफ दिवालिया प्रक्रिया शुरू।",
     "chips_hi": {
       "अंतिम तिथि": "11 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -149,7 +465,9 @@
       "Nifty 50": "25,648.50",
       "बदलाव": "-0.08%",
       "Healthcare": "+1.7%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -185,7 +503,9 @@
     "why_hi": "कंपनी को इंसॉल्वेंसी कार्यवाही का सामना करना पड़ा।",
     "chips_hi": {
       "दावा समय सीमा": "15 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -221,7 +541,9 @@
     "why_hi": "कंपनी दिवालियापन कार्यवाही और दावों की समयसीमा का सामना कर रही है।",
     "chips_hi": {
       "अंतिम तिथि": "10 दिसंबर"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -259,7 +581,9 @@
     "chips_hi": {
       "दावा": "1,004.95 करोड़ रुपये",
       "तारीख": "1 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -291,7 +615,9 @@
     "title_hi": "SEBI ने ऑलॉटी की मौत के बाद Brightcom Group के शेयरों पर रोक जारी रखी",
     "summary_hi": "SEBI ने आदेश दिया है कि एक मृत ऑलॉटी के पास मौजूद Brightcom Group के शेयरों पर उसका प्रतिबंध उसके कानूनी प्रतिनिधि के खिलाफ जारी रहेगा, हालांकि शेयरों को रोक के अधीन स्थानांतरित किया जा सकता है।",
     "why_hi": "नियामक कार्रवाई का कोई सीधा असर नहीं।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -329,7 +655,9 @@
     "chips_hi": {
       "तारीख": "1 दिसंबर 2026",
       "अंतिम तिथि": "15 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -365,7 +693,9 @@
     "why_hi": "नियामक ढील से InvIT कन्वर्जन को समर्थन मिलता है।",
     "chips_hi": {
       "मंजूरी": "75%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -434,7 +764,7 @@
     "verbatim": false,
     "src_title": "SEBI warns investors: no protection for foreign shares bought on overseas platforms",
     "src_summary": "SEBI said on 2 December 2026 that some Indian investors lost money in foreign securities after a suspected data breach, and that such overseas trades fall outside its jurisdiction.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -468,7 +798,7 @@
     "verbatim": false,
     "src_title": "RBI proposes raising wilful defaulter threshold to Rs 50 lakh from Rs 25 lakh",
     "src_summary": "RBI has released draft rules for commercial banks that would raise the threshold for classifying a borrower as a wilful defaulter from Rs 25 lakh to Rs 50 lakh from 1 April 2027.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -500,7 +830,7 @@
     "verbatim": false,
     "src_title": "RBI seeks comments on draft rules for NBFC and HFC deposits, deadline 24 December",
     "src_summary": "The Reserve Bank of India released draft amendments on 2 December 2026 to review deposit rules for NBFCs and housing finance companies, and invited public comments till 24 December 2026.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -652,7 +982,7 @@
     "verbatim": true,
     "src_title": "Dollar Climbs to 92.98 Rupees, Up 0.53% Dec. 2",
     "src_summary": "The U.S. dollar traded at 92.98 Indian rupees on Dec. 2, up 0.53% on the day as of 11:17 UTC, a spot exchange rate, delayed. The pair also rose 0.77% over the past week, though it had slipped over the trailing month. USD/INR was up 3.31% year to date and 3.40% over the past 12 months. USD/INR is the spot exchange rate between the U.S. dollar and the Indian rupee, expressing how many rupees are needed to buy one dollar. A rise in the pair means the dollar buys more rupees, while a decline means the dollar buys fewer. The pair is tracked alongside a set of other dollar crosses, including USDAED ",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1147,354 +1477,6 @@
       "Nifty 50": "26,150.55",
       "बढ़ت": "2.12%",
       "Nifty Bank": "2.77%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Centre fiscal deficit reaches 56.3% of 2026-2027 target by October",
-    "summary": "The Union government's fiscal deficit for April to October 2026 was Rs 9,54,370 crore, or 56.3% of the budget estimate for 2026-2027, against 52.6% a year earlier, provisional CGA accounts show.",
-    "source": "Oquilia",
-    "published": "2026-12-01T02:16:54.222000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Data reflects normal budgetary fiscal progress.",
-    "url": "https://www.oquilia.com/news/centre-fiscal-deficit-april-october-56-percent-of-fy27-target",
-    "chips": {
-      "Fiscal Deficit": "56.3%",
-      "Deficit Amount": "Rs 9,54,370 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Centre's fiscal deficit reaches 56.3% of 2026-2027 target by October, CGA data show",
-    "src_summary": "The Union government's fiscal deficit for April to October 2026 was Rs 9,54,370 crore, or 56.3% of the budget estimate for 2026-2027, against 52.6% a year earlier, provisional CGA accounts show.",
-    "title_hi": "केंद्र का राजकोषीय घाटा अक्टूबर तक 2026-2027 के लक्ष्य का 56.3% पहुंचा",
-    "summary_hi": "अस्थाई CGA खातों के अनुसार, अप्रैल से अक्टूबर 2026 के लिए केंद्र सरकार का राजकोषीय घाटा Rs 9,54,370 करोड़ या 2026-2027 के बजट अनुमान का 56.3% था, जो एक साल पहले 52.6% था।",
-    "why_hi": "डेटा सामान्य बजटीय प्रगति को दर्शाता है।",
-    "chips_hi": {
-      "राजकोषीय घाटा": "56.3%",
-      "घाटा राशि": "Rs 9,54,370 करोड़"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Instant e-PAN now needs DigiLocker",
-    "summary": "The e-Filing portal's free Instant e-PAN now fetches date-of-birth proof from DigiLocker. Here are the 5 accepted documents, the eligibility rules, OTP limits and the errors that stop a request.",
-    "source": "Oquilia",
-    "published": "2026-12-01T00:40:15.828000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Procedural update without fundamental business impact.",
-    "url": "https://www.oquilia.com/news/oquilia-research-instant-e-pan-digilocker-date-of-birth-proof-free-aadhaar",
-    "chips": {
-      "Accepted documents": "5"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Instant e-PAN now needs DigiLocker: the five date-of-birth documents the portal accepts for a free PAN",
-    "src_summary": "The e-Filing portal's free Instant e-PAN now fetches date-of-birth proof from DigiLocker. Here are the 5 accepted documents, the eligibility rules, OTP limits and the errors that stop a request.",
-    "title_hi": "इंस्टेंट ई-पैन के लिए अब डिजीलॉकर जरूरी",
-    "summary_hi": "ई-फाइलिंग पोर्टल का मुफ्त इंस्टेंट ई-पैन अब डिजीलॉकर से जन्मतिथि का प्रमाण प्राप्त करता है। यहाँ 5 स्वीकार्य दस्तावेज, पात्रता नियम, ओटीपी सीमाएं और अनुरोध रोकने वाली त्रुटियां हैं।",
-    "why_hi": "व्यावसायिक प्रभाव के बिना प्रक्रियात्मक अपडेट।",
-    "chips_hi": {
-      "स्वीकृत दस्तावेज": "5"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Alkem says forensic audit found Rs 15.81 crore vendor payments to ex-CISO accounts",
-    "summary": "Alkem Laboratories said in an NSE filing that a Grant Thornton forensic audit identified about Rs 15.81 crore paid by vendors into accounts linked to its former security chief.",
-    "source": "Oquilia",
-    "published": "2026-11-30T15:47:01.222000+00:00",
-    "ago": "12h",
-    "impact": "Negative",
-    "why": "Forensic audit reveals suspicious vendor payments.",
-    "url": "https://www.oquilia.com/news/alkem-forensic-audit-vendor-payments-former-ciso",
-    "chips": {
-      "Vendor payments": "Rs 15.81 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Alkem says forensic audit found Rs 15.81 crore vendor payments to ex-CISO accounts",
-    "src_summary": "Alkem Laboratories said in an NSE filing that a Grant Thornton forensic audit identified about Rs 15.81 crore paid by vendors into accounts linked to its former security chief.",
-    "title_hi": "Alkem कहती है कि फ़ोरेंसिक ऑडिट में पूर्व CISO खातों में 15.81 करोड़ रुपये के विक्रेता भुगतान मिले",
-    "summary_hi": "Alkem Laboratories ने NSE फ़ाइलिंग में कहा कि Grant Thornton फ़ोरेंसिक ऑडिट में इसके पूर्व सुरक्षा प्रमुख से जुड़े खातों में विक्रेताओं द्वारा भुगतान किए गए लगभग 15.81 करोड़ रुपये की पहचान हुई।",
-    "why_hi": "फ़ोरेंसिक ऑडिट में संदिग्ध विक्रेता भुगतान सामने आए।",
-    "chips_hi": {
-      "विक्रेता भुगतान": "Rs 15.81 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "BOSCH",
-    "title": "Bosch fixes record date for share split and bonus issue",
-    "summary": "Bosch Limited has set 23 December 2026 as the record date for splitting each Rs 10 share into five Rs 2 shares and a 3:1 bonus issue, subject to a postal ballot closing on 17 December.",
-    "source": "Oquilia",
-    "published": "2026-11-30T15:16:26.395000+00:00",
-    "ago": "12h",
-    "impact": "Positive",
-    "why": "Share split and bonus issue announced.",
-    "url": "https://www.oquilia.com/news/bosch-record-date-share-split-bonus-issue",
-    "chips": {
-      "Record Date": "23 December 2026",
-      "Bonus Issue": "3:1"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Bosch fixes 23 December 2026 record date for share split and 3:1 bonus issue",
-    "src_summary": "Bosch Limited has set 23 December 2026 as the record date for splitting each Rs 10 share into five Rs 2 shares and a 3:1 bonus issue, subject to a postal ballot closing on 17 December.",
-    "title_hi": "Bosch ने शेयर विभाजन और बोनस इश्यू के लिए रिकॉर्ड तारीख तय की",
-    "summary_hi": "Bosch Limited ने 17 दिसंबर को समाप्त होने वाले पोस्टल बैलेट के अधीन, प्रत्येक 10 रुपये के शेयर को पांच 2 रुपये के शेयरों में विभाजित करने और 3:1 बोनस इश्यू के लिए 23 दिसंबर 2026 को रिकॉर्ड तारीख तय की है।",
-    "why_hi": "शेयर विभाजन और बोनस इश्यू की घोषणा।",
-    "chips_hi": {
-      "रिकॉर्ड तारीख": "23 December 2026",
-      "बोनस इश्यू": "3:1"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SI GROUP INDIA",
-    "title": "NCLT Mumbai admits SI Group India into insolvency",
-    "summary": "The NCLT's Mumbai bench admitted SI Group - India into insolvency over Rs 2.92 crore of unpaid phenol bills, holding that its US sanctions defence was not a genuine pre-existing dispute.",
-    "source": "Oquilia",
-    "published": "2026-11-30T14:37:50.990000+00:00",
-    "ago": "13h",
-    "impact": "Negative",
-    "why": "Insolvency admission harms company fundamentals.",
-    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-si-group-india-insolvency-us-sanctions-defence",
-    "chips": {
-      "Unpaid bills": "Rs 2.92 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Mumbai admits SI Group India into insolvency, rejects US sanctions defence",
-    "src_summary": "The NCLT's Mumbai bench admitted SI Group - India into insolvency over Rs 2.92 crore of unpaid phenol bills, holding that its US sanctions defence was not a genuine pre-existing dispute.",
-    "hi_tries": 0,
-    "title_hi": "NCLT मुंबई ने SI Group India को दिवालिया प्रक्रिया में शामिल किया",
-    "summary_hi": "NCLT की मुंबई बेंच ने 2.92 करोड़ रुपये के अप्रदत्त phenol बिलों को लेकर SI Group - India को दिवालिया प्रक्रिया में शामिल कर लिया, यह मानते हुए कि इसका अमेरिकी प्रतिबंधों से जुड़ा बचाव कोई वास्तविक पूर्व-मौजूदा विवाद नहीं था।",
-    "why_hi": "दिवालिया प्रक्रिया में शामिल होना कंपनी के फंडामेंटल्स को नुकसान पहुँचाता है।",
-    "chips_hi": {
-      "अप्रदत्त बिल": "Rs 2.92 करोड़"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "KONARK RAJHANS",
-    "title": "NCLT Chandigarh admits developer Konark Rajhans Estates into insolvency",
-    "summary": "The NCLT's Chandigarh bench admitted Konark Rajhans Estates into insolvency on a Rs 174.59 crore claim under a corporate guarantee, rejecting its plea that homebuyers would be hurt.",
-    "source": "Oquilia",
-    "published": "2026-11-30T14:37:18.950000+00:00",
-    "ago": "13h",
-    "impact": "Negative",
-    "why": "Insolvency admission pressures the company's operations.",
-    "url": "https://www.oquilia.com/news/nclt-chandigarh-admits-konark-rajhans-estates-insolvency",
-    "chips": {
-      "Claim": "Rs 174.59 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Chandigarh admits developer Konark Rajhans Estates into insolvency",
-    "src_summary": "The NCLT's Chandigarh bench admitted Konark Rajhans Estates into insolvency on a Rs 174.59 crore claim under a corporate guarantee, rejecting its plea that homebuyers would be hurt.",
-    "title_hi": "NCLT चंडीगढ़ ने डेवलपर Konark Rajhans Estates को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की चंडीगढ़ बेंच ने कॉर्पोरेट गारंटी के तहत 174.59 करोड़ रुपये के दावे पर Konark Rajhans Estates को दिवालिया प्रक्रिया में स्वीकार कर लिया है, और घर खरीदारों के प्रभावित होने की उसकी याचिका को खारिज कर दिया है।",
-    "why_hi": "दिवालिया स्वीकार होने से परिचालन पर दबाव।",
-    "chips_hi": {
-      "दावा": "Rs 174.59 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "LYKA LABS",
-    "title": "SEBI closes Lyka Labs insider trading case against six without penalty",
-    "summary": "SEBI's adjudicating officer held that insider-trading charges in Lyka Labs shares against the company's managing director, his relatives and a lender were not established, and imposed no penalty.",
-    "source": "Oquilia",
-    "published": "2026-11-30T14:36:46.789000+00:00",
-    "ago": "13h",
-    "impact": "Positive",
-    "why": "Clearance of insider trading charges relieves pressure.",
-    "url": "https://www.oquilia.com/news/sebi-closes-lyka-labs-insider-trading-case-without-penalty",
-    "chips": {},
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI closes Lyka Labs insider trading case against six without penalty",
-    "src_summary": "SEBI's adjudicating officer held that insider-trading charges in Lyka Labs shares against the company's managing director, his relatives and a lender were not established, and imposed no penalty.",
-    "title_hi": "SEBI ने Lyka Labs के खिलाफ छह लोगों का insider trading का मामला बिना जुर्माने के बंद किया",
-    "summary_hi": "SEBI के adjudicating officer ने कहा कि कंपनी के प्रबंध निदेशक, उनके रिश्तेदारों और एक ऋणदाता के खिलाफ Lyka Labs के शेयरों में insider-trading के आरोप साबित नहीं हुए, और कोई जुर्माना नहीं लगाया गया।",
-    "why_hi": "आरोपों से राहत से दबाव कम हुआ।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 jumps 2.12% to 26,150.55 as Nifty Bank leads a broad rally",
-    "summary": "The Nifty 50 closed at 26,150.55 on 30 November 2026, up 543.35 points or 2.12%, as 1,586 NSE stocks advanced and 1,170 declined, led by Nifty Bank's 2.77% gain.",
-    "source": "Oquilia",
-    "published": "2026-11-30T13:38:26.039000+00:00",
-    "ago": "14h",
-    "impact": "Positive",
-    "why": "Broad market rally with strong gains",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-30-november-2026",
-    "chips": {
-      "Nifty 50": "26,150.55",
-      "Change": "2.12%",
-      "Nifty Bank": "2.77%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 jumps 2.12% to 26,150.55 as Nifty Bank leads a broad rally",
-    "src_summary": "The Nifty 50 closed at 26,150.55 on 30 November 2026, up 543.35 points or 2.12%, as 1,586 NSE stocks advanced and 1,170 declined, led by Nifty Bank's 2.77% gain.",
-    "title_hi": "Nifty Bank की अगुवाई में व्यापक तेजी के बीच Nifty 50 2.12% उछलकर 26,150.55 पर पहुंचा",
-    "summary_hi": "30 November 2026 को Nifty 50 543.35 अंक या 2.12% की बढ़त के साथ 26,150.55 पर बंद हुआ, क्योंकि Nifty Bank में 2.77% की तेजी के बीच 1,586 NSE शेयर चढ़े और 1,170 गिरे।",
-    "why_hi": "व्यापक बाजार तेजी और मजबूत लाभ",
-    "chips_hi": {
-      "Nifty 50": "26,150.55",
-      "बदलाव": "2.12%",
-      "Nifty Bank": "2.77%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "RBL BANK",
-    "title": "RBI moves Emirates NBD India branches merger with RBL Bank to 1 April 2027",
-    "summary": "The RBI has pushed back the date on which the Indian branches of Emirates NBD Bank become branches of RBL Bank, from 1 December 2026 to 1 April 2027, at the banks' request.",
-    "source": "Oquilia",
-    "published": "2026-11-30T13:35:41.701000+00:00",
-    "ago": "14h",
-    "impact": "Neutral",
-    "why": "Merger date delayed at banks' request",
-    "url": "https://www.oquilia.com/news/rbi-moves-emirates-nbd-rbl-bank-amalgamation-date-april-2027",
-    "chips": {
-      "New Date": "1 April 2027",
-      "Old Date": "1 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI moves Emirates NBD India branches' merger with RBL Bank to 1 April 2027",
-    "src_summary": "The RBI has pushed back the date on which the Indian branches of Emirates NBD Bank become branches of RBL Bank, from 1 December 2026 to 1 April 2027, at the banks' request.",
-    "title_hi": "RBI ने Emirates NBD India branches का RBL Bank के साथ merger 1 April 2027 तक बढ़ाया",
-    "summary_hi": "RBI ने Emirates NBD Bank की भारतीय शाखाओं के RBL Bank की शाखाओं में बदलने की तारीख 1 December 2026 से बढ़ाकर 1 April 2027 कर दी है, जिसे बैंकों के अनुरोध पर किया गया।",
-    "why_hi": "बैंकों के अनुरोध पर merger की तारीख बढ़ी",
-    "chips_hi": {
-      "नई तारीख": "1 April 2027",
-      "पुरानी तारीख": "1 December 2026"
     },
     "hi_tries": 0,
     "hi_ver": 2
