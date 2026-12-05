@@ -33,7 +33,9 @@
     "why_hi": "गैर-निवासियों के लिए कर कटौती के नियमों को स्पष्ट करता है।",
     "chips_hi": {
       "तारीख": "9 सितंबर 2010"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -71,7 +73,9 @@
     "chips_hi": {
       "सौदे का मूल्य": "156 करोड़ रुपये",
       "तारीख": "3 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -107,7 +111,9 @@
     "why_hi": "नियमित बैंक अवकाश अनुसूची की घोषणा।",
     "chips_hi": {
       "तारीख": "5 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -145,7 +151,9 @@
     "chips_hi": {
       "Nifty बढ़त": "0.36%",
       "डिफेंस बढ़त": "4.59%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -185,7 +193,9 @@
       "IPO आकार": "Rs 1,112.6 करोड़",
       "मूल्य दायरा": "Rs 450-473",
       "ताजा इश्यू": "Rs 600 करोड़"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -221,7 +231,9 @@
     "why_hi": "कंपनी को अंतरिम मुआवजा देने का आदेश।",
     "chips_hi": {
       "अंतरिम भुगतान": "Rs 6,21,300"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -259,7 +271,9 @@
     "chips_hi": {
       "Tax Year": "2026-27",
       "Form": "168"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -291,7 +305,9 @@
     "title_hi": "NCLT चेन्नई ने Bharani Properties को दिवालिया प्रक्रिया में स्वीकार किया",
     "summary_hi": "NCLT चेन्नई बेंच ने Asset Reconstruction Company (India) की याचिका पर Bharani Properties and Developers को दिवालिया प्रक्रिया में स्वीकार कर लिया है, जिसमें कहा गया था कि इसने Anandram Developers के कर्ज की गारंटी दी थी।",
     "why_hi": "NCLT द्वारा दिवालिया प्रक्रिया शुरू की गई।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -323,7 +339,9 @@
     "title_hi": "NCLT ने AVA Merchandising Solutions को दिवालिया प्रक्रिया में स्वीकार किया",
     "summary_hi": "NCLT Principal Bench ने इन-लाइट रिटेल सप्लायर AVA Merchandising Solutions को उसके अपने आवेदन पर दिवालिया प्रक्रिया में स्वीकार कर लिया है और एक ऑपरेशनल क्रेडिटर्स की याचिका को खारिज कर दिया है।",
     "why_hi": "कंपनी दिवालिया प्रक्रिया में स्वीकार की गई।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -359,6 +377,122 @@
     "why_hi": "नियामक द्वारा अनुपालन कमियों पर चेतावनी।",
     "chips_hi": {
       "आईटी भुगतान": "15.22 करोड़ रुपये"
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "ARUNIMA",
+    "title": "NCLT Allahabad admits Lucknow's Arunima Constructions into insolvency",
+    "summary": "The NCLT's Allahabad Bench has admitted Arunima Constructions Private Limited into insolvency on a supplier's claim of Rs 2,77,83,027 in unpaid dues, and declared a moratorium on 2 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-04T14:35:51.713000+00:00",
+    "ago": "1d",
+    "impact": "Negative",
+    "why": "Company faces insolvency proceedings and moratorium.",
+    "url": "https://www.oquilia.com/news/nclt-allahabad-admits-arunima-constructions-into-insolvency",
+    "chips": {
+      "Claim": "Rs 2,77,83,027",
+      "Date": "2 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Allahabad admits Lucknow's Arunima Constructions into insolvency",
+    "src_summary": "The NCLT's Allahabad Bench has admitted Arunima Constructions Private Limited into insolvency on a supplier's claim of Rs 2,77,83,027 in unpaid dues, and declared a moratorium on 2 December 2026.",
+    "title_hi": "NCLT इलाहाबाद ने लखनऊ की Arunima Constructions को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की इलाहाबाद बेंच ने एक आपूर्तिकर्ता के 2,77,83,027 रुपये के बकाया दावे पर Arunima Constructions Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया है और 2 दिसंबर 2026 को रोक की घोषणा की है।",
+    "why_hi": "कंपनी दिवालिया प्रक्रिया का सामना कर रही है।",
+    "chips_hi": {
+      "दावा": "Rs 2,77,83,027",
+      "तारीख": "2 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "CHOLAMANDALAM MS",
+    "title": "IRDAI fines Cholamandalam MS General Insurance Rs 3 crore",
+    "summary": "IRDAI has imposed a penalty of Rs 3 crore on Cholamandalam MS General Insurance, finding that payments to a bank agent were rewards barred by its rules and that outsourcing rules were breached.",
+    "source": "Oquilia",
+    "published": "2026-12-04T14:35:17.960000+00:00",
+    "ago": "1d",
+    "impact": "Negative",
+    "why": "Penalty imposed for regulatory violations",
+    "url": "https://www.oquilia.com/news/irdai-fines-cholamandalam-ms-general-insurance-rs-3-crore",
+    "chips": {
+      "Fine": "Rs 3 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI fines Cholamandalam MS General Insurance Rs 3 crore over agent payments, outsourcing",
+    "src_summary": "IRDAI has imposed a penalty of Rs 3 crore on Cholamandalam MS General Insurance, finding that payments to a bank agent were rewards barred by its rules and that outsourcing rules were breached.",
+    "title_hi": "IRDAI ने Cholamandalam MS General Insurance पर 3 करोड़ रुपये का जुर्माना लगाया",
+    "summary_hi": "IRDAI ने Cholamandalam MS General Insurance पर 3 करोड़ रुपये का जुर्माना लगाया है, यह पाते हुए कि बैंक एजेंट को भुगतान इसके नियमों द्वारा प्रतिबंधित पुरस्कार थे और आउटसोर्सिंग नियमों का उल्लंघन किया गया था।",
+    "why_hi": "नियामक उल्लंघनों के लिए जुर्माना लगाया गया",
+    "chips_hi": {
+      "जुर्माना": "3 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.20% higher at 25,698.90 as banks gain and breadth stays weak",
+    "summary": "The Nifty 50 rose 50.40 points, or 0.20%, to 25,698.90 on 4 December 2026 as Nifty Bank gained 1.33%, but 1,559 NSE stocks fell against 1,190 that rose.",
+    "source": "Oquilia",
+    "published": "2026-12-04T13:38:34.964000+00:00",
+    "ago": "1d",
+    "impact": "Positive",
+    "why": "Index ends higher led by bank gains.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-4-december-2026",
+    "chips": {
+      "Nifty 50": "25,698.90",
+      "Gain": "0.20%",
+      "Nifty Bank": "1.33%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.20% higher at 25,698.90 as banks gain and breadth stays weak",
+    "src_summary": "The Nifty 50 rose 50.40 points, or 0.20%, to 25,698.90 on 4 December 2026 as Nifty Bank gained 1.33%, but 1,559 NSE stocks fell against 1,190 that rose.",
+    "title_hi": "Nifty 50 0.20% की बढ़त के साथ 25,698.90 पर बंद, बैंकों में तेजी और बाजार का दायरा कमजोर",
+    "summary_hi": "Nifty 50 4 दिसंबर 2026 को 50.40 अंक या 0.20% चढ़कर 25,698.90 पर बंद हुआ क्योंकि Nifty Bank में 1.33% की तेजी आई, लेकिन NSE पर 1,190 शेयरों के मुकाबले 1,559 शेयर गिरे।",
+    "why_hi": "बैंकों की तेजी से सूचकांक ऊपर बंद हुआ।",
+    "chips_hi": {
+      "Nifty 50": "25,698.90",
+      "बढ़ت": "0.20%",
+      "Nifty Bank": "1.33%"
     }
   },
   {
@@ -425,7 +559,7 @@
     "verbatim": false,
     "src_title": "CAG finds Rs 34,672 crore cost overrun on five hydro projects of power CPSEs",
     "src_summary": "The CAG found that five under-construction hydro projects of central power companies had a cost overrun of Rs 34,672.53 crore and were 114 to 192 months behind schedule.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -459,7 +593,7 @@
     "verbatim": false,
     "src_title": "Opening an NPS account with just your CKYC number or bank KYC: PFRDA's revised onboarding rules and the new short SRF",
     "src_summary": "PFRDA's 17 October 2025 circular lets you open an NPS account with a 14-digit CKYC number or bank KYC and no extra documents. The 11 KYC routes, the short SRF and exit tax explained.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -682,8 +816,46 @@
     "verbatim": false,
     "src_title": "RBI raises repo rate by 50 basis points to 6% as inflation crosses 6%",
     "src_summary": "The RBI's Monetary Policy Committee raised the repo rate by 50 basis points to 6.00 per cent on 4 December 2026 and kept its stance of calibrated tightening.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "IDFC FIRST BANK",
+    "title": "IDFC First Bank board approves Rs 7,500 crore preferential issue",
+    "summary": "IDFC First Bank said its board approved a preferential issue of equity shares and warrants of up to Rs 7,500 crore at Rs 84.09 each, with ADIA, CPP Investments, Warburg Pincus, LIC and NPS Trust taking part.",
+    "source": "Oquilia",
+    "published": "2026-12-04T03:46:17.372000+00:00",
+    "ago": "1d",
+    "impact": "Positive",
+    "why": "Capital infusion strengthens bank balance sheet.",
+    "url": "https://www.oquilia.com/news/idfc-first-bank-rs-7500-crore-preferential-issue",
+    "chips": {
+      "Issue Size": "Rs 7,500 crore",
+      "Issue Price": "Rs 84.09"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IDFC First Bank board approves Rs 7,500 crore preferential issue to five investors",
+    "src_summary": "IDFC First Bank said its board approved a preferential issue of equity shares and warrants of up to Rs 7,500 crore at Rs 84.09 each, with ADIA, CPP Investments, Warburg Pincus, LIC and NPS Trust taking part.",
+    "title_hi": "IDFC First Bank बोर्ड ने 7,500 करोड़ रुपये के प्रेफरेंशियल इश्यू को मंजूरी दी",
+    "summary_hi": "IDFC First Bank ने कहा कि उसके बोर्ड ने ADIA, CPP Investments, Warburg Pincus, LIC और NPS Trust की भागीदारी के साथ 84.09 रुपये प्रति शेयर की दर से 7,500 करोड़ रुपये तक के इक्विटी शेयरों और वारंट के प्रेफरेंशियल इश्यू को मंजूरी दे दी है।",
+    "why_hi": "पूंजी निवेश से बैंक की स्थिति मजबूत होगी।",
+    "chips_hi": {
+      "इश्यू साइज": "Rs 7,500 करोड़",
+      "इश्यू कीमत": "Rs 84.09"
+    }
   },
   {
     "v": 3,
@@ -1323,158 +1495,6 @@
     "why_hi": "दिवालिया प्रक्रिया से गंभीर वित्तीय संकट का संकेत मिलता है।",
     "chips_hi": {
       "दावा": "Rs 80.84 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Dollar Climbs to 92.98 Rupees, Up 0.53% Dec. 2",
-    "summary": "The U.S. dollar traded at 92.98 Indian rupees on Dec. 2, up 0.53% on the day as of 11:17 UTC, a spot exchange rate, delayed. The pair also rose 0.77% over the past week, though it had slipped over the trailing month. USD/INR was up 3.31% year to date and 3.40% over the past 12 months. USD/INR is the spot exchange rate between the U.S. dollar and the Indian rupee, expressing how many rupees are needed to buy one dollar. A rise in the pair means the dollar buys more rupees, while a decline means the dollar buys fewer. The pair is tracked alongside a set of other dollar crosses, including USDAED (UAE dirham), USDBDT (Bangladeshi taka), USDHKD (Hong Kong dollar), USDIDR (Indonesian rupiah), USDILS (Israeli shekel), USDJOD (Jordanian dinar), USDKRW (South Korean won) and USDKWD (Kuwaiti dinar), all grouped as related currency pairs. Among those related pairs on Dec. 2, USDIDR, the dollar's rate against the Indonesian rupiah, rose 0.52%. USDHKD, the dollar's rate against the Hong Kong dollar, was little changed, down 0.04%. An analysis titled \"USD/INR Analysis: Rupee Tests 92.50 Before the Fed,\" published Dec. 1, said USD/INR traded near 92 and tested the 92.50 level, laying out three scenarios and dates that could move the pair, according to InvestingCube. This story was written by AI and published automatically after automated accuracy, compliance and risk checks; it was not reviewed by a human editor before publication. Figures come from public data as of the dates shown and may contain errors. It is general financial information, not investment advice: verify figures against primary sources before relying on them. Originally reported by Capital Data Wire: https://capitaldatawire.com/stories/dollar-climbs-to-92-98-rupees-up-0-53-dec-2",
-    "source": "Capital Data Wire",
-    "published": "2026-12-02T12:25:17+00:00",
-    "ago": "10h",
-    "impact": "Neutral",
-    "why": "Macro currency movement lacks specific corporate impact.",
-    "url": "https://capitaldatawire.com/stories/dollar-climbs-to-92-98-rupees-up-0-53-dec-2",
-    "chips": {
-      "Dollar Rate": "92.98 Rupees",
-      "Daily Change": "0.53%",
-      "Date": "Dec. 2"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": true,
-    "src_title": "Dollar Climbs to 92.98 Rupees, Up 0.53% Dec. 2",
-    "src_summary": "The U.S. dollar traded at 92.98 Indian rupees on Dec. 2, up 0.53% on the day as of 11:17 UTC, a spot exchange rate, delayed. The pair also rose 0.77% over the past week, though it had slipped over the trailing month. USD/INR was up 3.31% year to date and 3.40% over the past 12 months. USD/INR is the spot exchange rate between the U.S. dollar and the Indian rupee, expressing how many rupees are needed to buy one dollar. A rise in the pair means the dollar buys more rupees, while a decline means the dollar buys fewer. The pair is tracked alongside a set of other dollar crosses, including USDAED ",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "VEEGALAND",
-    "title": "Veegaland Developers discloses court attachment of Rs 4.26 crore property",
-    "summary": "Veegaland Developers said in an NSE filing that a Thiruvananthapuram court has provisionally attached its Green Capitol project land, valued at about Rs 4.26 crore, in a dispute between two third parties.",
-    "source": "Oquilia",
-    "published": "2026-12-02T11:46:41.303000+00:00",
-    "ago": "11h",
-    "impact": "Negative",
-    "why": "Court attachment of company project land.",
-    "url": "https://www.oquilia.com/news/veegaland-developers-court-attachment-green-capitol-property",
-    "chips": {
-      "Property Value": "Rs 4.26 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Veegaland Developers discloses court attachment of Rs 4.26 crore property",
-    "src_summary": "Veegaland Developers said in an NSE filing that a Thiruvananthapuram court has provisionally attached its Green Capitol project land, valued at about Rs 4.26 crore, in a dispute between two third parties.",
-    "title_hi": "Veegaland Developers ने 4.26 करोड़ रुपये की संपत्ति की कोर्ट कुर्की का खुलासा किया",
-    "summary_hi": "Veegaland Developers ने NSE फाइलिंग में कहा कि Thiruvananthapuram की अदालत ने दो तीसरे पक्षों के बीच विवाद में उसकी Green Capitol प्रोजेक्ट की जमीन को अस्थायी रूप से कुर्क किया है, जिसका मूल्य लगभग 4.26 करोड़ रुपये है।",
-    "why_hi": "कंपनी की प्रोजेक्ट जमीन की कोर्ट कुर्की।",
-    "chips_hi": {
-      "संपत्ति मूल्य": "4.26 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "SEBI allows IFSC-based FPIs to take up to 100% contribution from NRIs, OCIs and resident Indians",
-    "summary": "SEBI's 27 June 2024 circular lets IFSC-based FPIs take up to 100% of their corpus from NRIs, OCIs and resident Indians. The PAN, look-through and diversification conditions explained.",
-    "source": "Oquilia",
-    "published": "2026-12-02T09:04:37.560000+00:00",
-    "ago": "13h",
-    "impact": "Positive",
-    "why": "Easier foreign portfolio investments via GIFT City.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nri-oci-100-percent-ifsc-fpi-sebi-circular-2024-89",
-    "chips": {
-      "Date": "27 June 2024",
-      "Contribution": "100%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NRIs and OCIs in GIFT City FPIs: SEBI's route to 100% aggregate contribution and its conditions",
-    "src_summary": "SEBI's 27 June 2024 circular lets IFSC-based FPIs take up to 100% of their corpus from NRIs, OCIs and resident Indians. The PAN, look-through and diversification conditions explained.",
-    "title_hi": "SEBI ने IFSC-आधारित FPIs को NRI, OCI और निवासी भारतीयों से 100% योगदान लेने की अनुमति दी",
-    "summary_hi": "SEBI के 27 जून 2024 के सर्कुलर के अनुसार IFSC-आधारित FPIs NRI, OCI और निवासी भारतीयों से अपने कॉर्पस का 100% तक ले सकते हैं। PAN, लुक-थ्रू और विविधीकरण की शर्तें समझाई गईं।",
-    "why_hi": "GIFT City के माध्यम से आसान FPI निवेश।",
-    "chips_hi": {
-      "तारीख": "27 जून 2024",
-      "योगदान": "100%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SecureKloud discloses default on Rs 21.03 lakh interest to Indian Bank",
-    "summary": "SecureKloud Technologies said in a filing with the National Stock Exchange that it defaulted on Rs 21.03 lakh of interest on a cash credit facility from Indian Bank, due on 30 November 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-01T15:46:22.823000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Company defaulted on bank interest payment.",
-    "url": "https://www.oquilia.com/news/securekloud-discloses-default-on-interest-to-indian-bank",
-    "chips": {
-      "Default Amount": "Rs 21.03 lakh",
-      "Due Date": "30 November 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SecureKloud discloses default on Rs 21.03 lakh interest to Indian Bank",
-    "src_summary": "SecureKloud Technologies said in a filing with the National Stock Exchange that it defaulted on Rs 21.03 lakh of interest on a cash credit facility from Indian Bank, due on 30 November 2026.",
-    "title_hi": "SecureKloud ने Indian Bank के 21.03 लाख रुपये के ब्याज भुगतान में चूक की जानकारी दी",
-    "summary_hi": "SecureKloud Technologies ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि उसने Indian Bank की कैश क्रेडिट सुविधा पर 30 नवंबर 2026 को देय 21.03 लाख रुपये के ब्याज का भुगतान करने में चूक की है।",
-    "why_hi": "कंपनी ने बैंक ब्याज भुगतान में चूक की।",
-    "chips_hi": {
-      "चूक राशि": "21.03 लाख रुपये",
-      "नियत तारीख": "30 नवंबर 2026"
     },
     "hi_tries": 0,
     "hi_ver": 2
