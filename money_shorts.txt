@@ -1,6 +1,76 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "BSE",
+    "title": "Buying NPS through your mutual fund distributor: how PFRDA's StAR NPS platform on BSE Technologies works",
+    "summary": "PFRDA's StAR NPS platform on BSE Technologies lets mutual fund distributors open NPS accounts for resident Indians aged 18 to 85, for Rs 200 plus taxes, with T+1 settlement to the Trustee Bank.",
+    "source": "Oquilia",
+    "published": "2026-12-06T10:32:43.945000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Operational update for mutual fund distributors.",
+    "url": "https://www.oquilia.com/news/oquilia-research-star-nps-buy-nps-through-mutual-fund-distributor-bse-platform",
+    "chips": {
+      "Fee": "Rs 200",
+      "Age": "18 to 85"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Buying NPS through your mutual fund distributor: how PFRDA's StAR NPS platform on BSE Technologies works, Rs 200 fee and T+1 settlement",
+    "src_summary": "PFRDA's StAR NPS platform on BSE Technologies lets mutual fund distributors open NPS accounts for resident Indians aged 18 to 85, for Rs 200 plus taxes, with T+1 settlement to the Trustee Bank.",
+    "hi_tries": 1,
+    "title_hi": "अपने म्यूचुअल फंड डिस्ट्रीब्यूटर के माध्यम से NPS खरीदना: BSE Technologies पर PFRDA का StAR NPS प्लेटफॉर्म कैसे काम करता है",
+    "summary_hi": "BSE Technologies पर PFRDA का StAR NPS प्लेटफॉर्म म्यूचुअल फंड डिस्ट्रीब्यूटरों को 18 से 85 वर्ष की आयु के निवासी भारतीयों के लिए Rs 200 प्लस टैक्स में, ट्रस्टी बैंक को T+1 सेटलमेंट के साथ NPS खाते खोलने की अनुमति देता है।",
+    "why_hi": "म्यूचुअल फंड डिस्ट्रीब्यूटरों के लिए ऑपरेशनल अपडेट।",
+    "chips_hi": {
+      "फीस": "Rs 200",
+      "आयु": "18 से 85"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "SC ruling on 2021 OCI notification for NEET and JEE",
+    "summary": "The Supreme Court ruled on 3 February 2023 that the 2021 OCI notification limiting NEET and JEE seats applies prospectively. Here is who it protects and the fee, tax and FEMA rules.",
+    "source": "Oquilia",
+    "published": "2026-12-06T09:04:17.138000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Judicial clarification on OCI student rules.",
+    "url": "https://www.oquilia.com/news/oquilia-research-anushka-rengunthwar-sc-2023-oci-cardholders-neet-seats-prospective",
+    "chips": {
+      "Date": "3 February 2023"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "OCI child preparing for NEET or JEE? What Anushka Rengunthwar (SC, 2023) decided about the 2021 OCI notification and which students it protects",
+    "src_summary": "The Supreme Court ruled on 3 February 2023 that the 2021 OCI notification limiting NEET and JEE seats applies prospectively. Here is who it protects and the fee, tax and FEMA rules.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
     "cat": "Companies",
     "tk": "COMPANIES",
     "title": "Adani Ports acquires Karanja Terminal for Rs 682.01 crore under NCLT-approved plan",
@@ -28,13 +98,14 @@
     "verbatim": false,
     "src_title": "Adani Ports acquires Karanja Terminal for Rs 682.01 crore under NCLT-approved plan",
     "src_summary": "Adani Ports and Special Economic Zone said in an NSE filing it has acquired Karanja Terminal & Logistics for an upfront cash payment of Rs 682.01 crore under a resolution plan approved by the NCLT.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Adani Ports ने NCLT-स्वीकृत योजना के तहत 682.01 करोड़ रुपये में Karanja Terminal का अधिग्रहण किया",
     "summary_hi": "Adani Ports and Special Economic Zone ने NSE को दी गई जानकारी में बताया कि उसने NCLT द्वारा स्वीकृत समाधान योजना के तहत 682.01 करोड़ रुपये के अग्रिम नकद भुगतान पर Karanja Terminal & Logistics का अधिग्रहण कर लिया है।",
     "why_hi": "रणनीतिक संपत्ति अधिग्रहण से पोर्ट इन्फ्रास्ट्रक्चर मजबूत होता है",
     "chips_hi": {
       "अधिग्रहण लागत": "682.01 करोड़ रुपये"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -72,7 +143,9 @@
     "chips_hi": {
       "IPO शेयर": "1.85 करोड़",
       "तारीख": "7 दिसंबर"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -103,13 +176,14 @@
     "verbatim": false,
     "src_title": "ITAT Delhi quashes reopened tax assessment approved by wrong level of officer",
     "src_summary": "The Delhi bench of the Income Tax Appellate Tribunal quashed a reassessment for AY 2016-17, holding that the notice needed approval from the Principal Chief Commissioner, not a Principal Commissioner.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "ITAT दिल्ली ने गलत स्तर के अधिकारी द्वारा अनुमोदित पुनरावrत कर निर्धारण को किया खारिज",
     "summary_hi": "Income Tax Appellate Tribunal की दिल्ली बेंच ने AY 2016-17 के लिए पुनर्मूल्यांकन को खारिज कर दिया, यह मानते हुए कि नोटिस को Principal Commissioner नहीं, बल्कि Principal Chief Commissioner के अनुमोदन की आवश्यकता थी।",
     "why_hi": "प्रत्यक्ष वित्तीय प्रभाव के बिना प्रक्रियात्मक कर निर्णय।",
     "chips_hi": {
       "असेसमेंट ईयर": "2016-17"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -147,7 +221,9 @@
     "chips_hi": {
       "फैसले का वर्ष": "2014",
       "एग्रीमेंट की तारीख": "27 दिसंबर 2002"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1439,72 +1515,6 @@
       "तारीख": "14 December 2026"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SEBI warns investors: no protection for foreign shares bought on overseas platforms",
-    "summary": "SEBI said on 2 December 2026 that some Indian investors lost money in foreign securities after a suspected data breach, and that such overseas trades fall outside its jurisdiction.",
-    "source": "Oquilia",
-    "published": "2026-12-02T16:34:32.165000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "General regulatory warning with no specific company impact.",
-    "url": "https://www.oquilia.com/news/sebi-warns-investors-foreign-securities-overseas-platforms-no-protection",
-    "chips": {
-      "Date": "2 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI warns investors: no protection for foreign shares bought on overseas platforms",
-    "src_summary": "SEBI said on 2 December 2026 that some Indian investors lost money in foreign securities after a suspected data breach, and that such overseas trades fall outside its jurisdiction.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI proposes raising wilful defaulter threshold to Rs 50 lakh",
-    "summary": "RBI has released draft rules for commercial banks that would raise the threshold for classifying a borrower as a wilful defaulter from Rs 25 lakh to Rs 50 lakh from 1 April 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-02T15:34:37.423000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Draft regulation change without direct impact.",
-    "url": "https://www.oquilia.com/news/rbi-proposes-raising-wilful-defaulter-threshold-to-rs-50-lakh",
-    "chips": {
-      "New threshold": "Rs 50 lakh",
-      "Old threshold": "Rs 25 lakh",
-      "Effective date": "1 April 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI proposes raising wilful defaulter threshold to Rs 50 lakh from Rs 25 lakh",
-    "src_summary": "RBI has released draft rules for commercial banks that would raise the threshold for classifying a borrower as a wilful defaulter from Rs 25 lakh to Rs 50 lakh from 1 April 2027.",
-    "hi_tries": 2,
     "hi_ver": 2
   }
 ]
