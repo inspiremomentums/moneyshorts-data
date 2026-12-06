@@ -1,6 +1,156 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Adani Ports acquires Karanja Terminal for Rs 682.01 crore under NCLT-approved plan",
+    "summary": "Adani Ports and Special Economic Zone said in an NSE filing it has acquired Karanja Terminal & Logistics for an upfront cash payment of Rs 682.01 crore under a resolution plan approved by the NCLT.",
+    "source": "Oquilia",
+    "published": "2026-12-06T04:46:37.778000+00:00",
+    "ago": "4h",
+    "impact": "Positive",
+    "why": "Strategic asset acquisition strengthens port infrastructure ",
+    "url": "https://www.oquilia.com/news/adani-ports-acquires-karanja-terminal-nclt-resolution-plan",
+    "chips": {
+      "Acquisition Cost": "Rs 682.01 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Adani Ports acquires Karanja Terminal for Rs 682.01 crore under NCLT-approved plan",
+    "src_summary": "Adani Ports and Special Economic Zone said in an NSE filing it has acquired Karanja Terminal & Logistics for an upfront cash payment of Rs 682.01 crore under a resolution plan approved by the NCLT.",
+    "hi_tries": 1,
+    "title_hi": "Adani Ports ने NCLT-स्वीकृत योजना के तहत 682.01 करोड़ रुपये में Karanja Terminal का अधिग्रहण किया",
+    "summary_hi": "Adani Ports and Special Economic Zone ने NSE को दी गई जानकारी में बताया कि उसने NCLT द्वारा स्वीकृत समाधान योजना के तहत 682.01 करोड़ रुपये के अग्रिम नकद भुगतान पर Karanja Terminal & Logistics का अधिग्रहण कर लिया है।",
+    "why_hi": "रणनीतिक संपत्ति अधिग्रहण से पोर्ट इन्फ्रास्ट्रक्चर मजबूत होता है",
+    "chips_hi": {
+      "अधिग्रहण लागत": "682.01 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "GUJARAT VICTORY",
+    "title": "Gujarat Victory Forgings opens 1.85 crore-share IPO on Dec 7, per RHP",
+    "summary": "Gujarat Victory Forgings' IPO of up to 18,500,000 shares, including an offer for sale by its promoter, is open for bids from December 7 to 9, 2026, per its RHP.",
+    "source": "Oquilia",
+    "published": "2026-12-06T04:25:44.213000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Normal IPO launch event with no fundamental impact.",
+    "url": "https://www.oquilia.com/news/gujarat-victory-forgings-ipo-opens-december-7-rhp",
+    "chips": {
+      "IPO Shares": "1.85 crore",
+      "Open Date": "Dec 7"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Gujarat Victory Forgings opens 1.85 crore-share IPO on Dec 7, per RHP",
+    "src_summary": "Gujarat Victory Forgings' IPO of up to 18,500,000 shares, including an offer for sale by its promoter, is open for bids from December 7 to 9, 2026, per its RHP.",
+    "title_hi": "Gujarat Victory Forgings ने 7 दिसंबर को 1.85 करोड़ शेयरों का IPO खोला, RHP के अनुसार",
+    "summary_hi": "Gujarat Victory Forgings का 1,85,00,000 तक के शेयरों का IPO, जिसमें प्रमोटर की बिक्री पेशकश शामिल है, RHP के अनुसार 7 से 9 दिसंबर 2026 तक बोलियों के लिए खुला है।",
+    "why_hi": "सामान्य IPO लॉन्च घटना।",
+    "chips_hi": {
+      "IPO शेयर": "1.85 करोड़",
+      "तारीख": "7 दिसंबर"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "ITAT Delhi quashes reopened tax assessment approved by wrong level of officer",
+    "summary": "The Delhi bench of the Income Tax Appellate Tribunal quashed a reassessment for AY 2016-17, holding that the notice needed approval from the Principal Chief Commissioner, not a Principal Commissioner.",
+    "source": "Oquilia",
+    "published": "2026-12-06T02:35:29.437000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Procedural tax ruling without direct financial impact.",
+    "url": "https://www.oquilia.com/news/itat-delhi-quashes-reopened-assessment-wrong-approval-level",
+    "chips": {
+      "Assessment Year": "2016-17"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "ITAT Delhi quashes reopened tax assessment approved by wrong level of officer",
+    "src_summary": "The Delhi bench of the Income Tax Appellate Tribunal quashed a reassessment for AY 2016-17, holding that the notice needed approval from the Principal Chief Commissioner, not a Principal Commissioner.",
+    "hi_tries": 1,
+    "title_hi": "ITAT दिल्ली ने गलत स्तर के अधिकारी द्वारा अनुमोदित पुनरावrत कर निर्धारण को किया खारिज",
+    "summary_hi": "Income Tax Appellate Tribunal की दिल्ली बेंच ने AY 2016-17 के लिए पुनर्मूल्यांकन को खारिज कर दिया, यह मानते हुए कि नोटिस को Principal Commissioner नहीं, बल्कि Principal Chief Commissioner के अनुमोदन की आवश्यकता थी।",
+    "why_hi": "प्रत्यक्ष वित्तीय प्रभाव के बिना प्रक्रियात्मक कर निर्णय।",
+    "chips_hi": {
+      "असेसमेंट ईयर": "2016-17"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Supreme Court on agreement to sell and capital gains relief",
+    "summary": "In Sanjeev Lal (2014) the Supreme Court treated a 27 December 2002 agreement to sell as the date of transfer, saving Section 54 relief when a court stay delayed the sale deed.",
+    "source": "Oquilia",
+    "published": "2026-12-06T00:40:23.588000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Legal clarification on capital gains tax relief.",
+    "url": "https://www.oquilia.com/news/oquilia-research-sanjeev-lal-sc-2014-agreement-to-sell-date-of-transfer-section-54",
+    "chips": {
+      "Ruling year": "2014",
+      "Agreement date": "27 December 2002"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sale of your house stuck in court? Sanjeev Lal (SC, 2014) on when an agreement to sell fixes the transfer date for capital-gains relief",
+    "src_summary": "In Sanjeev Lal (2014) the Supreme Court treated a 27 December 2002 agreement to sell as the date of transfer, saving Section 54 relief when a court stay delayed the sale deed.",
+    "title_hi": "एग्रीमेंट टू सेल और कैपिटल गेन्स रिलीफ पर सुप्रीम कोर्ट",
+    "summary_hi": "संजीव लाल (2014) मामले में सुप्रीम कोर्ट ने कोर्ट स्टे के कारण सेल डीड में देरी होने पर 27 दिसंबर 2002 के एग्रीमेंट टू सेल को ट्रांसफर की तारीख माना, जिससे सेक्शन 54 रिलीफ मिल गई।",
+    "why_hi": "कैपिटल गेन्स टैक्स राहत पर कानूनी स्पष्टीकरण।",
+    "chips_hi": {
+      "फैसले का वर्ष": "2014",
+      "एग्रीमेंट की तारीख": "27 दिसंबर 2002"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "GE INDIA",
     "title": "GE India Technology Centre: TDS due only on taxable part in India",
@@ -417,7 +567,9 @@
     "chips_hi": {
       "दावा": "Rs 2,77,83,027",
       "तारीख": "2 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -453,7 +605,9 @@
     "why_hi": "नियामक उल्लंघनों के लिए जुर्माना लगाया गया",
     "chips_hi": {
       "जुर्माना": "3 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -493,7 +647,9 @@
       "Nifty 50": "25,698.90",
       "बढ़ت": "0.20%",
       "Nifty Bank": "1.33%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -855,7 +1011,9 @@
     "chips_hi": {
       "इश्यू साइज": "Rs 7,500 करोड़",
       "इश्यू कीमत": "Rs 84.09"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1347,156 +1505,6 @@
     "src_title": "RBI proposes raising wilful defaulter threshold to Rs 50 lakh from Rs 25 lakh",
     "src_summary": "RBI has released draft rules for commercial banks that would raise the threshold for classifying a borrower as a wilful defaulter from Rs 25 lakh to Rs 50 lakh from 1 April 2027.",
     "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI seeks comments on draft rules for NBFC and HFC deposits",
-    "summary": "The Reserve Bank of India released draft amendments on 2 December 2026 to review deposit rules for NBFCs and housing finance companies, and invited public comments till 24 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-02T14:35:07.777000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Regulatory review for NBFCs and HFCs.",
-    "url": "https://www.oquilia.com/news/rbi-draft-rules-nbfc-hfc-deposits-public-comments",
-    "chips": {
-      "Deadline": "24 December"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI seeks comments on draft rules for NBFC and HFC deposits, deadline 24 December",
-    "src_summary": "The Reserve Bank of India released draft amendments on 2 December 2026 to review deposit rules for NBFCs and housing finance companies, and invited public comments till 24 December 2026.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.86% lower at 25,670.00 as Nifty IT sheds 2.24%",
-    "summary": "The Nifty 50 closed at 25,670.00 on 2 December 2026, down 223.25 points or 0.86%, as 1,855 NSE stocks fell and 898 rose; Nifty IT dropped 2.24%.",
-    "source": "Oquilia",
-    "published": "2026-12-02T13:38:34.362000+00:00",
-    "ago": "9h",
-    "impact": "Neutral",
-    "why": "Broader market decline led by IT sector.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-02-december-2026",
-    "chips": {
-      "Nifty 50": "25,670.00",
-      "Decline": "0.86%",
-      "Nifty IT": "-2.24%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.86% lower at 25,670.00 as Nifty IT sheds 2.24%",
-    "src_summary": "The Nifty 50 closed at 25,670.00 on 2 December 2026, down 223.25 points or 0.86%, as 1,855 NSE stocks fell and 898 rose; Nifty IT dropped 2.24%.",
-    "title_hi": "Nifty 50 0.86% गिरकर 25,670.00 पर बंद, Nifty IT में 2.24% की गिरावट",
-    "summary_hi": "Nifty 50 2 दिसंबर 2026 को 223.25 अंक या 0.86% की गिरावट के साथ 25,670.00 पर बंद हुआ, क्योंकि NSE के 1,855 शेयर गिरे और 898 चढ़े; Nifty IT 2.24% लुढ़का।",
-    "why_hi": "IT सेक्टर के नेतृत्व में बाजार में गिरावट।",
-    "chips_hi": {
-      "Nifty 50": "25,670.00",
-      "गिरावट": "0.86%",
-      "Nifty IT": "-2.24%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT admits Bhavyabharat Infrastructure into insolvency on Canara Bank's petition",
-    "summary": "The NCLT's New Delhi bench admitted Bhavyabharat Infrastructure & Construction into insolvency on 26 November 2026 after Canara Bank claimed a Rs 7.96 crore default.",
-    "source": "Oquilia",
-    "published": "2026-12-02T13:35:45.560000+00:00",
-    "ago": "9h",
-    "impact": "Negative",
-    "why": "Company faces insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/nclt-admits-bhavyabharat-infrastructure-insolvency-canara-bank",
-    "chips": {
-      "Default amount": "Rs 7.96 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Bhavyabharat Infrastructure into insolvency on Canara Bank's petition",
-    "src_summary": "The NCLT's New Delhi bench admitted Bhavyabharat Infrastructure & Construction into insolvency on 26 November 2026 after Canara Bank claimed a Rs 7.96 crore default.",
-    "title_hi": "NCLT ने Canara Bank की याचिका पर Bhavyabharat Infrastructure को दिवालियापन में स्वीकार किया",
-    "summary_hi": "NCLT की नई दिल्ली पीठ ने 26 November 2026 को Bhavyabharat Infrastructure & Construction को दिवालियापन में स्वीकार कर लिया, जब Canara Bank ने 7.96 करोड़ रुपये के डिफ़ॉल्ट का दावा किया।",
-    "why_hi": "कंपनी को दिवालियापन कार्यवाही का सामना करना पड़ रहा है।",
-    "chips_hi": {
-      "डिफ़ॉल्ट राशि": "7.96 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SSSC ESCATICS",
-    "title": "NCLT admits Mumbai realty firm SSSC Escatics into insolvency over Rs 80.84 crore claim",
-    "summary": "The NCLT's Mumbai bench admitted SSSC Escatics Private Limited into insolvency on 30 November 2026 on a petition over a loan now held by an asset reconstruction company.",
-    "source": "Oquilia",
-    "published": "2026-12-02T13:35:13.562000+00:00",
-    "ago": "9h",
-    "impact": "Negative",
-    "why": "Insolvency admission indicates severe financial distress.",
-    "url": "https://www.oquilia.com/news/nclt-admits-sssc-escatics-insolvency-mumbai-realty",
-    "chips": {
-      "Claim": "Rs 80.84 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Mumbai realty firm SSSC Escatics into insolvency over Rs 80.84 crore claim",
-    "src_summary": "The NCLT's Mumbai bench admitted SSSC Escatics Private Limited into insolvency on 30 November 2026 on a petition over a loan now held by an asset reconstruction company.",
-    "title_hi": "NCLT ने मुंबई की रियल्टी फर्म SSSC Escatics को दिवालिया घोषित किया",
-    "summary_hi": "NCLT की मुंबई बेंच ने एक एसेट रिकंस्ट्रक्शन कंपनी के पास मौजूद लोन याचिका पर 30 November 2026 को SSSC Escatics Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया।",
-    "why_hi": "दिवालिया प्रक्रिया से गंभीर वित्तीय संकट का संकेत मिलता है।",
-    "chips_hi": {
-      "दावा": "Rs 80.84 crore"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
