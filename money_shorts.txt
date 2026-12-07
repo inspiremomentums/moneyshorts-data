@@ -2,6 +2,291 @@
   {
     "v": 3,
     "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "NRI landlord who wants the shop or house back: Baldev Singh Bajwa SC 2005 on Section 13-B fast-track eviction in Punjab and Chandigarh",
+    "summary": "Baldev Singh Bajwa (SC, 5 October 2005): an NRI landlord in Punjab can evict a tenant once in a lifetime under Section 13-B, need not return permanently, and must not sell or re-let for 5 years.",
+    "source": "Oquilia",
+    "published": "2026-12-07T09:05:10.399000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Legal precedent on NRI landlord eviction.",
+    "url": "https://www.oquilia.com/news/oquilia-research-baldev-singh-bajwa-sc-2005-nri-landlord-eviction-section-13b",
+    "chips": {
+      "Section": "13-B",
+      "Restriction": "5 years"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NRI landlord who wants the shop or house back: Baldev Singh Bajwa (SC, 2005) on the Section 13-B fast-track eviction in Punjab and Chandigarh",
+    "src_summary": "Baldev Singh Bajwa (SC, 5 October 2005): an NRI landlord in Punjab can evict a tenant once in a lifetime under Section 13-B, need not return permanently, and must not sell or re-let for 5 years.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "MTNL",
+    "title": "MTNL discloses Rs 9,890 crore default on loans from seven public sector banks",
+    "summary": "MTNL said in a filing with the National Stock Exchange that it remained in default on principal and interest owed to seven banks, with Rs 9,890.35 crore outstanding as on 30 November 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-07T07:46:23.004000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Massive loan default indicates severe financial distress.",
+    "url": "https://www.oquilia.com/news/mtnl-discloses-rs-9890-crore-default-on-loans-from-seven-banks",
+    "chips": {
+      "Default Amount": "Rs 9,890.35 crore",
+      "Date": "30 November 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "MTNL discloses Rs 9,890 crore default on loans from seven public sector banks",
+    "src_summary": "MTNL said in a filing with the National Stock Exchange that it remained in default on principal and interest owed to seven banks, with Rs 9,890.35 crore outstanding as on 30 November 2026.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "ORIENTAL",
+    "title": "Oriental Insurance won none of its 5 claim disputes, United India Insurance 1 of 5",
+    "summary": "Oriental Insurance won none of the 5 consumer commission orders counted against it in a month and United India Insurance won 1 of 5; policyholders won 14 of 22 decided cases.",
+    "source": "Oquilia",
+    "published": "2026-12-07T06:52:56.580000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Lost multiple consumer commission dispute cases.",
+    "url": "https://www.oquilia.com/news/oriental-insurance-won-none-of-5-claim-disputes-united-india-1-7-december-2026",
+    "chips": {
+      "Disputes": "5"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Oriental Insurance won none of its 5 claim disputes, United India Insurance 1 of 5",
+    "src_summary": "Oriental Insurance won none of the 5 consumer commission orders counted against it in a month and United India Insurance won 1 of 5; policyholders won 14 of 22 decided cases.",
+    "title_hi": "Oriental Insurance ने अपने 5 क्लेम विवादों में से एक भी नहीं जीता, United India Insurance ने 5 में से 1 जीता",
+    "summary_hi": "Oriental Insurance ने एक महीने में इसके खिलाफ गिने गए 5 उपभोक्ता आयोग के आदेशों में से एक भी नहीं जीता और United India Insurance ने 5 में से 1 जीता; पॉलिसीधारकों ने फैसला किए गए 22 मामलों में से 14 जीते।",
+    "why_hi": "कई उपभोक्ता आयोग विवाद मामले हारे।",
+    "chips_hi": {
+      "विवाद": "5"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "JUBILANT",
+    "title": "Jubilant FoodWorks says its chief financial officer has resigned",
+    "summary": "Jubilant FoodWorks said in a filing with the National Stock Exchange that its chief financial officer resigned on 5 December 2026 and will be relieved on 8 January 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-07T06:47:23.909000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "CFO resignation is routine corporate change.",
+    "url": "https://www.oquilia.com/news/jubilant-foodworks-chief-financial-officer-resigns",
+    "chips": {
+      "Resignation Date": "5 December 2026",
+      "Relief Date": "8 January 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Jubilant FoodWorks says its chief financial officer has resigned",
+    "src_summary": "Jubilant FoodWorks said in a filing with the National Stock Exchange that its chief financial officer resigned on 5 December 2026 and will be relieved on 8 January 2027.",
+    "title_hi": "Jubilant FoodWorks ने कहा कि उसके मुख्य वित्तीय अधिकारी ने इस्तीफा दे दिया है",
+    "summary_hi": "Jubilant FoodWorks ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा कि उसके मुख्य वित्तीय अधिकारी ने 5 दिसंबर 2026 को इस्तीफा दे दिया और उन्हें 8 जनवरी 2027 को कार्यमुक्त किया जाएगा।",
+    "why_hi": "CFO का इस्तीफा एक नियमित कॉर्पोरेट बदलाव है।",
+    "chips_hi": {
+      "इस्तीफे की तारीख": "5 दिसंबर 2026",
+      "कार्यमुक्त तिथि": "8 जनवरी 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "ZYDUS",
+    "title": "Zydus Lifesciences to acquire global rights to Gedeon Richter's romiplostim biosimilar",
+    "summary": "Zydus Lifesciences said in a filing with the National Stock Exchange that it has agreed to buy worldwide rights to RGB-17, Gedeon Richter's proposed biosimilar to Nplate.",
+    "source": "Oquilia",
+    "published": "2026-12-07T06:47:07.743000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Expands global product portfolio.",
+    "url": "https://www.oquilia.com/news/zydus-lifesciences-acquire-global-rights-richter-romiplostim-biosimilar",
+    "chips": {
+      "Product": "RGB-17"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Zydus Lifesciences to acquire global rights to Gedeon Richter's romiplostim biosimilar",
+    "src_summary": "Zydus Lifesciences said in a filing with the National Stock Exchange that it has agreed to buy worldwide rights to RGB-17, Gedeon Richter's proposed biosimilar to Nplate.",
+    "title_hi": "Zydus Lifesciences Gedeon Richter के romiplostim biosimilar के वैश्विक अधिकार खरीदेगी",
+    "summary_hi": "Zydus Lifesciences ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा है कि उसने Nplate के प्रस्तावित biosimilar RGB-17 के वैश्विक अधिकार खरीदने के लिए सहमति व्यक्त की है।",
+    "why_hi": "वैश्विक उत्पाद पोर्टफोलियो का विस्तार।",
+    "chips_hi": {
+      "उत्पाद": "RGB-17"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "ATOMBERG",
+    "title": "Atomberg Technologies files RHP; Rs 425 crore fresh-issue IPO opens Dec 11",
+    "summary": "Atomberg Technologies has filed its RHP with SEBI for an IPO of a Rs 425 crore fresh issue plus a 7.12 crore-share offer for sale, open December 11 to 15.",
+    "source": "Oquilia",
+    "published": "2026-12-07T04:23:28.293000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "IPO details filed, fundamental impact unclear yet.",
+    "url": "https://www.oquilia.com/news/atomberg-technologies-files-rhp-ipo-opens-december-11",
+    "chips": {
+      "Fresh Issue": "Rs 425 crore",
+      "Open Date": "Dec 11"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Atomberg Technologies files RHP; Rs 425 crore fresh-issue IPO opens Dec 11",
+    "src_summary": "Atomberg Technologies has filed its RHP with SEBI for an IPO of a Rs 425 crore fresh issue plus a 7.12 crore-share offer for sale, open December 11 to 15.",
+    "title_hi": "Atomberg Technologies ने RHP दाखिल किया; Rs 425 करोड़ का फ्रेश-इशू IPO Dec 11 को खुलेगा",
+    "summary_hi": "Atomberg Technologies ने SEBI के पास Rs 425 करोड़ के फ्रेश इश्यू और 7.12 करोड़ शेयरों की ऑफर फॉर सेल वाले IPO के लिए RHP दाखिल किया है, जो 11 से 15 दिसंबर तक खुलेगा।",
+    "why_hi": "IPO विवरण दाखिल, फंडामेंटल असर अभी स्पष्ट नहीं।",
+    "chips_hi": {
+      "फ्रेश इश्यू": "Rs 425 करोड़",
+      "तारीख": "Dec 11"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 starts the week at 25,698.90 after a 0.2% Friday gain",
+    "summary": "The Nifty 50 closed at 25,698.90 on Friday, up 0.2%, as Nifty Bank rose 1.33%, but 1,559 stocks fell against 1,190 that rose and smallcaps lost 0.2%.",
+    "source": "Oquilia",
+    "published": "2026-12-07T02:33:27.017000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Market movement lacks clear fundamental direction",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-07-december-2026",
+    "chips": {
+      "Nifty 50": "25,698.90",
+      "Friday gain": "0.2%",
+      "Nifty Bank": "1.33%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 starts the week at 25,698.90 after a 0.2% Friday gain",
+    "src_summary": "The Nifty 50 closed at 25,698.90 on Friday, up 0.2%, as Nifty Bank rose 1.33%, but 1,559 stocks fell against 1,190 that rose and smallcaps lost 0.2%.",
+    "hi_tries": 1,
+    "title_hi": "प्री-मार्केट: Nifty 50 ने शुक्रवार को 0.2% की बढ़त के बाद 25,698.90 पर सप्ताह की शुरुआत की",
+    "summary_hi": "Nifty 50 शुक्रवार को 0.2% की बढ़त के साथ 25,698.90 पर बंद हुआ, क्योंकि Nifty Bank 1.33% बढ़ा, लेकिन 1,190 शेयरों के बढ़ने के मुकाबले 1,559 शेयर गिरे और स्मॉलकैप में 0.2% की गिरावट आई।",
+    "why_hi": "बाजार की चाल में कोई स्पष्ट फंडामेंटल दिशा नहीं है",
+    "chips_hi": {
+      "Nifty 50": "25,698.90",
+      "शुक्रवार की बढ़त": "0.2%",
+      "Nifty Bank": "1.33%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "HINDUSTAN COCA",
+    "title": "Supreme Court on short-deducted TDS and double tax recovery",
+    "summary": "Short-deducted TDS but the payee already paid tax on the income? The Supreme Court in Hindustan Coca Cola (2007) barred a second recovery, but interest under Section 201(1A) still applies.",
+    "source": "Oquilia",
+    "published": "2026-12-07T00:40:23.055000+00:00",
+    "ago": "9h",
+    "impact": "Neutral",
+    "why": "Clarifies existing legal precedent on TDS recovery.",
+    "url": "https://www.oquilia.com/news/oquilia-research-hindustan-coca-cola-sc-2007-short-tds-no-recovery-if-payee-paid-tax",
+    "chips": {
+      "Section": "201(1A)",
+      "Year": "2007"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Short-deducted TDS but the payee paid tax? Hindustan Coca Cola (SC, 2007) on why the department cannot collect the same tax twice",
+    "src_summary": "Short-deducted TDS but the payee already paid tax on the income? The Supreme Court in Hindustan Coca Cola (2007) barred a second recovery, but interest under Section 201(1A) still applies.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
     "tk": "BSE",
     "title": "Buying NPS through your mutual fund distributor: how PFRDA's StAR NPS platform on BSE Technologies works",
     "summary": "PFRDA's StAR NPS platform on BSE Technologies lets mutual fund distributors open NPS accounts for resident Indians aged 18 to 85, for Rs 200 plus taxes, with T+1 settlement to the Trustee Bank.",
@@ -29,14 +314,15 @@
     "verbatim": false,
     "src_title": "Buying NPS through your mutual fund distributor: how PFRDA's StAR NPS platform on BSE Technologies works, Rs 200 fee and T+1 settlement",
     "src_summary": "PFRDA's StAR NPS platform on BSE Technologies lets mutual fund distributors open NPS accounts for resident Indians aged 18 to 85, for Rs 200 plus taxes, with T+1 settlement to the Trustee Bank.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "अपने म्यूचुअल फंड डिस्ट्रीब्यूटर के माध्यम से NPS खरीदना: BSE Technologies पर PFRDA का StAR NPS प्लेटफॉर्म कैसे काम करता है",
     "summary_hi": "BSE Technologies पर PFRDA का StAR NPS प्लेटफॉर्म म्यूचुअल फंड डिस्ट्रीब्यूटरों को 18 से 85 वर्ष की आयु के निवासी भारतीयों के लिए Rs 200 प्लस टैक्स में, ट्रस्टी बैंक को T+1 सेटलमेंट के साथ NPS खाते खोलने की अनुमति देता है।",
     "why_hi": "म्यूचुअल फंड डिस्ट्रीब्यूटरों के लिए ऑपरेशनल अपडेट।",
     "chips_hi": {
       "फीस": "Rs 200",
       "आयु": "18 से 85"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -67,7 +353,8 @@
     "verbatim": false,
     "src_title": "OCI child preparing for NEET or JEE? What Anushka Rengunthwar (SC, 2023) decided about the 2021 OCI notification and which students it protects",
     "src_summary": "The Supreme Court ruled on 3 February 2023 that the 2021 OCI notification limiting NEET and JEE seats applies prospectively. Here is who it protects and the fee, tax and FEMA rules.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1205,314 +1492,6 @@
     "why_hi": "रियल एस्टेट प्रोजेक्ट के खिलाफ दिवालिया प्रक्रिया शुरू।",
     "chips_hi": {
       "अंतिम तिथि": "11 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.08% lower at 25,648.50 as healthcare gains 1.7%",
-    "summary": "The Nifty 50 closed at 25,648.50 on 3 December 2026, down 21.50 points or 0.08%, as 1,495 NSE stocks fell and 1,245 rose. Healthcare led; PSU banks lagged.",
-    "source": "Oquilia",
-    "published": "2026-12-03T13:38:29.999000+00:00",
-    "ago": "12h",
-    "impact": "Neutral",
-    "why": "Minor market movement",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-03-december-2026",
-    "chips": {
-      "Nifty 50": "25,648.50",
-      "Change": "-0.08%",
-      "Healthcare": "+1.7%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.08% lower at 25,648.50 as healthcare gains 1.7%",
-    "src_summary": "The Nifty 50 closed at 25,648.50 on 3 December 2026, down 21.50 points or 0.08%, as 1,495 NSE stocks fell and 1,245 rose. Healthcare led; PSU banks lagged.",
-    "title_hi": "Nifty 50, 25,648.50 पर 0.08% की गिरावट के साथ बंद हुआ, जबकि healthcare में 1.7% की तेजी रही",
-    "summary_hi": "Nifty 50, 3 December 2026 को 25,648.50 पर बंद हुआ, जो 21.50 अंक या 0.08% नीचे था, क्योंकि NSE के 1,495 शेयर गिरे और 1,245 चढ़े। Healthcare सबसे आगे रहा; PSU banks पीछे रहे।",
-    "why_hi": "मामूली बाजार हलचल",
-    "chips_hi": {
-      "Nifty 50": "25,648.50",
-      "बदलाव": "-0.08%",
-      "Healthcare": "+1.7%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "KARTIKEYA PAPER",
-    "title": "Lucknow's Kartikeya Paper Distributor enters insolvency; claims due by 15 December",
-    "summary": "The NCLT's Allahabad Bench ordered insolvency proceedings against Kartikeya Paper Distributor from 27 November 2026, an IBBI notice says. Creditors must file claims by 15 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-03T13:36:57.570000+00:00",
-    "ago": "12h",
-    "impact": "Negative",
-    "why": "Company faces insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/kartikeya-paper-distributor-insolvency-creditors-claims-deadline",
-    "chips": {
-      "Claim Deadline": "15 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Lucknow's Kartikeya Paper Distributor enters insolvency; claims due by 15 December",
-    "src_summary": "The NCLT's Allahabad Bench ordered insolvency proceedings against Kartikeya Paper Distributor from 27 November 2026, an IBBI notice says. Creditors must file claims by 15 December 2026.",
-    "title_hi": "Lucknow का Kartikeya Paper Distributor इंसॉल्वेंसी में गया",
-    "summary_hi": "NCLT की इलाहाबाद बेंच ने IBBI के नोटिस के अनुसार 27 नवंबर 2026 से Kartikeya Paper Distributor के खिलाफ इंसॉल्वेंसी कार्यवाही का आदेश दिया है। लेनदारों को 15 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
-    "why_hi": "कंपनी को इंसॉल्वेंसी कार्यवाही का सामना करना पड़ा।",
-    "chips_hi": {
-      "दावा समय सीमा": "15 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "MIRADOR",
-    "title": "Mirador Construction enters insolvency; homebuyers must file claims by 10 December",
-    "summary": "The NCLT ordered insolvency proceedings against Mumbai's Mirador Construction from 26 November 2026, an IBBI notice says. Creditors, including homebuyers, must file claims by 10 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-03T13:36:10.447000+00:00",
-    "ago": "12h",
-    "impact": "Negative",
-    "why": "Company faces insolvency proceedings and claims deadline.",
-    "url": "https://www.oquilia.com/news/mirador-construction-insolvency-homebuyers-claims-deadline",
-    "chips": {
-      "Deadline": "10 December"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Mirador Construction enters insolvency; homebuyers must file claims by 10 December",
-    "src_summary": "The NCLT ordered insolvency proceedings against Mumbai's Mirador Construction from 26 November 2026, an IBBI notice says. Creditors, including homebuyers, must file claims by 10 December 2026.",
-    "title_hi": "Mirador Construction दिवालियापन प्रक्रिया में; homebuyers को 10 दिसंबर तक दावे करने होंगे",
-    "summary_hi": "NCLT ने 26 नवंबर 2026 से मुंबई की Mirador Construction के खिलाफ दिवालियापन कार्यवाही का आदेश दिया, IBBI नोटिस कहता है। Homebuyers सहित लेनदारों को 10 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
-    "why_hi": "कंपनी दिवालियापन कार्यवाही और दावों की समयसीमा का सामना कर रही है।",
-    "chips_hi": {
-      "अंतिम तिथि": "10 दिसंबर"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT admits International Amusement to insolvency on Rs 1,004.95 crore claim",
-    "summary": "The NCLT's Principal Bench on 1 December 2026 admitted International Amusement Limited into insolvency on a petition by NARCL, which claims Rs 1,004.95 crore under a loan guarantee.",
-    "source": "Oquilia",
-    "published": "2026-12-03T13:35:36.539000+00:00",
-    "ago": "12h",
-    "impact": "Negative",
-    "why": "Admitted to insolvency over large debt claim.",
-    "url": "https://www.oquilia.com/news/nclt-admits-international-amusement-insolvency-narcl-claim",
-    "chips": {
-      "Claim": "Rs 1,004.95 crore",
-      "Date": "1 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits International Amusement to insolvency on Rs 1,004.95 crore claim",
-    "src_summary": "The NCLT's Principal Bench on 1 December 2026 admitted International Amusement Limited into insolvency on a petition by NARCL, which claims Rs 1,004.95 crore under a loan guarantee.",
-    "title_hi": "NCLT ने 1,004.95 करोड़ रुपये के दावे पर International Amusement को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT कीPrincipal Bench ने 1 दिसंबर 2026 को NARCL की याचिका पर International Amusement Limited को लोन गारंटी के तहत 1,004.95 करोड़ रुपये के दावे पर दिवालिया प्रक्रिया में स्वीकार कर लिया।",
-    "why_hi": "बड़े कर्ज दावे पर दिवालिया प्रक्रिया शुरू।",
-    "chips_hi": {
-      "दावा": "1,004.95 करोड़ रुपये",
-      "तारीख": "1 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "BRIGHTCOM GROUP",
-    "title": "SEBI keeps freeze on Brightcom Group shares after allottee's death",
-    "summary": "SEBI has ordered that its restraint on Brightcom Group shares held by a deceased allottee continues against her legal representative, though the shares may be transmitted subject to the freeze.",
-    "source": "Oquilia",
-    "published": "2026-12-03T12:37:25.908000+00:00",
-    "ago": "13h",
-    "impact": "Neutral",
-    "why": "Regulatory action on shares without immediate fundamental im",
-    "url": "https://www.oquilia.com/news/sebi-brightcom-share-freeze-continues-against-legal-heir",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI keeps freeze on Brightcom Group shares after allottee's death, binds legal heir",
-    "src_summary": "SEBI has ordered that its restraint on Brightcom Group shares held by a deceased allottee continues against her legal representative, though the shares may be transmitted subject to the freeze.",
-    "title_hi": "SEBI ने ऑलॉटी की मौत के बाद Brightcom Group के शेयरों पर रोक जारी रखी",
-    "summary_hi": "SEBI ने आदेश दिया है कि एक मृत ऑलॉटी के पास मौजूद Brightcom Group के शेयरों पर उसका प्रतिबंध उसके कानूनी प्रतिनिधि के खिलाफ जारी रहेगा, हालांकि शेयरों को रोक के अधीन स्थानांतरित किया जा सकता है।",
-    "why_hi": "नियामक कार्रवाई का कोई सीधा असर नहीं।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT admits Basuti Sales and Trading into insolvency; claims due by 15 December",
-    "summary": "The NCLT Mumbai bench has admitted Basuti Sales and Trading Private Limited into insolvency from 1 December 2026, per an IBBI announcement; creditors must file claims by 15 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-03T12:36:30.124000+00:00",
-    "ago": "13h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/nclt-admits-basuti-sales-and-trading-insolvency-claims",
-    "chips": {
-      "Date": "1 December 2026",
-      "Deadline": "15 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Basuti Sales and Trading into insolvency; claims due by 15 December",
-    "src_summary": "The NCLT Mumbai bench has admitted Basuti Sales and Trading Private Limited into insolvency from 1 December 2026, per an IBBI announcement; creditors must file claims by 15 December 2026.",
-    "title_hi": "NCLT ने Basuti Sales and Trading को दिवालिया घोषित किया",
-    "summary_hi": "IBBI की घोषणा के अनुसार, NCLT मुंबई बेंच ने Basuti Sales and Trading Private Limited को 1 दिसंबर 2026 से दिवालिया घोषित कर दिया है; लेनदारों को 15 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
-    "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल।",
-    "chips_hi": {
-      "तारीख": "1 दिसंबर 2026",
-      "अंतिम तिथि": "15 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SEBI eases approval for InvIT conversion and revises sponsor-change exit offer",
-    "summary": "SEBI now counts the 75% unitholder approval for converting a private listed InvIT into a public one against votes cast, and limits sponsor-change exit offers to those who vote against.",
-    "source": "Oquilia",
-    "published": "2026-12-03T12:35:59.599000+00:00",
-    "ago": "13h",
-    "impact": "Positive",
-    "why": "Regulatory easing supports InvIT conversions and exits.",
-    "url": "https://www.oquilia.com/news/sebi-invit-conversion-approval-votes-cast-exit-offer",
-    "chips": {
-      "Approval": "75%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI eases 75% approval for InvIT conversion, revises sponsor-change exit offer",
-    "src_summary": "SEBI now counts the 75% unitholder approval for converting a private listed InvIT into a public one against votes cast, and limits sponsor-change exit offers to those who vote against.",
-    "title_hi": "SEBI ने InvIT कन्वर्जन की मंजूरी आसान की और स्पॉन्सर-बदलाव एग्जिट ऑफर में संशोधन किया",
-    "summary_hi": "SEBI अब प्राइवेट लिस्टेड InvIT को पब्लिक में बदलने के लिए 75% यूनिटधारक की मंजूरी को डाले गए वोटों के आधार पर गिनता है, और स्पॉन्सर-बदलाव एग्जिट ऑफर को विरोध में वोट करने वालों तक सीमित करता है।",
-    "why_hi": "नियामक ढील से InvIT कन्वर्जन को समर्थन मिलता है।",
-    "chips_hi": {
-      "मंजूरी": "75%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Crompton Greaves Consumer says its group CFO has resigned",
-    "summary": "Crompton Greaves Consumer Electricals told the NSE its Group CFO has resigned to pursue other career opportunities. An interim finance head takes charge from 14 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-02T17:46:45.241000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "CFO resignation is a routine corporate change.",
-    "url": "https://www.oquilia.com/news/crompton-greaves-consumer-group-cfo-resigns",
-    "chips": {
-      "Date": "14 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Crompton Greaves Consumer says its group CFO has resigned",
-    "src_summary": "Crompton Greaves Consumer Electricals told the NSE its Group CFO has resigned to pursue other career opportunities. An interim finance head takes charge from 14 December 2026.",
-    "title_hi": "Crompton Greaves Consumer ने कहा कि उसके ग्रुप CFO ने इस्तीफा दे दिया है",
-    "summary_hi": "Crompton Greaves Consumer Electricals ने NSE को बताया कि अन्य करियर अवसरों को आगे बढ़ाने के लिए उसके ग्रुप CFO ने इस्तीफा दे दिया है। एक अंतरिम वित्त प्रमुख 14 December 2026 से कार्यभार संभालेंगे।",
-    "why_hi": "CFO का इस्तीफा एक सामान्य कॉर्पोरिट बदलाव है।",
-    "chips_hi": {
-      "तारीख": "14 December 2026"
     },
     "hi_tries": 0,
     "hi_ver": 2
