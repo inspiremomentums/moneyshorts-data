@@ -1,6 +1,378 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 at 25,921.2 after IT stocks lift Monday session",
+    "summary": "The Nifty 50 closed at 25,921.2 on Monday, 7 December, up 0.87%, as Nifty IT jumped 4.62%. Advances narrowly beat declines, 1,423 to 1,344.",
+    "source": "Oquilia",
+    "published": "2026-12-08T02:33:15.206000+00:00",
+    "ago": "32m",
+    "impact": "Positive",
+    "why": "Index gains led by IT sector surge",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-08-december-2026",
+    "chips": {
+      "Nifty 50": "25,921.2",
+      "Change": "+0.87%",
+      "IT Jump": "+4.62%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,921.2 after IT stocks lift Monday's session",
+    "src_summary": "The Nifty 50 closed at 25,921.2 on Monday, 7 December, up 0.87%, as Nifty IT jumped 4.62%. Advances narrowly beat declines, 1,423 to 1,344.",
+    "title_hi": "प्री-मार्केट: IT शेयरों द्वारा सोमवार के सत्र को उठाने के बाद Nifty 50 25,921.2 पर",
+    "summary_hi": "Nifty 50 सोमवार, 7 दिसंबर को 25,921.2 पर बंद हुआ, जो 0.87% ऊपर था, क्योंकि Nifty IT 4.62% उछल गया। बढ़त ने मामूली रूप से गिरावट को पीछे छोड़ दिया, 1,423 से 1,344।",
+    "why_hi": "IT सेक्टर में तेजी से सूचकांक में बढ़त",
+    "chips_hi": {
+      "Nifty 50": "25,921.2",
+      "बदलाव": "+0.87%",
+      "IT उछाल": "+4.62%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Explaining cash credit as race winnings? Sumati Dayal test",
+    "summary": "Sumati Dayal (SC, 1995) upheld tax on Rs 4.05 lakh of race winnings despite club cheques. How the human probabilities test applies to big credits under Section 68.",
+    "source": "Oquilia",
+    "published": "2026-12-08T00:40:35.657000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Explains tax jurisprudence on cash credits.",
+    "url": "https://www.oquilia.com/news/oquilia-research-sumati-dayal-sc-1995-human-probabilities-test-unexplained-credits",
+    "chips": {
+      "Amount": "Rs 4.05 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Explaining a big cash credit as lottery or race winnings? The 'human probabilities' test from Sumati Dayal (SC, 1995)",
+    "src_summary": "Sumati Dayal (SC, 1995) upheld tax on Rs 4.05 lakh of race winnings despite club cheques. How the human probabilities test applies to big credits under Section 68.",
+    "title_hi": "कैश क्रेडिट को रेस की जीत बताना? Sumati Dayal टेस्ट",
+    "summary_hi": "Sumati Dayal (SC, 1995) ने क्लब के चेकों के बावजूद 4.05 लाख रुपये की रेस की जीत पर टैक्स बरकरार रखा। जानिए कैसे 'मानव संभावनाओं का परीक्षण' Section 68 के तहत बड़े क्रेडिट पर लागू होता है।",
+    "why_hi": "कैश क्रेडिट पर टैक्स कानून की व्याख्या।",
+    "chips_hi": {
+      "राशि": "4.05 लाख रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "GENERALI CENTRAL",
+    "title": "IRDAI fines Generali Central Insurance Rs 1.89 crore over missing appointed actuary",
+    "summary": "IRDAI has imposed a penalty of Rs 1.89 crore on Generali Central Insurance, finding that the insurer carried on business without an appointed actuary, in breach of its actuarial rules.",
+    "source": "Oquilia",
+    "published": "2026-12-07T15:34:08.246000+00:00",
+    "ago": "11h",
+    "impact": "Negative",
+    "why": "Penalty imposed for regulatory breach.",
+    "url": "https://www.oquilia.com/news/irdai-fines-generali-central-insurance-missing-appointed-actuary",
+    "chips": {
+      "Fine": "Rs 1.89 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI fines Generali Central Insurance Rs 1.89 crore over missing appointed actuary",
+    "src_summary": "IRDAI has imposed a penalty of Rs 1.89 crore on Generali Central Insurance, finding that the insurer carried on business without an appointed actuary, in breach of its actuarial rules.",
+    "title_hi": "IRDAI ने Generali Central Insurance पर नियुक्त एक्चुअरी न होने पर 1.89 करोड़ रुपये का जुर्माना लगाया",
+    "summary_hi": "IRDAI ने Generali Central Insurance पर 1.89 करोड़ रुपये का जुर्माना लगाया है, क्योंकि बीमाकर्ता ने अपने एक्चुअरी नियमों का उल्लंघन करते हुए बिना नियुक्त एक्चुअरी के कारोबार चलाया।",
+    "why_hi": "नियामक उल्लंघन के लिए जुर्माना लगाया गया।",
+    "chips_hi": {
+      "जुर्माना": "Rs 1.89 करोड़"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "TECH4BILLION",
+    "title": "NCLT admits Chingari operator Tech4Billion Media into insolvency over music dues",
+    "summary": "The NCLT's Bengaluru bench has admitted Tech4Billion Media, which runs the Chingari video app, into insolvency on a music-licensing creditor's claim of Rs 4.97 crore in unpaid dues.",
+    "source": "Oquilia",
+    "published": "2026-12-07T14:35:51.925000+00:00",
+    "ago": "12h",
+    "impact": "Negative",
+    "why": "Insolvency admission threatens business continuity.",
+    "url": "https://www.oquilia.com/news/nclt-admits-chingari-operator-tech4billion-media-insolvency",
+    "chips": {
+      "Claim Amount": "Rs 4.97 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Chingari operator Tech4Billion Media into insolvency over music dues",
+    "src_summary": "The NCLT's Bengaluru bench has admitted Tech4Billion Media, which runs the Chingari video app, into insolvency on a music-licensing creditor's claim of Rs 4.97 crore in unpaid dues.",
+    "title_hi": "NCLT ने Chingari ऑपरेटर Tech4Billion Media को संगीत बकाये पर दिवालियापन में स्वीकार किया",
+    "summary_hi": "NCLT की बेंगलुरु बेंच ने Chingari वीडियो ऐप चलाने वाली Tech4Billion Media को 4.97 करोड़ रुपये के अवैतनिक बकाये पर एक संगीत-लाइसेंसिंग लेनदार के दावे पर दिवालियापन में स्वीकार कर लिया है।",
+    "why_hi": "दिवालियापन स्वीकार करने से व्यवसाय को खतरा।",
+    "chips_hi": {
+      "दावा राशि": "Rs 4.97 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "SPICE ISLANDS",
+    "title": "SEBI bars 10 in Spice Islands Industries case over alleged share price rigging",
+    "summary": "SEBI has, in an interim order, barred 10 noticees from the securities market and stopped 20 allottees from dealing in Spice Islands Industries shares, citing prima facie findings of manipulation.",
+    "source": "Oquilia",
+    "published": "2026-12-07T14:35:15.474000+00:00",
+    "ago": "12h",
+    "impact": "Negative",
+    "why": "SEBI action over alleged share price rigging.",
+    "url": "https://www.oquilia.com/news/sebi-bars-10-spice-islands-industries-share-price-manipulation",
+    "chips": {
+      "Entities barred": "10",
+      "Allottees stopped": "20"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI bars 10 in Spice Islands Industries case over alleged share price rigging",
+    "src_summary": "SEBI has, in an interim order, barred 10 noticees from the securities market and stopped 20 allottees from dealing in Spice Islands Industries shares, citing prima facie findings of manipulation.",
+    "title_hi": "कथित शेयर मूल्य में हेराफेरी के मामले में SEBI ने Spice Islands Industries के 10 लोगों पर प्रतिबंध लगाया",
+    "summary_hi": "SEBI ने एक अंतरिम आदेश में, प्रथम दृष्टया हेराफेरी के निष्कर्षों का हवाला देते हुए, 10 नोटिस पाने वालों को प्रतिभूति बाजार से प्रतिबंधित कर दिया है और 20 आवंटियों को Spice Islands Industries के शेयरों में कारोबार करने से रोक दिया है।",
+    "why_hi": "कथित शेयर मूल्य हेराफेरी पर SEBI की कार्रवाई।",
+    "chips_hi": {
+      "प्रतिबंधित इकाइयां": "10",
+      "रोके गए आवंटी": "20"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.87% higher at 25,921.20 as Nifty IT jumps 4.62%",
+    "summary": "The Nifty 50 closed at 25,921.20 on 7 December 2026, up 222.30 points or 0.87%, led by IT stocks. On NSE, 1,423 stocks advanced and 1,344 declined.",
+    "source": "Oquilia",
+    "published": "2026-12-07T13:38:30.328000+00:00",
+    "ago": "13h",
+    "impact": "Positive",
+    "why": "Indices closed higher led by IT stocks.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-07-december-2026",
+    "chips": {
+      "Nifty 50": "25,921.20",
+      "Gain": "0.87%",
+      "Nifty IT": "4.62%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.87% higher at 25,921.20 as Nifty IT jumps 4.62%",
+    "src_summary": "The Nifty 50 closed at 25,921.20 on 7 December 2026, up 222.30 points or 0.87%, led by IT stocks. On NSE, 1,423 stocks advanced and 1,344 declined.",
+    "title_hi": "Nifty IT में 4.62% की उछाल के साथ Nifty 50, 0.87% बढ़कर 25,921.20 पर बंद हुआ",
+    "summary_hi": "IT शेयरों के नेतृत्व में Nifty 50, 7 दिसंबर 2026 को 222.30 अंक या 0.87% की बढ़त के साथ 25,921.20 पर बंद हुआ। NSE पर 1,423 शेयर चढ़े और 1,344 गिरे।",
+    "why_hi": "IT शेयरों के दम पर सूचकांक बढ़े।",
+    "chips_hi": {
+      "Nifty 50": "25,921.20",
+      "बढ़ت": "0.87%",
+      "Nifty IT": "4.62%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "EWYNDOTHA INFRA",
+    "title": "NCLT Bengaluru admits Ewyndotha Infra Ventures into insolvency over unpaid loan",
+    "summary": "The NCLT's Bengaluru Bench admitted Ewyndotha Infra Ventures into insolvency on 4 December 2026, holding that it had not repaid a Rs 2.36 crore loan, per the order.",
+    "source": "Oquilia",
+    "published": "2026-12-07T13:36:18.600000+00:00",
+    "ago": "13h",
+    "impact": "Negative",
+    "why": "Insolvency admission indicates financial distress and unpaid",
+    "url": "https://www.oquilia.com/news/nclt-bengaluru-admits-ewyndotha-infra-ventures-insolvency",
+    "chips": {
+      "Loan amount": "Rs 2.36 crore",
+      "Date": "4 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Bengaluru admits Ewyndotha Infra Ventures into insolvency over unpaid loan",
+    "src_summary": "The NCLT's Bengaluru Bench admitted Ewyndotha Infra Ventures into insolvency on 4 December 2026, holding that it had not repaid a Rs 2.36 crore loan, per the order.",
+    "title_hi": "NCLT Bengaluru ने Ewyndotha Infra Ventures को चुकाए गए कर्ज पर दिवालियापन में स्वीकार किया",
+    "summary_hi": "NCLT की Bengaluru बेंच ने आदेश के अनुसार 4 December 2026 को Ewyndotha Infra Ventures को दिवालियापन में स्वीकार किया, यह मानते हुए कि उसने Rs 2.36 crore का कर्ज नहीं चुकाया था।",
+    "why_hi": "दिवालियापन स्वीकार करना वित्तीय संकट और कर्ज न चुकाना दिखाता है।",
+    "chips_hi": {
+      "कर्ज राशि": "Rs 2.36 crore",
+      "तारीख": "4 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "FUTURE CORPORATE",
+    "title": "NCLT Mumbai approves Standard Capital plan for Future Corporate Resources",
+    "summary": "The NCLT's Mumbai Bench approved Standard Capital Markets' resolution plan for Future Corporate Resources, a company with admitted claims of Rs 2,658.87 crore, per the order.",
+    "source": "Oquilia",
+    "published": "2026-12-07T13:36:13.943000+00:00",
+    "ago": "13h",
+    "impact": "Positive",
+    "why": "Resolution plan approved for company",
+    "url": "https://www.oquilia.com/news/nclt-mumbai-approves-standard-capital-plan-future-corporate-resources",
+    "chips": {
+      "Admitted claims": "Rs 2,658.87 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Mumbai approves Standard Capital plan for Future Corporate Resources",
+    "src_summary": "The NCLT's Mumbai Bench approved Standard Capital Markets' resolution plan for Future Corporate Resources, a company with admitted claims of Rs 2,658.87 crore, per the order.",
+    "title_hi": "NCLT Mumbai ने Future Corporate Resources के लिए Standard Capital की योजना को मंजूरी दी",
+    "summary_hi": "आदेश के अनुसार, NCLT की मुंबई बेंच ने Future Corporate Resources के लिए Standard Capital Markets की समाधान योजना को मंजूरी दे दी, जिस पर 2,658.87 करोड़ रुपये के दावे स्वीकृत हैं।",
+    "why_hi": "कंपनी के लिए समाधान योजना स्वीकृत",
+    "chips_hi": {
+      "स्वीकृत दावे": "Rs 2,658.87 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "ADINATH PORT AND",
+    "title": "Kolkata's Adinath Port and Logistics enters insolvency; claims due by 10 December",
+    "summary": "The NCLT Kolkata Bench has ordered insolvency proceedings against Adinath Port And Logistics Private Limited from 26 November 2026. Creditors must file claims by 10 December 2026, per the announcement.",
+    "source": "Oquilia",
+    "published": "2026-12-07T12:36:54.365000+00:00",
+    "ago": "14h",
+    "impact": "Negative",
+    "why": "Company entered insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/adinath-port-and-logistics-insolvency-creditors-claims",
+    "chips": {
+      "Claim Deadline": "10 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Kolkata's Adinath Port and Logistics enters insolvency; claims due by 10 December",
+    "src_summary": "The NCLT Kolkata Bench has ordered insolvency proceedings against Adinath Port And Logistics Private Limited from 26 November 2026. Creditors must file claims by 10 December 2026, per the announcement.",
+    "title_hi": "Kolkata का Adinath Port and Logistics दिवालियापन में गया; 10 December तक दावे मांगे",
+    "summary_hi": "NCLT Kolkata Bench ने 26 November 2026 से Adinath Port And Logistics Private Limited के खिलाफ दिवालियापन कार्यवाही का आदेश दिया है। घोषणा के अनुसार, लेनदारों को 10 December 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी दिवालियापन कार्यवाही में गई।",
+    "chips_hi": {
+      "दावा समय सीमा": "10 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SATYAM DESIGNERS",
+    "title": "Surat's Satyam Designers enters insolvency; creditors must file claims by 17 December",
+    "summary": "The NCLT Ahmedabad Bench has admitted Satyam Designers Private Limited, Surat, into insolvency from 3 December 2026. Its creditors must file claims by 17 December 2026, per the public announcement.",
+    "source": "Oquilia",
+    "published": "2026-12-07T12:36:16.347000+00:00",
+    "ago": "14h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/satyam-designers-surat-insolvency-creditors-claims",
+    "chips": {
+      "Deadline": "17 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Surat's Satyam Designers enters insolvency; creditors must file claims by 17 December",
+    "src_summary": "The NCLT Ahmedabad Bench has admitted Satyam Designers Private Limited, Surat, into insolvency from 3 December 2026. Its creditors must file claims by 17 December 2026, per the public announcement.",
+    "title_hi": "Surat की Satyam Designers दिवालियापन में दाखिल; लेनदारों को 17 December तक दावे दाखिल करने होंगे",
+    "summary_hi": "NCLT Ahmedabad Bench ने Surat की Satyam Designers Private Limited को 3 December 2026 से दिवालियापन में स्वीकार कर लिया है। सार्वजनिक घोषणा के अनुसार, इसके लेनदारों को 17 December 2026 तक अपने दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी दिवालियापन प्रक्रिया में दाखिल।",
+    "chips_hi": {
+      "अंतिम तिथि": "17 December 2026"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
     "title": "NRI landlord who wants the shop or house back: Baldev Singh Bajwa SC 2005 on Section 13-B fast-track eviction in Punjab and Chandigarh",
@@ -29,7 +401,8 @@
     "verbatim": false,
     "src_title": "NRI landlord who wants the shop or house back: Baldev Singh Bajwa (SC, 2005) on the Section 13-B fast-track eviction in Punjab and Chandigarh",
     "src_summary": "Baldev Singh Bajwa (SC, 5 October 2005): an NRI landlord in Punjab can evict a tenant once in a lifetime under Section 13-B, need not return permanently, and must not sell or re-let for 5 years.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -61,7 +434,8 @@
     "verbatim": false,
     "src_title": "MTNL discloses Rs 9,890 crore default on loans from seven public sector banks",
     "src_summary": "MTNL said in a filing with the National Stock Exchange that it remained in default on principal and interest owed to seven banks, with Rs 9,890.35 crore outstanding as on 30 November 2026.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -97,7 +471,9 @@
     "why_hi": "कई उपभोक्ता आयोग विवाद मामले हारे।",
     "chips_hi": {
       "विवाद": "5"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -135,7 +511,9 @@
     "chips_hi": {
       "इस्तीफे की तारीख": "5 दिसंबर 2026",
       "कार्यमुक्त तिथि": "8 जनवरी 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -171,7 +549,9 @@
     "why_hi": "वैश्विक उत्पाद पोर्टफोलियो का विस्तार।",
     "chips_hi": {
       "उत्पाद": "RGB-17"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -209,7 +589,9 @@
     "chips_hi": {
       "फ्रेश इश्यू": "Rs 425 करोड़",
       "तारीख": "Dec 11"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -242,7 +624,7 @@
     "verbatim": false,
     "src_title": "Pre-market: Nifty 50 starts the week at 25,698.90 after a 0.2% Friday gain",
     "src_summary": "The Nifty 50 closed at 25,698.90 on Friday, up 0.2%, as Nifty Bank rose 1.33%, but 1,559 stocks fell against 1,190 that rose and smallcaps lost 0.2%.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "प्री-मार्केट: Nifty 50 ने शुक्रवार को 0.2% की बढ़त के बाद 25,698.90 पर सप्ताह की शुरुआत की",
     "summary_hi": "Nifty 50 शुक्रवार को 0.2% की बढ़त के साथ 25,698.90 पर बंद हुआ, क्योंकि Nifty Bank 1.33% बढ़ा, लेकिन 1,190 शेयरों के बढ़ने के मुकाबले 1,559 शेयर गिरे और स्मॉलकैप में 0.2% की गिरावट आई।",
     "why_hi": "बाजार की चाल में कोई स्पष्ट फंडामेंटल दिशा नहीं है",
@@ -250,7 +632,8 @@
       "Nifty 50": "25,698.90",
       "शुक्रवार की बढ़त": "0.2%",
       "Nifty Bank": "1.33%"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -282,7 +665,8 @@
     "verbatim": false,
     "src_title": "Short-deducted TDS but the payee paid tax? Hindustan Coca Cola (SC, 2007) on why the department cannot collect the same tax twice",
     "src_summary": "Short-deducted TDS but the payee already paid tax on the income? The Supreme Court in Hindustan Coca Cola (2007) barred a second recovery, but interest under Section 201(1A) still applies.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -353,7 +737,7 @@
     "verbatim": false,
     "src_title": "OCI child preparing for NEET or JEE? What Anushka Rengunthwar (SC, 2023) decided about the 2021 OCI notification and which students it protects",
     "src_summary": "The Supreme Court ruled on 3 February 2023 that the 2021 OCI notification limiting NEET and JEE seats applies prospectively. Here is who it protects and the fee, tax and FEMA rules.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1113,387 +1497,6 @@
     "src_title": "Opening an NPS account with just your CKYC number or bank KYC: PFRDA's revised onboarding rules and the new short SRF",
     "src_summary": "PFRDA's 17 October 2025 circular lets you open an NPS account with a 14-digit CKYC number or bank KYC and no extra documents. The 11 KYC routes, the short SRF and exit tax explained.",
     "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "RBM INFRACON",
-    "title": "RBM Infracon auditor quits citing lack of explanation on certain transactions",
-    "summary": "RBM Infracon said in an NSE filing that its statutory auditor resigned, citing the management's failure to explain certain transactions, and that it has appointed a new auditor.",
-    "source": "Oquilia",
-    "published": "2026-12-04T09:46:21.723000+00:00",
-    "ago": "4h",
-    "impact": "Negative",
-    "why": "Auditor resignation raises corporate governance concerns.",
-    "url": "https://www.oquilia.com/news/rbm-infracon-statutory-auditor-resigns-citing-unexplained-transactions",
-    "chips": {},
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBM Infracon auditor quits citing lack of explanation on certain transactions",
-    "src_summary": "RBM Infracon said in an NSE filing that its statutory auditor resigned, citing the management's failure to explain certain transactions, and that it has appointed a new auditor.",
-    "title_hi": "RBM Infracon के ऑडिटर ने कुछ लेनदेन पर स्पष्टीकरण की कमी का हवाला देते हुए इस्तीफा दिया",
-    "summary_hi": "RBM Infracon ने एक NSE फाइलिंग में कहा कि उसके वैधानिक ऑडिटर ने प्रबंधन द्वारा कुछ लेनदेन स्पष्ट करने में विफलता का हवाला देते हुए इस्तीफा दे दिया है, और उसने एक नए ऑडिटर की नियुक्ति की है।",
-    "why_hi": "ऑडिटर का इस्तीफा कॉर्पोरेट प्रशासन चिंताएं बढ़ाता है।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI adds Currency Declaration Form to FEMA rules in 2026",
-    "summary": "RBI's FEMA 6 (R)/(5)/2026-RB added the Currency Declaration Form to FEMA rules from February 24, 2026. NRIs carrying over US$ 5,000 in notes or US$ 10,000 in all must declare.",
-    "source": "Oquilia",
-    "published": "2026-12-04T09:05:30.291000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Regulatory update for foreign currency carriers.",
-    "url": "https://www.oquilia.com/news/oquilia-research-currency-declaration-form-annex-fema-6r-2026",
-    "chips": {
-      "Notes limit": "US$ 5,000",
-      "Total limit": "US$ 10,000"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Landing in India with dollars: the Currency Declaration Form RBI wrote into FEMA rules in 2026",
-    "src_summary": "RBI's FEMA 6 (R)/(5)/2026-RB added the Currency Declaration Form to FEMA rules from February 24, 2026. NRIs carrying over US$ 5,000 in notes or US$ 10,000 in all must declare.",
-    "title_hi": "RBI ने 2026 के FEMA नियमों में Currency Declaration Form जोड़ा",
-    "summary_hi": "RBI के FEMA 6 (R)/(5)/2026-RB ने 24 फरवरी 2026 से FEMA नियमों में Currency Declaration Form जोड़ दिया है। 5,000 अमेरिकी डॉलर से अधिक नोट या कुल 10,000 अमेरिकी डॉलर ले जाने वाले NRI को घोषणा करनी होगी।",
-    "why_hi": "विदेशी मुद्रा वाहकों के लिए विनियामक अपडेट।",
-    "chips_hi": {
-      "नोट्स सीमा": "US$ 5,000",
-      "कुल सीमा": "US$ 10,000"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Onion wholesale prices fall about 41% in a month as kharif crop arrives: Centre",
-    "summary": "The all-India average mandi price of onion fell from Rs 4,656 to Rs 2,745 per quintal over the past month, the Consumer Affairs Ministry said on 4 December 2026, as fresh kharif onions reached markets.",
-    "source": "Oquilia",
-    "published": "2026-12-04T08:35:03.472000+00:00",
-    "ago": "5h",
-    "impact": "Positive",
-    "why": "Lower onion prices reduce food inflation pressures.",
-    "url": "https://www.oquilia.com/news/onion-wholesale-prices-fall-41-percent-kharif-arrivals",
-    "chips": {
-      "Price Fall": "41%",
-      "Current Price": "Rs 2,745/quintal"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Onion wholesale prices fall about 41% in a month as kharif crop arrives: Centre",
-    "src_summary": "The all-India average mandi price of onion fell from Rs 4,656 to Rs 2,745 per quintal over the past month, the Consumer Affairs Ministry said on 4 December 2026, as fresh kharif onions reached markets.",
-    "hi_tries": 0,
-    "title_hi": "खरीफ फसल के आने से एक महीने में प्याज के थोक भाव लगभग 41% गिरे: केंद्र",
-    "summary_hi": "उपभोक्ता मामलों के मंत्रालय ने 4 दिसंबर 2026 को बताया कि ताजे खरीफ प्याज के बाजारों में पहुंचने से पिछले एक महीने में प्याज की अखिल भारतीय औसत मंडी कीमत 4,656 रुपये से घटकर 2,745 रुपये प्रति क्विंटल हो गई है।",
-    "why_hi": "प्याज की कम कीमतें खाद्य मुद्रास्फीति के दबाव को कम करती हैं।",
-    "chips_hi": {
-      "मूलме में गिरावट": "41%",
-      "वर्तमान कीमत": "Rs 2,745/quintal"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "VESUVIUS INDIA",
-    "title": "Vesuvius India managing director resigns, citing personal reasons",
-    "summary": "Vesuvius India said in a filing with the National Stock Exchange that its managing director has resigned with effect from 31 December 2026, citing personal reasons, and named a successor.",
-    "source": "Oquilia",
-    "published": "2026-12-04T07:46:27.577000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Leadership change with a successor already named.",
-    "url": "https://www.oquilia.com/news/vesuvius-india-managing-director-resigns-personal-reasons",
-    "chips": {
-      "Effective Date": "31 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Vesuvius India managing director resigns, citing personal reasons",
-    "src_summary": "Vesuvius India said in a filing with the National Stock Exchange that its managing director has resigned with effect from 31 December 2026, citing personal reasons, and named a successor.",
-    "title_hi": "Vesuvius India के प्रबंध निदेशक ने व्यक्तिगत कारणों का हवाला देते हुए इस्तीफा दिया",
-    "summary_hi": "Vesuvius India ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा कि उसके प्रबंध निदेशक ने 31 दिसंबर 2026 से व्यक्तिगत कारणों का हवाला देते हुए इस्तीफा दे दिया है और एक उत्तराधिकारी की घोषणा की है।",
-    "why_hi": "नेतृत्व में बदलाव और उत्तराधिकारी की घोषणा।",
-    "chips_hi": {
-      "प्रभावी तिथि": "31 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI lets NRIs and OCIs invest in all FPI-eligible corporate bonds without limits",
-    "summary": "The RBI said on 4 December 2026 that NRIs and OCIs will be able to invest in all corporate debt securities eligible for foreign portfolio investors, without investment limits.",
-    "source": "Oquilia",
-    "published": "2026-12-04T05:34:51.844000+00:00",
-    "ago": "8h",
-    "impact": "Positive",
-    "why": "Boosts foreign capital inflow into corporate bonds.",
-    "url": "https://www.oquilia.com/news/rbi-lets-nris-ocis-invest-in-corporate-bonds-without-limits",
-    "chips": {
-      "Date": "4 December 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": true,
-    "src_title": "RBI lets NRIs and OCIs invest in all FPI-eligible corporate bonds without limits",
-    "src_summary": "The RBI said on 4 December 2026 that NRIs and OCIs will be able to invest in all corporate debt securities eligible for foreign portfolio investors, without investment limits.",
-    "title_hi": "RBI ने NRIs और OCIs को बिना किसी सीमा के सभी FPI-योग्य कॉर्पोरेट बॉन्ड में निवेश करने की अनुमति दी",
-    "summary_hi": "RBI ने 4 December 2026 को कहा कि NRIs और OCIs निवेश सीमा के बिना, विदेशी पोर्टफोलियो निवेशकों के लिए योग्य सभी कॉर्पोरेट ऋण प्रतिभूतियों में निवेश करने में सक्षम होंगे।",
-    "why_hi": "कॉर्पोरेट बॉन्ड में विदेशी पूंजी का प्रवाह बढ़ता है।",
-    "chips_hi": {
-      "तारीख": "4 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI raises repo rate by 50 basis points to 6%",
-    "summary": "The RBI's Monetary Policy Committee raised the repo rate by 50 basis points to 6.00 per cent on 4 December 2026 and kept its stance of calibrated tightening.",
-    "source": "Oquilia",
-    "published": "2026-12-04T05:33:59.968000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Higher interest rates increase borrowing costs.",
-    "url": "https://www.oquilia.com/news/rbi-raises-repo-rate-50-basis-points-to-6-per-cent",
-    "chips": {
-      "Repo Rate": "6%",
-      "Rate Hike": "50 bps"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI raises repo rate by 50 basis points to 6% as inflation crosses 6%",
-    "src_summary": "The RBI's Monetary Policy Committee raised the repo rate by 50 basis points to 6.00 per cent on 4 December 2026 and kept its stance of calibrated tightening.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "IDFC FIRST BANK",
-    "title": "IDFC First Bank board approves Rs 7,500 crore preferential issue",
-    "summary": "IDFC First Bank said its board approved a preferential issue of equity shares and warrants of up to Rs 7,500 crore at Rs 84.09 each, with ADIA, CPP Investments, Warburg Pincus, LIC and NPS Trust taking part.",
-    "source": "Oquilia",
-    "published": "2026-12-04T03:46:17.372000+00:00",
-    "ago": "1d",
-    "impact": "Positive",
-    "why": "Capital infusion strengthens bank balance sheet.",
-    "url": "https://www.oquilia.com/news/idfc-first-bank-rs-7500-crore-preferential-issue",
-    "chips": {
-      "Issue Size": "Rs 7,500 crore",
-      "Issue Price": "Rs 84.09"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IDFC First Bank board approves Rs 7,500 crore preferential issue to five investors",
-    "src_summary": "IDFC First Bank said its board approved a preferential issue of equity shares and warrants of up to Rs 7,500 crore at Rs 84.09 each, with ADIA, CPP Investments, Warburg Pincus, LIC and NPS Trust taking part.",
-    "title_hi": "IDFC First Bank बोर्ड ने 7,500 करोड़ रुपये के प्रेफरेंशियल इश्यू को मंजूरी दी",
-    "summary_hi": "IDFC First Bank ने कहा कि उसके बोर्ड ने ADIA, CPP Investments, Warburg Pincus, LIC और NPS Trust की भागीदारी के साथ 84.09 रुपये प्रति शेयर की दर से 7,500 करोड़ रुपये तक के इक्विटी शेयरों और वारंट के प्रेफरेंशियल इश्यू को मंजूरी दे दी है।",
-    "why_hi": "पूंजी निवेश से बैंक की स्थिति मजबूत होगी।",
-    "chips_hi": {
-      "इश्यू साइज": "Rs 7,500 करोड़",
-      "इश्यू कीमत": "Rs 84.09"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Dispute Resolution Committee route under section 379 for additions below Rs 10 lakh",
-    "summary": "Section 379 of the Income Tax Act, 2025 keeps the Dispute Resolution Committee for additions below Rs 10 lakh and returned income below Rs 50 lakh. Who qualifies, and which Act applies.",
-    "source": "Oquilia",
-    "published": "2026-12-04T00:40:28.586000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Procedural tax rule with no fundamental change.",
-    "url": "https://www.oquilia.com/news/oquilia-research-dispute-resolution-committee-section-379-small-taxpayers-10-lakh-50-lakh",
-    "chips": {
-      "Addition limit": "Rs 10 lakh",
-      "Income limit": "Rs 50 lakh"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Dispute Resolution Committee: the small-taxpayer route under section 379 if the addition is below Rs 10 lakh",
-    "src_summary": "Section 379 of the Income Tax Act, 2025 keeps the Dispute Resolution Committee for additions below Rs 10 lakh and returned income below Rs 50 lakh. Who qualifies, and which Act applies.",
-    "title_hi": "10 लाख रुपये से कम की additions के लिए section 379 के तहत Dispute Resolution Committee रूट",
-    "summary_hi": "Income Tax Act, 2025 का section 379, 10 लाख रुपये से कम की additions और 50 लाख रुपये से कम की returned income के लिए Dispute Resolution Committee को बनाए रखता है। कौन योग्य है और कौन सा Act लागू होता है।",
-    "why_hi": "बुनियादी बदलाव के बिना प्रक्रियात्मक कर नियम।",
-    "chips_hi": {
-      "Addition सीमा": "Rs 10 lakh",
-      "Income सीमा": "Rs 50 lakh"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "ADINATH PORT AND",
-    "title": "NCLT Kolkata admits Adinath Port and Logistics into insolvency on Srei plea",
-    "summary": "The NCLT's Kolkata bench has admitted Adinath Port and Logistics into insolvency on Srei Equipment Finance's plea over a default of about Rs 352.14 crore, the tribunal's 26 November 2026 order shows.",
-    "source": "Oquilia",
-    "published": "2026-12-03T14:35:53.560000+00:00",
-    "ago": "11h",
-    "impact": "Negative",
-    "why": "Insolvency admission pressures the company.",
-    "url": "https://www.oquilia.com/news/nclt-kolkata-admits-adinath-port-logistics-insolvency-srei",
-    "chips": {
-      "Default": "Rs 352.14 crore",
-      "Date": "26 November 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Kolkata admits Adinath Port and Logistics into insolvency on Srei plea",
-    "src_summary": "The NCLT's Kolkata bench has admitted Adinath Port and Logistics into insolvency on Srei Equipment Finance's plea over a default of about Rs 352.14 crore, the tribunal's 26 November 2026 order shows.",
-    "title_hi": "NCLT कोलकाता ने Srei की याचिका पर Adinath Port and Logistics को दिवालिया घोषित किया",
-    "summary_hi": "ट्रिब्यूनल के 26 नवंबर 2026 के आदेश के अनुसार, NCLT की कोलकाता बेंच ने Srei Equipment Finance की याचिका पर Adinath Port and Logistics को लगभग 352.14 करोड़ रुपये के डिफॉल्ट पर दिवालिया प्रक्रिया में स्वीकार कर लिया है।",
-    "why_hi": "दिवालिया प्रक्रिया से कंपनी पर दबाव।",
-    "chips_hi": {
-      "डिफॉल्ट": "Rs 352.14 करोड़",
-      "तारीख": "26 नवंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SRS REAL ESTATE",
-    "title": "SRS Real Estate's Palwal housing project enters insolvency, claims due 11 December",
-    "summary": "According to an IBBI public announcement, the NCLT has started insolvency proceedings against SRS Real Estate limited to its Palwal affordable housing project. Creditors must file claims by 11 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-03T14:35:24.366000+00:00",
-    "ago": "11h",
-    "impact": "Negative",
-    "why": "Insolvency proceedings started against real estate project.",
-    "url": "https://www.oquilia.com/news/srs-real-estate-palwal-housing-project-insolvency-claims",
-    "chips": {
-      "Deadline": "11 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SRS Real Estate's Palwal housing project enters insolvency, claims due 11 December",
-    "src_summary": "According to an IBBI public announcement, the NCLT has started insolvency proceedings against SRS Real Estate limited to its Palwal affordable housing project. Creditors must file claims by 11 December 2026.",
-    "title_hi": "SRS Real Estate का पलवल हाउसिंग प्रोजेक्ट दिवालिया प्रक्रिया में गया",
-    "summary_hi": "IBBI की सार्वजनिक घोषणा के अनुसार, NCLT ने SRS Real Estate के पलवल किफायती आवास प्रोजेक्ट के खिलाफ दिवालिया प्रक्रिया शुरू कर दी है। लेनदारों को 11 December 2026 तक दावे दाखिल करने होंगे।",
-    "why_hi": "रियल एस्टेट प्रोजेक्ट के खिलाफ दिवालिया प्रक्रिया शुरू।",
-    "chips_hi": {
-      "अंतिम तिथि": "11 December 2026"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
