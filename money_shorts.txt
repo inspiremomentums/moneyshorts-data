@@ -3,6 +3,358 @@
     "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
+    "title": "NSE to lift trading suspension on Arcotech shares from 16 December 2026",
+    "summary": "NSE said trading in Arcotech Limited shares, suspended since February 2021 over a listing-rule lapse, will resume on 16 December 2026 after the company applied and complied.",
+    "source": "Oquilia",
+    "published": "2026-12-08T15:33:43.125000+00:00",
+    "ago": "1h",
+    "impact": "Positive",
+    "why": "Trading suspension to be lifted.",
+    "url": "https://www.oquilia.com/news/nse-revokes-trading-suspension-arcotech-shares",
+    "chips": {
+      "Resume Date": "16 December 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NSE to lift trading suspension on Arcotech shares from 16 December 2026",
+    "src_summary": "NSE said trading in Arcotech Limited shares, suspended since February 2021 over a listing-rule lapse, will resume on 16 December 2026 after the company applied and complied.",
+    "title_hi": "NSE 16 दिसंबर 2026 से Arcotech के शेयरों पर ट्रेडिंग सस्पेंशन हटाएगा",
+    "summary_hi": "NSE ने कहा कि लिस्टिंग-नियम उल्लंघन के कारण फरवरी 2021 से सस्पेंड Arcotech Limited के शेयरों में ट्रेडिंग, कंपनी के आवेदन और अनुपालन के बाद 16 दिसंबर 2026 को फिर से शुरू होगी।",
+    "why_hi": "ट्रेडिंग सस्पेंशन हटाया जाएगा।",
+    "chips_hi": {
+      "फिर से शुरू होने की ": "16 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "HINDWARE HOME",
+    "title": "NSE to suspend trading in Hindware Home Innovation shares from 11 December",
+    "summary": "The National Stock Exchange will suspend trading in Hindware Home Innovation's equity shares from 11 December 2026, citing a scheme of arrangement, according to an NSE circular.",
+    "source": "Oquilia",
+    "published": "2026-12-08T14:34:35.909000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Trading suspension disrupts liquidity and investor access.",
+    "url": "https://www.oquilia.com/news/nse-suspends-trading-hindware-home-innovation-shares-scheme-of-arrangement",
+    "chips": {
+      "Suspension Date": "11 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NSE to suspend trading in Hindware Home Innovation shares from 11 December",
+    "src_summary": "The National Stock Exchange will suspend trading in Hindware Home Innovation's equity shares from 11 December 2026, citing a scheme of arrangement, according to an NSE circular.",
+    "title_hi": "NSE 11 दिसंबर से Hindware Home Innovation के शेयरों में ट्रेडिंग निलंबित करेगा",
+    "summary_hi": "NSE सर्कुलर के अनुसार, नेशनल स्टॉक एक्सचेंज अरेंजमेंट की योजना का हवाला देते हुए 11 दिसंबर 2026 से Hindware Home Innovation के इक्विटी शेयरों में ट्रेडिंग निलंबित कर देगा।",
+    "why_hi": "ट्रेडिंग निलंबन से तरलता प्रभावित होती है।",
+    "chips_hi": {
+      "निलंबन तिथि": "11 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.05% higher at 25,935.35 as midcaps gain 0.83%",
+    "summary": "The Nifty 50 closed at 25,935.35 on 8 December 2026, up 14.15 points or 0.05%, as 1,447 NSE stocks rose and 1,305 fell; the NIFTY Midcap 100 gained 0.83%.",
+    "source": "Oquilia",
+    "published": "2026-12-08T13:38:19.151000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Market closed marginally higher with mixed movement.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026",
+    "chips": {
+      "Nifty 50": "25,935.35",
+      "Change": "0.05%",
+      "Midcap Gain": "0.83%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.05% higher at 25,935.35 as midcaps gain 0.83%",
+    "src_summary": "The Nifty 50 closed at 25,935.35 on 8 December 2026, up 14.15 points or 0.05%, as 1,447 NSE stocks rose and 1,305 fell; the NIFTY Midcap 100 gained 0.83%.",
+    "title_hi": "Nifty 50 0.05% की बढ़त के साथ 25,935.35 पर बंद, midcaps में 0.83% की तेजी",
+    "summary_hi": "8 December 2026 को Nifty 50, 14.15 अंक या 0.05% बढ़कर 25,935.35 पर बंद हुआ, क्योंकि 1,447 NSE शेयर बढ़े और 1,305 गिरे; NIFTY Midcap 100 में 0.83% की तेजी आई।",
+    "why_hi": "बाजार मामूली बढ़त के साथ बंद हुआ।",
+    "chips_hi": {
+      "Nifty 50": "25,935.35",
+      "बदलाव": "0.05%",
+      "Midcap तेजी": "0.83%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "HALDIA COKE",
+    "title": "NCLT admits Haldia Coke and four subsidiaries into one consolidated insolvency process",
+    "summary": "The NCLT's Special Bench in Chennai admitted Haldia Coke and Chemicals and four wholly owned subsidiaries into insolvency on 7 December 2026 and ordered the five cases to run together.",
+    "source": "Oquilia",
+    "published": "2026-12-08T13:34:06.575000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Subsidiaries admitted into insolvency process.",
+    "url": "https://www.oquilia.com/news/nclt-admits-haldia-coke-group-consolidated-insolvency",
+    "chips": {
+      "Date": "7 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": true,
+    "src_title": "NCLT admits Haldia Coke and four subsidiaries into one consolidated insolvency process",
+    "src_summary": "The NCLT's Special Bench in Chennai admitted Haldia Coke and Chemicals and four wholly owned subsidiaries into insolvency on 7 December 2026 and ordered the five cases to run together.",
+    "hi_tries": 1,
+    "title_hi": "NCLT ने Haldia Coke और चार सहायक कंपनियों को एक समेकित दिवाला प्रक्रिया में शामिल किया",
+    "summary_hi": "NCLT की चेन्नई स्थित स्पेशल बेंच ने 7 December 2026 को Haldia Coke and Chemicals और चार पूर्ण स्वामित्व वाली सहायक कंपनियों को दिवाला प्रक्रिया में शामिल किया और पांचों मामलों को एक साथ चलाने का आदेश दिया।",
+    "why_hi": "सहायक कंपनियों को दिवाला प्रक्रिया में शामिल किया गया।",
+    "chips_hi": {
+      "तारीख": "7 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "AVA",
+    "title": "NCLT admits AVA Merchandising Solutions into insolvency; claims due 15 December",
+    "summary": "The NCLT's Principal Bench in New Delhi has admitted AVA Merchandising Solutions into insolvency from 1 December 2026, per an IBBI notice; creditors must file claims by 15 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-08T12:35:39.514000+00:00",
+    "ago": "4h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/nclt-admits-ava-merchandising-solutions-insolvency-claims",
+    "chips": {
+      "Claim date": "15 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits AVA Merchandising Solutions into insolvency; claims due 15 December",
+    "src_summary": "The NCLT's Principal Bench in New Delhi has admitted AVA Merchandising Solutions into insolvency from 1 December 2026, per an IBBI notice; creditors must file claims by 15 December 2026.",
+    "title_hi": "NCLT ने AVA Merchandising Solutions को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की नई दिल्ली स्थित प्रिंसिपल बेंच ने 1 दिसंबर 2026 से AVA Merchandising Solutions को दिवालिया प्रक्रिया में स्वीकार कर लिया है, IBBI नोटिस के अनुसार; लेनदारों को 15 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी दिवालिया प्रक्रिया में स्वीकार की गई।",
+    "chips_hi": {
+      "दावा तिथि": "15 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI proposes one framework for how lenders disclose loan interest rates",
+    "summary": "The RBI on 8 December 2026 issued draft directions for a harmonised framework on disclosure of interest rates on loans by all regulated lenders, and invited public comments by 29 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-08T11:35:16.662000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Regulatory update with unclear impact.",
+    "url": "https://www.oquilia.com/news/rbi-draft-directions-disclosure-interest-rates-loans",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI proposes one framework for how lenders disclose loan interest rates",
+    "src_summary": "The RBI on 8 December 2026 issued draft directions for a harmonised framework on disclosure of interest rates on loans by all regulated lenders, and invited public comments by 29 December 2026.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "IRIS RegTech independent director resigns, citing limits on directorships",
+    "summary": "IRIS RegTech Solutions said in a filing with the National Stock Exchange that an independent director resigned on 7 December 2026, citing SEBI's limits on directorships.",
+    "source": "Oquilia",
+    "published": "2026-12-08T10:46:09.927000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Routine resignation due to regulatory directorship limits.",
+    "url": "https://www.oquilia.com/news/iris-regtech-independent-director-resigns-directorship-limits",
+    "chips": {
+      "Resignation Date": "7 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRIS RegTech independent director resigns, citing limits on directorships",
+    "src_summary": "IRIS RegTech Solutions said in a filing with the National Stock Exchange that an independent director resigned on 7 December 2026, citing SEBI's limits on directorships.",
+    "title_hi": "IRIS RegTech के स्वतंत्र निदेशक ने डायरेक्टorship की सीमा का हवाला देकर इस्तीफा दिया",
+    "summary_hi": "IRIS RegTech Solutions ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि SEBI की डायरेक्टorship की सीमा का हवाला देते हुए 7 दिसंबर 2026 को एक स्वतंत्र निदेशक ने इस्तीफा दे दिया।",
+    "why_hi": "नियामक डायरेक्टorship सीमा के कारण सामान्य इस्तीफा।",
+    "chips_hi": {
+      "इस्तीफे की तारीख": "7 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "CAG finds gaps in Odisha e-way bill checks, flags Rs 11.90 crore unpaid GST",
+    "summary": "The CAG found that six Odisha taxpayers generated e-way bills for goods worth Rs 79.81 crore without filing GST returns, with Rs 11.90 crore of tax involved, its report on the state says.",
+    "source": "Oquilia",
+    "published": "2026-12-08T10:33:59.866000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Audit report flags tax compliance issues.",
+    "url": "https://www.oquilia.com/news/cag-odisha-e-way-bill-gst-audit-unpaid-tax",
+    "chips": {
+      "Unpaid GST": "Rs 11.90 crore",
+      "Goods value": "Rs 79.81 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "CAG finds gaps in Odisha's e-way bill checks, flags Rs 11.90 crore unpaid GST",
+    "src_summary": "The CAG found that six Odisha taxpayers generated e-way bills for goods worth Rs 79.81 crore without filing GST returns, with Rs 11.90 crore of tax involved, its report on the state says.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "EPFO",
+    "title": "EPS-95 higher pension after EPFO v Sunil Kumar B: which employees could opt, who was shut out and the 1.16% contribution ruling",
+    "summary": "The Supreme Court's 4 November 2022 EPS-95 ruling upheld the 2014 amendment, gave in-service members four months to opt for higher pension, shut out pre-2014 non-opters and struck the 1.16% levy.",
+    "source": "Oquilia",
+    "published": "2026-12-08T10:33:29.219000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Regulatory update with mixed operational implications.",
+    "url": "https://www.oquilia.com/news/oquilia-research-eps-95-higher-pension-supreme-court-sunil-kumar-b-who-qualifies",
+    "chips": {
+      "Ruling Date": "4 November 2022",
+      "Levy Struck": "1.16%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "EPS-95 higher pension after EPFO v Sunil Kumar B: which employees could opt, who was shut out and the 1.16% contribution ruling",
+    "src_summary": "The Supreme Court's 4 November 2022 EPS-95 ruling upheld the 2014 amendment, gave in-service members four months to opt for higher pension, shut out pre-2014 non-opters and struck the 1.16% levy.",
+    "title_hi": "EPFO v Sunil Kumar B के बाद EPS-95 उच्च पेंशन: पात्र कर्मचारी, बहिष्करण और 1.16% योगदान का फैसला",
+    "summary_hi": "सुप्रीम कोर्ट के 4 नवंबर 2022 के EPS-95 फैसले ने 2014 के संशोधन को बरकरार रखा, सेवारत सदस्यों को उच्च पेंशन चुनने के लिए चार महीने दिए, 2014 से पहले के गैर-चयनकर्ताओं को बाहर रखा और 1.16% लेवी को रद्द कर दिया।",
+    "why_hi": "नियामक अपडेट और मिश्रित परिचालन प्रभाव।",
+    "chips_hi": {
+      "फैसले की तारीख": "4 November 2022",
+      "रद्द लेवी": "1.16%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Selling Indian property through a power of attorney signed abroad",
+    "summary": "Jugraj Singh (SC, 1970) held a POA signed abroad must be notarised to satisfy Section 33 of the Registration Act; a later notarised POA ratified the sale. Tax, TDS and repatriation steps.",
+    "source": "Oquilia",
+    "published": "2026-12-08T09:04:49.515000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Legal procedural guidance for property sales.",
+    "url": "https://www.oquilia.com/news/oquilia-research-jugraj-singh-sc-1970-power-of-attorney-executed-abroad-notary-authentication",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Selling Indian property through a power of attorney signed abroad? Jugraj Singh (SC, 1970) on notarisation, authentication and ratification",
+    "src_summary": "Jugraj Singh (SC, 1970) held a POA signed abroad must be notarised to satisfy Section 33 of the Registration Act; a later notarised POA ratified the sale. Tax, TDS and repatriation steps.",
+    "title_hi": "विदेश में हस्ताक्षरित पावर ऑफ अटॉर्नी के जरिए भारतीय संपत्ति बेचना",
+    "summary_hi": "जुगराज सिंह (SC, 1970) ने माना कि विदेश में हस्ताक्षरित POA को Registration Act की धारा 33 को पूरा करने के लिए नोटरीकृत किया जाना चाहिए; बाद के नोटरीकृत POA ने बिक्री की पुष्टि की। टैक्स, TDS और रिपैट्रिएशन चरण।",
+    "why_hi": "संपत्ति बिक्री के लिए कानूनी प्रक्रिया.",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
     "title": "Pre-market: Nifty 50 at 25,921.2 after IT stocks lift Monday session",
     "summary": "The Nifty 50 closed at 25,921.2 on Monday, 7 December, up 0.87%, as Nifty IT jumped 4.62%. Advances narrowly beat declines, 1,423 to 1,344.",
     "source": "Oquilia",
@@ -37,7 +389,9 @@
       "Nifty 50": "25,921.2",
       "बदलाव": "+0.87%",
       "IT उछाल": "+4.62%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -73,7 +427,9 @@
     "why_hi": "कैश क्रेडिट पर टैक्स कानून की व्याख्या।",
     "chips_hi": {
       "राशि": "4.05 लाख रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -109,7 +465,9 @@
     "why_hi": "नियामक उल्लंघन के लिए जुर्माना लगाया गया।",
     "chips_hi": {
       "जुर्माना": "Rs 1.89 करोड़"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -145,7 +503,9 @@
     "why_hi": "दिवालियापन स्वीकार करने से व्यवसाय को खतरा।",
     "chips_hi": {
       "दावा राशि": "Rs 4.97 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -183,7 +543,9 @@
     "chips_hi": {
       "प्रतिबंधित इकाइयां": "10",
       "रोके गए आवंटी": "20"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -223,7 +585,9 @@
       "Nifty 50": "25,921.20",
       "बढ़ت": "0.87%",
       "Nifty IT": "4.62%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -261,7 +625,9 @@
     "chips_hi": {
       "कर्ज राशि": "Rs 2.36 crore",
       "तारीख": "4 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -297,7 +663,9 @@
     "why_hi": "कंपनी के लिए समाधान योजना स्वीकृत",
     "chips_hi": {
       "स्वीकृत दावे": "Rs 2,658.87 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -333,7 +701,9 @@
     "why_hi": "कंपनी दिवालियापन कार्यवाही में गई।",
     "chips_hi": {
       "दावा समय सीमा": "10 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -369,7 +739,9 @@
     "why_hi": "कंपनी दिवालियापन प्रक्रिया में दाखिल।",
     "chips_hi": {
       "अंतिम तिथि": "17 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -401,7 +773,7 @@
     "verbatim": false,
     "src_title": "NRI landlord who wants the shop or house back: Baldev Singh Bajwa (SC, 2005) on the Section 13-B fast-track eviction in Punjab and Chandigarh",
     "src_summary": "Baldev Singh Bajwa (SC, 5 October 2005): an NRI landlord in Punjab can evict a tenant once in a lifetime under Section 13-B, need not return permanently, and must not sell or re-let for 5 years.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -434,7 +806,7 @@
     "verbatim": false,
     "src_title": "MTNL discloses Rs 9,890 crore default on loans from seven public sector banks",
     "src_summary": "MTNL said in a filing with the National Stock Exchange that it remained in default on principal and interest owed to seven banks, with Rs 9,890.35 crore outstanding as on 30 November 2026.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -665,7 +1037,7 @@
     "verbatim": false,
     "src_title": "Short-deducted TDS but the payee paid tax? Hindustan Coca Cola (SC, 2007) on why the department cannot collect the same tax twice",
     "src_summary": "Short-deducted TDS but the payee already paid tax on the income? The Supreme Court in Hindustan Coca Cola (2007) barred a second recovery, but interest under Section 201(1A) still applies.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1130,373 +1502,6 @@
       "अंतरिम भुगतान": "Rs 6,21,300"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Form 168 replaces AIS from Tax Year 2026-27: why TDS credit sits in two statements",
-    "summary": "From Tax Year 2026-27, TDS credit is split: the AIS for AY 2026-27 covers FY 2025-26, while new Form 168 covers FY 2026-27 under the Income Tax Act 2025. Here is where each deduction lands.",
-    "source": "Oquilia",
-    "published": "2026-12-05T00:39:51.125000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Tax process update without fundamental impact.",
-    "url": "https://www.oquilia.com/news/oquilia-research-form-168-annual-information-statement-tax-year-2026-27-tds-credit-split",
-    "chips": {
-      "Tax Year": "2026-27",
-      "Form": "168"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Form 168 replaces AIS from Tax Year 2026-27: why your TDS credit now sits in two separate statements",
-    "src_summary": "From Tax Year 2026-27, TDS credit is split: the AIS for AY 2026-27 covers FY 2025-26, while new Form 168 covers FY 2026-27 under the Income Tax Act 2025. Here is where each deduction lands.",
-    "title_hi": "Tax Year 2026-27 से AIS की जगह लेगा Form 168: जानिए TDS क्रेडिट दो अलग-अलग स्टेटमेंट में क्यों रहेगा",
-    "summary_hi": "Tax Year 2026-27 से TDS क्रेडिट विभाजित होगा: AY 2026-27 के लिए AIS में FY 2025-26 शामिल है, जबकि Income Tax Act 2025 के तहत नया Form 168 FY 2026-27 को कवर करता है। यहाँ बताया गया है कि प्रत्येक कटौती कहाँ दर्ज होगी।",
-    "why_hi": "टैक्स प्रक्रिया में बदलाव।",
-    "chips_hi": {
-      "Tax Year": "2026-27",
-      "Form": "168"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "BHARANI",
-    "title": "NCLT Chennai admits Bharani Properties into insolvency",
-    "summary": "The NCLT Chennai bench has admitted Bharani Properties and Developers into insolvency on a petition by Asset Reconstruction Company (India), which said it guaranteed loans to Anandram Developers.",
-    "source": "Oquilia",
-    "published": "2026-12-04T15:34:44.768000+00:00",
-    "ago": "17h",
-    "impact": "Negative",
-    "why": "Insolvency admission proceedings initiated by NCLT.",
-    "url": "https://www.oquilia.com/news/nclt-chennai-admits-bharani-properties-insolvency-arcil",
-    "chips": {},
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Chennai admits Bharani Properties into insolvency on ARCIL's guarantor petition",
-    "src_summary": "The NCLT Chennai bench has admitted Bharani Properties and Developers into insolvency on a petition by Asset Reconstruction Company (India), which said it guaranteed loans to Anandram Developers.",
-    "title_hi": "NCLT चेन्नई ने Bharani Properties को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT चेन्नई बेंच ने Asset Reconstruction Company (India) की याचिका पर Bharani Properties and Developers को दिवालिया प्रक्रिया में स्वीकार कर लिया है, जिसमें कहा गया था कि इसने Anandram Developers के कर्ज की गारंटी दी थी।",
-    "why_hi": "NCLT द्वारा दिवालिया प्रक्रिया शुरू की गई।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "AVA",
-    "title": "NCLT admits AVA Merchandising Solutions into insolvency",
-    "summary": "The NCLT Principal Bench has admitted in-flight retail supplier AVA Merchandising Solutions into insolvency on its own application and dismissed an operational creditor's plea to reject it.",
-    "source": "Oquilia",
-    "published": "2026-12-04T15:34:17.088000+00:00",
-    "ago": "17h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/nclt-admits-ava-merchandising-solutions-insolvency",
-    "chips": {},
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits AVA Merchandising Solutions into insolvency, rejects creditor's objection",
-    "src_summary": "The NCLT Principal Bench has admitted in-flight retail supplier AVA Merchandising Solutions into insolvency on its own application and dismissed an operational creditor's plea to reject it.",
-    "title_hi": "NCLT ने AVA Merchandising Solutions को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT Principal Bench ने इन-लाइट रिटेल सप्लायर AVA Merchandising Solutions को उसके अपने आवेदन पर दिवालिया प्रक्रिया में स्वीकार कर लिया है और एक ऑपरेशनल क्रेडिटर्स की याचिका को खारिज कर दिया है।",
-    "why_hi": "कंपनी दिवालिया प्रक्रिया में स्वीकार की गई।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "LANDMARK",
-    "title": "IRDAI warns Landmark Insurance Brokers over sales agent's policies",
-    "summary": "IRDAI has warned Landmark Insurance Brokers and issued advisories after finding gaps in how one sales agent sold policies, in claim records and in Rs 15.22 crore of IT payments.",
-    "source": "Oquilia",
-    "published": "2026-12-04T15:33:46.447000+00:00",
-    "ago": "17h",
-    "impact": "Negative",
-    "why": "Regulatory warning over compliance gaps.",
-    "url": "https://www.oquilia.com/news/irdai-warns-landmark-insurance-brokers-pos-agent-policies",
-    "chips": {
-      "IT payments": "Rs 15.22 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRDAI warns Landmark Insurance Brokers over sales agent's 447 policies in one day",
-    "src_summary": "IRDAI has warned Landmark Insurance Brokers and issued advisories after finding gaps in how one sales agent sold policies, in claim records and in Rs 15.22 crore of IT payments.",
-    "title_hi": "IRDAI ने Landmark Insurance Brokers को सेल्स एजेंट की पॉलिसियों पर चेतावनी दी",
-    "summary_hi": "IRDAI ने Landmark Insurance Brokers को चेतावनी दी है और एक सेल्स एजेंट द्वारा पॉलिसियों की बिक्री, क्लेम रिकॉर्ड और 15.22 करोड़ रुपये के आईटी भुगतानों में कमियां पाए जाने के बाद सलाह जारी की है।",
-    "why_hi": "नियामक द्वारा अनुपालन कमियों पर चेतावनी।",
-    "chips_hi": {
-      "आईटी भुगतान": "15.22 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "ARUNIMA",
-    "title": "NCLT Allahabad admits Lucknow's Arunima Constructions into insolvency",
-    "summary": "The NCLT's Allahabad Bench has admitted Arunima Constructions Private Limited into insolvency on a supplier's claim of Rs 2,77,83,027 in unpaid dues, and declared a moratorium on 2 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-04T14:35:51.713000+00:00",
-    "ago": "1d",
-    "impact": "Negative",
-    "why": "Company faces insolvency proceedings and moratorium.",
-    "url": "https://www.oquilia.com/news/nclt-allahabad-admits-arunima-constructions-into-insolvency",
-    "chips": {
-      "Claim": "Rs 2,77,83,027",
-      "Date": "2 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Allahabad admits Lucknow's Arunima Constructions into insolvency",
-    "src_summary": "The NCLT's Allahabad Bench has admitted Arunima Constructions Private Limited into insolvency on a supplier's claim of Rs 2,77,83,027 in unpaid dues, and declared a moratorium on 2 December 2026.",
-    "title_hi": "NCLT इलाहाबाद ने लखनऊ की Arunima Constructions को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की इलाहाबाद बेंच ने एक आपूर्तिकर्ता के 2,77,83,027 रुपये के बकाया दावे पर Arunima Constructions Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया है और 2 दिसंबर 2026 को रोक की घोषणा की है।",
-    "why_hi": "कंपनी दिवालिया प्रक्रिया का सामना कर रही है।",
-    "chips_hi": {
-      "दावा": "Rs 2,77,83,027",
-      "तारीख": "2 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "CHOLAMANDALAM MS",
-    "title": "IRDAI fines Cholamandalam MS General Insurance Rs 3 crore",
-    "summary": "IRDAI has imposed a penalty of Rs 3 crore on Cholamandalam MS General Insurance, finding that payments to a bank agent were rewards barred by its rules and that outsourcing rules were breached.",
-    "source": "Oquilia",
-    "published": "2026-12-04T14:35:17.960000+00:00",
-    "ago": "1d",
-    "impact": "Negative",
-    "why": "Penalty imposed for regulatory violations",
-    "url": "https://www.oquilia.com/news/irdai-fines-cholamandalam-ms-general-insurance-rs-3-crore",
-    "chips": {
-      "Fine": "Rs 3 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRDAI fines Cholamandalam MS General Insurance Rs 3 crore over agent payments, outsourcing",
-    "src_summary": "IRDAI has imposed a penalty of Rs 3 crore on Cholamandalam MS General Insurance, finding that payments to a bank agent were rewards barred by its rules and that outsourcing rules were breached.",
-    "title_hi": "IRDAI ने Cholamandalam MS General Insurance पर 3 करोड़ रुपये का जुर्माना लगाया",
-    "summary_hi": "IRDAI ने Cholamandalam MS General Insurance पर 3 करोड़ रुपये का जुर्माना लगाया है, यह पाते हुए कि बैंक एजेंट को भुगतान इसके नियमों द्वारा प्रतिबंधित पुरस्कार थे और आउटसोर्सिंग नियमों का उल्लंघन किया गया था।",
-    "why_hi": "नियामक उल्लंघनों के लिए जुर्माना लगाया गया",
-    "chips_hi": {
-      "जुर्माना": "3 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.20% higher at 25,698.90 as banks gain and breadth stays weak",
-    "summary": "The Nifty 50 rose 50.40 points, or 0.20%, to 25,698.90 on 4 December 2026 as Nifty Bank gained 1.33%, but 1,559 NSE stocks fell against 1,190 that rose.",
-    "source": "Oquilia",
-    "published": "2026-12-04T13:38:34.964000+00:00",
-    "ago": "1d",
-    "impact": "Positive",
-    "why": "Index ends higher led by bank gains.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-4-december-2026",
-    "chips": {
-      "Nifty 50": "25,698.90",
-      "Gain": "0.20%",
-      "Nifty Bank": "1.33%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.20% higher at 25,698.90 as banks gain and breadth stays weak",
-    "src_summary": "The Nifty 50 rose 50.40 points, or 0.20%, to 25,698.90 on 4 December 2026 as Nifty Bank gained 1.33%, but 1,559 NSE stocks fell against 1,190 that rose.",
-    "title_hi": "Nifty 50 0.20% की बढ़त के साथ 25,698.90 पर बंद, बैंकों में तेजी और बाजार का दायरा कमजोर",
-    "summary_hi": "Nifty 50 4 दिसंबर 2026 को 50.40 अंक या 0.20% चढ़कर 25,698.90 पर बंद हुआ क्योंकि Nifty Bank में 1.33% की तेजी आई, लेकिन NSE पर 1,190 शेयरों के मुकाबले 1,559 शेयर गिरे।",
-    "why_hi": "बैंकों की तेजी से सूचकांक ऊपर बंद हुआ।",
-    "chips_hi": {
-      "Nifty 50": "25,698.90",
-      "बढ़ت": "0.20%",
-      "Nifty Bank": "1.33%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SATYAM DESIGNERS",
-    "title": "NCLT Ahmedabad admits Satyam Designers into insolvency process",
-    "summary": "The National Company Law Tribunal's Ahmedabad bench has admitted Satyam Designers Pvt Ltd into the corporate insolvency resolution process on a plea by an operational creditor.",
-    "source": "Oquilia",
-    "published": "2026-12-04T13:36:31.318000+00:00",
-    "ago": "29m",
-    "impact": "Negative",
-    "why": "Company faces corporate insolvency resolution process.",
-    "url": "https://www.oquilia.com/news/nclt-ahmedabad-admits-satyam-designers-insolvency",
-    "chips": {},
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Ahmedabad admits Surat-based Satyam Designers into insolvency process",
-    "src_summary": "The National Company Law Tribunal's Ahmedabad bench has admitted Satyam Designers Pvt Ltd into the corporate insolvency resolution process on a plea by an operational creditor.",
-    "title_hi": "NCLT अहमदाबाद ने सूरत की Satyam Designers को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "National Company Law Tribunal की अहमदाबाद बेंच ने एक परिचालन लेनदार की याचिका पर Satyam Designers Pvt Ltd को कॉर्पोरेट दिवालिया समाधान प्रक्रिया में स्वीकार कर लिया है।",
-    "why_hi": "कंपनी को दिवालिया प्रक्रिया का सामना करना पड़ रहा है।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "CAG finds Rs 34,672 crore cost overrun on five hydro projects",
-    "summary": "The CAG found that five under-construction hydro projects of central power companies had a cost overrun of Rs 34,672.53 crore and were 114 to 192 months behind schedule.",
-    "source": "Oquilia",
-    "published": "2026-12-04T10:34:35.743000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Significant cost overruns and project delays reported.",
-    "url": "https://www.oquilia.com/news/cag-cost-overrun-hydro-projects-nhpc-sjvn-thdc-ntpc-neepco",
-    "chips": {
-      "Cost overrun": "Rs 34,672.53 crore",
-      "Delay": "114 to 192 months"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "CAG finds Rs 34,672 crore cost overrun on five hydro projects of power CPSEs",
-    "src_summary": "The CAG found that five under-construction hydro projects of central power companies had a cost overrun of Rs 34,672.53 crore and were 114 to 192 months behind schedule.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "PFRDA revised NPS onboarding rules allowing account opening with CKYC number or bank KYC",
-    "summary": "PFRDA's 17 October 2025 circular lets you open an NPS account with a 14-digit CKYC number or bank KYC and no extra documents. The 11 KYC routes, the short SRF and exit tax explained.",
-    "source": "Oquilia",
-    "published": "2026-12-04T10:33:03.395000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Process change for opening NPS accounts.",
-    "url": "https://www.oquilia.com/news/oquilia-research-open-nps-account-ckyc-number-bank-kyc-video-kyc-routes-pfrda",
-    "chips": {
-      "Date": "17 October 2025",
-      "CKYC": "14-digit",
-      "Routes": "11"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Opening an NPS account with just your CKYC number or bank KYC: PFRDA's revised onboarding rules and the new short SRF",
-    "src_summary": "PFRDA's 17 October 2025 circular lets you open an NPS account with a 14-digit CKYC number or bank KYC and no extra documents. The 11 KYC routes, the short SRF and exit tax explained.",
-    "hi_tries": 2,
     "hi_ver": 2
   }
 ]
