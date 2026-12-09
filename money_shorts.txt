@@ -1,6 +1,364 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "KANAKA PATTANA",
+    "title": "Davangere's Kanaka Pattana Sahakara Bank to stay under RBI directions till March 2027",
+    "summary": "The RBI has extended its directions on Kanaka Pattana Sahakara Bank Niyamita, Davangere by three months to 12 March 2027, and says the extension does not mean it is satisfied with the bank's financial position.",
+    "source": "Oquilia",
+    "published": "2026-12-09T12:37:09.450000+00:00",
+    "ago": "26m",
+    "impact": "Negative",
+    "why": "RBI directions extended due to financial position concerns.",
+    "url": "https://www.oquilia.com/news/rbi-extends-directions-kanaka-pattana-sahakara-bank-davangere",
+    "chips": {
+      "Extended till": "12 March 2027"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Davangere's Kanaka Pattana Sahakara Bank to stay under RBI directions till March 2027",
+    "src_summary": "The RBI has extended its directions on Kanaka Pattana Sahakara Bank Niyamita, Davangere by three months to 12 March 2027, and says the extension does not mean it is satisfied with the bank's financial position.",
+    "title_hi": "Davangere का Kanaka Pattana Sahakara Bank मार्च 2027 तक RBI के निर्देशों के तहत रहेगा",
+    "summary_hi": "RBI ने Davangere के Kanaka Pattana Sahakara Bank Niyamita पर अपने निर्देश तीन महीने बढ़ाकर 12 मार्च 2027 कर दिए हैं, और कहा है कि इस विस्तार का मतलब यह नहीं है कि वह बैंक की वित्तीय स्थिति से संतुष्ट है।",
+    "why_hi": "वित्तीय स्थिति चिंताओं के कारण RBI के निर्देश बढ़े।",
+    "chips_hi": {
+      "तक बढ़ाया गया": "12 March 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SHIRPUR GOLD",
+    "title": "NCLT approves Rs 74 crore resolution plan for Shirpur Gold Refinery",
+    "summary": "Shirpur Gold Refinery said in a filing with the NSE that the NCLT Mumbai bench approved Resurgent India's Rs 74 crore resolution plan on 7 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-09T11:45:56.119000+00:00",
+    "ago": "1h",
+    "impact": "Positive",
+    "why": "Resolution plan approved by NCLT",
+    "url": "https://www.oquilia.com/news/nclt-approves-resolution-plan-shirpur-gold-refinery",
+    "chips": {
+      "Resolution Plan": "Rs 74 crore",
+      "Date": "7 December 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT approves Rs 74 crore resolution plan for Shirpur Gold Refinery",
+    "src_summary": "Shirpur Gold Refinery said in a filing with the NSE that the NCLT Mumbai bench approved Resurgent India's Rs 74 crore resolution plan on 7 December 2026.",
+    "hi_tries": 1,
+    "title_hi": "NCLT ने Shirpur Gold Refinery के लिए 74 करोड़ रुपये की समाधान योजना को दी मंजूरी",
+    "summary_hi": "Shirpur Gold Refinery ने NSE को दी गई एक फाइलिंग में बताया कि NCLT की मुंबई बेंच ने 7 दिसंबर 2026 को Resurgent India की 74 करोड़ रुपये की समाधान योजना को मंजूरी दे दी है।",
+    "why_hi": "NCLT द्वारा समाधान योजना को मंजूरी दी गई",
+    "chips_hi": {
+      "समाधान योजना": "74 करोड़ रुपये",
+      "तारीख": "7 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "PFRDA applies SEBI insider trading and front running rules to NPS funds",
+    "summary": "PFRDA's 5 May 2026 circular makes SEBI's insider trading, self-dealing and front running rules apply to NPS pension funds, scrapping its 2019 guidelines. What changes, and what does not.",
+    "source": "Oquilia",
+    "published": "2026-12-09T10:33:29.394000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Regulatory update for pension funds.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nps-pension-funds-sebi-insider-trading-front-running-rules-2026",
+    "chips": {
+      "Circular Date": "5 May 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Who polices front running with your NPS money: PFRDA hands insider trading and self-dealing rules for pension funds to SEBI",
+    "src_summary": "PFRDA's 5 May 2026 circular makes SEBI's insider trading, self-dealing and front running rules apply to NPS pension funds, scrapping its 2019 guidelines. What changes, and what does not.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Delhi High Court excluded involuntary stay from residency count",
+    "summary": "The Delhi High Court held in May 2015 that days an NRI spent in India only because a passport was impounded do not count towards the 182-day residence test, but warned it is no thumb rule.",
+    "source": "Oquilia",
+    "published": "2026-12-09T09:04:27.703000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Tax residency interpretation for specific involuntary stay.",
+    "url": "https://www.oquilia.com/news/oquilia-research-suresh-nanda-delhi-hc-2015-involuntary-stay-not-counted-182-days",
+    "chips": {
+      "Residency Test": "182-day",
+      "Ruling Year": "2015"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Stuck in India against your will? Why the Delhi High Court (2015) excluded an NRI's involuntary stay from the 182-day residency count",
+    "src_summary": "The Delhi High Court held in May 2015 that days an NRI spent in India only because a passport was impounded do not count towards the 182-day residence test, but warned it is no thumb rule.",
+    "title_hi": "Delhi High Court ने अनिच्छुक प्रवास को निवास गणना से बाहर किया",
+    "summary_hi": "Delhi High Court ने May 2015 में माना कि किसी NRI द्वारा भारत में केवल पासपोर्ट जब्त होने के कारण बिताए गए दिन 182-दिन की निवास परीक्षा में नहीं जोड़े जाते, लेकिन चेतावनी दी कि यह कोई सामान्य नियम नहीं है।",
+    "why_hi": "विशिष्ट अनिच्छुक प्रवास के लिए कर निवास की व्याख्या।",
+    "chips_hi": {
+      "निवास परीक्षा": "182-दिन",
+      "निर्णय वर्ष": "2015"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "MANBA FINANCE",
+    "title": "Manba Finance independent director resigns citing personal reasons",
+    "summary": "Manba Finance said in a filing with the National Stock Exchange that an independent director resigned on 9 December 2026 for personal reasons, and its board named a replacement.",
+    "source": "Oquilia",
+    "published": "2026-12-09T08:45:56.184000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Routine board change without fundamental impact.",
+    "url": "https://www.oquilia.com/news/manba-finance-independent-director-resigns-personal-reasons",
+    "chips": {
+      "Date": "9 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Manba Finance independent director resigns citing personal reasons",
+    "src_summary": "Manba Finance said in a filing with the National Stock Exchange that an independent director resigned on 9 December 2026 for personal reasons, and its board named a replacement.",
+    "hi_tries": 1,
+    "title_hi": "Manba Finance के स्वतंत्र निदेशक ने व्यक्तिगत कारणों का हवाला देते हुए इस्तीफा दिया",
+    "summary_hi": "Manba Finance ने National Stock Exchange को दी गई एक फाइलिंग में बताया कि 9 December 2026 को व्यक्तिगत कारणों से एक स्वतंत्र निदेशक ने इस्तीफा दे दिया, और इसके बोर्ड ने एक नए विकल्प की घोषणा की।",
+    "why_hi": "बुनियादी प्रभाव के बिना नियमित बोर्ड परिवर्तन।",
+    "chips_hi": {
+      "तारीख": "9 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Bombay High Court: tenants must go to DRT, not civil court, against bank SARFAESI action",
+    "summary": "The Bombay High Court's Nagpur bench has held that a tenant of a mortgaged property must challenge a bank's SARFAESI action before the Debts Recovery Tribunal, and rejected a tenant's civil suit.",
+    "source": "Oquilia",
+    "published": "2026-12-09T03:36:26.150000+00:00",
+    "ago": "9h",
+    "impact": "Positive",
+    "why": "Faster bank recovery processes benefit lenders.",
+    "url": "https://www.oquilia.com/news/bombay-high-court-tenant-sarfaesi-drt-civil-suit-barred",
+    "chips": {},
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Bombay High Court: tenants must go to DRT, not civil court, against bank SARFAESI action",
+    "src_summary": "The Bombay High Court's Nagpur bench has held that a tenant of a mortgaged property must challenge a bank's SARFAESI action before the Debts Recovery Tribunal, and rejected a tenant's civil suit.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Delhi High Court: borrowers get no more than 45 days to file defence in DRT loan recovery cases",
+    "summary": "The Delhi High Court has held that a Debts Recovery Tribunal cannot accept a borrower's or guarantor's written statement filed after 45 days, dismissing a plea in an SBI recovery case.",
+    "source": "Oquilia",
+    "published": "2026-12-09T03:35:54.646000+00:00",
+    "ago": "9h",
+    "impact": "Positive",
+    "why": "Faster loan recovery for banks",
+    "url": "https://www.oquilia.com/news/delhi-high-court-drt-written-statement-45-days-limit",
+    "chips": {
+      "Time Limit": "45 days"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Delhi High Court: borrowers get no more than 45 days to file defence in DRT loan recovery cases",
+    "src_summary": "The Delhi High Court has held that a Debts Recovery Tribunal cannot accept a borrower's or guarantor's written statement filed after 45 days, dismissing a plea in an SBI recovery case.",
+    "title_hi": "दिल्ली हाई कोर्ट: डीआरटी लोन वसूली मामलों में कर्जदारों को बचाव के लिए 45 दिन से अधिक नहीं मिलेंगे",
+    "summary_hi": "दिल्ली हाई कोर्ट ने कहा है कि डेट्स रिकवरी ट्रिब्यूनल 45 दिन के बाद दाखिल कर्जदार या गारंटर का लिखित बयान स्वीकार नहीं कर सकता, और SBI वसूली मामले में याचिका खारिज कर दी।",
+    "why_hi": "बैंकों के लिए तेजी से लोन वसूली",
+    "chips_hi": {
+      "समय सीमा": "45 days"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "MUFG BANK",
+    "title": "Delhi High Court orders Rs 3.48 crore tax refund to MUFG Bank, rejects original challan demand",
+    "summary": "The Delhi High Court has directed the income tax department to refund Rs 3,47,63,800 with interest to MUFG Bank within three months, holding that insisting on a 20-year-old original challan was arbitrary.",
+    "source": "Oquilia",
+    "published": "2026-12-09T03:35:17.097000+00:00",
+    "ago": "9h",
+    "impact": "Positive",
+    "why": "Tax refund improves cash flow.",
+    "url": "https://www.oquilia.com/news/delhi-high-court-tax-refund-mufg-bank-original-challan",
+    "chips": {
+      "Refund Amount": "Rs 3,47,63,800"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Delhi High Court orders Rs 3.48 crore tax refund to MUFG Bank, rejects original challan demand",
+    "src_summary": "The Delhi High Court has directed the income tax department to refund Rs 3,47,63,800 with interest to MUFG Bank within three months, holding that insisting on a 20-year-old original challan was arbitrary.",
+    "title_hi": "Delhi High Court ने MUFG Bank को 3.48 करोड़ रुपये का टैक्स रिफंड देने का आदेश दिया, मूल चालान की मांग खारिज की",
+    "summary_hi": "Delhi High Court ने इनकम टैक्स डिपार्टमेंट को निर्देश दिया है कि वह तीन महीने के भीतर MUFG Bank को ब्याज सहित 3,47,63,800 रुपये रिफंड करे, यह मानते हुए कि 20 साल पुराने मूल चालान पर जोर देना मनमाना था।",
+    "why_hi": "टैक्स रिफंड से कैश फ्लो सुधरेगा।",
+    "chips_hi": {
+      "रिफंड राशि": "Rs 3,47,63,800"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 at 25,935 after flat Tuesday as midcaps gain 0.83%",
+    "summary": "The Nifty 50 closed at 25,935.35 on Tuesday, up 0.05%, while the NIFTY Midcap 100 rose 0.83% and 1,447 stocks advanced against 1,305 that declined on NSE.",
+    "source": "Oquilia",
+    "published": "2026-12-09T02:33:13.853000+00:00",
+    "ago": "10h",
+    "impact": "Neutral",
+    "why": "Routine market update with mixed movement",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-09-december-2026",
+    "chips": {
+      "Nifty 50": "25,935.35",
+      "Midcap gain": "0.83%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,935 after a flat Tuesday as midcaps gain 0.83%",
+    "src_summary": "The Nifty 50 closed at 25,935.35 on Tuesday, up 0.05%, while the NIFTY Midcap 100 rose 0.83% and 1,447 stocks advanced against 1,305 that declined on NSE.",
+    "title_hi": "प्री-मार्केट: Nifty 50 मंगलवार को सपाट रहने के बाद 25,935 पर, मिडकैप में 0.83% की तेजी",
+    "summary_hi": "Nifty 50 मंगलवार को 25,935.35 पर बंद हुआ, जो 0.05% ऊपर था, जबकि NIFTY Midcap 100 में 0.83% की वृद्धि हुई और NSE पर 1,447 शेयरों में तेजी आई जबकि 1,305 में गिरावट आई।",
+    "why_hi": "नियमित बाजार अपडेट",
+    "chips_hi": {
+      "Nifty 50": "25,935.35",
+      "मिडकैप तेजी": "0.83%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "MARUTI SUZUKI",
+    "title": "Tax notice to merged-out company void, holds Supreme Court in Maruti Suzuki case",
+    "summary": "The Supreme Court held on 25 July 2019 that an assessment built on a Section 143(2) notice to a merged-out company is void, wiping out a Rs 78.97 crore addition. Here is when that protection applies.",
+    "source": "Oquilia",
+    "published": "2026-12-09T00:40:26.500000+00:00",
+    "ago": "12h",
+    "impact": "Positive",
+    "why": "Invalidates tax addition after merger.",
+    "url": "https://www.oquilia.com/news/oquilia-research-maruti-suzuki-sc-2019-tax-notice-to-merged-company-void",
+    "chips": {
+      "Amount": "Rs 78.97 crore",
+      "Date": "25 July 2019"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Tax notice addressed to a company that no longer exists after a merger? Maruti Suzuki (SC, 2019) holds the assessment void",
+    "src_summary": "The Supreme Court held on 25 July 2019 that an assessment built on a Section 143(2) notice to a merged-out company is void, wiping out a Rs 78.97 crore addition. Here is when that protection applies.",
+    "title_hi": "मर्ज हो चुकी कंपनी को टैक्स नोटिस अमान्य, सुप्रीम कोर्ट ने मारुति सुजुकी मामले में कहा",
+    "summary_hi": "सुप्रीम कोर्ट ने 25 जुलाई 2019 को कहा कि मर्ज हो चुकी कंपनी को धारा 143(2) के नोटिस पर आधारित असेसमेंट अमान्य है, जिससे 78.97 करोड़ रुपये की टैक्स बढ़ोतरी खत्म हो गई। जानिए यह सुरक्षा कब लागू होती है।",
+    "why_hi": "मर्जर के बाद टैक्स असेसमेंट रद्द।",
+    "chips_hi": {
+      "राशि": "Rs 78.97 crore",
+      "तारीख": "25 July 2019"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
     "title": "NSE to lift trading suspension on Arcotech shares from 16 December 2026",
@@ -33,7 +391,9 @@
     "why_hi": "ट्रेडिंग सस्पेंशन हटाया जाएगा।",
     "chips_hi": {
       "फिर से शुरू होने की ": "16 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -69,7 +429,9 @@
     "why_hi": "ट्रेडिंग निलंबन से तरलता प्रभावित होती है।",
     "chips_hi": {
       "निलंबन तिथि": "11 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -109,7 +471,9 @@
       "Nifty 50": "25,935.35",
       "बदलाव": "0.05%",
       "Midcap तेजी": "0.83%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -140,13 +504,14 @@
     "verbatim": true,
     "src_title": "NCLT admits Haldia Coke and four subsidiaries into one consolidated insolvency process",
     "src_summary": "The NCLT's Special Bench in Chennai admitted Haldia Coke and Chemicals and four wholly owned subsidiaries into insolvency on 7 December 2026 and ordered the five cases to run together.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NCLT ने Haldia Coke और चार सहायक कंपनियों को एक समेकित दिवाला प्रक्रिया में शामिल किया",
     "summary_hi": "NCLT की चेन्नई स्थित स्पेशल बेंच ने 7 December 2026 को Haldia Coke and Chemicals और चार पूर्ण स्वामित्व वाली सहायक कंपनियों को दिवाला प्रक्रिया में शामिल किया और पांचों मामलों को एक साथ चलाने का आदेश दिया।",
     "why_hi": "सहायक कंपनियों को दिवाला प्रक्रिया में शामिल किया गया।",
     "chips_hi": {
       "तारीख": "7 December 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -182,7 +547,9 @@
     "why_hi": "कंपनी दिवालिया प्रक्रिया में स्वीकार की गई।",
     "chips_hi": {
       "दावा तिथि": "15 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -211,7 +578,8 @@
     "verbatim": false,
     "src_title": "RBI proposes one framework for how lenders disclose loan interest rates",
     "src_summary": "The RBI on 8 December 2026 issued draft directions for a harmonised framework on disclosure of interest rates on loans by all regulated lenders, and invited public comments by 29 December 2026.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -247,7 +615,9 @@
     "why_hi": "नियामक डायरेक्टorship सीमा के कारण सामान्य इस्तीफा।",
     "chips_hi": {
       "इस्तीफे की तारीख": "7 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -279,7 +649,8 @@
     "verbatim": false,
     "src_title": "CAG finds gaps in Odisha's e-way bill checks, flags Rs 11.90 crore unpaid GST",
     "src_summary": "The CAG found that six Odisha taxpayers generated e-way bills for goods worth Rs 79.81 crore without filing GST returns, with Rs 11.90 crore of tax involved, its report on the state says.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -317,7 +688,9 @@
     "chips_hi": {
       "फैसले की तारीख": "4 November 2022",
       "रद्द लेवी": "1.16%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -349,7 +722,9 @@
     "title_hi": "विदेश में हस्ताक्षरित पावर ऑफ अटॉर्नी के जरिए भारतीय संपत्ति बेचना",
     "summary_hi": "जुगराज सिंह (SC, 1970) ने माना कि विदेश में हस्ताक्षरित POA को Registration Act की धारा 33 को पूरा करने के लिए नोटरीकृत किया जाना चाहिए; बाद के नोटरीकृत POA ने बिक्री की पुष्टि की। टैक्स, TDS और रिपैट्रिएशन चरण।",
     "why_hi": "संपत्ति बिक्री के लिए कानूनी प्रक्रिया.",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1110,398 +1485,6 @@
     "src_title": "OCI child preparing for NEET or JEE? What Anushka Rengunthwar (SC, 2023) decided about the 2021 OCI notification and which students it protects",
     "src_summary": "The Supreme Court ruled on 3 February 2023 that the 2021 OCI notification limiting NEET and JEE seats applies prospectively. Here is who it protects and the fee, tax and FEMA rules.",
     "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Adani Ports acquires Karanja Terminal for Rs 682.01 crore under NCLT-approved plan",
-    "summary": "Adani Ports and Special Economic Zone said in an NSE filing it has acquired Karanja Terminal & Logistics for an upfront cash payment of Rs 682.01 crore under a resolution plan approved by the NCLT.",
-    "source": "Oquilia",
-    "published": "2026-12-06T04:46:37.778000+00:00",
-    "ago": "4h",
-    "impact": "Positive",
-    "why": "Strategic asset acquisition strengthens port infrastructure ",
-    "url": "https://www.oquilia.com/news/adani-ports-acquires-karanja-terminal-nclt-resolution-plan",
-    "chips": {
-      "Acquisition Cost": "Rs 682.01 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Adani Ports acquires Karanja Terminal for Rs 682.01 crore under NCLT-approved plan",
-    "src_summary": "Adani Ports and Special Economic Zone said in an NSE filing it has acquired Karanja Terminal & Logistics for an upfront cash payment of Rs 682.01 crore under a resolution plan approved by the NCLT.",
-    "hi_tries": 0,
-    "title_hi": "Adani Ports ने NCLT-स्वीकृत योजना के तहत 682.01 करोड़ रुपये में Karanja Terminal का अधिग्रहण किया",
-    "summary_hi": "Adani Ports and Special Economic Zone ने NSE को दी गई जानकारी में बताया कि उसने NCLT द्वारा स्वीकृत समाधान योजना के तहत 682.01 करोड़ रुपये के अग्रिम नकद भुगतान पर Karanja Terminal & Logistics का अधिग्रहण कर लिया है।",
-    "why_hi": "रणनीतिक संपत्ति अधिग्रहण से पोर्ट इन्फ्रास्ट्रक्चर मजबूत होता है",
-    "chips_hi": {
-      "अधिग्रहण लागत": "682.01 करोड़ रुपये"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "GUJARAT VICTORY",
-    "title": "Gujarat Victory Forgings opens 1.85 crore-share IPO on Dec 7, per RHP",
-    "summary": "Gujarat Victory Forgings' IPO of up to 18,500,000 shares, including an offer for sale by its promoter, is open for bids from December 7 to 9, 2026, per its RHP.",
-    "source": "Oquilia",
-    "published": "2026-12-06T04:25:44.213000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Normal IPO launch event with no fundamental impact.",
-    "url": "https://www.oquilia.com/news/gujarat-victory-forgings-ipo-opens-december-7-rhp",
-    "chips": {
-      "IPO Shares": "1.85 crore",
-      "Open Date": "Dec 7"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Gujarat Victory Forgings opens 1.85 crore-share IPO on Dec 7, per RHP",
-    "src_summary": "Gujarat Victory Forgings' IPO of up to 18,500,000 shares, including an offer for sale by its promoter, is open for bids from December 7 to 9, 2026, per its RHP.",
-    "title_hi": "Gujarat Victory Forgings ने 7 दिसंबर को 1.85 करोड़ शेयरों का IPO खोला, RHP के अनुसार",
-    "summary_hi": "Gujarat Victory Forgings का 1,85,00,000 तक के शेयरों का IPO, जिसमें प्रमोटर की बिक्री पेशकश शामिल है, RHP के अनुसार 7 से 9 दिसंबर 2026 तक बोलियों के लिए खुला है।",
-    "why_hi": "सामान्य IPO लॉन्च घटना।",
-    "chips_hi": {
-      "IPO शेयर": "1.85 करोड़",
-      "तारीख": "7 दिसंबर"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "ITAT Delhi quashes reopened tax assessment approved by wrong level of officer",
-    "summary": "The Delhi bench of the Income Tax Appellate Tribunal quashed a reassessment for AY 2016-17, holding that the notice needed approval from the Principal Chief Commissioner, not a Principal Commissioner.",
-    "source": "Oquilia",
-    "published": "2026-12-06T02:35:29.437000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Procedural tax ruling without direct financial impact.",
-    "url": "https://www.oquilia.com/news/itat-delhi-quashes-reopened-assessment-wrong-approval-level",
-    "chips": {
-      "Assessment Year": "2016-17"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "ITAT Delhi quashes reopened tax assessment approved by wrong level of officer",
-    "src_summary": "The Delhi bench of the Income Tax Appellate Tribunal quashed a reassessment for AY 2016-17, holding that the notice needed approval from the Principal Chief Commissioner, not a Principal Commissioner.",
-    "hi_tries": 0,
-    "title_hi": "ITAT दिल्ली ने गलत स्तर के अधिकारी द्वारा अनुमोदित पुनरावrत कर निर्धारण को किया खारिज",
-    "summary_hi": "Income Tax Appellate Tribunal की दिल्ली बेंच ने AY 2016-17 के लिए पुनर्मूल्यांकन को खारिज कर दिया, यह मानते हुए कि नोटिस को Principal Commissioner नहीं, बल्कि Principal Chief Commissioner के अनुमोदन की आवश्यकता थी।",
-    "why_hi": "प्रत्यक्ष वित्तीय प्रभाव के बिना प्रक्रियात्मक कर निर्णय।",
-    "chips_hi": {
-      "असेसमेंट ईयर": "2016-17"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Supreme Court on agreement to sell and capital gains relief",
-    "summary": "In Sanjeev Lal (2014) the Supreme Court treated a 27 December 2002 agreement to sell as the date of transfer, saving Section 54 relief when a court stay delayed the sale deed.",
-    "source": "Oquilia",
-    "published": "2026-12-06T00:40:23.588000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Legal clarification on capital gains tax relief.",
-    "url": "https://www.oquilia.com/news/oquilia-research-sanjeev-lal-sc-2014-agreement-to-sell-date-of-transfer-section-54",
-    "chips": {
-      "Ruling year": "2014",
-      "Agreement date": "27 December 2002"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Sale of your house stuck in court? Sanjeev Lal (SC, 2014) on when an agreement to sell fixes the transfer date for capital-gains relief",
-    "src_summary": "In Sanjeev Lal (2014) the Supreme Court treated a 27 December 2002 agreement to sell as the date of transfer, saving Section 54 relief when a court stay delayed the sale deed.",
-    "title_hi": "एग्रीमेंट टू सेल और कैपिटल गेन्स रिलीफ पर सुप्रीम कोर्ट",
-    "summary_hi": "संजीव लाल (2014) मामले में सुप्रीम कोर्ट ने कोर्ट स्टे के कारण सेल डीड में देरी होने पर 27 दिसंबर 2002 के एग्रीमेंट टू सेल को ट्रांसफर की तारीख माना, जिससे सेक्शन 54 रिलीफ मिल गई।",
-    "why_hi": "कैपिटल गेन्स टैक्स राहत पर कानूनी स्पष्टीकरण।",
-    "chips_hi": {
-      "फैसले का वर्ष": "2014",
-      "एग्रीमेंट की तारीख": "27 दिसंबर 2002"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "GE INDIA",
-    "title": "GE India Technology Centre: TDS due only on taxable part in India",
-    "summary": "The Supreme Court held on 9 September 2010 that Section 195 TDS applies only to the sum chargeable in India. What that means for buyers, tenants and payers of NRIs.",
-    "source": "Oquilia",
-    "published": "2026-12-05T09:04:22.001000+00:00",
-    "ago": "18m",
-    "impact": "Neutral",
-    "why": "Clarifies tax deduction rules for non-residents.",
-    "url": "https://www.oquilia.com/news/oquilia-research-ge-india-technology-sc-2010-section-195-tds-only-on-sum-chargeable",
-    "chips": {
-      "Date": "9 September 2010"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Paying a non-resident? Why GE India Technology Centre (SC, 2010) says TDS is due only on the part that is taxable in India",
-    "src_summary": "The Supreme Court held on 9 September 2010 that Section 195 TDS applies only to the sum chargeable in India. What that means for buyers, tenants and payers of NRIs.",
-    "title_hi": "GE India Technology Centre: भारत में कर योग्य हिस्से पर ही टीडीएस देय",
-    "summary_hi": "सुप्रीम कोर्ट ने 9 सितंबर 2010 को फैसला सुनाया कि धारा 195 के तहत टीडीएस केवल भारत में कर योग्य राशि पर लागू होता है। इसका खरीदारों, किरायेदारों और एनआरआई भुगतानकर्ताओं के लिए क्या मतलब है।",
-    "why_hi": "गैर-निवासियों के लिए कर कटौती के नियमों को स्पष्ट करता है।",
-    "chips_hi": {
-      "तारीख": "9 सितंबर 2010"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Eternal completes Rs 156 crore share-swap deal for stake in Mygate parent",
-    "summary": "Eternal Limited told the National Stock Exchange it completed, on 3 December 2026, a Rs 156 crore deal to acquire shares in Vivish Technologies (Mygate) in exchange for Adonmo shares.",
-    "source": "Oquilia",
-    "published": "2026-12-05T06:46:25.949000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Strategic share swap deal completion.",
-    "url": "https://www.oquilia.com/news/eternal-completes-rs-156-crore-share-swap-mygate-vivish-technologies",
-    "chips": {
-      "Deal Value": "Rs 156 crore",
-      "Date": "3 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Eternal completes Rs 156 crore share-swap deal for stake in Mygate parent",
-    "src_summary": "Eternal Limited told the National Stock Exchange it completed, on 3 December 2026, a Rs 156 crore deal to acquire shares in Vivish Technologies (Mygate) in exchange for Adonmo shares.",
-    "title_hi": "Eternal ने Mygate की मूल कंपनी में हिस्सेदारी के लिए 156 करोड़ रुपये का शेयर-स्वैप सौदा पूरा किया",
-    "summary_hi": "Eternal Limited ने नेशनल स्टॉक एक्सचेंज को बताया कि उसने 3 दिसंबर 2026 को Adonmo शेयरों के बदले Vivish Technologies (Mygate) में शेयर हासिल करने के लिए 156 करोड़ रुपये का सौदा पूरा कर लिया है।",
-    "why_hi": "रणनीतिक शेयर स्वैप सौदा पूरा हुआ।",
-    "chips_hi": {
-      "सौदे का मूल्य": "156 करोड़ रुपये",
-      "तारीख": "3 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Banks open on 5 December 2026: only second and fourth Saturdays are holidays",
-    "summary": "The RBI's holiday list for December 2026 shows no bank holiday on Saturday, 5 December. Branches will close on 12 and 26 December, the second and fourth Saturdays, and on Christmas.",
-    "source": "Oquilia",
-    "published": "2026-12-05T06:16:59.704000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Routine bank holiday schedule announcement.",
-    "url": "https://www.oquilia.com/news/banks-open-first-saturday-rbi-holiday-list-december",
-    "chips": {
-      "Date": "5 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Banks open on 5 December 2026: only second and fourth Saturdays are holidays",
-    "src_summary": "The RBI's holiday list for December 2026 shows no bank holiday on Saturday, 5 December. Branches will close on 12 and 26 December, the second and fourth Saturdays, and on Christmas.",
-    "title_hi": "5 दिसंबर 2026 को बैंक खुले रहेंगे: केवल दूसरा और चौथा शनिवार अवकाश है",
-    "summary_hi": "दिसंबर 2026 के लिए RBI की छुट्टी की सूची में 5 दिसंबर, शनिवार को कोई बैंक अवकाश नहीं दिखाया गया है। शाखाएं 12 और 26 दिसंबर को बंद रहेंगी, जो कि दूसरा और चौथा शनिवार है, और क्रिसमस पर बंद रहेंगी।",
-    "why_hi": "नियमित बैंक अवकाश अनुसूची की घोषणा।",
-    "chips_hi": {
-      "तारीख": "5 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 gains 0.36% as defence leads, small finance banks lag",
-    "summary": "The Nifty 50 rose 0.36% to 25,698.90 in the week to 4 December 2026 as 1,331 NSE stocks fell and 1,305 rose; Nifty India Defence led sectors with a 4.59% gain.",
-    "source": "Oquilia",
-    "published": "2026-12-05T04:40:14.031000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Market movements reflect mixed sectoral trends.",
-    "url": "https://www.oquilia.com/news/stock-market-this-week-4-december-2026",
-    "chips": {
-      "Nifty gain": "0.36%",
-      "Defence gain": "4.59%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Stock market this week: Nifty 50 gains 0.36% as defence leads, small finance banks lag",
-    "src_summary": "The Nifty 50 rose 0.36% to 25,698.90 in the week to 4 December 2026 as 1,331 NSE stocks fell and 1,305 rose; Nifty India Defence led sectors with a 4.59% gain.",
-    "title_hi": "Nifty 50 में 0.36% की बढ़त, डिफेंस सेक्टर आगे और स्मॉल फाइनेंस बैंक पीछे",
-    "summary_hi": "4 दिसंबर 2026 को समाप्त सप्ताह में Nifty 50 0.36% बढ़कर 25,698.90 पर पहुंच गया, जबकि 1,331 NSE शेयर गिरे और 1,305 चढ़े; Nifty India Defence 4.59% की तेजी के साथ सबसे आगे रहा।",
-    "why_hi": "बाजार की चाल मिश्रित क्षेत्रीय रुझान दर्शाती है।",
-    "chips_hi": {
-      "Nifty बढ़त": "0.36%",
-      "डिफेंस बढ़त": "4.59%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "INTEGRIS MEDTECH",
-    "title": "Integris Medtech opens Rs 1,112.6 crore IPO at Rs 450-473 band",
-    "summary": "Integris Medtech's IPO is open from December 4 to December 8, 2026, per its RHP filed with SEBI, with a Rs 600 crore fresh issue and an offer for sale by promoter Evercure Holdings.",
-    "source": "Oquilia",
-    "published": "2026-12-05T04:23:02.465000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Fundraising event without immediate fundamental impact.",
-    "url": "https://www.oquilia.com/news/integris-medtech-ipo-opens-rs-1112-crore-price-band-rhp",
-    "chips": {
-      "IPO Size": "Rs 1,112.6 crore",
-      "Price Band": "Rs 450-473",
-      "Fresh Issue": "Rs 600 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Integris Medtech opens Rs 1,112.6 crore IPO at Rs 450-473 band",
-    "src_summary": "Integris Medtech's IPO is open from December 4 to December 8, 2026, per its RHP filed with SEBI, with a Rs 600 crore fresh issue and an offer for sale by promoter Evercure Holdings.",
-    "title_hi": "Integris Medtech ने 450-473 रुपये के बैंड पर 1,112.6 करोड़ रुपये का IPO खोला",
-    "summary_hi": "SEBI के पास दायर RHP के अनुसार Integris Medtech का IPO 4 दिसंबर से 8 दिसंबर 2026 तक खुला है, जिसमें 600 करोड़ रुपये का नया इश्यू और प्रमोटर Evercure Holdings द्वारा ऑफर फॉर सेल शामिल है।",
-    "why_hi": "फंड जुटाने का आयोजन।",
-    "chips_hi": {
-      "IPO आकार": "Rs 1,112.6 करोड़",
-      "मूल्य दायरा": "Rs 450-473",
-      "ताजा इश्यू": "Rs 600 करोड़"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "UNITED INDIA",
-    "title": "NCDRC says United India Insurance erred by withholding surveyor's report on fire claim",
-    "summary": "The National Consumer Disputes Redressal Commission held that United India Insurance was deficient in not giving an insured its surveyor's report, and ordered an interim payment of Rs 6,21,300 with interest.",
-    "source": "Oquilia",
-    "published": "2026-12-05T01:33:51.631000+00:00",
-    "ago": "7h",
-    "impact": "Negative",
-    "why": "Company ordered to pay interim compensation.",
-    "url": "https://www.oquilia.com/news/ncdrc-united-india-insurance-surveyor-report-withheld-fire-claim",
-    "chips": {
-      "Interim payment": "Rs 6,21,300"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCDRC says United India Insurance erred by withholding surveyor's report on fire claim",
-    "src_summary": "The National Consumer Disputes Redressal Commission held that United India Insurance was deficient in not giving an insured its surveyor's report, and ordered an interim payment of Rs 6,21,300 with interest.",
-    "title_hi": "NCDRC ने कहा United India Insurance ने आग के दावे पर सर्वेक्षक की रिपोर्ट रोककर गलती की",
-    "summary_hi": "National Consumer Disputes Redressal Commission ने माना कि United India Insurance बीमित व्यक्ति को सर्वेक्षक की रिपोर्ट न देकर सेवा में कमियों से ग्रस्त थी, और ब्याज के साथ 6,21,300 रुपये का अंतरिम भुगतान करने का आदेश दिया।",
-    "why_hi": "कंपनी को अंतरिम मुआवजा देने का आदेश।",
-    "chips_hi": {
-      "अंतरिम भुगतान": "Rs 6,21,300"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
