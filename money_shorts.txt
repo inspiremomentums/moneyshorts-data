@@ -2,6 +2,329 @@
   {
     "v": 3,
     "cat": "Finance",
+    "tk": "BANK OF BARODA",
+    "title": "Kerala High Court rejects repeat plea against Bank of Baroda SARFAESI action",
+    "summary": "The Kerala High Court dismissed a borrower's second writ petition against Bank of Baroda's SARFAESI proceedings after the borrower missed instalments the court had allowed earlier.",
+    "source": "Oquilia",
+    "published": "2026-12-10T02:37:29.165000+00:00",
+    "ago": "1h",
+    "impact": "Positive",
+    "why": "Favorable court ruling on recovery proceedings.",
+    "url": "https://www.oquilia.com/news/kerala-high-court-rejects-repeat-plea-bank-of-baroda-sarfaesi",
+    "chips": {},
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Kerala High Court rejects repeat plea against Bank of Baroda SARFAESI action",
+    "src_summary": "The Kerala High Court dismissed a borrower's second writ petition against Bank of Baroda's SARFAESI proceedings after the borrower missed instalments the court had allowed earlier.",
+    "title_hi": "Kerala High Court ने Bank of Baroda की SARFAESI कार्रवाई के खिलाफ दोबारा दायर याचिका खारिज की",
+    "summary_hi": "Kerala High Court ने Bank of Baroda की SARFAESI कार्रवाई के खिलाफ एक उधारकर्ता की दूसरी रिट याचिका खारिज कर दी, क्योंकि उधारकर्ता उन किस्तों का भुगतान करने में विफल रहा जिनकी अदालत ने पहले अनुमति दी थी।",
+    "why_hi": "वसूली कार्यवाही पर अनुकूल अदालत का फैसला।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "ITAT deletes Rs 1,07,650 tax penalty on Deoghar Jamtara co-op bank over vague notice",
+    "summary": "The Income Tax Appellate Tribunal's Ranchi bench deleted a Rs 1,07,650 penalty on Deoghar Jamtara Central Co-operative Bank, holding the notice did not say which charge applied.",
+    "source": "Oquilia",
+    "published": "2026-12-10T02:37:25.703000+00:00",
+    "ago": "1h",
+    "impact": "Positive",
+    "why": "Tax penalty was deleted by tribunal.",
+    "url": "https://www.oquilia.com/news/itat-deletes-penalty-deoghar-jamtara-co-op-bank-vague-notice",
+    "chips": {
+      "Penalty": "Rs 1,07,650"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "ITAT deletes Rs 1,07,650 tax penalty on Deoghar Jamtara co-op bank over vague notice",
+    "src_summary": "The Income Tax Appellate Tribunal's Ranchi bench deleted a Rs 1,07,650 penalty on Deoghar Jamtara Central Co-operative Bank, holding the notice did not say which charge applied.",
+    "title_hi": "ITAT ने अस्पष्ट नोटिस के कारण Deoghar Jamtara co-op bank पर लगा 1,07,650 रुपये का टैक्स जुर्माना हटाया",
+    "summary_hi": "Income Tax Appellate Tribunal की रांची बेंच ने Deoghar Jamtara Central Co-operative Bank पर लगा 1,07,650 रुपये का जुर्माना हटा दिया, यह मानते हुए कि नोटिस में यह नहीं बताया गया था कि कौन सा आरोप लागू होता है।",
+    "why_hi": "ट्रिब्यूनल द्वारा टैक्स जुर्माना हटाया गया।",
+    "chips_hi": {
+      "जुर्माना": "Rs 1,07,650"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "CANARA BANK",
+    "title": "Rajasthan HC: KCC loan default justifies Canara Bank's NPA tag on housing loan",
+    "summary": "The Rajasthan High Court held that Canara Bank was justified in classifying a regularly repaid housing loan as an NPA because the same borrower defaulted on a Kisan Credit Card loan.",
+    "source": "Oquilia",
+    "published": "2026-12-10T02:37:16.628000+00:00",
+    "ago": "1h",
+    "impact": "Positive",
+    "why": "Supports banks in asset classification rules.",
+    "url": "https://www.oquilia.com/news/rajasthan-high-court-kcc-default-canara-bank-housing-loan-npa",
+    "chips": {},
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Rajasthan HC: KCC loan default justifies Canara Bank's NPA tag on housing loan",
+    "src_summary": "The Rajasthan High Court held that Canara Bank was justified in classifying a regularly repaid housing loan as an NPA because the same borrower defaulted on a Kisan Credit Card loan.",
+    "title_hi": "Rajasthan HC का फैसला, KCC डिफॉल्ट के कारण Canara Bank द्वारा हाउसिंग लोन को NPA घोषित करना सही",
+    "summary_hi": "राजस्थान हाई कोर्ट ने माना कि Canara Bank द्वारा नियमित रूप से चुकाए जा रहे हाउसिंग लोन को एनपीए के रूप में वर्गीकृत करना उचित था क्योंकि उसी उधारकर्ता ने किसान क्रेडिट कार्ड लोन पर डिफॉल्ट किया था।",
+    "why_hi": "बैंकों के एसेट वर्गीकरण नियमों का समर्थन करता है।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 at 25,963 after narrow gain as decliners outnumber advancers",
+    "summary": "The Nifty 50 closed at 25,963.35 on 9 December, up 0.11%, while 1,564 stocks fell against 1,190 that rose. Smallcaps gained 0.75% and Nifty IT led sectors with a 1.41% rise.",
+    "source": "Oquilia",
+    "published": "2026-12-10T02:33:18.244000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Market movement with mixed sector trends",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-10-december-2026",
+    "chips": {
+      "Nifty 50": "25,963.35",
+      "Change": "0.11%",
+      "Smallcaps": "0.75%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,963 after a narrow gain as decliners outnumber advancers",
+    "src_summary": "The Nifty 50 closed at 25,963.35 on 9 December, up 0.11%, while 1,564 stocks fell against 1,190 that rose. Smallcaps gained 0.75% and Nifty IT led sectors with a 1.41% rise.",
+    "title_hi": "प्री-मार्केट: Nifty 50 मामूली बढ़त के बाद 25,963 पर, गिरने वाले शेयर अधिक",
+    "summary_hi": "Nifty 50 9 दिसंबर को 0.11% बढ़कर 25,963.35 पर बंद हुआ, जबकि 1,564 शेयर गिरे और 1,190 चढ़े। Smallcaps में 0.75% की तेजी आई और Nifty IT 1.41% की बढ़त के साथ सेक्टरों में आगे रहा।",
+    "why_hi": "मिश्रित रुझान के साथ बाजार में हलचल",
+    "chips_hi": {
+      "Nifty 50": "25,963.35",
+      "बढ़त": "0.11%",
+      "Smallcaps": "0.75%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Supreme Court says tax officer may, not must, tax unexplained investment",
+    "summary": "In CIT v P.K. Noorjahan (15 January 1997), the Supreme Court held that Section 69 gives the tax officer a discretion, not a duty, to tax an unexplained investment as income.",
+    "source": "Oquilia",
+    "published": "2026-12-10T00:40:09.028000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Legal clarification on tax officer discretion.",
+    "url": "https://www.oquilia.com/news/oquilia-research-pk-noorjahan-sc-section-69-may-discretion-unexplained-investment",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Explanation for a property purchase rejected? Why the Supreme Court in P.K. Noorjahan says the tax officer 'may', not 'must', tax it",
+    "src_summary": "In CIT v P.K. Noorjahan (15 January 1997), the Supreme Court held that Section 69 gives the tax officer a discretion, not a duty, to tax an unexplained investment as income.",
+    "title_hi": "सुप्रीम कोर्ट ने कहा टैक्स अधिकारी अज्ञात निवेश पर टैक्स लगा सकता है, अनिवार्य नहीं",
+    "summary_hi": "CIT v P.K. Noorjahan (15 जनवरी 1997) में सुप्रीम कोर्ट ने माना कि धारा 69 टैक्स अधिकारी को अज्ञात निवेश को आय के रूप में कर लगाने का विवेक देती है, कर्तव्य नहीं।",
+    "why_hi": "टैक्स अधिकारी के विवेक पर कानूनी स्पष्टीकरण।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "UNION BANK OF",
+    "title": "Union Bank of India raises Rs 7,000 crore via infrastructure bonds at 7.94%",
+    "summary": "Union Bank of India accepted Rs 7,000 crore of long-term infrastructure and affordable housing bonds at a 7.94% coupon after receiving bids of Rs 12,568 crore, its filing shows.",
+    "source": "Oquilia",
+    "published": "2026-12-09T15:46:03.814000+00:00",
+    "ago": "12h",
+    "impact": "Positive",
+    "why": "Successful fund raising via bonds.",
+    "url": "https://www.oquilia.com/news/union-bank-of-india-raises-rs-7000-crore-infrastructure-bonds",
+    "chips": {
+      "Raised": "Rs 7,000 crore",
+      "Coupon": "7.94%",
+      "Bids": "Rs 12,568 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Union Bank of India raises Rs 7,000 crore via infrastructure bonds at 7.94%",
+    "src_summary": "Union Bank of India accepted Rs 7,000 crore of long-term infrastructure and affordable housing bonds at a 7.94% coupon after receiving bids of Rs 12,568 crore, its filing shows.",
+    "title_hi": "Union Bank of India ने 7.94% ब्याज पर इंफ्रास्ट्रक्चर बॉन्ड के जरिए 7,000 करोड़ रुपये जुटाए",
+    "summary_hi": "Union Bank of India ने अपनी फाइलिंग में बताया कि उसने 12,568 करोड़ रुपये की बोलियां मिलने के बाद 7.94% कूपन पर 7,000 करोड़ रुपये के लॉन्ग-टर्म इंफ्रास्ट्रक्चर और किफायती आवास बॉन्ड स्वीकार किए।",
+    "why_hi": "बॉन्ड के जरिए सफल फंड जुटाना।",
+    "chips_hi": {
+      "जुटाए गए": "Rs 7,000 crore",
+      "कूपन": "7.94%",
+      "बोलियां": "Rs 12,568 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SYRMA SGS",
+    "title": "Syrma SGS Technology says an independent director has resigned with immediate effect",
+    "summary": "Syrma SGS Technology said in a filing with the National Stock Exchange that an independent director resigned on 9 December 2026, citing professional and other commitments.",
+    "source": "Oquilia",
+    "published": "2026-12-09T14:46:00.510000+00:00",
+    "ago": "13h",
+    "impact": "Neutral",
+    "why": "Routine resignation of independent director.",
+    "url": "https://www.oquilia.com/news/syrma-sgs-technology-independent-director-resigns",
+    "chips": {
+      "Date": "9 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Syrma SGS Technology says an independent director has resigned with immediate effect",
+    "src_summary": "Syrma SGS Technology said in a filing with the National Stock Exchange that an independent director resigned on 9 December 2026, citing professional and other commitments.",
+    "hi_tries": 1,
+    "title_hi": "Syrma SGS Technology ने कहा कि एक स्वतंत्र निदेशक ने तत्काल प्रभाव से इस्तीफा दे दिया है",
+    "summary_hi": "Syrma SGS Technology ने National Stock Exchange को दी गई एक फाइलिंग में बताया कि एक स्वतंत्र निदेशक ने पेशेवर और अन्य व्यस्तताओं का हवाला देते हुए 9 दिसंबर 2026 को इस्तीफा दे दिया।",
+    "why_hi": "स्वतंत्र निदेशक का नियमित इस्तीफा।",
+    "chips_hi": {
+      "तारीख": "9 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.11% higher at 25,963.35 as IT gains",
+    "summary": "The Nifty 50 closed at 25,963.35 on 9 December 2026, up 28.00 points or 0.11%, while 1,564 NSE stocks declined against 1,190 that advanced and 43 were unchanged.",
+    "source": "Oquilia",
+    "published": "2026-12-09T13:38:24.209000+00:00",
+    "ago": "14h",
+    "impact": "Neutral",
+    "why": "Market closed with minor gains.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-09-december-2026",
+    "chips": {
+      "Nifty 50": "25,963.35",
+      "Change": "+0.11%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.11% higher at 25,963.35 as IT gains but decliners lead",
+    "src_summary": "The Nifty 50 closed at 25,963.35 on 9 December 2026, up 28.00 points or 0.11%, while 1,564 NSE stocks declined against 1,190 that advanced and 43 were unchanged.",
+    "title_hi": "Nifty 50 आईटी में तेजी के साथ 0.11% बढ़कर 25,963.35 पर बंद हुआ",
+    "summary_hi": "Nifty 50 9 दिसंबर 2026 को 25,963.35 पर बंद हुआ, जो 28.00 अंक या 0.11% ऊपर था, जबकि 1,564 NSE शेयरों में गिरावट आई और 1,190 में तेजी आई तथा 43 अपरिवर्तित रहे।",
+    "why_hi": "बाजार मामूली बढ़त के साथ बंद हुआ।",
+    "chips_hi": {
+      "Nifty 50": "25,963.35",
+      "बदलाव": "+0.11%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "PL CAPITAL",
+    "title": "SEBI settles case against merchant banker PL Capital Markets for Rs 22.1 lakh",
+    "summary": "SEBI has disposed of proceedings against merchant banker PL Capital Markets after it paid Rs 22.1 lakh to settle an alleged misstatement in an open offer letter, without admitting or denying the findings.",
+    "source": "Oquilia",
+    "published": "2026-12-09T13:34:23.593000+00:00",
+    "ago": "14h",
+    "impact": "Neutral",
+    "why": "Routine regulatory settlement without admission of guilt.",
+    "url": "https://www.oquilia.com/news/sebi-settles-case-against-merchant-banker-pl-capital-markets",
+    "chips": {
+      "Settlement amount": "Rs 22.1 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI settles case against merchant banker PL Capital Markets for Rs 22.1 lakh",
+    "src_summary": "SEBI has disposed of proceedings against merchant banker PL Capital Markets after it paid Rs 22.1 lakh to settle an alleged misstatement in an open offer letter, without admitting or denying the findings.",
+    "title_hi": "SEBI ने मर्चेंट बैंकर PL Capital Markets के खिलाफ 22.1 लाख रुपये में मामला निपटाया",
+    "summary_hi": "SEBI ने मर्चेंट बैंकर PL Capital Markets के खिलाफ कार्यवाही समाप्त कर दी है, क्योंकि उसने खुले प्रस्ताव पत्र में कथित गलत बयानबाजी को निपटाने के लिए 22.1 लाख रुपये का भुगतान किया, बिना निष्कर्षों को स्वीकार या अस्वीकार किए।",
+    "why_hi": "दोष स्वीकार किए बिना नियमित नियामक समझौता।",
+    "chips_hi": {
+      "समझौता राशि": "Rs 22.1 लाख"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
     "tk": "KANAKA PATTANA",
     "title": "Davangere's Kanaka Pattana Sahakara Bank to stay under RBI directions till March 2027",
     "summary": "The RBI has extended its directions on Kanaka Pattana Sahakara Bank Niyamita, Davangere by three months to 12 March 2027, and says the extension does not mean it is satisfied with the bank's financial position.",
@@ -33,7 +356,9 @@
     "why_hi": "वित्तीय स्थिति चिंताओं के कारण RBI के निर्देश बढ़े।",
     "chips_hi": {
       "तक बढ़ाया गया": "12 March 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -65,14 +390,15 @@
     "verbatim": false,
     "src_title": "NCLT approves Rs 74 crore resolution plan for Shirpur Gold Refinery",
     "src_summary": "Shirpur Gold Refinery said in a filing with the NSE that the NCLT Mumbai bench approved Resurgent India's Rs 74 crore resolution plan on 7 December 2026.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NCLT ने Shirpur Gold Refinery के लिए 74 करोड़ रुपये की समाधान योजना को दी मंजूरी",
     "summary_hi": "Shirpur Gold Refinery ने NSE को दी गई एक फाइलिंग में बताया कि NCLT की मुंबई बेंच ने 7 दिसंबर 2026 को Resurgent India की 74 करोड़ रुपये की समाधान योजना को मंजूरी दे दी है।",
     "why_hi": "NCLT द्वारा समाधान योजना को मंजूरी दी गई",
     "chips_hi": {
       "समाधान योजना": "74 करोड़ रुपये",
       "तारीख": "7 दिसंबर 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -103,7 +429,8 @@
     "verbatim": false,
     "src_title": "Who polices front running with your NPS money: PFRDA hands insider trading and self-dealing rules for pension funds to SEBI",
     "src_summary": "PFRDA's 5 May 2026 circular makes SEBI's insider trading, self-dealing and front running rules apply to NPS pension funds, scrapping its 2019 guidelines. What changes, and what does not.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -141,7 +468,9 @@
     "chips_hi": {
       "निवास परीक्षा": "182-दिन",
       "निर्णय वर्ष": "2015"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -172,13 +501,14 @@
     "verbatim": false,
     "src_title": "Manba Finance independent director resigns citing personal reasons",
     "src_summary": "Manba Finance said in a filing with the National Stock Exchange that an independent director resigned on 9 December 2026 for personal reasons, and its board named a replacement.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Manba Finance के स्वतंत्र निदेशक ने व्यक्तिगत कारणों का हवाला देते हुए इस्तीफा दिया",
     "summary_hi": "Manba Finance ने National Stock Exchange को दी गई एक फाइलिंग में बताया कि 9 December 2026 को व्यक्तिगत कारणों से एक स्वतंत्र निदेशक ने इस्तीफा दे दिया, और इसके बोर्ड ने एक नए विकल्प की घोषणा की।",
     "why_hi": "बुनियादी प्रभाव के बिना नियमित बोर्ड परिवर्तन।",
     "chips_hi": {
       "तारीख": "9 December 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -207,7 +537,8 @@
     "verbatim": false,
     "src_title": "Bombay High Court: tenants must go to DRT, not civil court, against bank SARFAESI action",
     "src_summary": "The Bombay High Court's Nagpur bench has held that a tenant of a mortgaged property must challenge a bank's SARFAESI action before the Debts Recovery Tribunal, and rejected a tenant's civil suit.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -243,7 +574,9 @@
     "why_hi": "बैंकों के लिए तेजी से लोन वसूली",
     "chips_hi": {
       "समय सीमा": "45 days"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -279,7 +612,9 @@
     "why_hi": "टैक्स रिफंड से कैश फ्लो सुधरेगा।",
     "chips_hi": {
       "रिफंड राशि": "Rs 3,47,63,800"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -317,7 +652,9 @@
     "chips_hi": {
       "Nifty 50": "25,935.35",
       "मिडकैप तेजी": "0.83%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -355,7 +692,9 @@
     "chips_hi": {
       "राशि": "Rs 78.97 crore",
       "तारीख": "25 July 2019"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -578,7 +917,7 @@
     "verbatim": false,
     "src_title": "RBI proposes one framework for how lenders disclose loan interest rates",
     "src_summary": "The RBI on 8 December 2026 issued draft directions for a harmonised framework on disclosure of interest rates on loans by all regulated lenders, and invited public comments by 29 December 2026.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -649,7 +988,7 @@
     "verbatim": false,
     "src_title": "CAG finds gaps in Odisha's e-way bill checks, flags Rs 11.90 crore unpaid GST",
     "src_summary": "The CAG found that six Odisha taxpayers generated e-way bills for goods worth Rs 79.81 crore without filing GST returns, with Rs 11.90 crore of tax involved, its report on the state says.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1148,342 +1487,6 @@
     "verbatim": false,
     "src_title": "NRI landlord who wants the shop or house back: Baldev Singh Bajwa (SC, 2005) on the Section 13-B fast-track eviction in Punjab and Chandigarh",
     "src_summary": "Baldev Singh Bajwa (SC, 5 October 2005): an NRI landlord in Punjab can evict a tenant once in a lifetime under Section 13-B, need not return permanently, and must not sell or re-let for 5 years.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "MTNL",
-    "title": "MTNL discloses Rs 9,890 crore default on loans from seven public sector banks",
-    "summary": "MTNL said in a filing with the National Stock Exchange that it remained in default on principal and interest owed to seven banks, with Rs 9,890.35 crore outstanding as on 30 November 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-07T07:46:23.004000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Massive loan default indicates severe financial distress.",
-    "url": "https://www.oquilia.com/news/mtnl-discloses-rs-9890-crore-default-on-loans-from-seven-banks",
-    "chips": {
-      "Default Amount": "Rs 9,890.35 crore",
-      "Date": "30 November 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "MTNL discloses Rs 9,890 crore default on loans from seven public sector banks",
-    "src_summary": "MTNL said in a filing with the National Stock Exchange that it remained in default on principal and interest owed to seven banks, with Rs 9,890.35 crore outstanding as on 30 November 2026.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "ORIENTAL",
-    "title": "Oriental Insurance won none of its 5 claim disputes, United India Insurance 1 of 5",
-    "summary": "Oriental Insurance won none of the 5 consumer commission orders counted against it in a month and United India Insurance won 1 of 5; policyholders won 14 of 22 decided cases.",
-    "source": "Oquilia",
-    "published": "2026-12-07T06:52:56.580000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Lost multiple consumer commission dispute cases.",
-    "url": "https://www.oquilia.com/news/oriental-insurance-won-none-of-5-claim-disputes-united-india-1-7-december-2026",
-    "chips": {
-      "Disputes": "5"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Oriental Insurance won none of its 5 claim disputes, United India Insurance 1 of 5",
-    "src_summary": "Oriental Insurance won none of the 5 consumer commission orders counted against it in a month and United India Insurance won 1 of 5; policyholders won 14 of 22 decided cases.",
-    "title_hi": "Oriental Insurance ने अपने 5 क्लेम विवादों में से एक भी नहीं जीता, United India Insurance ने 5 में से 1 जीता",
-    "summary_hi": "Oriental Insurance ने एक महीने में इसके खिलाफ गिने गए 5 उपभोक्ता आयोग के आदेशों में से एक भी नहीं जीता और United India Insurance ने 5 में से 1 जीता; पॉलिसीधारकों ने फैसला किए गए 22 मामलों में से 14 जीते।",
-    "why_hi": "कई उपभोक्ता आयोग विवाद मामले हारे।",
-    "chips_hi": {
-      "विवाद": "5"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "JUBILANT",
-    "title": "Jubilant FoodWorks says its chief financial officer has resigned",
-    "summary": "Jubilant FoodWorks said in a filing with the National Stock Exchange that its chief financial officer resigned on 5 December 2026 and will be relieved on 8 January 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-07T06:47:23.909000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "CFO resignation is routine corporate change.",
-    "url": "https://www.oquilia.com/news/jubilant-foodworks-chief-financial-officer-resigns",
-    "chips": {
-      "Resignation Date": "5 December 2026",
-      "Relief Date": "8 January 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Jubilant FoodWorks says its chief financial officer has resigned",
-    "src_summary": "Jubilant FoodWorks said in a filing with the National Stock Exchange that its chief financial officer resigned on 5 December 2026 and will be relieved on 8 January 2027.",
-    "title_hi": "Jubilant FoodWorks ने कहा कि उसके मुख्य वित्तीय अधिकारी ने इस्तीफा दे दिया है",
-    "summary_hi": "Jubilant FoodWorks ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा कि उसके मुख्य वित्तीय अधिकारी ने 5 दिसंबर 2026 को इस्तीफा दे दिया और उन्हें 8 जनवरी 2027 को कार्यमुक्त किया जाएगा।",
-    "why_hi": "CFO का इस्तीफा एक नियमित कॉर्पोरेट बदलाव है।",
-    "chips_hi": {
-      "इस्तीफे की तारीख": "5 दिसंबर 2026",
-      "कार्यमुक्त तिथि": "8 जनवरी 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "ZYDUS",
-    "title": "Zydus Lifesciences to acquire global rights to Gedeon Richter's romiplostim biosimilar",
-    "summary": "Zydus Lifesciences said in a filing with the National Stock Exchange that it has agreed to buy worldwide rights to RGB-17, Gedeon Richter's proposed biosimilar to Nplate.",
-    "source": "Oquilia",
-    "published": "2026-12-07T06:47:07.743000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Expands global product portfolio.",
-    "url": "https://www.oquilia.com/news/zydus-lifesciences-acquire-global-rights-richter-romiplostim-biosimilar",
-    "chips": {
-      "Product": "RGB-17"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Zydus Lifesciences to acquire global rights to Gedeon Richter's romiplostim biosimilar",
-    "src_summary": "Zydus Lifesciences said in a filing with the National Stock Exchange that it has agreed to buy worldwide rights to RGB-17, Gedeon Richter's proposed biosimilar to Nplate.",
-    "title_hi": "Zydus Lifesciences Gedeon Richter के romiplostim biosimilar के वैश्विक अधिकार खरीदेगी",
-    "summary_hi": "Zydus Lifesciences ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा है कि उसने Nplate के प्रस्तावित biosimilar RGB-17 के वैश्विक अधिकार खरीदने के लिए सहमति व्यक्त की है।",
-    "why_hi": "वैश्विक उत्पाद पोर्टफोलियो का विस्तार।",
-    "chips_hi": {
-      "उत्पाद": "RGB-17"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "ATOMBERG",
-    "title": "Atomberg Technologies files RHP; Rs 425 crore fresh-issue IPO opens Dec 11",
-    "summary": "Atomberg Technologies has filed its RHP with SEBI for an IPO of a Rs 425 crore fresh issue plus a 7.12 crore-share offer for sale, open December 11 to 15.",
-    "source": "Oquilia",
-    "published": "2026-12-07T04:23:28.293000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "IPO details filed, fundamental impact unclear yet.",
-    "url": "https://www.oquilia.com/news/atomberg-technologies-files-rhp-ipo-opens-december-11",
-    "chips": {
-      "Fresh Issue": "Rs 425 crore",
-      "Open Date": "Dec 11"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Atomberg Technologies files RHP; Rs 425 crore fresh-issue IPO opens Dec 11",
-    "src_summary": "Atomberg Technologies has filed its RHP with SEBI for an IPO of a Rs 425 crore fresh issue plus a 7.12 crore-share offer for sale, open December 11 to 15.",
-    "title_hi": "Atomberg Technologies ने RHP दाखिल किया; Rs 425 करोड़ का फ्रेश-इशू IPO Dec 11 को खुलेगा",
-    "summary_hi": "Atomberg Technologies ने SEBI के पास Rs 425 करोड़ के फ्रेश इश्यू और 7.12 करोड़ शेयरों की ऑफर फॉर सेल वाले IPO के लिए RHP दाखिल किया है, जो 11 से 15 दिसंबर तक खुलेगा।",
-    "why_hi": "IPO विवरण दाखिल, फंडामेंटल असर अभी स्पष्ट नहीं।",
-    "chips_hi": {
-      "फ्रेश इश्यू": "Rs 425 करोड़",
-      "तारीख": "Dec 11"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 starts the week at 25,698.90 after a 0.2% Friday gain",
-    "summary": "The Nifty 50 closed at 25,698.90 on Friday, up 0.2%, as Nifty Bank rose 1.33%, but 1,559 stocks fell against 1,190 that rose and smallcaps lost 0.2%.",
-    "source": "Oquilia",
-    "published": "2026-12-07T02:33:27.017000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Market movement lacks clear fundamental direction",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-07-december-2026",
-    "chips": {
-      "Nifty 50": "25,698.90",
-      "Friday gain": "0.2%",
-      "Nifty Bank": "1.33%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 starts the week at 25,698.90 after a 0.2% Friday gain",
-    "src_summary": "The Nifty 50 closed at 25,698.90 on Friday, up 0.2%, as Nifty Bank rose 1.33%, but 1,559 stocks fell against 1,190 that rose and smallcaps lost 0.2%.",
-    "hi_tries": 0,
-    "title_hi": "प्री-मार्केट: Nifty 50 ने शुक्रवार को 0.2% की बढ़त के बाद 25,698.90 पर सप्ताह की शुरुआत की",
-    "summary_hi": "Nifty 50 शुक्रवार को 0.2% की बढ़त के साथ 25,698.90 पर बंद हुआ, क्योंकि Nifty Bank 1.33% बढ़ा, लेकिन 1,190 शेयरों के बढ़ने के मुकाबले 1,559 शेयर गिरे और स्मॉलकैप में 0.2% की गिरावट आई।",
-    "why_hi": "बाजार की चाल में कोई स्पष्ट फंडामेंटल दिशा नहीं है",
-    "chips_hi": {
-      "Nifty 50": "25,698.90",
-      "शुक्रवार की बढ़त": "0.2%",
-      "Nifty Bank": "1.33%"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "HINDUSTAN COCA",
-    "title": "Supreme Court on short-deducted TDS and double tax recovery",
-    "summary": "Short-deducted TDS but the payee already paid tax on the income? The Supreme Court in Hindustan Coca Cola (2007) barred a second recovery, but interest under Section 201(1A) still applies.",
-    "source": "Oquilia",
-    "published": "2026-12-07T00:40:23.055000+00:00",
-    "ago": "9h",
-    "impact": "Neutral",
-    "why": "Clarifies existing legal precedent on TDS recovery.",
-    "url": "https://www.oquilia.com/news/oquilia-research-hindustan-coca-cola-sc-2007-short-tds-no-recovery-if-payee-paid-tax",
-    "chips": {
-      "Section": "201(1A)",
-      "Year": "2007"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Short-deducted TDS but the payee paid tax? Hindustan Coca Cola (SC, 2007) on why the department cannot collect the same tax twice",
-    "src_summary": "Short-deducted TDS but the payee already paid tax on the income? The Supreme Court in Hindustan Coca Cola (2007) barred a second recovery, but interest under Section 201(1A) still applies.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "BSE",
-    "title": "Buying NPS through your mutual fund distributor: how PFRDA's StAR NPS platform on BSE Technologies works",
-    "summary": "PFRDA's StAR NPS platform on BSE Technologies lets mutual fund distributors open NPS accounts for resident Indians aged 18 to 85, for Rs 200 plus taxes, with T+1 settlement to the Trustee Bank.",
-    "source": "Oquilia",
-    "published": "2026-12-06T10:32:43.945000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Operational update for mutual fund distributors.",
-    "url": "https://www.oquilia.com/news/oquilia-research-star-nps-buy-nps-through-mutual-fund-distributor-bse-platform",
-    "chips": {
-      "Fee": "Rs 200",
-      "Age": "18 to 85"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Buying NPS through your mutual fund distributor: how PFRDA's StAR NPS platform on BSE Technologies works, Rs 200 fee and T+1 settlement",
-    "src_summary": "PFRDA's StAR NPS platform on BSE Technologies lets mutual fund distributors open NPS accounts for resident Indians aged 18 to 85, for Rs 200 plus taxes, with T+1 settlement to the Trustee Bank.",
-    "hi_tries": 0,
-    "title_hi": "अपने म्यूचुअल फंड डिस्ट्रीब्यूटर के माध्यम से NPS खरीदना: BSE Technologies पर PFRDA का StAR NPS प्लेटफॉर्म कैसे काम करता है",
-    "summary_hi": "BSE Technologies पर PFRDA का StAR NPS प्लेटफॉर्म म्यूचुअल फंड डिस्ट्रीब्यूटरों को 18 से 85 वर्ष की आयु के निवासी भारतीयों के लिए Rs 200 प्लस टैक्स में, ट्रस्टी बैंक को T+1 सेटलमेंट के साथ NPS खाते खोलने की अनुमति देता है।",
-    "why_hi": "म्यूचुअल फंड डिस्ट्रीब्यूटरों के लिए ऑपरेशनल अपडेट।",
-    "chips_hi": {
-      "फीस": "Rs 200",
-      "आयु": "18 से 85"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "SC ruling on 2021 OCI notification for NEET and JEE",
-    "summary": "The Supreme Court ruled on 3 February 2023 that the 2021 OCI notification limiting NEET and JEE seats applies prospectively. Here is who it protects and the fee, tax and FEMA rules.",
-    "source": "Oquilia",
-    "published": "2026-12-06T09:04:17.138000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Judicial clarification on OCI student rules.",
-    "url": "https://www.oquilia.com/news/oquilia-research-anushka-rengunthwar-sc-2023-oci-cardholders-neet-seats-prospective",
-    "chips": {
-      "Date": "3 February 2023"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "OCI child preparing for NEET or JEE? What Anushka Rengunthwar (SC, 2023) decided about the 2021 OCI notification and which students it protects",
-    "src_summary": "The Supreme Court ruled on 3 February 2023 that the 2021 OCI notification limiting NEET and JEE seats applies prospectively. Here is who it protects and the fee, tax and FEMA rules.",
     "hi_tries": 2,
     "hi_ver": 2
   }
