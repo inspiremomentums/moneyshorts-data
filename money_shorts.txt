@@ -1,6 +1,362 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "NCLT Ahmedabad admits Surat's Satyam Designers into insolvency over Rs 1.25 crore dues",
+    "summary": "The NCLT's Ahmedabad bench on 3 December 2026 admitted Surat-based Satyam Designers Private Limited into insolvency on a supplier's plea over unpaid service dues.",
+    "source": "Oquilia",
+    "published": "2026-12-11T15:34:56.509000+00:00",
+    "ago": "1h",
+    "impact": "Negative",
+    "why": "Insolvency admission indicates severe financial distress.",
+    "url": "https://www.oquilia.com/news/nclt-ahmedabad-admits-satyam-designers-into-insolvency",
+    "chips": {
+      "Dues": "Rs 1.25 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Ahmedabad admits Surat's Satyam Designers into insolvency over Rs 1.25 crore dues",
+    "src_summary": "The NCLT's Ahmedabad bench on 3 December 2026 admitted Surat-based Satyam Designers Private Limited into insolvency on a supplier's plea over unpaid service dues.",
+    "title_hi": "NCLT Ahmedabad ने Surat की Satyam Designers को 1.25 crore रुपये के बकाया पर दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की Ahmedabad बेंच ने 3 December 2026 को Surat स्थित Satyam Designers Private Limited को एक आपूर्तिकर्ता की याचिका पर भुगतान न किए गए सेवा बकाये के कारण दिवालिया प्रक्रिया में स्वीकार कर लिया।",
+    "why_hi": "दिवालिया प्रक्रिया गंभीर वित्तीय संकट दर्शाती है।",
+    "chips_hi": {
+      "बकाया": "Rs 1.25 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "KAMAKSHI",
+    "title": "NCLT admits Kamakshi Suedpack into insolvency over SML Films claim",
+    "summary": "The NCLT Ahmedabad bench has admitted Kamakshi Suedpack into insolvency on a petition by supplier SML Films, which claimed Rs 1.82 crore in unpaid invoices and interest.",
+    "source": "Oquilia",
+    "published": "2026-12-11T14:37:55.966000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Insolvency admission pressures the company.",
+    "url": "https://www.oquilia.com/news/nclt-admits-kamakshi-suedpack-insolvency-sml-films-claim",
+    "chips": {
+      "Claim Amount": "Rs 1.82 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Kamakshi Suedpack into insolvency on supplier SML Films' Rs 1.82 crore claim",
+    "src_summary": "The NCLT Ahmedabad bench has admitted Kamakshi Suedpack into insolvency on a petition by supplier SML Films, which claimed Rs 1.82 crore in unpaid invoices and interest.",
+    "title_hi": "NCLT ने SML Films के दावे पर Kamakshi Suedpack को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की अहमदाबाद बेंच ने सप्लायर SML Films की याचिका पर Kamakshi Suedpack को दिवालिया प्रक्रिया में स्वीकार कर लिया है, जिसने 1.82 करोड़ रुपये के बकाया चालान और ब्याज का दावा किया था।",
+    "why_hi": "दिवालिया प्रक्रिया से कंपनी पर दबाव।",
+    "chips_hi": {
+      "दावे की राशि": "Rs 1.82 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "DRUSHTI REALTORS",
+    "title": "NCLT admits Drushti Realtors into insolvency",
+    "summary": "The NCLT Mumbai bench has admitted Drushti Realtors, which built the Sapphire housing project in Ghatkopar, into insolvency on its contractor's claim of Rs 1.73 crore in unpaid bills.",
+    "source": "Oquilia",
+    "published": "2026-12-11T14:36:42.305000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Developer faces insolvency over unpaid bills.",
+    "url": "https://www.oquilia.com/news/nclt-admits-drushti-realtors-sapphire-ghatkopar-insolvency",
+    "chips": {
+      "Claim Amount": "Rs 1.73 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Drushti Realtors, developer of Ghatkopar's Sapphire project, into insolvency",
+    "src_summary": "The NCLT Mumbai bench has admitted Drushti Realtors, which built the Sapphire housing project in Ghatkopar, into insolvency on its contractor's claim of Rs 1.73 crore in unpaid bills.",
+    "title_hi": "NCLT ने Drushti Realtors को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की मुंबई पीठ ने घाटकोपर में Sapphire आवास परियोजना का निर्माण करने वाली Drushti Realtors को, उसके ठेकेदार के 1.73 करोड़ रुपये के बकाया बिलों के दावे पर, दिवालिया प्रक्रिया में स्वीकार कर लिया है।",
+    "why_hi": "बकाया बिलों के कारण दिवालियापन सामना।",
+    "chips_hi": {
+      "दावा राशि": "1.73 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "ORO FINANCIAL",
+    "title": "SEBI censures online bond platform provider Oro Financial Consultants",
+    "summary": "SEBI has issued a regulatory censure against stockbroker Oro Financial Consultants after finding it broke online bond platform rules on naming, order routing and sharing user data.",
+    "source": "Oquilia",
+    "published": "2026-12-11T14:34:28.078000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Regulatory censure for compliance breach.",
+    "url": "https://www.oquilia.com/news/sebi-censures-online-bond-platform-provider-oro-financial-consultants",
+    "chips": {},
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI censures online bond platform provider Oro Financial Consultants",
+    "src_summary": "SEBI has issued a regulatory censure against stockbroker Oro Financial Consultants after finding it broke online bond platform rules on naming, order routing and sharing user data.",
+    "title_hi": "SEBI ने ऑनलाइन बॉंड प्लेटफॉर्म प्रदाता Oro Financial Consultants की निंदा की",
+    "summary_hi": "SEBI ने स्टॉक ब्रोकर Oro Financial Consultants के खिलाफ विनियामक निंदा जारी की है क्योंकि उसने नामकरण, ऑर्डर रूटिंग और उपयोगकर्ता डेटा साझा करने पर ऑनलाइन बॉंड प्लेटफॉर्म के नियमों को तोड़ा था।",
+    "why_hi": "अनुपालन उल्लंघन के लिए विनियामक निंदा।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "HDFC ERGO",
+    "title": "IRDAI fines HDFC Ergo Rs 2 crore, orders refund of excess loan-linked premium",
+    "summary": "IRDAI has fined HDFC Ergo General Insurance Rs 2 crore and ordered it to refund premium it found was charged above filed rates to HDFC Bank loan customers under the Sarv Suraksha plan.",
+    "source": "Oquilia",
+    "published": "2026-12-11T14:33:51.092000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Penalty and refund order from regulator.",
+    "url": "https://www.oquilia.com/news/irdai-fines-hdfc-ergo-orders-refund-excess-loan-linked-premium",
+    "chips": {
+      "Fine": "Rs 2 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI fines HDFC Ergo Rs 2 crore, orders refund of excess loan-linked premium",
+    "src_summary": "IRDAI has fined HDFC Ergo General Insurance Rs 2 crore and ordered it to refund premium it found was charged above filed rates to HDFC Bank loan customers under the Sarv Suraksha plan.",
+    "title_hi": "IRDAI ने HDFC Ergo पर 2 करोड़ रुपये का जुर्माना लगाया, अतिरिक्त प्रीमियम रिफंड करने का आदेश दिया",
+    "summary_hi": "IRDAI ने HDFC Ergo General Insurance पर 2 करोड़ रुपये का जुर्माना लगाया है और Sarv Suraksha योजना के तहत HDFC Bank ऋण ग्राहकों से दाखिल दरों से अधिक वसूले गए प्रीमियम को वापस करने का आदेश दिया है।",
+    "why_hi": "नियामक से जुर्माना और रिफंड आदेश।",
+    "chips_hi": {
+      "जुर्माना": "Rs 2 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.79% higher at 25,921.80 as banks rise and smallcaps slip",
+    "summary": "The Nifty 50 closed at 25,921.80 on 11 December 2026, up 202.35 points or 0.79%, but breadth was negative: 1,589 NSE stocks fell and 1,165 rose.",
+    "source": "Oquilia",
+    "published": "2026-12-11T13:38:18.092000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Nifty 50 closed higher by 0.79%",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-11-december-2026",
+    "chips": {
+      "Nifty 50": "25,921.80",
+      "Change": "+0.79%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.79% higher at 25,921.80 as banks rise and smallcaps slip",
+    "src_summary": "The Nifty 50 closed at 25,921.80 on 11 December 2026, up 202.35 points or 0.79%, but breadth was negative: 1,589 NSE stocks fell and 1,165 rose.",
+    "title_hi": "Nifty 50 0.79% की बढ़त के साथ 25,921.80 पर बंद हुआ",
+    "summary_hi": "Nifty 50 11 December 2026 को 202.35 अंक या 0.79% की बढ़त के साथ 25,921.80 पर बंद हुआ, लेकिन मार्केट ब्रेड्थ नेगेटिव रही: NSE के 1,589 शेयर गिरे और 1,165 चढ़े।",
+    "why_hi": "Nifty 50 में 0.79% की तेजी",
+    "chips_hi": {
+      "Nifty 50": "25,921.80",
+      "बदलाव": "+0.79%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "JVPD PROPERTIES",
+    "title": "NCLT admits JVPD Properties into insolvency",
+    "summary": "The NCLT Mumbai bench on 7 December 2026 admitted JVPD Properties Private Limited into insolvency on an individual lender's petition, after the NCLAT had sent the case back for fresh hearing.",
+    "source": "Oquilia",
+    "published": "2026-12-11T13:37:04.310000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Insolvency admission negatively impacts company operations.",
+    "url": "https://www.oquilia.com/news/nclt-admits-jvpd-properties-bhagtani-serenity-insolvency",
+    "chips": {
+      "Date": "7 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits JVPD Properties, builder of Bhagtani Serenity project, into insolvency",
+    "src_summary": "The NCLT Mumbai bench on 7 December 2026 admitted JVPD Properties Private Limited into insolvency on an individual lender's petition, after the NCLAT had sent the case back for fresh hearing.",
+    "title_hi": "NCLT ने JVPD Properties को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की मुंबई बेंच ने 7 दिसंबर 2026 को एक व्यक्तिगत ऋणदाता की याचिका पर JVPD Properties Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया, NCLAT द्वारा मामले को नए सिरे से सुनवाई के लिए वापस भेजने के बाद।",
+    "why_hi": "दिवालिया प्रक्रिया स्वीकार होने से नकारात्मक प्रभाव।",
+    "chips_hi": {
+      "तारीख": "7 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "PODDAR HOUSING",
+    "title": "Poddar Housing and Development enters insolvency; homebuyers must file claims by 21 December",
+    "summary": "The National Company Law Tribunal has admitted Mumbai-based Poddar Housing and Development Limited into insolvency, according to a public announcement. Creditors, including homebuyers, must file claims by 21 December…",
+    "source": "Oquilia",
+    "published": "2026-12-11T13:35:22.718000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/poddar-housing-and-development-insolvency-homebuyers-file-claims",
+    "chips": {
+      "Deadline": "21 December"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Poddar Housing and Development enters insolvency; homebuyers must file claims by 21 December",
+    "src_summary": "The National Company Law Tribunal has admitted Mumbai-based Poddar Housing and Development Limited into insolvency, according to a public announcement. Creditors, including homebuyers, must file claims by 21 December…",
+    "title_hi": "Poddar Housing and Development दिवालियापन प्रक्रिया में शामिल",
+    "summary_hi": "एक सार्वजनिक घोषणा के अनुसार, नेशनल कंपनी लॉ ट्रिब्यूनल ने मुंबई स्थित Poddar Housing and Development Limited को दिवालियापन में स्वीकार कर लिया है। होमबॉयर्स सहित लेनदारों को 21 दिसंबर तक दावे दाखिल करने होंगे...",
+    "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल।",
+    "chips_hi": {
+      "अंतिम तिथि": "21 December"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI proposes stronger complaint-handling rules for banks and NBFCs",
+    "summary": "The Reserve Bank of India on 11 December 2026 released draft rules to strengthen how banks and NBFCs handle customer complaints, and invited public comments until 1 January 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-11T13:33:48.845000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Regulatory update with unclear fundamental impact.",
+    "url": "https://www.oquilia.com/news/rbi-draft-rules-internal-grievance-redress-banks-nbfcs",
+    "chips": {
+      "Date": "11 December 2026",
+      "Deadline": "1 January 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI proposes stronger complaint-handling rules for banks and NBFCs",
+    "src_summary": "The Reserve Bank of India on 11 December 2026 released draft rules to strengthen how banks and NBFCs handle customer complaints, and invited public comments until 1 January 2027.",
+    "title_hi": "RBI ने बैंकों और NBFCs के लिए मजबूत शिकायत-निवारण नियमों का प्रस्ताव रखा",
+    "summary_hi": "Reserve Bank of India ने 11 December 2026 को बैंकों और NBFCs द्वारा ग्राहक शिकायतों को संभालने के तरीके को मजबूत करने के लिए ड्राफ्ट नियम जारी किए, और 1 January 2027 तक सार्वजनिक टिप्पणियां आमंत्रित कीं।",
+    "why_hi": "नियामक अपडेट जिसका मौलिक प्रभाव स्पष्ट नहीं है।",
+    "chips_hi": {
+      "तारीख": "11 December 2026",
+      "अंतिम तिथि": "1 January 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "DESTINY",
+    "title": "Destiny Logistics & Infra says statutory auditor S.K Basu & Co. has resigned",
+    "summary": "Destiny Logistics & Infra Limited told the National Stock Exchange that auditor S.K Basu & Co. has resigned, and its board named Vijay Garg & Associates to fill the vacancy.",
+    "source": "Oquilia",
+    "published": "2026-12-11T12:46:04.004000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Auditor change is a routine corporate update.",
+    "url": "https://www.oquilia.com/news/destiny-logistics-infra-statutory-auditor-sk-basu-resigns",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Destiny Logistics & Infra says statutory auditor S.K Basu & Co. has resigned",
+    "src_summary": "Destiny Logistics & Infra Limited told the National Stock Exchange that auditor S.K Basu & Co. has resigned, and its board named Vijay Garg & Associates to fill the vacancy.",
+    "title_hi": "Destiny Logistics & Infra का कहना है कि वैधानिक ऑडिटर S.K Basu & Co. ने इस्तीफा दिया है",
+    "summary_hi": "Destiny Logistics & Infra Limited ने National Stock Exchange को बताया कि ऑडिटर S.K Basu & Co. ने इस्तीफा दे दिया है और इसके बोर्ड ने रिक्ति को भरने के लिए Vijay Garg & Associates को नियुक्त किया है।",
+    "why_hi": "ऑडिटर बदलना एक सामान्य कॉर्पोरेट अपडेट है।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "TVS MOTOR",
     "title": "TVS Motor buys 50% of Italian Moto2 team REDS for EUR 1.2 million",
@@ -35,7 +391,9 @@
     "chips_hi": {
       "हिस्सेदारी": "50%",
       "राशि": "EUR 1.2 million"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -66,7 +424,8 @@
     "verbatim": false,
     "src_title": "EPFO launches portal for employers to answer provident fund non-compliance alerts online",
     "src_summary": "EPFO said on 10 December 2026 that employers can now respond online to its alerts on unfiled returns and unpaid provident fund contributions, through a new Non-Compliance Alert Response portal.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -104,7 +463,9 @@
     "chips_hi": {
       "दावा राशि": "USD 998,325",
       "तारीख": "2 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -140,7 +501,9 @@
     "why_hi": "समूह की कंपनियां दिवालिया प्रक्रिया में शामिल।",
     "chips_hi": {
       "तारीख": "7 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -180,7 +543,9 @@
       "Nifty 50": "25,719.45",
       "गिरावट": "0.94%",
       "गिरने वाले शेयर": "1,878"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -218,7 +583,9 @@
     "chips_hi": {
       "दावा": "Rs 550.66 crore",
       "डिफॉल्ट": "Rs 150 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -254,7 +621,9 @@
     "why_hi": "दिवालिया प्रक्रिया से फंडामेंटल्स पर नकारात्मक प्रभाव।",
     "chips_hi": {
       "कमर्शियल यूनिट्स": "104"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -290,7 +659,9 @@
     "why_hi": "Independent director का सामान्य इस्तीफा",
     "chips_hi": {
       "Resignation Date": "9 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -322,7 +693,9 @@
     "title_hi": "क्या बुजुर्ग माता-पिता सीनियर सिटीजन्स एक्ट के तहत बहू को निकाल सकते हैं? सुप्रीम कोर्ट की सीमाएं",
     "summary_hi": "S. Vanitha (15 दिसंबर 2020) मामले में सुप्रीम कोर्ट ने सीनियर सिटीजन्स एक्ट के तहत बेदखली को खारिज कर दिया, यह मानते हुए कि बहू के साझा घर के अधिकार पर विचार किया जाना चाहिए। नियम, टैक्स और एक काम किया हुआ ड्राडाउन।",
     "why_hi": "कोई सीधा वित्तीय प्रभाव नहीं।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -360,7 +733,9 @@
     "chips_hi": {
       "धान की कमी": "Rs 168.23 crore",
       "अतिरिक्त भुगतान": "Rs 26.97 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1116,379 +1491,6 @@
     "why_hi": "ट्रेडिंग सस्पेंशन हटाया जाएगा।",
     "chips_hi": {
       "फिर से शुरू होने की ": "16 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "HINDWARE HOME",
-    "title": "NSE to suspend trading in Hindware Home Innovation shares from 11 December",
-    "summary": "The National Stock Exchange will suspend trading in Hindware Home Innovation's equity shares from 11 December 2026, citing a scheme of arrangement, according to an NSE circular.",
-    "source": "Oquilia",
-    "published": "2026-12-08T14:34:35.909000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Trading suspension disrupts liquidity and investor access.",
-    "url": "https://www.oquilia.com/news/nse-suspends-trading-hindware-home-innovation-shares-scheme-of-arrangement",
-    "chips": {
-      "Suspension Date": "11 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NSE to suspend trading in Hindware Home Innovation shares from 11 December",
-    "src_summary": "The National Stock Exchange will suspend trading in Hindware Home Innovation's equity shares from 11 December 2026, citing a scheme of arrangement, according to an NSE circular.",
-    "title_hi": "NSE 11 दिसंबर से Hindware Home Innovation के शेयरों में ट्रेडिंग निलंबित करेगा",
-    "summary_hi": "NSE सर्कुलर के अनुसार, नेशनल स्टॉक एक्सचेंज अरेंजमेंट की योजना का हवाला देते हुए 11 दिसंबर 2026 से Hindware Home Innovation के इक्विटी शेयरों में ट्रेडिंग निलंबित कर देगा।",
-    "why_hi": "ट्रेडिंग निलंबन से तरलता प्रभावित होती है।",
-    "chips_hi": {
-      "निलंबन तिथि": "11 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.05% higher at 25,935.35 as midcaps gain 0.83%",
-    "summary": "The Nifty 50 closed at 25,935.35 on 8 December 2026, up 14.15 points or 0.05%, as 1,447 NSE stocks rose and 1,305 fell; the NIFTY Midcap 100 gained 0.83%.",
-    "source": "Oquilia",
-    "published": "2026-12-08T13:38:19.151000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Market closed marginally higher with mixed movement.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026",
-    "chips": {
-      "Nifty 50": "25,935.35",
-      "Change": "0.05%",
-      "Midcap Gain": "0.83%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.05% higher at 25,935.35 as midcaps gain 0.83%",
-    "src_summary": "The Nifty 50 closed at 25,935.35 on 8 December 2026, up 14.15 points or 0.05%, as 1,447 NSE stocks rose and 1,305 fell; the NIFTY Midcap 100 gained 0.83%.",
-    "title_hi": "Nifty 50 0.05% की बढ़त के साथ 25,935.35 पर बंद, midcaps में 0.83% की तेजी",
-    "summary_hi": "8 December 2026 को Nifty 50, 14.15 अंक या 0.05% बढ़कर 25,935.35 पर बंद हुआ, क्योंकि 1,447 NSE शेयर बढ़े और 1,305 गिरे; NIFTY Midcap 100 में 0.83% की तेजी आई।",
-    "why_hi": "बाजार मामूली बढ़त के साथ बंद हुआ।",
-    "chips_hi": {
-      "Nifty 50": "25,935.35",
-      "बदलाव": "0.05%",
-      "Midcap तेजी": "0.83%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "HALDIA COKE",
-    "title": "NCLT admits Haldia Coke and four subsidiaries into one consolidated insolvency process",
-    "summary": "The NCLT's Special Bench in Chennai admitted Haldia Coke and Chemicals and four wholly owned subsidiaries into insolvency on 7 December 2026 and ordered the five cases to run together.",
-    "source": "Oquilia",
-    "published": "2026-12-08T13:34:06.575000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Subsidiaries admitted into insolvency process.",
-    "url": "https://www.oquilia.com/news/nclt-admits-haldia-coke-group-consolidated-insolvency",
-    "chips": {
-      "Date": "7 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": true,
-    "src_title": "NCLT admits Haldia Coke and four subsidiaries into one consolidated insolvency process",
-    "src_summary": "The NCLT's Special Bench in Chennai admitted Haldia Coke and Chemicals and four wholly owned subsidiaries into insolvency on 7 December 2026 and ordered the five cases to run together.",
-    "hi_tries": 0,
-    "title_hi": "NCLT ने Haldia Coke और चार सहायक कंपनियों को एक समेकित दिवाला प्रक्रिया में शामिल किया",
-    "summary_hi": "NCLT की चेन्नई स्थित स्पेशल बेंच ने 7 December 2026 को Haldia Coke and Chemicals और चार पूर्ण स्वामित्व वाली सहायक कंपनियों को दिवाला प्रक्रिया में शामिल किया और पांचों मामलों को एक साथ चलाने का आदेश दिया।",
-    "why_hi": "सहायक कंपनियों को दिवाला प्रक्रिया में शामिल किया गया।",
-    "chips_hi": {
-      "तारीख": "7 December 2026"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "AVA",
-    "title": "NCLT admits AVA Merchandising Solutions into insolvency; claims due 15 December",
-    "summary": "The NCLT's Principal Bench in New Delhi has admitted AVA Merchandising Solutions into insolvency from 1 December 2026, per an IBBI notice; creditors must file claims by 15 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-08T12:35:39.514000+00:00",
-    "ago": "4h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/nclt-admits-ava-merchandising-solutions-insolvency-claims",
-    "chips": {
-      "Claim date": "15 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits AVA Merchandising Solutions into insolvency; claims due 15 December",
-    "src_summary": "The NCLT's Principal Bench in New Delhi has admitted AVA Merchandising Solutions into insolvency from 1 December 2026, per an IBBI notice; creditors must file claims by 15 December 2026.",
-    "title_hi": "NCLT ने AVA Merchandising Solutions को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की नई दिल्ली स्थित प्रिंसिपल बेंच ने 1 दिसंबर 2026 से AVA Merchandising Solutions को दिवालिया प्रक्रिया में स्वीकार कर लिया है, IBBI नोटिस के अनुसार; लेनदारों को 15 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
-    "why_hi": "कंपनी दिवालिया प्रक्रिया में स्वीकार की गई।",
-    "chips_hi": {
-      "दावा तिथि": "15 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI proposes one framework for how lenders disclose loan interest rates",
-    "summary": "The RBI on 8 December 2026 issued draft directions for a harmonised framework on disclosure of interest rates on loans by all regulated lenders, and invited public comments by 29 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-08T11:35:16.662000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Regulatory update with unclear impact.",
-    "url": "https://www.oquilia.com/news/rbi-draft-directions-disclosure-interest-rates-loans",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI proposes one framework for how lenders disclose loan interest rates",
-    "src_summary": "The RBI on 8 December 2026 issued draft directions for a harmonised framework on disclosure of interest rates on loans by all regulated lenders, and invited public comments by 29 December 2026.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "IRIS RegTech independent director resigns, citing limits on directorships",
-    "summary": "IRIS RegTech Solutions said in a filing with the National Stock Exchange that an independent director resigned on 7 December 2026, citing SEBI's limits on directorships.",
-    "source": "Oquilia",
-    "published": "2026-12-08T10:46:09.927000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Routine resignation due to regulatory directorship limits.",
-    "url": "https://www.oquilia.com/news/iris-regtech-independent-director-resigns-directorship-limits",
-    "chips": {
-      "Resignation Date": "7 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRIS RegTech independent director resigns, citing limits on directorships",
-    "src_summary": "IRIS RegTech Solutions said in a filing with the National Stock Exchange that an independent director resigned on 7 December 2026, citing SEBI's limits on directorships.",
-    "title_hi": "IRIS RegTech के स्वतंत्र निदेशक ने डायरेक्टorship की सीमा का हवाला देकर इस्तीफा दिया",
-    "summary_hi": "IRIS RegTech Solutions ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि SEBI की डायरेक्टorship की सीमा का हवाला देते हुए 7 दिसंबर 2026 को एक स्वतंत्र निदेशक ने इस्तीफा दे दिया।",
-    "why_hi": "नियामक डायरेक्टorship सीमा के कारण सामान्य इस्तीफा।",
-    "chips_hi": {
-      "इस्तीफे की तारीख": "7 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "CAG finds gaps in Odisha e-way bill checks, flags Rs 11.90 crore unpaid GST",
-    "summary": "The CAG found that six Odisha taxpayers generated e-way bills for goods worth Rs 79.81 crore without filing GST returns, with Rs 11.90 crore of tax involved, its report on the state says.",
-    "source": "Oquilia",
-    "published": "2026-12-08T10:33:59.866000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Audit report flags tax compliance issues.",
-    "url": "https://www.oquilia.com/news/cag-odisha-e-way-bill-gst-audit-unpaid-tax",
-    "chips": {
-      "Unpaid GST": "Rs 11.90 crore",
-      "Goods value": "Rs 79.81 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "CAG finds gaps in Odisha's e-way bill checks, flags Rs 11.90 crore unpaid GST",
-    "src_summary": "The CAG found that six Odisha taxpayers generated e-way bills for goods worth Rs 79.81 crore without filing GST returns, with Rs 11.90 crore of tax involved, its report on the state says.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "EPFO",
-    "title": "EPS-95 higher pension after EPFO v Sunil Kumar B: which employees could opt, who was shut out and the 1.16% contribution ruling",
-    "summary": "The Supreme Court's 4 November 2022 EPS-95 ruling upheld the 2014 amendment, gave in-service members four months to opt for higher pension, shut out pre-2014 non-opters and struck the 1.16% levy.",
-    "source": "Oquilia",
-    "published": "2026-12-08T10:33:29.219000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Regulatory update with mixed operational implications.",
-    "url": "https://www.oquilia.com/news/oquilia-research-eps-95-higher-pension-supreme-court-sunil-kumar-b-who-qualifies",
-    "chips": {
-      "Ruling Date": "4 November 2022",
-      "Levy Struck": "1.16%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "EPS-95 higher pension after EPFO v Sunil Kumar B: which employees could opt, who was shut out and the 1.16% contribution ruling",
-    "src_summary": "The Supreme Court's 4 November 2022 EPS-95 ruling upheld the 2014 amendment, gave in-service members four months to opt for higher pension, shut out pre-2014 non-opters and struck the 1.16% levy.",
-    "title_hi": "EPFO v Sunil Kumar B के बाद EPS-95 उच्च पेंशन: पात्र कर्मचारी, बहिष्करण और 1.16% योगदान का फैसला",
-    "summary_hi": "सुप्रीम कोर्ट के 4 नवंबर 2022 के EPS-95 फैसले ने 2014 के संशोधन को बरकरार रखा, सेवारत सदस्यों को उच्च पेंशन चुनने के लिए चार महीने दिए, 2014 से पहले के गैर-चयनकर्ताओं को बाहर रखा और 1.16% लेवी को रद्द कर दिया।",
-    "why_hi": "नियामक अपडेट और मिश्रित परिचालन प्रभाव।",
-    "chips_hi": {
-      "फैसले की तारीख": "4 November 2022",
-      "रद्द लेवी": "1.16%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Selling Indian property through a power of attorney signed abroad",
-    "summary": "Jugraj Singh (SC, 1970) held a POA signed abroad must be notarised to satisfy Section 33 of the Registration Act; a later notarised POA ratified the sale. Tax, TDS and repatriation steps.",
-    "source": "Oquilia",
-    "published": "2026-12-08T09:04:49.515000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Legal procedural guidance for property sales.",
-    "url": "https://www.oquilia.com/news/oquilia-research-jugraj-singh-sc-1970-power-of-attorney-executed-abroad-notary-authentication",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Selling Indian property through a power of attorney signed abroad? Jugraj Singh (SC, 1970) on notarisation, authentication and ratification",
-    "src_summary": "Jugraj Singh (SC, 1970) held a POA signed abroad must be notarised to satisfy Section 33 of the Registration Act; a later notarised POA ratified the sale. Tax, TDS and repatriation steps.",
-    "title_hi": "विदेश में हस्ताक्षरित पावर ऑफ अटॉर्नी के जरिए भारतीय संपत्ति बेचना",
-    "summary_hi": "जुगराज सिंह (SC, 1970) ने माना कि विदेश में हस्ताक्षरित POA को Registration Act की धारा 33 को पूरा करने के लिए नोटरीकृत किया जाना चाहिए; बाद के नोटरीकृत POA ने बिक्री की पुष्टि की। टैक्स, TDS और रिपैट्रिएशन चरण।",
-    "why_hi": "संपत्ति बिक्री के लिए कानूनी प्रक्रिया.",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 at 25,921.2 after IT stocks lift Monday session",
-    "summary": "The Nifty 50 closed at 25,921.2 on Monday, 7 December, up 0.87%, as Nifty IT jumped 4.62%. Advances narrowly beat declines, 1,423 to 1,344.",
-    "source": "Oquilia",
-    "published": "2026-12-08T02:33:15.206000+00:00",
-    "ago": "32m",
-    "impact": "Positive",
-    "why": "Index gains led by IT sector surge",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-08-december-2026",
-    "chips": {
-      "Nifty 50": "25,921.2",
-      "Change": "+0.87%",
-      "IT Jump": "+4.62%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,921.2 after IT stocks lift Monday's session",
-    "src_summary": "The Nifty 50 closed at 25,921.2 on Monday, 7 December, up 0.87%, as Nifty IT jumped 4.62%. Advances narrowly beat declines, 1,423 to 1,344.",
-    "title_hi": "प्री-मार्केट: IT शेयरों द्वारा सोमवार के सत्र को उठाने के बाद Nifty 50 25,921.2 पर",
-    "summary_hi": "Nifty 50 सोमवार, 7 दिसंबर को 25,921.2 पर बंद हुआ, जो 0.87% ऊपर था, क्योंकि Nifty IT 4.62% उछल गया। बढ़त ने मामूली रूप से गिरावट को पीछे छोड़ दिया, 1,423 से 1,344।",
-    "why_hi": "IT सेक्टर में तेजी से सूचकांक में बढ़त",
-    "chips_hi": {
-      "Nifty 50": "25,921.2",
-      "बदलाव": "+0.87%",
-      "IT उछाल": "+4.62%"
     },
     "hi_tries": 0,
     "hi_ver": 2
