@@ -2,6 +2,263 @@
   {
     "v": 3,
     "cat": "Companies",
+    "tk": "DYNAMIC SERVICES",
+    "title": "Dynamic Services & Security says auditor S.K. Basu & Co. resigned, names new auditor",
+    "summary": "Dynamic Services & Security Limited said in a filing with the National Stock Exchange that its statutory auditor, S.K. Basu & Co., resigned, and its board approved Sambhu N. De & Co. to fill the vacancy.",
+    "source": "Oquilia",
+    "published": "2026-12-12T10:46:06.583000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Auditor change is a routine administrative process.",
+    "url": "https://www.oquilia.com/news/dynamic-services-security-auditor-sk-basu-resigns-new-auditor-named",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Dynamic Services & Security says auditor S.K. Basu & Co. resigned, names new auditor",
+    "src_summary": "Dynamic Services & Security Limited said in a filing with the National Stock Exchange that its statutory auditor, S.K. Basu & Co., resigned, and its board approved Sambhu N. De & Co. to fill the vacancy.",
+    "title_hi": "Dynamic Services & Security ने कहा कि ऑडिटर S.K. Basu & Co. ने इस्तीफा दिया, नए ऑडिटर की नियुक्ति की",
+    "summary_hi": "Dynamic Services & Security Limited ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में कहा कि इसके वैधानिक ऑडिटर S.K. Basu & Co. ने इस्तीफा दे दिया है, और इसके बोर्ड ने इस रिक्ति को भरने के लिए Sambhu N. De & Co. को मंजूरी दे दी है।",
+    "why_hi": "ऑडिटर बदलना एक सामान्य प्रशासनिक प्रक्रिया है।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Child adopted by pensioner's widow after death gets no family pension: Supreme Court",
+    "summary": "The Supreme Court held on 17 January 2023 that a child adopted by a government servant's widow after his death is not 'family' under CCS Pension Rule 54(14)(b) and gets no family pension.",
+    "source": "Oquilia",
+    "published": "2026-12-12T10:32:26.718000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Supreme Court clarifies family pension eligibility rules.",
+    "url": "https://www.oquilia.com/news/oquilia-research-family-pension-child-adopted-by-widow-after-death-ccs-rule-54-chimurkar",
+    "chips": {
+      "Date": "17 January 2023"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Child adopted by a pensioner's widow after his death gets no family pension: the Supreme Court on CCS Pension Rule 54(14)(b)",
+    "src_summary": "The Supreme Court held on 17 January 2023 that a child adopted by a government servant's widow after his death is not 'family' under CCS Pension Rule 54(14)(b) and gets no family pension.",
+    "title_hi": "పెन्షనర్ widow द्वारा पति की मृत्यु के बाद गोद लिया गया बच्चा family pension के योग्य नहीं: Supreme Court",
+    "summary_hi": "Supreme Court ने 17 January 2023 को माना कि सरकारी कर्मचारी की widow द्वारा पति की मृत्यु के बाद गोद लिया गया बच्चा CCS Pension Rule 54(14)(b) के तहत 'family' नहीं है और उसे family pension नहीं मिलती।",
+    "why_hi": "Supreme Court ने family pension पात्रता नियम स्पष्ट किए।",
+    "chips_hi": {
+      "तारीख": "17 January 2023"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "What happens to PPF and NSC accounts when you become an NRI",
+    "summary": "Under Rule 4(3) of the 2018 small savings rules, a PPF, NSC or post office account opened while resident runs to maturity on a non-repatriation basis, with no extension and no interest after maturity.",
+    "source": "Oquilia",
+    "published": "2026-12-12T09:04:34.620000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Rules for NRI small savings clarified.",
+    "url": "https://www.oquilia.com/news/oquilia-research-became-nri-small-savings-ppf-nsc-gspr-2018-rule-4-3",
+    "chips": {
+      "Rule": "4(3)",
+      "Year": "2018"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Moved abroad with a PPF, NSC or post office deposit? What the Government Savings Promotion General Rules 2018 say happens when you become an NRI",
+    "src_summary": "Under Rule 4(3) of the 2018 small savings rules, a PPF, NSC or post office account opened while resident runs to maturity on a non-repatriation basis, with no extension and no interest after maturity.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "VEDANTA IRON AND",
+    "title": "Vedanta Iron and Steel board approves merger of ESL Steel and two Sesa units",
+    "summary": "Vedanta Iron and Steel said in an NSE filing that its board approved a scheme to merge ESL Steel, Sesa Resources and Sesa Mining Corporation into the company, with 107 shares issued for every 196 ESL shares.",
+    "source": "Oquilia",
+    "published": "2026-12-12T08:46:01.066000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Internal corporate restructuring with share swaps.",
+    "url": "https://www.oquilia.com/news/vedanta-iron-and-steel-board-approves-merger-esl-steel-sesa-units",
+    "chips": {
+      "Share Ratio": "107:196"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Vedanta Iron and Steel board approves merger of ESL Steel and two Sesa units",
+    "src_summary": "Vedanta Iron and Steel said in an NSE filing that its board approved a scheme to merge ESL Steel, Sesa Resources and Sesa Mining Corporation into the company, with 107 shares issued for every 196 ESL shares.",
+    "title_hi": "Vedanta Iron and Steel बोर्ड ने ESL Steel और दो Sesa यूनिट्स के विलय को मंजूरी दी",
+    "summary_hi": "Vedanta Iron and Steel ने NSE फाइलिंग में कहा कि उसके बोर्ड ने ESL Steel, Sesa Resources और Sesa Mining Corporation के कंपनी में विलय की योजना को मंजूरी दे दी है, जिसमें हर 196 ESL शेयरों के लिए 107 शेयर जारी किए जाएंगे।",
+    "why_hi": "आंतरिक कॉर्पोरेट पुन restructuring शेयर स्वैप के साथ।",
+    "chips_hi": {
+      "शेयर अनुपात": "107:196"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Stock market this week: Nifty 50 gains 0.87% as IT stocks lead, media lags",
+    "summary": "The Nifty 50 rose 0.87% to 25,921.80 in the week of 7 December, but 1,590 NSE stocks fell against 1,048 that rose. Nifty IT led sectors with a 3.85% gain; Swiggy jumped 22.48%.",
+    "source": "Oquilia",
+    "published": "2026-12-12T04:40:06.510000+00:00",
+    "ago": "11h",
+    "impact": "Neutral",
+    "why": "Mixed weekly market performance across sectors",
+    "url": "https://www.oquilia.com/news/stock-market-this-week-11-december-2026",
+    "chips": {
+      "Nifty 50 gain": "0.87%",
+      "Nifty IT gain": "3.85%",
+      "Swiggy jump": "22.48%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Stock market this week: Nifty 50 gains 0.87% as IT stocks lead, media lags",
+    "src_summary": "The Nifty 50 rose 0.87% to 25,921.80 in the week of 7 December, but 1,590 NSE stocks fell against 1,048 that rose. Nifty IT led sectors with a 3.85% gain; Swiggy jumped 22.48%.",
+    "hi_tries": 1,
+    "title_hi": "इस सप्ताह शेयर बाजार: IT शेयरों की अगुवाई और मीडिया के पिछड़ने से Nifty 50 में 0.87% की तेजी",
+    "summary_hi": "7 दिसंबर के सप्ताह में Nifty 50 0.87% बढ़कर 25,921.80 पर पहुंच गया, लेकिन 1,048 शेयरों की बढ़त के मुकाबले 1,048 के गिरने के विपरीत 1,590 NSE शेयर गिरे। Nifty IT ने 3.85% की बढ़त के साथ सेक्टरों का नेतृत्व किया; Swiggy में 22.48% की छलांग आई।",
+    "why_hi": "सेक्टरों में मिला-जुला साप्ताहिक बाजार प्रदर्शन",
+    "chips_hi": {
+      "Nifty 50 बढ़त": "0.87%",
+      "Nifty IT बढ़त": "3.85%",
+      "Swiggy उछाल": "22.48%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "SVATANTRA",
+    "title": "Svatantra Microfin files RHP for Rs 2,115 crore IPO opening December 16",
+    "summary": "Svatantra Microfin's RHP sets a Rs 2,115 crore IPO, with a Rs 1,365 crore fresh issue and Rs 750 crore offer for sale, open from 16 to 18 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-12T04:23:17.968000+00:00",
+    "ago": "11h",
+    "impact": "Positive",
+    "why": "New capital raised through IPO for growth.",
+    "url": "https://www.oquilia.com/news/svatantra-microfin-rhp-rs-2115-crore-ipo-december-16",
+    "chips": {
+      "IPO Size": "Rs 2,115 crore",
+      "Fresh Issue": "Rs 1,365 crore",
+      "Opening Date": "December 16"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Svatantra Microfin files RHP for Rs 2,115 crore IPO opening December 16",
+    "src_summary": "Svatantra Microfin's RHP sets a Rs 2,115 crore IPO, with a Rs 1,365 crore fresh issue and Rs 750 crore offer for sale, open from 16 to 18 December 2026.",
+    "hi_tries": 1,
+    "title_hi": "Svatantra Microfin ने 16 दिसंबर को खुलने वाले 2,115 करोड़ रुपये के IPO के लिए RHP दाखिल किया",
+    "summary_hi": "Svatantra Microfin के RHP में 2,115 करोड़ रुपये के IPO का निर्धारण किया गया है, जिसमें 1,365 करोड़ रुपये का फ्रेश इश्यू और 750 करोड़ रुपये की ऑफर फॉर सेल शामिल है, जो 16 से 18 दिसंबर 2026 तक खुला रहेगा।",
+    "why_hi": "विकास के लिए IPO के माध्यम से जुटाई गई नई पूंजी।",
+    "chips_hi": {
+      "IPO साइज़": "Rs 2,115 करोड़",
+      "फ्रेश इश्यू": "Rs 1,365 करोड़",
+      "खुलने की तारीख": "16 दिसंबर"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Supreme Court on the year extra land-acquisition compensation and interest are taxed",
+    "summary": "Supreme Court in Ghanshyam (2009): enhanced land-acquisition compensation and Section 28 interest are taxed under Section 45(5) in the year received, even if withdrawn against security.",
+    "source": "Oquilia",
+    "published": "2026-12-12T00:35:57.128000+00:00",
+    "ago": "15h",
+    "impact": "Neutral",
+    "why": "Tax timing clarification for compensation.",
+    "url": "https://www.oquilia.com/news/oquilia-research-enhanced-land-compensation-taxed-in-year-of-receipt-ghanshyam",
+    "chips": {
+      "Case": "Ghanshyam (2009)",
+      "Section": "45(5)"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Govt acquired your land and a court raised the compensation? Ghanshyam (SC, 2009) on the year the extra money and its interest are taxed",
+    "src_summary": "Supreme Court in Ghanshyam (2009): enhanced land-acquisition compensation and Section 28 interest are taxed under Section 45(5) in the year received, even if withdrawn against security.",
+    "hi_tries": 1,
+    "title_hi": "अतिरिक्त भूमि-अधिग्रहण मुआवज़े और ब्याज़ पर टैक्स लगाए जाने वाले वर्ष पर Supreme Court का फैसला",
+    "summary_hi": "Supreme Court ने Ghanshyam (2009) मामले में कहा कि बढ़ा हुआ भूमि-अधिग्रहण मुआवज़ा और Section 28 का ब्याज़, Section 45(5) के तहत मिलने वाले वर्ष में ही टैक्स योग्य होता है, भले ही उसे सिक्योरिटी के एवज में निकाला गया हो।",
+    "why_hi": "मुआवज़े पर टैक्स के समय का स्पष्टीकरण।",
+    "chips_hi": {
+      "मामला": "Ghanshyam (2009)",
+      "धारा": "45(5)"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
     "tk": "COMPANIES",
     "title": "NCLT Ahmedabad admits Surat's Satyam Designers into insolvency over Rs 1.25 crore dues",
     "summary": "The NCLT's Ahmedabad bench on 3 December 2026 admitted Surat-based Satyam Designers Private Limited into insolvency on a supplier's plea over unpaid service dues.",
@@ -33,7 +290,9 @@
     "why_hi": "दिवालिया प्रक्रिया गंभीर वित्तीय संकट दर्शाती है।",
     "chips_hi": {
       "बकाया": "Rs 1.25 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -69,7 +328,9 @@
     "why_hi": "दिवालिया प्रक्रिया से कंपनी पर दबाव।",
     "chips_hi": {
       "दावे की राशि": "Rs 1.82 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -105,7 +366,9 @@
     "why_hi": "बकाया बिलों के कारण दिवालियापन सामना।",
     "chips_hi": {
       "दावा राशि": "1.73 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -137,7 +400,9 @@
     "title_hi": "SEBI ने ऑनलाइन बॉंड प्लेटफॉर्म प्रदाता Oro Financial Consultants की निंदा की",
     "summary_hi": "SEBI ने स्टॉक ब्रोकर Oro Financial Consultants के खिलाफ विनियामक निंदा जारी की है क्योंकि उसने नामकरण, ऑर्डर रूटिंग और उपयोगकर्ता डेटा साझा करने पर ऑनलाइन बॉंड प्लेटफॉर्म के नियमों को तोड़ा था।",
     "why_hi": "अनुपालन उल्लंघन के लिए विनियामक निंदा।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -173,7 +438,9 @@
     "why_hi": "नियामक से जुर्माना और रिफंड आदेश।",
     "chips_hi": {
       "जुर्माना": "Rs 2 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -211,7 +478,9 @@
     "chips_hi": {
       "Nifty 50": "25,921.80",
       "बदलाव": "+0.79%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -247,7 +516,9 @@
     "why_hi": "दिवालिया प्रक्रिया स्वीकार होने से नकारात्मक प्रभाव।",
     "chips_hi": {
       "तारीख": "7 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -283,7 +554,9 @@
     "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल।",
     "chips_hi": {
       "अंतिम तिथि": "21 December"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -321,7 +594,9 @@
     "chips_hi": {
       "तारीख": "11 December 2026",
       "अंतिम तिथि": "1 January 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -353,7 +628,112 @@
     "title_hi": "Destiny Logistics & Infra का कहना है कि वैधानिक ऑडिटर S.K Basu & Co. ने इस्तीफा दिया है",
     "summary_hi": "Destiny Logistics & Infra Limited ने National Stock Exchange को बताया कि ऑडिटर S.K Basu & Co. ने इस्तीफा दे दिया है और इसके बोर्ड ने रिक्ति को भरने के लिए Vijay Garg & Associates को नियुक्त किया है।",
     "why_hi": "ऑडिटर बदलना एक सामान्य कॉर्पोरेट अपडेट है।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI imposes Rs 4.50 lakh penalty on SRG Housing Finance over NPA classification",
+    "summary": "The Reserve Bank of India has imposed a penalty of Rs 4.50 lakh on SRG Housing Finance Limited after finding it did not comply with RBI's directions on asset classification.",
+    "source": "Oquilia",
+    "published": "2026-12-11T12:35:18.605000+00:00",
+    "ago": "1d",
+    "impact": "Negative",
+    "why": "Regulatory penalty impacts financials negatively.",
+    "url": "https://www.oquilia.com/news/rbi-penalty-srg-housing-finance-asset-classification",
+    "chips": {
+      "Penalty": "Rs 4.50 lakh"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI imposes Rs 4.50 lakh penalty on SRG Housing Finance over NPA classification",
+    "src_summary": "The Reserve Bank of India has imposed a penalty of Rs 4.50 lakh on SRG Housing Finance Limited after finding it did not comply with RBI's directions on asset classification.",
+    "title_hi": "RBI ने NPA वर्गीकरण को लेकर SRG Housing Finance पर 4.50 लाख रुपये का जुर्माना लगाया",
+    "summary_hi": "भारतीय रिजर्व बैंक ने SRG Housing Finance Limited पर 4.50 लाख रुपये का जुर्माना लगाया है, क्योंकि कंपनी एसेट क्लासिफिकेशन पर RBI के निर्देशों का पालन करने में विफल रही।",
+    "why_hi": "नियामक जुर्माने से वित्तीय स्थिति प्रभावित।",
+    "chips_hi": {
+      "जुर्माना": "Rs 4.50 लाख"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "TEMBO GLOBAL",
+    "title": "Tembo Global Industries discloses statutory auditor's resignation",
+    "summary": "Tembo Global Industries said in a filing with the National Stock Exchange that Karta and Company resigned as statutory auditor effective 14 November 2026, citing health reasons.",
+    "source": "Oquilia",
+    "published": "2026-12-11T11:46:29.363000+00:00",
+    "ago": "1d",
+    "impact": "Neutral",
+    "why": "Auditor change is a routine corporate filing.",
+    "url": "https://www.oquilia.com/news/tembo-global-industries-statutory-auditor-resigns-new-auditor",
+    "chips": {
+      "Date": "14 November 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Tembo Global Industries discloses statutory auditor's resignation, names new auditor",
+    "src_summary": "Tembo Global Industries said in a filing with the National Stock Exchange that Karta and Company resigned as statutory auditor effective 14 November 2026, citing health reasons.",
+    "title_hi": "Tembo Global Industries ने वैधानिक ऑडिटर के इस्तीफे की जानकारी दी",
+    "summary_hi": "Tembo Global Industries ने नेशनल स्टॉक एक्सचेंज को दी गई फाइलिंग में बताया कि Karta and Company ने स्वास्थ्य कारणों का हवाला देते हुए 14 नवंबर 2026 से वैधानिक ऑडिटर के पद से इस्तीफा दे दिया है।",
+    "why_hi": "ऑडिटर बदलना एक नियमित कॉर्पोरेट फाइलing है।",
+    "chips_hi": {
+      "तारीख": "14 नवंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "SRF independent director resigns citing other business commitments",
+    "summary": "SRF Limited said in a filing with the National Stock Exchange that an independent director resigned with effect from 10 December 2026, citing increasing business commitments.",
+    "source": "Oquilia",
+    "published": "2026-12-11T11:46:08.896000+00:00",
+    "ago": "1d",
+    "impact": "Neutral",
+    "why": "Director resignation due to commitments.",
+    "url": "https://www.oquilia.com/news/srf-independent-director-resigns-business-commitments",
+    "chips": {
+      "Effective Date": "10 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SRF independent director resigns citing other business commitments",
+    "src_summary": "SRF Limited said in a filing with the National Stock Exchange that an independent director resigned with effect from 10 December 2026, citing increasing business commitments.",
+    "hi_tries": 1
   },
   {
     "v": 3,
@@ -424,7 +804,7 @@
     "verbatim": false,
     "src_title": "EPFO launches portal for employers to answer provident fund non-compliance alerts online",
     "src_summary": "EPFO said on 10 December 2026 that employers can now respond online to its alerts on unfiled returns and unpaid provident fund contributions, through a new Non-Compliance Alert Response portal.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1111,386 +1491,6 @@
     "why_hi": "वित्तीय स्थिति चिंताओं के कारण RBI के निर्देश बढ़े।",
     "chips_hi": {
       "तक बढ़ाया गया": "12 March 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SHIRPUR GOLD",
-    "title": "NCLT approves Rs 74 crore resolution plan for Shirpur Gold Refinery",
-    "summary": "Shirpur Gold Refinery said in a filing with the NSE that the NCLT Mumbai bench approved Resurgent India's Rs 74 crore resolution plan on 7 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-09T11:45:56.119000+00:00",
-    "ago": "1h",
-    "impact": "Positive",
-    "why": "Resolution plan approved by NCLT",
-    "url": "https://www.oquilia.com/news/nclt-approves-resolution-plan-shirpur-gold-refinery",
-    "chips": {
-      "Resolution Plan": "Rs 74 crore",
-      "Date": "7 December 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT approves Rs 74 crore resolution plan for Shirpur Gold Refinery",
-    "src_summary": "Shirpur Gold Refinery said in a filing with the NSE that the NCLT Mumbai bench approved Resurgent India's Rs 74 crore resolution plan on 7 December 2026.",
-    "hi_tries": 0,
-    "title_hi": "NCLT ने Shirpur Gold Refinery के लिए 74 करोड़ रुपये की समाधान योजना को दी मंजूरी",
-    "summary_hi": "Shirpur Gold Refinery ने NSE को दी गई एक फाइलिंग में बताया कि NCLT की मुंबई बेंच ने 7 दिसंबर 2026 को Resurgent India की 74 करोड़ रुपये की समाधान योजना को मंजूरी दे दी है।",
-    "why_hi": "NCLT द्वारा समाधान योजना को मंजूरी दी गई",
-    "chips_hi": {
-      "समाधान योजना": "74 करोड़ रुपये",
-      "तारीख": "7 दिसंबर 2026"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "PFRDA applies SEBI insider trading and front running rules to NPS funds",
-    "summary": "PFRDA's 5 May 2026 circular makes SEBI's insider trading, self-dealing and front running rules apply to NPS pension funds, scrapping its 2019 guidelines. What changes, and what does not.",
-    "source": "Oquilia",
-    "published": "2026-12-09T10:33:29.394000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Regulatory update for pension funds.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nps-pension-funds-sebi-insider-trading-front-running-rules-2026",
-    "chips": {
-      "Circular Date": "5 May 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Who polices front running with your NPS money: PFRDA hands insider trading and self-dealing rules for pension funds to SEBI",
-    "src_summary": "PFRDA's 5 May 2026 circular makes SEBI's insider trading, self-dealing and front running rules apply to NPS pension funds, scrapping its 2019 guidelines. What changes, and what does not.",
-    "hi_tries": 2,
-    "hi_ver": 2,
-    "title_hi": "PFRDA ने NPS फंड्स पर SEBI के insider trading और front running नियम लागू किए",
-    "summary_hi": "PFRDA के 5 May 2026 के सर्कुलर ने SEBI के insider trading, self-dealing और front running नियमों को NPS पेंशन फंड्स पर लागू कर दिया है, जिससे इसके 2019 के दिशानिर्देश समाप्त हो गए हैं। क्या बदलता है, और क्या नहीं बदलता है।",
-    "why_hi": "पेंशन फंड्स के लिए नियामक अपडेट।",
-    "chips_hi": {
-      "सर्कुलर तिथि": "5 May 2026"
-    }
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Delhi High Court excluded involuntary stay from residency count",
-    "summary": "The Delhi High Court held in May 2015 that days an NRI spent in India only because a passport was impounded do not count towards the 182-day residence test, but warned it is no thumb rule.",
-    "source": "Oquilia",
-    "published": "2026-12-09T09:04:27.703000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Tax residency interpretation for specific involuntary stay.",
-    "url": "https://www.oquilia.com/news/oquilia-research-suresh-nanda-delhi-hc-2015-involuntary-stay-not-counted-182-days",
-    "chips": {
-      "Residency Test": "182-day",
-      "Ruling Year": "2015"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Stuck in India against your will? Why the Delhi High Court (2015) excluded an NRI's involuntary stay from the 182-day residency count",
-    "src_summary": "The Delhi High Court held in May 2015 that days an NRI spent in India only because a passport was impounded do not count towards the 182-day residence test, but warned it is no thumb rule.",
-    "title_hi": "Delhi High Court ने अनिच्छुक प्रवास को निवास गणना से बाहर किया",
-    "summary_hi": "Delhi High Court ने May 2015 में माना कि किसी NRI द्वारा भारत में केवल पासपोर्ट जब्त होने के कारण बिताए गए दिन 182-दिन की निवास परीक्षा में नहीं जोड़े जाते, लेकिन चेतावनी दी कि यह कोई सामान्य नियम नहीं है।",
-    "why_hi": "विशिष्ट अनिच्छुक प्रवास के लिए कर निवास की व्याख्या।",
-    "chips_hi": {
-      "निवास परीक्षा": "182-दिन",
-      "निर्णय वर्ष": "2015"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "MANBA FINANCE",
-    "title": "Manba Finance independent director resigns citing personal reasons",
-    "summary": "Manba Finance said in a filing with the National Stock Exchange that an independent director resigned on 9 December 2026 for personal reasons, and its board named a replacement.",
-    "source": "Oquilia",
-    "published": "2026-12-09T08:45:56.184000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Routine board change without fundamental impact.",
-    "url": "https://www.oquilia.com/news/manba-finance-independent-director-resigns-personal-reasons",
-    "chips": {
-      "Date": "9 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Manba Finance independent director resigns citing personal reasons",
-    "src_summary": "Manba Finance said in a filing with the National Stock Exchange that an independent director resigned on 9 December 2026 for personal reasons, and its board named a replacement.",
-    "hi_tries": 0,
-    "title_hi": "Manba Finance के स्वतंत्र निदेशक ने व्यक्तिगत कारणों का हवाला देते हुए इस्तीफा दिया",
-    "summary_hi": "Manba Finance ने National Stock Exchange को दी गई एक फाइलिंग में बताया कि 9 December 2026 को व्यक्तिगत कारणों से एक स्वतंत्र निदेशक ने इस्तीफा दे दिया, और इसके बोर्ड ने एक नए विकल्प की घोषणा की।",
-    "why_hi": "बुनियादी प्रभाव के बिना नियमित बोर्ड परिवर्तन।",
-    "chips_hi": {
-      "तारीख": "9 December 2026"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Bombay High Court: tenants must go to DRT, not civil court, against bank SARFAESI action",
-    "summary": "The Bombay High Court's Nagpur bench has held that a tenant of a mortgaged property must challenge a bank's SARFAESI action before the Debts Recovery Tribunal, and rejected a tenant's civil suit.",
-    "source": "Oquilia",
-    "published": "2026-12-09T03:36:26.150000+00:00",
-    "ago": "9h",
-    "impact": "Positive",
-    "why": "Faster bank recovery processes benefit lenders.",
-    "url": "https://www.oquilia.com/news/bombay-high-court-tenant-sarfaesi-drt-civil-suit-barred",
-    "chips": {},
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Bombay High Court: tenants must go to DRT, not civil court, against bank SARFAESI action",
-    "src_summary": "The Bombay High Court's Nagpur bench has held that a tenant of a mortgaged property must challenge a bank's SARFAESI action before the Debts Recovery Tribunal, and rejected a tenant's civil suit.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Delhi High Court: borrowers get no more than 45 days to file defence in DRT loan recovery cases",
-    "summary": "The Delhi High Court has held that a Debts Recovery Tribunal cannot accept a borrower's or guarantor's written statement filed after 45 days, dismissing a plea in an SBI recovery case.",
-    "source": "Oquilia",
-    "published": "2026-12-09T03:35:54.646000+00:00",
-    "ago": "9h",
-    "impact": "Positive",
-    "why": "Faster loan recovery for banks",
-    "url": "https://www.oquilia.com/news/delhi-high-court-drt-written-statement-45-days-limit",
-    "chips": {
-      "Time Limit": "45 days"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Delhi High Court: borrowers get no more than 45 days to file defence in DRT loan recovery cases",
-    "src_summary": "The Delhi High Court has held that a Debts Recovery Tribunal cannot accept a borrower's or guarantor's written statement filed after 45 days, dismissing a plea in an SBI recovery case.",
-    "title_hi": "दिल्ली हाई कोर्ट: डीआरटी लोन वसूली मामलों में कर्जदारों को बचाव के लिए 45 दिन से अधिक नहीं मिलेंगे",
-    "summary_hi": "दिल्ली हाई कोर्ट ने कहा है कि डेट्स रिकवरी ट्रिब्यूनल 45 दिन के बाद दाखिल कर्जदार या गारंटर का लिखित बयान स्वीकार नहीं कर सकता, और SBI वसूली मामले में याचिका खारिज कर दी।",
-    "why_hi": "बैंकों के लिए तेजी से लोन वसूली",
-    "chips_hi": {
-      "समय सीमा": "45 days"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "MUFG BANK",
-    "title": "Delhi High Court orders Rs 3.48 crore tax refund to MUFG Bank, rejects original challan demand",
-    "summary": "The Delhi High Court has directed the income tax department to refund Rs 3,47,63,800 with interest to MUFG Bank within three months, holding that insisting on a 20-year-old original challan was arbitrary.",
-    "source": "Oquilia",
-    "published": "2026-12-09T03:35:17.097000+00:00",
-    "ago": "9h",
-    "impact": "Positive",
-    "why": "Tax refund improves cash flow.",
-    "url": "https://www.oquilia.com/news/delhi-high-court-tax-refund-mufg-bank-original-challan",
-    "chips": {
-      "Refund Amount": "Rs 3,47,63,800"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Delhi High Court orders Rs 3.48 crore tax refund to MUFG Bank, rejects original challan demand",
-    "src_summary": "The Delhi High Court has directed the income tax department to refund Rs 3,47,63,800 with interest to MUFG Bank within three months, holding that insisting on a 20-year-old original challan was arbitrary.",
-    "title_hi": "Delhi High Court ने MUFG Bank को 3.48 करोड़ रुपये का टैक्स रिफंड देने का आदेश दिया, मूल चालान की मांग खारिज की",
-    "summary_hi": "Delhi High Court ने इनकम टैक्स डिपार्टमेंट को निर्देश दिया है कि वह तीन महीने के भीतर MUFG Bank को ब्याज सहित 3,47,63,800 रुपये रिफंड करे, यह मानते हुए कि 20 साल पुराने मूल चालान पर जोर देना मनमाना था।",
-    "why_hi": "टैक्स रिफंड से कैश फ्लो सुधरेगा।",
-    "chips_hi": {
-      "रिफंड राशि": "Rs 3,47,63,800"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 at 25,935 after flat Tuesday as midcaps gain 0.83%",
-    "summary": "The Nifty 50 closed at 25,935.35 on Tuesday, up 0.05%, while the NIFTY Midcap 100 rose 0.83% and 1,447 stocks advanced against 1,305 that declined on NSE.",
-    "source": "Oquilia",
-    "published": "2026-12-09T02:33:13.853000+00:00",
-    "ago": "10h",
-    "impact": "Neutral",
-    "why": "Routine market update with mixed movement",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-09-december-2026",
-    "chips": {
-      "Nifty 50": "25,935.35",
-      "Midcap gain": "0.83%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,935 after a flat Tuesday as midcaps gain 0.83%",
-    "src_summary": "The Nifty 50 closed at 25,935.35 on Tuesday, up 0.05%, while the NIFTY Midcap 100 rose 0.83% and 1,447 stocks advanced against 1,305 that declined on NSE.",
-    "title_hi": "प्री-मार्केट: Nifty 50 मंगलवार को सपाट रहने के बाद 25,935 पर, मिडकैप में 0.83% की तेजी",
-    "summary_hi": "Nifty 50 मंगलवार को 25,935.35 पर बंद हुआ, जो 0.05% ऊपर था, जबकि NIFTY Midcap 100 में 0.83% की वृद्धि हुई और NSE पर 1,447 शेयरों में तेजी आई जबकि 1,305 में गिरावट आई।",
-    "why_hi": "नियमित बाजार अपडेट",
-    "chips_hi": {
-      "Nifty 50": "25,935.35",
-      "मिडकैप तेजी": "0.83%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "MARUTI SUZUKI",
-    "title": "Tax notice to merged-out company void, holds Supreme Court in Maruti Suzuki case",
-    "summary": "The Supreme Court held on 25 July 2019 that an assessment built on a Section 143(2) notice to a merged-out company is void, wiping out a Rs 78.97 crore addition. Here is when that protection applies.",
-    "source": "Oquilia",
-    "published": "2026-12-09T00:40:26.500000+00:00",
-    "ago": "12h",
-    "impact": "Positive",
-    "why": "Invalidates tax addition after merger.",
-    "url": "https://www.oquilia.com/news/oquilia-research-maruti-suzuki-sc-2019-tax-notice-to-merged-company-void",
-    "chips": {
-      "Amount": "Rs 78.97 crore",
-      "Date": "25 July 2019"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Tax notice addressed to a company that no longer exists after a merger? Maruti Suzuki (SC, 2019) holds the assessment void",
-    "src_summary": "The Supreme Court held on 25 July 2019 that an assessment built on a Section 143(2) notice to a merged-out company is void, wiping out a Rs 78.97 crore addition. Here is when that protection applies.",
-    "title_hi": "मर्ज हो चुकी कंपनी को टैक्स नोटिस अमान्य, सुप्रीम कोर्ट ने मारुति सुजुकी मामले में कहा",
-    "summary_hi": "सुप्रीम कोर्ट ने 25 जुलाई 2019 को कहा कि मर्ज हो चुकी कंपनी को धारा 143(2) के नोटिस पर आधारित असेसमेंट अमान्य है, जिससे 78.97 करोड़ रुपये की टैक्स बढ़ोतरी खत्म हो गई। जानिए यह सुरक्षा कब लागू होती है।",
-    "why_hi": "मर्जर के बाद टैक्स असेसमेंट रद्द।",
-    "chips_hi": {
-      "राशि": "Rs 78.97 crore",
-      "तारीख": "25 July 2019"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "NSE to lift trading suspension on Arcotech shares from 16 December 2026",
-    "summary": "NSE said trading in Arcotech Limited shares, suspended since February 2021 over a listing-rule lapse, will resume on 16 December 2026 after the company applied and complied.",
-    "source": "Oquilia",
-    "published": "2026-12-08T15:33:43.125000+00:00",
-    "ago": "1h",
-    "impact": "Positive",
-    "why": "Trading suspension to be lifted.",
-    "url": "https://www.oquilia.com/news/nse-revokes-trading-suspension-arcotech-shares",
-    "chips": {
-      "Resume Date": "16 December 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NSE to lift trading suspension on Arcotech shares from 16 December 2026",
-    "src_summary": "NSE said trading in Arcotech Limited shares, suspended since February 2021 over a listing-rule lapse, will resume on 16 December 2026 after the company applied and complied.",
-    "title_hi": "NSE 16 दिसंबर 2026 से Arcotech के शेयरों पर ट्रेडिंग सस्पेंशन हटाएगा",
-    "summary_hi": "NSE ने कहा कि लिस्टिंग-नियम उल्लंघन के कारण फरवरी 2021 से सस्पेंड Arcotech Limited के शेयरों में ट्रेडिंग, कंपनी के आवेदन और अनुपालन के बाद 16 दिसंबर 2026 को फिर से शुरू होगी।",
-    "why_hi": "ट्रेडिंग सस्पेंशन हटाया जाएगा।",
-    "chips_hi": {
-      "फिर से शुरू होने की ": "16 दिसंबर 2026"
     },
     "hi_tries": 0,
     "hi_ver": 2
