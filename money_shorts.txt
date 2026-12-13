@@ -2,6 +2,302 @@
   {
     "v": 3,
     "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "India and Canada conclude CEPA talks; Canada to scrap tariffs on 97.77% of lines",
+    "summary": "India and Canada have concluded negotiations for a trade agreement under which Canada will end tariffs on 97.77% of tariff lines, the commerce ministry said. Signing is targeted for 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-13T11:16:27.233000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Tariffs to be scrapped on most lines.",
+    "url": "https://www.oquilia.com/news/india-canada-conclude-cepa-talks-canada-scrap-tariffs",
+    "chips": {
+      "Tariff lines": "97.77%",
+      "Target year": "2027"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "India and Canada conclude CEPA talks; Canada to scrap tariffs on 97.77% of lines",
+    "src_summary": "India and Canada have concluded negotiations for a trade agreement under which Canada will end tariffs on 97.77% of tariff lines, the commerce ministry said. Signing is targeted for 2027.",
+    "title_hi": "India और Canada ने CEPA वार्ता समाप्त की; Canada 97.77% लाइनों पर टैरिफ हटाएगा",
+    "summary_hi": "India और Canada ने ट्रेड समझौते के लिए बातचीत पूरी कर ली है, जिसके तहत Canada 97.77% टैरिफ लाइनों पर शुल्क समाप्त कर देगा, ऐसा वाणिज्य मंत्रालय ने कहा। हस्ताक्षर का लक्ष्य 2027 तय किया गया है।",
+    "why_hi": "ज्यादातर लाइनों पर टैरिफ हटेगा।",
+    "chips_hi": {
+      "टैरिफ लाइनें": "97.77%",
+      "लक्ष्य वर्ष": "2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Gratuity withheld during criminal case earns interest from due date upon acquittal: Supreme Court",
+    "summary": "Gratuity withheld during a criminal case earns interest from the date it fell due once you are acquitted, the Supreme Court held in Y.K. Singla v PNB (2012). How it works and what it is worth.",
+    "source": "Oquilia",
+    "published": "2026-12-13T10:33:36.030000+00:00",
+    "ago": "4h",
+    "impact": "Positive",
+    "why": "Employees get interest on delayed gratuity.",
+    "url": "https://www.oquilia.com/news/oquilia-research-gratuity-withheld-during-criminal-case-interest-after-acquittal-yk-singla",
+    "chips": {
+      "Section": "7(3A)",
+      "Year": "2012"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Gratuity held back for years over a criminal case and you are acquitted: interest under Section 7(3A) per Supreme Court in Y.K. Singla v PNB",
+    "src_summary": "Gratuity withheld during a criminal case earns interest from the date it fell due once you are acquitted, the Supreme Court held in Y.K. Singla v PNB (2012). How it works and what it is worth.",
+    "title_hi": "क्रिमिनल केस के दौरान रोकी गई ग्रेच्युटी बरी होने पर देय तिथि से ब्याज के साथ मिलेगी: Supreme Court",
+    "summary_hi": "क्रिमिनल केस के दौरान रोकी गई ग्रेच्युटी बरी होने पर देय तिथि से ब्याज के साथ मिलेगी, ऐसा Supreme Court ने Y.K. Singla v PNB (2012) मामले में फैसला दिया।",
+    "why_hi": "कर्मचारियों को देरी से मिली ग्रेच्युटी पर ब्याज मिलेगा।",
+    "chips_hi": {
+      "धारा": "7(3A)",
+      "वर्ष": "2012"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Gifting shares or mutual fund units to an NRI child or sibling: RBI prior approval, the USD 50,000 yearly cap and the 5% limit",
+    "summary": "A resident gifting shares or mutual fund units to an NRI relative needs RBI prior approval under para 7.7.1 of the Master Direction, within a USD 50,000 yearly cap and a 5% limit.",
+    "source": "Oquilia",
+    "published": "2026-12-13T09:03:59.905000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Regulatory guidelines for NRI gifting.",
+    "url": "https://www.oquilia.com/news/oquilia-research-gift-shares-mutual-fund-units-to-nri-relative-rbi-approval-usd-50000",
+    "chips": {
+      "Yearly cap": "USD 50,000",
+      "Limit": "5%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Gifting shares or mutual fund units to an NRI child or sibling: RBI prior approval, the USD 50,000 yearly cap and the 5% limit",
+    "src_summary": "A resident gifting shares or mutual fund units to an NRI relative needs RBI prior approval under para 7.7.1 of the Master Direction, within a USD 50,000 yearly cap and a 5% limit.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "PRIME FOCUS",
+    "title": "Prime Focus says Brahma AI Holdings ceases to be its subsidiary in Multiples deal",
+    "summary": "Prime Focus told the National Stock Exchange that Brahma AI Holdings ceased to be its step-down subsidiary on 11 December 2026, a step towards a USD 100 million investment by Multiples.",
+    "source": "Oquilia",
+    "published": "2026-12-13T08:46:07.439000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Subsidiary status change as part of investment.",
+    "url": "https://www.oquilia.com/news/prime-focus-brahma-ai-holdings-ceases-subsidiary-multiples-deal",
+    "chips": {
+      "Investment": "USD 100 million",
+      "Date": "11 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Prime Focus says Brahma AI Holdings ceases to be its subsidiary in Multiples deal",
+    "src_summary": "Prime Focus told the National Stock Exchange that Brahma AI Holdings ceased to be its step-down subsidiary on 11 December 2026, a step towards a USD 100 million investment by Multiples.",
+    "title_hi": "Prime Focus ने कहा कि Multiples सौदे में Brahma AI Holdings इसकी सहायक कंपनी नहीं रही",
+    "summary_hi": "Prime Focus ने नेशनल स्टॉक एक्सचेंज को बताया कि Multiples द्वारा 100 मिलियन अमेरिकी डॉलर के निवेश की दिशा में एक कदम के रूप में, Brahma AI Holdings 11 दिसंबर 2026 को इसकी स्टेप-डाउन सहायक कंपनी नहीं रही।",
+    "why_hi": "निवेश के तहत सहायक कंपनी की स्थिति में बदलाव।",
+    "chips_hi": {
+      "निवेश": "USD 100 million",
+      "तारीख": "11 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Supreme Court orders banks to update retiree pensions on RBI formula in three months",
+    "summary": "The Supreme Court held that banks in the Indian Banks' Association in 1993 must update eligible retirees' pensions on the RBI pattern, with arrears to the appellants from 1 March 2019.",
+    "source": "Oquilia",
+    "published": "2026-12-13T08:16:22.095000+00:00",
+    "ago": "6h",
+    "impact": "Negative",
+    "why": "Increased pension liabilities for banks.",
+    "url": "https://www.oquilia.com/news/supreme-court-orders-banks-update-retiree-pensions-rbi-formula",
+    "chips": {
+      "Deadline": "3 months",
+      "Date": "1 March 2019"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Supreme Court orders banks to update retiree pensions on RBI formula in three months",
+    "src_summary": "The Supreme Court held that banks in the Indian Banks' Association in 1993 must update eligible retirees' pensions on the RBI pattern, with arrears to the appellants from 1 March 2019.",
+    "title_hi": "Supreme Court ने बैंकों को तीन महीने में RBI फॉर्मूले पर retiree pensions अपडेट करने का आदेश दिया",
+    "summary_hi": "Supreme Court ने कहा कि 1993 में Indian Banks' Association के बैंकों को योग्य retirees की pensions RBI पैटर्न पर अपडेट करनी होंगी, और appellants को 1 मार्च 2019 से बकाया देना होगा।",
+    "why_hi": "बैंकों पर पेंशन देनदारी बढ़ी।",
+    "chips_hi": {
+      "समय सीमा": "3 महीने",
+      "तारीख": "1 मार्च 2019"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "PM-Kisan instalment stuck: the three steps official rules require of farmers",
+    "summary": "Under PM-Kisan rules set out by the government, a farmer family gets Rs 6,000 a year only after land records are seeded, the bank account is Aadhaar-linked and e-KYC is done.",
+    "source": "Oquilia",
+    "published": "2026-12-13T06:16:25.923000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Informational guide on scheme requirements.",
+    "url": "https://www.oquilia.com/news/pm-kisan-instalment-held-up-what-official-rules-say",
+    "chips": {
+      "Annual Amount": "Rs 6,000"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "PM-Kisan instalment stuck: the three steps official rules require of farmers",
+    "src_summary": "Under PM-Kisan rules set out by the government, a farmer family gets Rs 6,000 a year only after land records are seeded, the bank account is Aadhaar-linked and e-KYC is done.",
+    "hi_tries": 1,
+    "title_hi": "PM-Kisan किस्त फंसी: आधिकारिक नियमों के अनुसार किसानों को उठाने होंगे ये तीन कदम",
+    "summary_hi": "सरकार द्वारा तय किए गए PM-Kisan नियमों के तहत, एक किसान परिवार को साल में 6,000 रुपये तभी मिलते हैं जब भूमि रिकॉर्ड सीडेड हों, बैंक खाता आधार-लिंक्ड हो और e-KYC पूरी हो गई हो।",
+    "why_hi": "योजना की आवश्यकताओं पर सूचनात्मक मार्गदर्शिका।",
+    "chips_hi": {
+      "वार्षिक राशि": "Rs 6,000"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "SILLVERTON",
+    "title": "Sillverton Industries files RHP for IPO with Rs 255.80 crore fresh issue",
+    "summary": "Paper maker Sillverton Industries' IPO, with a Rs 255.80 crore fresh issue and a 2.35 crore-share offer for sale, runs 16-18 December, per its SEBI-filed RHP.",
+    "source": "Oquilia",
+    "published": "2026-12-13T04:26:31.567000+00:00",
+    "ago": "10h",
+    "impact": "Neutral",
+    "why": "IPO details filed with SEBI.",
+    "url": "https://www.oquilia.com/news/sillverton-industries-rhp-ipo-opens-december-16-rs-255-crore-fresh-issue",
+    "chips": {
+      "Fresh Issue": "Rs 255.80 crore",
+      "Dates": "16-18 December"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sillverton Industries files RHP for IPO with Rs 255.80 crore fresh issue",
+    "src_summary": "Paper maker Sillverton Industries' IPO, with a Rs 255.80 crore fresh issue and a 2.35 crore-share offer for sale, runs 16-18 December, per its SEBI-filed RHP.",
+    "title_hi": "Sillverton Industries ने 255.80 करोड़ रुपये के फ्रेश इश्यू के साथ IPO के लिए RHP दाखिल किया",
+    "summary_hi": "पेपर निर्माता Sillverton Industries का IPO, 255.80 करोड़ रुपये के फ्रेश इश्यू और 2.35 करोड़ शेयरों की ऑफर फॉर सेल के साथ, SEBI में दाखिल RHP के अनुसार 16-18 दिसंबर तक चलेगा।",
+    "why_hi": "SEBI के पास IPO विवरण दाखिल।",
+    "chips_hi": {
+      "फ्रेश इश्यू": "255.80 करोड़ रुपये",
+      "तारीख": "16-18 दिसंबर"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "When advance tax kicks in: the Rs 10,000 threshold and 234B/234C interest for FY 2025-26",
+    "summary": "Advance tax applies when tax after TDS is Rs 10,000 or more. A worked example shows how 234B and 234C interest adds up for FY 2025-26, and what changes for tax year 2026-27.",
+    "source": "Oquilia",
+    "published": "2026-12-13T00:36:55.671000+00:00",
+    "ago": "14h",
+    "impact": "Neutral",
+    "why": "General tax information without financial impact.",
+    "url": "https://www.oquilia.com/news/oquilia-research-diag-advance-tax-10000-threshold-fy2025-26",
+    "chips": {
+      "Threshold": "Rs 10,000"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "When advance tax kicks in: the Rs 10,000 threshold and 234B/234C interest for FY 2025-26",
+    "src_summary": "Advance tax applies when tax after TDS is Rs 10,000 or more. A worked example shows how 234B and 234C interest adds up for FY 2025-26, and what changes for tax year 2026-27.",
+    "hi_tries": 1,
+    "title_hi": "जब एडवांस टैक्स लागू होता है: FY 2025-26 के लिए Rs 10,000 की सीमा और 234B/234C ब्याज",
+    "summary_hi": "एडवांस टैक्स तब लागू होता है जब TDS के बाद टैक्स Rs 10,000 या उससे अधिक होता है। एक उदाहरण से पता चलता है कि FY 2025-26 के लिए 234B और 234C का ब्याज कैसे जुड़ता है, और टैक्स वर्ष 2026-27 के लिए क्या बदलता है।",
+    "why_hi": "वित्तीय प्रभाव के बिना सामान्य कर जानकारी।",
+    "chips_hi": {
+      "सीमा": "Rs 10,000"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
     "tk": "DYNAMIC SERVICES",
     "title": "Dynamic Services & Security says auditor S.K. Basu & Co. resigned, names new auditor",
     "summary": "Dynamic Services & Security Limited said in a filing with the National Stock Exchange that its statutory auditor, S.K. Basu & Co., resigned, and its board approved Sambhu N. De & Co. to fill the vacancy.",
@@ -29,7 +325,9 @@
     "title_hi": "Dynamic Services & Security ने कहा कि ऑडिटर S.K. Basu & Co. ने इस्तीफा दिया, नए ऑडिटर की नियुक्ति की",
     "summary_hi": "Dynamic Services & Security Limited ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में कहा कि इसके वैधानिक ऑडिटर S.K. Basu & Co. ने इस्तीफा दे दिया है, और इसके बोर्ड ने इस रिक्ति को भरने के लिए Sambhu N. De & Co. को मंजूरी दे दी है।",
     "why_hi": "ऑडिटर बदलना एक सामान्य प्रशासनिक प्रक्रिया है।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -65,7 +363,9 @@
     "why_hi": "Supreme Court ने family pension पात्रता नियम स्पष्ट किए।",
     "chips_hi": {
       "तारीख": "17 January 2023"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -97,7 +397,8 @@
     "verbatim": false,
     "src_title": "Moved abroad with a PPF, NSC or post office deposit? What the Government Savings Promotion General Rules 2018 say happens when you become an NRI",
     "src_summary": "Under Rule 4(3) of the 2018 small savings rules, a PPF, NSC or post office account opened while resident runs to maturity on a non-repatriation basis, with no extension and no interest after maturity.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -133,7 +434,9 @@
     "why_hi": "आंतरिक कॉर्पोरेट पुन restructuring शेयर स्वैप के साथ।",
     "chips_hi": {
       "शेयर अनुपात": "107:196"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -166,7 +469,7 @@
     "verbatim": false,
     "src_title": "Stock market this week: Nifty 50 gains 0.87% as IT stocks lead, media lags",
     "src_summary": "The Nifty 50 rose 0.87% to 25,921.80 in the week of 7 December, but 1,590 NSE stocks fell against 1,048 that rose. Nifty IT led sectors with a 3.85% gain; Swiggy jumped 22.48%.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "इस सप्ताह शेयर बाजार: IT शेयरों की अगुवाई और मीडिया के पिछड़ने से Nifty 50 में 0.87% की तेजी",
     "summary_hi": "7 दिसंबर के सप्ताह में Nifty 50 0.87% बढ़कर 25,921.80 पर पहुंच गया, लेकिन 1,048 शेयरों की बढ़त के मुकाबले 1,048 के गिरने के विपरीत 1,590 NSE शेयर गिरे। Nifty IT ने 3.85% की बढ़त के साथ सेक्टरों का नेतृत्व किया; Swiggy में 22.48% की छलांग आई।",
     "why_hi": "सेक्टरों में मिला-जुला साप्ताहिक बाजार प्रदर्शन",
@@ -174,7 +477,8 @@
       "Nifty 50 बढ़त": "0.87%",
       "Nifty IT बढ़त": "3.85%",
       "Swiggy उछाल": "22.48%"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -207,7 +511,7 @@
     "verbatim": false,
     "src_title": "Svatantra Microfin files RHP for Rs 2,115 crore IPO opening December 16",
     "src_summary": "Svatantra Microfin's RHP sets a Rs 2,115 crore IPO, with a Rs 1,365 crore fresh issue and Rs 750 crore offer for sale, open from 16 to 18 December 2026.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Svatantra Microfin ने 16 दिसंबर को खुलने वाले 2,115 करोड़ रुपये के IPO के लिए RHP दाखिल किया",
     "summary_hi": "Svatantra Microfin के RHP में 2,115 करोड़ रुपये के IPO का निर्धारण किया गया है, जिसमें 1,365 करोड़ रुपये का फ्रेश इश्यू और 750 करोड़ रुपये की ऑफर फॉर सेल शामिल है, जो 16 से 18 दिसंबर 2026 तक खुला रहेगा।",
     "why_hi": "विकास के लिए IPO के माध्यम से जुटाई गई नई पूंजी।",
@@ -215,7 +519,8 @@
       "IPO साइज़": "Rs 2,115 करोड़",
       "फ्रेश इश्यू": "Rs 1,365 करोड़",
       "खुलने की तारीख": "16 दिसंबर"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -247,14 +552,15 @@
     "verbatim": false,
     "src_title": "Govt acquired your land and a court raised the compensation? Ghanshyam (SC, 2009) on the year the extra money and its interest are taxed",
     "src_summary": "Supreme Court in Ghanshyam (2009): enhanced land-acquisition compensation and Section 28 interest are taxed under Section 45(5) in the year received, even if withdrawn against security.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "अतिरिक्त भूमि-अधिग्रहण मुआवज़े और ब्याज़ पर टैक्स लगाए जाने वाले वर्ष पर Supreme Court का फैसला",
     "summary_hi": "Supreme Court ने Ghanshyam (2009) मामले में कहा कि बढ़ा हुआ भूमि-अधिग्रहण मुआवज़ा और Section 28 का ब्याज़, Section 45(5) के तहत मिलने वाले वर्ष में ही टैक्स योग्य होता है, भले ही उसे सिक्योरिटी के एवज में निकाला गया हो।",
     "why_hi": "मुआवज़े पर टैक्स के समय का स्पष्टीकरण।",
     "chips_hi": {
       "मामला": "Ghanshyam (2009)",
       "धारा": "45(5)"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -666,7 +972,9 @@
     "why_hi": "नियामक जुर्माने से वित्तीय स्थिति प्रभावित।",
     "chips_hi": {
       "जुर्माना": "Rs 4.50 लाख"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -702,7 +1010,9 @@
     "why_hi": "ऑडिटर बदलना एक नियमित कॉर्पोरेट फाइलing है।",
     "chips_hi": {
       "तारीख": "14 नवंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -733,6 +1043,79 @@
     "verbatim": false,
     "src_title": "SRF independent director resigns citing other business commitments",
     "src_summary": "SRF Limited said in a filing with the National Stock Exchange that an independent director resigned with effect from 10 December 2026, citing increasing business commitments.",
+    "hi_tries": 1,
+    "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MAHINDRA &",
+    "title": "Mahindra & Mahindra invests Rs 950.87 crore in SML Mahindra rights issue",
+    "summary": "Mahindra & Mahindra said in a filing with the National Stock Exchange that SML Mahindra allotted it 27,12,129 rights shares, lifting its stake from 58.97% to 60.44%.",
+    "source": "Oquilia",
+    "published": "2026-12-11T10:46:12.690000+00:00",
+    "ago": "2d",
+    "impact": "Positive",
+    "why": "Increased stake via rights issue investment",
+    "url": "https://www.oquilia.com/news/mahindra-and-mahindra-invests-in-sml-mahindra-rights-issue",
+    "chips": {
+      "Investment": "Rs 950.87 crore",
+      "Shares": "27,12,129",
+      "New Stake": "60.44%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": true,
+    "src_title": "Mahindra & Mahindra invests Rs 950.87 crore in SML Mahindra rights issue",
+    "src_summary": "Mahindra & Mahindra said in a filing with the National Stock Exchange that SML Mahindra allotted it 27,12,129 rights shares, lifting its stake from 58.97% to 60.44%.",
+    "title_hi": "Mahindra & Mahindra ने SML Mahindra के राइट्स इश्यू में 950.87 करोड़ रुपये का निवेश किया",
+    "summary_hi": "Mahindra & Mahindra ने National Stock Exchange को दी गई जानकारी में बताया कि SML Mahindra ने इसे 27,12,129 राइट्स शेयर आवंटित किए हैं, जिससे इसकी हिस्सेदारी 58.97% से बढ़कर 60.44% हो गई है।",
+    "why_hi": "राइट्स इश्यू निवेश के जरिए हिस्सेदारी बढ़ी",
+    "chips_hi": {
+      "निवेश": "Rs 950.87 crore",
+      "शेयर": "27,12,129",
+      "नई हिस्सेदारी": "60.44%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "CAG flags gaps in small savings fund, including irregular interest on HUF PPF accounts",
+    "summary": "According to a CAG report tabled on 2 December 2026, Rs 17,338 crore of unclaimed small savings deposits was identified, but only Rs 5,953 crore reached the Senior Citizens' Welfare Fund.",
+    "source": "Oquilia",
+    "published": "2026-12-11T10:34:49.110000+00:00",
+    "ago": "2d",
+    "impact": "Neutral",
+    "why": "Audit report highlights administrative gaps.",
+    "url": "https://www.oquilia.com/news/cag-flags-gaps-small-savings-fund-huf-ppf-interest",
+    "chips": {
+      "Unclaimed deposits": "Rs 17,338 crore",
+      "Transferred amount": "Rs 5,953 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "CAG flags gaps in small savings fund, including irregular interest on HUF PPF accounts",
+    "src_summary": "According to a CAG report tabled on 2 December 2026, Rs 17,338 crore of unclaimed small savings deposits was identified, but only Rs 5,953 crore reached the Senior Citizens' Welfare Fund.",
     "hi_tries": 1
   },
   {
@@ -1113,384 +1496,6 @@
     "chips_hi": {
       "धान की कमी": "Rs 168.23 crore",
       "अतिरिक्त भुगतान": "Rs 26.97 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "BANK OF BARODA",
-    "title": "Kerala High Court rejects repeat plea against Bank of Baroda SARFAESI action",
-    "summary": "The Kerala High Court dismissed a borrower's second writ petition against Bank of Baroda's SARFAESI proceedings after the borrower missed instalments the court had allowed earlier.",
-    "source": "Oquilia",
-    "published": "2026-12-10T02:37:29.165000+00:00",
-    "ago": "1h",
-    "impact": "Positive",
-    "why": "Favorable court ruling on recovery proceedings.",
-    "url": "https://www.oquilia.com/news/kerala-high-court-rejects-repeat-plea-bank-of-baroda-sarfaesi",
-    "chips": {},
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Kerala High Court rejects repeat plea against Bank of Baroda SARFAESI action",
-    "src_summary": "The Kerala High Court dismissed a borrower's second writ petition against Bank of Baroda's SARFAESI proceedings after the borrower missed instalments the court had allowed earlier.",
-    "title_hi": "Kerala High Court ने Bank of Baroda की SARFAESI कार्रवाई के खिलाफ दोबारा दायर याचिका खारिज की",
-    "summary_hi": "Kerala High Court ने Bank of Baroda की SARFAESI कार्रवाई के खिलाफ एक उधारकर्ता की दूसरी रिट याचिका खारिज कर दी, क्योंकि उधारकर्ता उन किस्तों का भुगतान करने में विफल रहा जिनकी अदालत ने पहले अनुमति दी थी।",
-    "why_hi": "वसूली कार्यवाही पर अनुकूल अदालत का फैसला।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "ITAT deletes Rs 1,07,650 tax penalty on Deoghar Jamtara co-op bank over vague notice",
-    "summary": "The Income Tax Appellate Tribunal's Ranchi bench deleted a Rs 1,07,650 penalty on Deoghar Jamtara Central Co-operative Bank, holding the notice did not say which charge applied.",
-    "source": "Oquilia",
-    "published": "2026-12-10T02:37:25.703000+00:00",
-    "ago": "1h",
-    "impact": "Positive",
-    "why": "Tax penalty was deleted by tribunal.",
-    "url": "https://www.oquilia.com/news/itat-deletes-penalty-deoghar-jamtara-co-op-bank-vague-notice",
-    "chips": {
-      "Penalty": "Rs 1,07,650"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "ITAT deletes Rs 1,07,650 tax penalty on Deoghar Jamtara co-op bank over vague notice",
-    "src_summary": "The Income Tax Appellate Tribunal's Ranchi bench deleted a Rs 1,07,650 penalty on Deoghar Jamtara Central Co-operative Bank, holding the notice did not say which charge applied.",
-    "title_hi": "ITAT ने अस्पष्ट नोटिस के कारण Deoghar Jamtara co-op bank पर लगा 1,07,650 रुपये का टैक्स जुर्माना हटाया",
-    "summary_hi": "Income Tax Appellate Tribunal की रांची बेंच ने Deoghar Jamtara Central Co-operative Bank पर लगा 1,07,650 रुपये का जुर्माना हटा दिया, यह मानते हुए कि नोटिस में यह नहीं बताया गया था कि कौन सा आरोप लागू होता है।",
-    "why_hi": "ट्रिब्यूनल द्वारा टैक्स जुर्माना हटाया गया।",
-    "chips_hi": {
-      "जुर्माना": "Rs 1,07,650"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "CANARA BANK",
-    "title": "Rajasthan HC: KCC loan default justifies Canara Bank's NPA tag on housing loan",
-    "summary": "The Rajasthan High Court held that Canara Bank was justified in classifying a regularly repaid housing loan as an NPA because the same borrower defaulted on a Kisan Credit Card loan.",
-    "source": "Oquilia",
-    "published": "2026-12-10T02:37:16.628000+00:00",
-    "ago": "1h",
-    "impact": "Positive",
-    "why": "Supports banks in asset classification rules.",
-    "url": "https://www.oquilia.com/news/rajasthan-high-court-kcc-default-canara-bank-housing-loan-npa",
-    "chips": {},
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Rajasthan HC: KCC loan default justifies Canara Bank's NPA tag on housing loan",
-    "src_summary": "The Rajasthan High Court held that Canara Bank was justified in classifying a regularly repaid housing loan as an NPA because the same borrower defaulted on a Kisan Credit Card loan.",
-    "title_hi": "Rajasthan HC का फैसला, KCC डिफॉल्ट के कारण Canara Bank द्वारा हाउसिंग लोन को NPA घोषित करना सही",
-    "summary_hi": "राजस्थान हाई कोर्ट ने माना कि Canara Bank द्वारा नियमित रूप से चुकाए जा रहे हाउसिंग लोन को एनपीए के रूप में वर्गीकृत करना उचित था क्योंकि उसी उधारकर्ता ने किसान क्रेडिट कार्ड लोन पर डिफॉल्ट किया था।",
-    "why_hi": "बैंकों के एसेट वर्गीकरण नियमों का समर्थन करता है।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 at 25,963 after narrow gain as decliners outnumber advancers",
-    "summary": "The Nifty 50 closed at 25,963.35 on 9 December, up 0.11%, while 1,564 stocks fell against 1,190 that rose. Smallcaps gained 0.75% and Nifty IT led sectors with a 1.41% rise.",
-    "source": "Oquilia",
-    "published": "2026-12-10T02:33:18.244000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Market movement with mixed sector trends",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-10-december-2026",
-    "chips": {
-      "Nifty 50": "25,963.35",
-      "Change": "0.11%",
-      "Smallcaps": "0.75%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,963 after a narrow gain as decliners outnumber advancers",
-    "src_summary": "The Nifty 50 closed at 25,963.35 on 9 December, up 0.11%, while 1,564 stocks fell against 1,190 that rose. Smallcaps gained 0.75% and Nifty IT led sectors with a 1.41% rise.",
-    "title_hi": "प्री-मार्केट: Nifty 50 मामूली बढ़त के बाद 25,963 पर, गिरने वाले शेयर अधिक",
-    "summary_hi": "Nifty 50 9 दिसंबर को 0.11% बढ़कर 25,963.35 पर बंद हुआ, जबकि 1,564 शेयर गिरे और 1,190 चढ़े। Smallcaps में 0.75% की तेजी आई और Nifty IT 1.41% की बढ़त के साथ सेक्टरों में आगे रहा।",
-    "why_hi": "मिश्रित रुझान के साथ बाजार में हलचल",
-    "chips_hi": {
-      "Nifty 50": "25,963.35",
-      "बढ़त": "0.11%",
-      "Smallcaps": "0.75%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Supreme Court says tax officer may, not must, tax unexplained investment",
-    "summary": "In CIT v P.K. Noorjahan (15 January 1997), the Supreme Court held that Section 69 gives the tax officer a discretion, not a duty, to tax an unexplained investment as income.",
-    "source": "Oquilia",
-    "published": "2026-12-10T00:40:09.028000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Legal clarification on tax officer discretion.",
-    "url": "https://www.oquilia.com/news/oquilia-research-pk-noorjahan-sc-section-69-may-discretion-unexplained-investment",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Explanation for a property purchase rejected? Why the Supreme Court in P.K. Noorjahan says the tax officer 'may', not 'must', tax it",
-    "src_summary": "In CIT v P.K. Noorjahan (15 January 1997), the Supreme Court held that Section 69 gives the tax officer a discretion, not a duty, to tax an unexplained investment as income.",
-    "title_hi": "सुप्रीम कोर्ट ने कहा टैक्स अधिकारी अज्ञात निवेश पर टैक्स लगा सकता है, अनिवार्य नहीं",
-    "summary_hi": "CIT v P.K. Noorjahan (15 जनवरी 1997) में सुप्रीम कोर्ट ने माना कि धारा 69 टैक्स अधिकारी को अज्ञात निवेश को आय के रूप में कर लगाने का विवेक देती है, कर्तव्य नहीं।",
-    "why_hi": "टैक्स अधिकारी के विवेक पर कानूनी स्पष्टीकरण।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "UNION BANK OF",
-    "title": "Union Bank of India raises Rs 7,000 crore via infrastructure bonds at 7.94%",
-    "summary": "Union Bank of India accepted Rs 7,000 crore of long-term infrastructure and affordable housing bonds at a 7.94% coupon after receiving bids of Rs 12,568 crore, its filing shows.",
-    "source": "Oquilia",
-    "published": "2026-12-09T15:46:03.814000+00:00",
-    "ago": "12h",
-    "impact": "Positive",
-    "why": "Successful fund raising via bonds.",
-    "url": "https://www.oquilia.com/news/union-bank-of-india-raises-rs-7000-crore-infrastructure-bonds",
-    "chips": {
-      "Raised": "Rs 7,000 crore",
-      "Coupon": "7.94%",
-      "Bids": "Rs 12,568 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Union Bank of India raises Rs 7,000 crore via infrastructure bonds at 7.94%",
-    "src_summary": "Union Bank of India accepted Rs 7,000 crore of long-term infrastructure and affordable housing bonds at a 7.94% coupon after receiving bids of Rs 12,568 crore, its filing shows.",
-    "title_hi": "Union Bank of India ने 7.94% ब्याज पर इंफ्रास्ट्रक्चर बॉन्ड के जरिए 7,000 करोड़ रुपये जुटाए",
-    "summary_hi": "Union Bank of India ने अपनी फाइलिंग में बताया कि उसने 12,568 करोड़ रुपये की बोलियां मिलने के बाद 7.94% कूपन पर 7,000 करोड़ रुपये के लॉन्ग-टर्म इंफ्रास्ट्रक्चर और किफायती आवास बॉन्ड स्वीकार किए।",
-    "why_hi": "बॉन्ड के जरिए सफल फंड जुटाना।",
-    "chips_hi": {
-      "जुटाए गए": "Rs 7,000 crore",
-      "कूपन": "7.94%",
-      "बोलियां": "Rs 12,568 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SYRMA SGS",
-    "title": "Syrma SGS Technology says an independent director has resigned with immediate effect",
-    "summary": "Syrma SGS Technology said in a filing with the National Stock Exchange that an independent director resigned on 9 December 2026, citing professional and other commitments.",
-    "source": "Oquilia",
-    "published": "2026-12-09T14:46:00.510000+00:00",
-    "ago": "13h",
-    "impact": "Neutral",
-    "why": "Routine resignation of independent director.",
-    "url": "https://www.oquilia.com/news/syrma-sgs-technology-independent-director-resigns",
-    "chips": {
-      "Date": "9 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Syrma SGS Technology says an independent director has resigned with immediate effect",
-    "src_summary": "Syrma SGS Technology said in a filing with the National Stock Exchange that an independent director resigned on 9 December 2026, citing professional and other commitments.",
-    "hi_tries": 0,
-    "title_hi": "Syrma SGS Technology ने कहा कि एक स्वतंत्र निदेशक ने तत्काल प्रभाव से इस्तीफा दे दिया है",
-    "summary_hi": "Syrma SGS Technology ने National Stock Exchange को दी गई एक फाइलिंग में बताया कि एक स्वतंत्र निदेशक ने पेशेवर और अन्य व्यस्तताओं का हवाला देते हुए 9 दिसंबर 2026 को इस्तीफा दे दिया।",
-    "why_hi": "स्वतंत्र निदेशक का नियमित इस्तीफा।",
-    "chips_hi": {
-      "तारीख": "9 दिसंबर 2026"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.11% higher at 25,963.35 as IT gains",
-    "summary": "The Nifty 50 closed at 25,963.35 on 9 December 2026, up 28.00 points or 0.11%, while 1,564 NSE stocks declined against 1,190 that advanced and 43 were unchanged.",
-    "source": "Oquilia",
-    "published": "2026-12-09T13:38:24.209000+00:00",
-    "ago": "14h",
-    "impact": "Neutral",
-    "why": "Market closed with minor gains.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-09-december-2026",
-    "chips": {
-      "Nifty 50": "25,963.35",
-      "Change": "+0.11%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.11% higher at 25,963.35 as IT gains but decliners lead",
-    "src_summary": "The Nifty 50 closed at 25,963.35 on 9 December 2026, up 28.00 points or 0.11%, while 1,564 NSE stocks declined against 1,190 that advanced and 43 were unchanged.",
-    "title_hi": "Nifty 50 आईटी में तेजी के साथ 0.11% बढ़कर 25,963.35 पर बंद हुआ",
-    "summary_hi": "Nifty 50 9 दिसंबर 2026 को 25,963.35 पर बंद हुआ, जो 28.00 अंक या 0.11% ऊपर था, जबकि 1,564 NSE शेयरों में गिरावट आई और 1,190 में तेजी आई तथा 43 अपरिवर्तित रहे।",
-    "why_hi": "बाजार मामूली बढ़त के साथ बंद हुआ।",
-    "chips_hi": {
-      "Nifty 50": "25,963.35",
-      "बदलाव": "+0.11%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "PL CAPITAL",
-    "title": "SEBI settles case against merchant banker PL Capital Markets for Rs 22.1 lakh",
-    "summary": "SEBI has disposed of proceedings against merchant banker PL Capital Markets after it paid Rs 22.1 lakh to settle an alleged misstatement in an open offer letter, without admitting or denying the findings.",
-    "source": "Oquilia",
-    "published": "2026-12-09T13:34:23.593000+00:00",
-    "ago": "14h",
-    "impact": "Neutral",
-    "why": "Routine regulatory settlement without admission of guilt.",
-    "url": "https://www.oquilia.com/news/sebi-settles-case-against-merchant-banker-pl-capital-markets",
-    "chips": {
-      "Settlement amount": "Rs 22.1 lakh"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI settles case against merchant banker PL Capital Markets for Rs 22.1 lakh",
-    "src_summary": "SEBI has disposed of proceedings against merchant banker PL Capital Markets after it paid Rs 22.1 lakh to settle an alleged misstatement in an open offer letter, without admitting or denying the findings.",
-    "title_hi": "SEBI ने मर्चेंट बैंकर PL Capital Markets के खिलाफ 22.1 लाख रुपये में मामला निपटाया",
-    "summary_hi": "SEBI ने मर्चेंट बैंकर PL Capital Markets के खिलाफ कार्यवाही समाप्त कर दी है, क्योंकि उसने खुले प्रस्ताव पत्र में कथित गलत बयानबाजी को निपटाने के लिए 22.1 लाख रुपये का भुगतान किया, बिना निष्कर्षों को स्वीकार या अस्वीकार किए।",
-    "why_hi": "दोष स्वीकार किए बिना नियमित नियामक समझौता।",
-    "chips_hi": {
-      "समझौता राशि": "Rs 22.1 लाख"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "KANAKA PATTANA",
-    "title": "Davangere's Kanaka Pattana Sahakara Bank to stay under RBI directions till March 2027",
-    "summary": "The RBI has extended its directions on Kanaka Pattana Sahakara Bank Niyamita, Davangere by three months to 12 March 2027, and says the extension does not mean it is satisfied with the bank's financial position.",
-    "source": "Oquilia",
-    "published": "2026-12-09T12:37:09.450000+00:00",
-    "ago": "26m",
-    "impact": "Negative",
-    "why": "RBI directions extended due to financial position concerns.",
-    "url": "https://www.oquilia.com/news/rbi-extends-directions-kanaka-pattana-sahakara-bank-davangere",
-    "chips": {
-      "Extended till": "12 March 2027"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Davangere's Kanaka Pattana Sahakara Bank to stay under RBI directions till March 2027",
-    "src_summary": "The RBI has extended its directions on Kanaka Pattana Sahakara Bank Niyamita, Davangere by three months to 12 March 2027, and says the extension does not mean it is satisfied with the bank's financial position.",
-    "title_hi": "Davangere का Kanaka Pattana Sahakara Bank मार्च 2027 तक RBI के निर्देशों के तहत रहेगा",
-    "summary_hi": "RBI ने Davangere के Kanaka Pattana Sahakara Bank Niyamita पर अपने निर्देश तीन महीने बढ़ाकर 12 मार्च 2027 कर दिए हैं, और कहा है कि इस विस्तार का मतलब यह नहीं है कि वह बैंक की वित्तीय स्थिति से संतुष्ट है।",
-    "why_hi": "वित्तीय स्थिति चिंताओं के कारण RBI के निर्देश बढ़े।",
-    "chips_hi": {
-      "तक बढ़ाया गया": "12 March 2027"
     },
     "hi_tries": 0,
     "hi_ver": 2
