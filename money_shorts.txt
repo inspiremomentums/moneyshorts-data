@@ -1,6 +1,367 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "NSE to suspend Hitech Corporation shares on 22 December, delist them on 30 December",
+    "summary": "The National Stock Exchange said Hitech Corporation Limited's shares will be suspended from trading on 22 December 2026 and delisted on 30 December 2026, after the company applied for voluntary delisting.",
+    "source": "Oquilia",
+    "published": "2026-12-15T15:34:38.753000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Delisting reduces stock liquidity and accessibility.",
+    "url": "https://www.oquilia.com/news/nse-suspends-delists-hitech-corporation-shares-voluntary-delisting",
+    "chips": {
+      "Suspension Date": "22 December 2026",
+      "Delisting Date": "30 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NSE to suspend Hitech Corporation shares on 22 December, delist them on 30 December",
+    "src_summary": "The National Stock Exchange said Hitech Corporation Limited's shares will be suspended from trading on 22 December 2026 and delisted on 30 December 2026, after the company applied for voluntary delisting.",
+    "hi_tries": 1,
+    "title_hi": "NSE 22 दिसंबर को Hitech Corporation के शेयरों को निलंबित करेगा, 30 दिसंबर को डीलिस्ट करेगा",
+    "summary_hi": "National Stock Exchange ने कहा कि Hitech Corporation Limited के शेयर 22 दिसंबर 2026 को ट्रेडिंग से निलंबित कर दिए जाएंगे और 30 दिसंबर 2026 को डीलिस्ट कर दिए जाएंगे, क्योंकि कंपनी ने स्वेच्छा से डीलिस्टिंग के लिए आवेदन किया था।",
+    "why_hi": "डीलिस्टिंग से स्टॉक की तरलता और पहुंच कम हो जाती है।",
+    "chips_hi": {
+      "निलंबन तिथि": "22 दिसंबर 2026",
+      "डीलिस्टिंग तिथि": "30 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.12% lower at 25,900.60 as pharma gains and oil and gas slips",
+    "summary": "The Nifty 50 closed at 25,900.60 on 15 December 2026, down 30.90 points or 0.12%. On NSE, 1,285 stocks rose, 1,470 fell and 48 were unchanged.",
+    "source": "Oquilia",
+    "published": "2026-12-15T13:33:09.982000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Market closed marginally lower with mixed trends.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-15-december-2026",
+    "chips": {
+      "Nifty 50": "25,900.60",
+      "Change": "-0.12%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.12% lower at 25,900.60 as pharma gains and oil and gas slips",
+    "src_summary": "The Nifty 50 closed at 25,900.60 on 15 December 2026, down 30.90 points or 0.12%. On NSE, 1,285 stocks rose, 1,470 fell and 48 were unchanged.",
+    "title_hi": "Pharma की तेजी और oil and gas की गिरावट से Nifty 50 0.12% गिरकर 25,900.60 पर बंद हुआ",
+    "summary_hi": "Nifty 50 15 December 2026 को 25,900.60 पर बंद हुआ, जो 30.90 अंक या 0.12% नीचे है। NSE पर 1,285 शेयर चढ़े, 1,470 गिरे और 48 अपरिवर्तित रहे।",
+    "why_hi": "बाजार मामूली गिरावट और मिले-जुले रुख के साथ बंद हुआ।",
+    "chips_hi": {
+      "Nifty 50": "25,900.60",
+      "बदलाव": "-0.12%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Shri Kardhar Stonex enters insolvency; NCLT sets 23 December claims deadline",
+    "summary": "The NCLT ordered insolvency proceedings against Rajsamand-based Shri Kardhar Stonex Private Limited on 9 December 2026, and creditors must file claims by 23 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-15T12:35:29.684000+00:00",
+    "ago": "8h",
+    "impact": "Negative",
+    "why": "Company faces insolvency proceedings",
+    "url": "https://www.oquilia.com/news/shri-kardhar-stonex-enters-insolvency-claims-deadline",
+    "chips": {
+      "Claim deadline": "23 December 2026",
+      "Order date": "9 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Shri Kardhar Stonex enters insolvency; NCLT sets 23 December claims deadline",
+    "src_summary": "The NCLT ordered insolvency proceedings against Rajsamand-based Shri Kardhar Stonex Private Limited on 9 December 2026, and creditors must file claims by 23 December 2026.",
+    "title_hi": "Shri Kardhar Stonex दिवालिया प्रक्रिया में दाखिल; NCLT ने 23 दिसंबर क्लेम की समयसीमा तय की",
+    "summary_hi": "NCLT ने 9 दिसंबर 2026 को राजसमंद स्थित Shri Kardhar Stonex Private Limited के खिलाफ दिवालिया कार्यवाही का आदेश दिया, और लेनदारों को 23 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी दिवालिया कार्यवाही का सामना कर रही है",
+    "chips_hi": {
+      "क्लेम समयसीमा": "23 December 2026",
+      "आदेश तिथि": "9 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "SEBI drops named pay disclosures for AMC staff, moves to consolidated remuneration data",
+    "summary": "SEBI said on 15 December 2026 that fund houses will disclose executive pay in consolidated form instead of naming employees, and will give unitholders fund manager pay on request.",
+    "source": "Oquilia",
+    "published": "2026-12-15T12:34:59.422000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Regulatory change on AMC pay disclosures.",
+    "url": "https://www.oquilia.com/news/sebi-drops-named-pay-disclosures-amc-staff-consolidated-remuneration",
+    "chips": {
+      "Date": "15 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI drops named pay disclosures for AMC staff, moves to consolidated remuneration data",
+    "src_summary": "SEBI said on 15 December 2026 that fund houses will disclose executive pay in consolidated form instead of naming employees, and will give unitholders fund manager pay on request.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI lets banks settle FCNR(B) swap deposits if depositor dies during lock-in",
+    "summary": "RBI said on 15 December 2026 that banks may settle the claim on an FCNR(B) deposit raised under its swap scheme if the depositor dies before the one-year lock-in ends.",
+    "source": "Oquilia",
+    "published": "2026-12-15T12:34:21.664000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Regulatory update for bank deposit settlements.",
+    "url": "https://www.oquilia.com/news/rbi-lets-banks-settle-fcnr-b-swap-deposits-depositor-death-lock-in",
+    "chips": {
+      "Date": "15 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI lets banks settle FCNR(B) swap deposits if depositor dies during lock-in",
+    "src_summary": "RBI said on 15 December 2026 that banks may settle the claim on an FCNR(B) deposit raised under its swap scheme if the depositor dies before the one-year lock-in ends.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "India, US conclude interim trade deal talks; exports to gain",
+    "summary": "The commerce ministry said India and the US have substantially concluded an interim trade agreement giving tariff advantages to about USD 30 billion of labour-intensive exports.",
+    "source": "Oquilia",
+    "published": "2026-12-15T12:16:25.298000+00:00",
+    "ago": "8h",
+    "impact": "Positive",
+    "why": "Tariff advantages for major Indian exports.",
+    "url": "https://www.oquilia.com/news/india-us-conclude-interim-trade-deal-talks-textiles-gems-marine-exports",
+    "chips": {
+      "Exports Value": "USD 30 billion"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "India, US conclude interim trade deal talks; textiles, gems and marine exports to gain",
+    "src_summary": "The commerce ministry said India and the US have substantially concluded an interim trade agreement giving tariff advantages to about USD 30 billion of labour-intensive exports.",
+    "title_hi": "भारत, अमेरिका ने अंतरिम व्यापार समझौते की वार्ता पूरी की",
+    "summary_hi": "वाणिज्य मंत्रालय ने कहा कि भारत और अमेरिका ने लगभग 30 अरब डॉलर के श्रम-प्रधान निर्यात को शुल्क लाभ देने वाले एक अंतरिम व्यापार समझौते को काफी हद तक पूरा कर लिया है।",
+    "why_hi": "प्रमुख भारतीय निर्यात को शुल्क लाभ।",
+    "chips_hi": {
+      "निर्यात मूल्य": "USD 30 billion"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Unemployment rate falls to 4.7% in November 2026",
+    "summary": "India's unemployment rate fell to 4.7% in November 2026 from 4.9% in October, and the urban rate to 6.3%, the statistics ministry's monthly labour force survey shows.",
+    "source": "Oquilia",
+    "published": "2026-12-15T11:35:00.116000+00:00",
+    "ago": "9h",
+    "impact": "Positive",
+    "why": "Joblessness declines across the country.",
+    "url": "https://www.oquilia.com/news/unemployment-rate-falls-to-4-7-percent-november-2026-plfs",
+    "chips": {
+      "Unemployment rate": "4.7%",
+      "Urban rate": "6.3%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Unemployment rate falls to 4.7% in November 2026, urban rate at one-year low: PLFS",
+    "src_summary": "India's unemployment rate fell to 4.7% in November 2026 from 4.9% in October, and the urban rate to 6.3%, the statistics ministry's monthly labour force survey shows.",
+    "title_hi": "नवंबर 2026 में बेरोजगारी दर गिरकर 4.7% हुई",
+    "summary_hi": "सांख्यिकी मंत्रालय के मासिक श्रम बल सर्वेक्षण से पता चलता है कि भारत की बेरोजगारी दर अक्टूबर में 4.9% से घटकर नवंबर 2026 में 4.7% हो गई, और शहरी दर 6.3% हो गई।",
+    "why_hi": "देश भर में बेरोजगारी में गिरावट आई।",
+    "chips_hi": {
+      "बेरोजगारी दर": "4.7%",
+      "शहरी दर": "6.3%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "BIMA SUGAM",
+    "title": "Bima Sugam starts selling motor insurance for new vehicles, IRDAI says",
+    "summary": "IRDAI said Bima Sugam has begun selling Bima Vahan motor cover for new private cars and two-wheelers from 12 insurers, with quotes shown without a phone number.",
+    "source": "Oquilia",
+    "published": "2026-12-15T11:34:31.099000+00:00",
+    "ago": "9h",
+    "impact": "Positive",
+    "why": "Expands digital insurance distribution channel.",
+    "url": "https://www.oquilia.com/news/bima-sugam-starts-selling-motor-insurance-new-cars-two-wheelers",
+    "chips": {
+      "Insurers": "12"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Bima Sugam starts selling motor insurance for new cars and two-wheelers, IRDAI says",
+    "src_summary": "IRDAI said Bima Sugam has begun selling Bima Vahan motor cover for new private cars and two-wheelers from 12 insurers, with quotes shown without a phone number.",
+    "title_hi": "IRDAI का कहना है कि Bima Sugam ने नए वाहनों के लिए मोटर बीमा बेचना शुरू किया",
+    "summary_hi": "IRDAI ने कहा कि Bima Sugam ने 12 बीमाकर्ताओं से नए निजी कारों और दो-पहिया वाहनों के लिए Bima Vahan मोटर कवर बेचना शुरू कर दिया है, जिसमें बिना फोन नंबर के कोट दिखाए जाते हैं।",
+    "why_hi": "डिजिटल बीमा वितरण चैनल का विस्तार।",
+    "chips_hi": {
+      "बीमाकर्ता": "12"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "ZEE",
+    "title": "Zee Entertainment to buy 51% of live events firm Whitefox for up to Rs 27 crore",
+    "summary": "Zee Entertainment's board approved an investment of up to Rs 27 crore for a 51% stake in Whitefox Z Experiences, which is to take over White Fox Labs' live events business.",
+    "source": "Oquilia",
+    "published": "2026-12-15T10:45:59.038000+00:00",
+    "ago": "9h",
+    "impact": "Neutral",
+    "why": "Small acquisition relative to company size",
+    "url": "https://www.oquilia.com/news/zee-entertainment-51-percent-stake-whitefox-live-events",
+    "chips": {
+      "Stake": "51%",
+      "Amount": "Rs 27 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Zee Entertainment to buy 51% of live events firm Whitefox for up to Rs 27 crore",
+    "src_summary": "Zee Entertainment's board approved an investment of up to Rs 27 crore for a 51% stake in Whitefox Z Experiences, which is to take over White Fox Labs' live events business.",
+    "title_hi": "Zee Entertainment 27 करोड़ रुपये तक में live events फर्म Whitefox की 51% हिस्सेदारी खरीदेगी",
+    "summary_hi": "Zee Entertainment के बोर्ड ने Whitefox Z Experiences में 51% हिस्सेदारी के लिए 27 करोड़ रुपये तक के निवेश को मंजूरी दे दी है, जो White Fox Labs के live events कारोबार को संभालेगी।",
+    "why_hi": "कंपनी के आकार की तुलना में छोटा अधिग्रहण",
+    "chips_hi": {
+      "हिस्सेदारी": "51%",
+      "राशि": "Rs 27 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "D.S. Nakara ruling on pensioners being one class",
+    "summary": "In D.S. Nakara (17 December 1982) the Supreme Court held pensioners are one class: a liberalised formula cannot exclude earlier retirees by date, though arrears before the operative date are not due.",
+    "source": "Oquilia",
+    "published": "2026-12-15T10:32:46.767000+00:00",
+    "ago": "10h",
+    "impact": "Neutral",
+    "why": "Legal precedent regarding pension revision rules.",
+    "url": "https://www.oquilia.com/news/oquilia-research-pension-is-a-right-not-bounty-ds-nakara-retirement-date-cut-off",
+    "chips": {
+      "Ruling Date": "17 December 1982"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Retired before the cut-off date, so no pension revision? What D.S. Nakara (1982) says about pensioners being one class",
+    "src_summary": "In D.S. Nakara (17 December 1982) the Supreme Court held pensioners are one class: a liberalised formula cannot exclude earlier retirees by date, though arrears before the operative date are not due.",
+    "title_hi": "पेंशनभोगियों को एक वर्ग मानने पर D.S. Nakara का फैसला",
+    "summary_hi": "D.S. Nakara (17 दिसंबर 1982) में सुप्रीम कोर्ट ने माना कि pensioner एक वर्ग हैं: एक उदार फार्मूला पहले के retirees को तारीख के आधार पर बाहर नहीं कर सकता, हालांकि operative तारीख से पहले के एरियर देय नहीं हैं।",
+    "why_hi": "पेंशन संशोधन नियमों पर कानूनी मिसाल।",
+    "chips_hi": {
+      "फैसले की तारीख": "17 दिसंबर 1982"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Companies",
     "tk": "KASHYAPI",
     "title": "NCLAT dismisses Kashyapi Infrastructure director Kamlesh Kumar Upadhyay's insolvency appeal",
@@ -33,7 +394,9 @@
     "why_hi": "कंपनी के लिए दिवाला प्रक्रिया पहले से जारी।",
     "chips_hi": {
       "तारीख": "1 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -69,7 +432,9 @@
     "why_hi": "परिसमापन याचिका खारिज, नया प्रतिनिधि नियुक्त।",
     "chips_hi": {
       "तारीख": "7 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -107,7 +472,9 @@
     "chips_hi": {
       "दावा": "Rs 9,04,34,665",
       "दिनांक": "7 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -143,7 +510,9 @@
     "why_hi": "दिवालिया प्रक्रिया से संचालन पर बुरा असर पड़ेगा।",
     "chips_hi": {
       "दिनांक": "8 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -181,7 +550,9 @@
     "chips_hi": {
       "दावा राशि": "Rs 1,26,99,392.48",
       "दिनांक": "8 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -219,7 +590,9 @@
     "chips_hi": {
       "समझौता राशि": "Rs 2.51 करोड़",
       "दिनांक": "14 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -257,7 +630,9 @@
     "chips_hi": {
       "डिफ़ॉल्ट": "8.84 करोड़ रुपये",
       "दिनांक": "9 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -293,7 +668,9 @@
     "why_hi": "NCLT द्वारा समाधान योजना खारिज।",
     "chips_hi": {
       "तारीख": "9 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -325,14 +702,15 @@
     "verbatim": false,
     "src_title": "NCLT Hyderabad admits SLN Projects into insolvency over Rs 24.42 crore bank default",
     "src_summary": "The NCLT Hyderabad bench on 10 December 2026 admitted SLN Projects Private Limited into insolvency on a small finance bank's petition claiming a default of Rs 24.42 crore.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NCLT हैदराबाद ने 24.42 करोड़ रुपये के बैंक डिफॉल्ट पर SLN Projects को दिवालिया घोषित किया",
     "summary_hi": "NCLT हैदराबाद बेंच ने 10 December 2026 को एक स्मॉल फाइनेंस बैंक की याचिका पर SLN Projects Private Limited को 24.42 करोड़ रुपये के डिफॉल्ट का दावा करते हुए दिवालिया प्रक्रिया में स्वीकार कर लिया।",
     "why_hi": "दिवालियापन की स्वीकृति गंभीर वित्तीय संकट को दर्शाती है।",
     "chips_hi": {
       "डिफॉल्ट": "Rs 24.42 crore",
       "तारीख": "10 December 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -368,7 +746,9 @@
     "why_hi": "दिवालिया प्रक्रिया से फंडामेंटल प्रभावित।",
     "chips_hi": {
       "दिनांक": "10 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -480,7 +860,7 @@
     "verbatim": false,
     "src_title": "Gifting shares or mutual fund units to an NRI child or sibling: RBI prior approval, the USD 50,000 yearly cap and the 5% limit",
     "src_summary": "A resident gifting shares or mutual fund units to an NRI relative needs RBI prior approval under para 7.7.1 of the Master Direction, within a USD 50,000 yearly cap and a 5% limit.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1130,379 +1510,6 @@
       "जुर्माना": "Rs 2 crore"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.79% higher at 25,921.80 as banks rise and smallcaps slip",
-    "summary": "The Nifty 50 closed at 25,921.80 on 11 December 2026, up 202.35 points or 0.79%, but breadth was negative: 1,589 NSE stocks fell and 1,165 rose.",
-    "source": "Oquilia",
-    "published": "2026-12-11T13:38:18.092000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Nifty 50 closed higher by 0.79%",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-11-december-2026",
-    "chips": {
-      "Nifty 50": "25,921.80",
-      "Change": "+0.79%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.79% higher at 25,921.80 as banks rise and smallcaps slip",
-    "src_summary": "The Nifty 50 closed at 25,921.80 on 11 December 2026, up 202.35 points or 0.79%, but breadth was negative: 1,589 NSE stocks fell and 1,165 rose.",
-    "title_hi": "Nifty 50 0.79% की बढ़त के साथ 25,921.80 पर बंद हुआ",
-    "summary_hi": "Nifty 50 11 December 2026 को 202.35 अंक या 0.79% की बढ़त के साथ 25,921.80 पर बंद हुआ, लेकिन मार्केट ब्रेड्थ नेगेटिव रही: NSE के 1,589 शेयर गिरे और 1,165 चढ़े।",
-    "why_hi": "Nifty 50 में 0.79% की तेजी",
-    "chips_hi": {
-      "Nifty 50": "25,921.80",
-      "बदलाव": "+0.79%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "JVPD PROPERTIES",
-    "title": "NCLT admits JVPD Properties into insolvency",
-    "summary": "The NCLT Mumbai bench on 7 December 2026 admitted JVPD Properties Private Limited into insolvency on an individual lender's petition, after the NCLAT had sent the case back for fresh hearing.",
-    "source": "Oquilia",
-    "published": "2026-12-11T13:37:04.310000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Insolvency admission negatively impacts company operations.",
-    "url": "https://www.oquilia.com/news/nclt-admits-jvpd-properties-bhagtani-serenity-insolvency",
-    "chips": {
-      "Date": "7 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits JVPD Properties, builder of Bhagtani Serenity project, into insolvency",
-    "src_summary": "The NCLT Mumbai bench on 7 December 2026 admitted JVPD Properties Private Limited into insolvency on an individual lender's petition, after the NCLAT had sent the case back for fresh hearing.",
-    "title_hi": "NCLT ने JVPD Properties को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की मुंबई बेंच ने 7 दिसंबर 2026 को एक व्यक्तिगत ऋणदाता की याचिका पर JVPD Properties Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया, NCLAT द्वारा मामले को नए सिरे से सुनवाई के लिए वापस भेजने के बाद।",
-    "why_hi": "दिवालिया प्रक्रिया स्वीकार होने से नकारात्मक प्रभाव।",
-    "chips_hi": {
-      "तारीख": "7 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "PODDAR HOUSING",
-    "title": "Poddar Housing and Development enters insolvency; homebuyers must file claims by 21 December",
-    "summary": "The National Company Law Tribunal has admitted Mumbai-based Poddar Housing and Development Limited into insolvency, according to a public announcement. Creditors, including homebuyers, must file claims by 21 December…",
-    "source": "Oquilia",
-    "published": "2026-12-11T13:35:22.718000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/poddar-housing-and-development-insolvency-homebuyers-file-claims",
-    "chips": {
-      "Deadline": "21 December"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Poddar Housing and Development enters insolvency; homebuyers must file claims by 21 December",
-    "src_summary": "The National Company Law Tribunal has admitted Mumbai-based Poddar Housing and Development Limited into insolvency, according to a public announcement. Creditors, including homebuyers, must file claims by 21 December…",
-    "title_hi": "Poddar Housing and Development दिवालियापन प्रक्रिया में शामिल",
-    "summary_hi": "एक सार्वजनिक घोषणा के अनुसार, नेशनल कंपनी लॉ ट्रिब्यूनल ने मुंबई स्थित Poddar Housing and Development Limited को दिवालियापन में स्वीकार कर लिया है। होमबॉयर्स सहित लेनदारों को 21 दिसंबर तक दावे दाखिल करने होंगे...",
-    "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल।",
-    "chips_hi": {
-      "अंतिम तिथि": "21 December"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI proposes stronger complaint-handling rules for banks and NBFCs",
-    "summary": "The Reserve Bank of India on 11 December 2026 released draft rules to strengthen how banks and NBFCs handle customer complaints, and invited public comments until 1 January 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-11T13:33:48.845000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Regulatory update with unclear fundamental impact.",
-    "url": "https://www.oquilia.com/news/rbi-draft-rules-internal-grievance-redress-banks-nbfcs",
-    "chips": {
-      "Date": "11 December 2026",
-      "Deadline": "1 January 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI proposes stronger complaint-handling rules for banks and NBFCs",
-    "src_summary": "The Reserve Bank of India on 11 December 2026 released draft rules to strengthen how banks and NBFCs handle customer complaints, and invited public comments until 1 January 2027.",
-    "title_hi": "RBI ने बैंकों और NBFCs के लिए मजबूत शिकायत-निवारण नियमों का प्रस्ताव रखा",
-    "summary_hi": "Reserve Bank of India ने 11 December 2026 को बैंकों और NBFCs द्वारा ग्राहक शिकायतों को संभालने के तरीके को मजबूत करने के लिए ड्राफ्ट नियम जारी किए, और 1 January 2027 तक सार्वजनिक टिप्पणियां आमंत्रित कीं।",
-    "why_hi": "नियामक अपडेट जिसका मौलिक प्रभाव स्पष्ट नहीं है।",
-    "chips_hi": {
-      "तारीख": "11 December 2026",
-      "अंतिम तिथि": "1 January 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "DESTINY",
-    "title": "Destiny Logistics & Infra says statutory auditor S.K Basu & Co. has resigned",
-    "summary": "Destiny Logistics & Infra Limited told the National Stock Exchange that auditor S.K Basu & Co. has resigned, and its board named Vijay Garg & Associates to fill the vacancy.",
-    "source": "Oquilia",
-    "published": "2026-12-11T12:46:04.004000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Auditor change is a routine corporate update.",
-    "url": "https://www.oquilia.com/news/destiny-logistics-infra-statutory-auditor-sk-basu-resigns",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Destiny Logistics & Infra says statutory auditor S.K Basu & Co. has resigned",
-    "src_summary": "Destiny Logistics & Infra Limited told the National Stock Exchange that auditor S.K Basu & Co. has resigned, and its board named Vijay Garg & Associates to fill the vacancy.",
-    "title_hi": "Destiny Logistics & Infra का कहना है कि वैधानिक ऑडिटर S.K Basu & Co. ने इस्तीफा दिया है",
-    "summary_hi": "Destiny Logistics & Infra Limited ने National Stock Exchange को बताया कि ऑडिटर S.K Basu & Co. ने इस्तीफा दे दिया है और इसके बोर्ड ने रिक्ति को भरने के लिए Vijay Garg & Associates को नियुक्त किया है।",
-    "why_hi": "ऑडिटर बदलना एक सामान्य कॉर्पोरेट अपडेट है।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI imposes Rs 4.50 lakh penalty on SRG Housing Finance over NPA classification",
-    "summary": "The Reserve Bank of India has imposed a penalty of Rs 4.50 lakh on SRG Housing Finance Limited after finding it did not comply with RBI's directions on asset classification.",
-    "source": "Oquilia",
-    "published": "2026-12-11T12:35:18.605000+00:00",
-    "ago": "1d",
-    "impact": "Negative",
-    "why": "Regulatory penalty impacts financials negatively.",
-    "url": "https://www.oquilia.com/news/rbi-penalty-srg-housing-finance-asset-classification",
-    "chips": {
-      "Penalty": "Rs 4.50 lakh"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI imposes Rs 4.50 lakh penalty on SRG Housing Finance over NPA classification",
-    "src_summary": "The Reserve Bank of India has imposed a penalty of Rs 4.50 lakh on SRG Housing Finance Limited after finding it did not comply with RBI's directions on asset classification.",
-    "title_hi": "RBI ने NPA वर्गीकरण को लेकर SRG Housing Finance पर 4.50 लाख रुपये का जुर्माना लगाया",
-    "summary_hi": "भारतीय रिजर्व बैंक ने SRG Housing Finance Limited पर 4.50 लाख रुपये का जुर्माना लगाया है, क्योंकि कंपनी एसेट क्लासिफिकेशन पर RBI के निर्देशों का पालन करने में विफल रही।",
-    "why_hi": "नियामक जुर्माने से वित्तीय स्थिति प्रभावित।",
-    "chips_hi": {
-      "जुर्माना": "Rs 4.50 लाख"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "TEMBO GLOBAL",
-    "title": "Tembo Global Industries discloses statutory auditor's resignation",
-    "summary": "Tembo Global Industries said in a filing with the National Stock Exchange that Karta and Company resigned as statutory auditor effective 14 November 2026, citing health reasons.",
-    "source": "Oquilia",
-    "published": "2026-12-11T11:46:29.363000+00:00",
-    "ago": "1d",
-    "impact": "Neutral",
-    "why": "Auditor change is a routine corporate filing.",
-    "url": "https://www.oquilia.com/news/tembo-global-industries-statutory-auditor-resigns-new-auditor",
-    "chips": {
-      "Date": "14 November 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Tembo Global Industries discloses statutory auditor's resignation, names new auditor",
-    "src_summary": "Tembo Global Industries said in a filing with the National Stock Exchange that Karta and Company resigned as statutory auditor effective 14 November 2026, citing health reasons.",
-    "title_hi": "Tembo Global Industries ने वैधानिक ऑडिटर के इस्तीफे की जानकारी दी",
-    "summary_hi": "Tembo Global Industries ने नेशनल स्टॉक एक्सचेंज को दी गई फाइलिंग में बताया कि Karta and Company ने स्वास्थ्य कारणों का हवाला देते हुए 14 नवंबर 2026 से वैधानिक ऑडिटर के पद से इस्तीफा दे दिया है।",
-    "why_hi": "ऑडिटर बदलना एक नियमित कॉर्पोरेट फाइलing है।",
-    "chips_hi": {
-      "तारीख": "14 नवंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "SRF independent director resigns citing other business commitments",
-    "summary": "SRF Limited said in a filing with the National Stock Exchange that an independent director resigned with effect from 10 December 2026, citing increasing business commitments.",
-    "source": "Oquilia",
-    "published": "2026-12-11T11:46:08.896000+00:00",
-    "ago": "1d",
-    "impact": "Neutral",
-    "why": "Director resignation due to commitments.",
-    "url": "https://www.oquilia.com/news/srf-independent-director-resigns-business-commitments",
-    "chips": {
-      "Effective Date": "10 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SRF independent director resigns citing other business commitments",
-    "src_summary": "SRF Limited said in a filing with the National Stock Exchange that an independent director resigned with effect from 10 December 2026, citing increasing business commitments.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MAHINDRA &",
-    "title": "Mahindra & Mahindra invests Rs 950.87 crore in SML Mahindra rights issue",
-    "summary": "Mahindra & Mahindra said in a filing with the National Stock Exchange that SML Mahindra allotted it 27,12,129 rights shares, lifting its stake from 58.97% to 60.44%.",
-    "source": "Oquilia",
-    "published": "2026-12-11T10:46:12.690000+00:00",
-    "ago": "2d",
-    "impact": "Positive",
-    "why": "Increased stake via rights issue investment",
-    "url": "https://www.oquilia.com/news/mahindra-and-mahindra-invests-in-sml-mahindra-rights-issue",
-    "chips": {
-      "Investment": "Rs 950.87 crore",
-      "Shares": "27,12,129",
-      "New Stake": "60.44%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": true,
-    "src_title": "Mahindra & Mahindra invests Rs 950.87 crore in SML Mahindra rights issue",
-    "src_summary": "Mahindra & Mahindra said in a filing with the National Stock Exchange that SML Mahindra allotted it 27,12,129 rights shares, lifting its stake from 58.97% to 60.44%.",
-    "title_hi": "Mahindra & Mahindra ने SML Mahindra के राइट्स इश्यू में 950.87 करोड़ रुपये का निवेश किया",
-    "summary_hi": "Mahindra & Mahindra ने National Stock Exchange को दी गई जानकारी में बताया कि SML Mahindra ने इसे 27,12,129 राइट्स शेयर आवंटित किए हैं, जिससे इसकी हिस्सेदारी 58.97% से बढ़कर 60.44% हो गई है।",
-    "why_hi": "राइट्स इश्यू निवेश के जरिए हिस्सेदारी बढ़ी",
-    "chips_hi": {
-      "निवेश": "Rs 950.87 crore",
-      "शेयर": "27,12,129",
-      "नई हिस्सेदारी": "60.44%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "CAG flags gaps in small savings fund, including irregular interest on HUF PPF accounts",
-    "summary": "According to a CAG report tabled on 2 December 2026, Rs 17,338 crore of unclaimed small savings deposits was identified, but only Rs 5,953 crore reached the Senior Citizens' Welfare Fund.",
-    "source": "Oquilia",
-    "published": "2026-12-11T10:34:49.110000+00:00",
-    "ago": "2d",
-    "impact": "Neutral",
-    "why": "Audit report highlights administrative gaps.",
-    "url": "https://www.oquilia.com/news/cag-flags-gaps-small-savings-fund-huf-ppf-interest",
-    "chips": {
-      "Unclaimed deposits": "Rs 17,338 crore",
-      "Transferred amount": "Rs 5,953 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "CAG flags gaps in small savings fund, including irregular interest on HUF PPF accounts",
-    "src_summary": "According to a CAG report tabled on 2 December 2026, Rs 17,338 crore of unclaimed small savings deposits was identified, but only Rs 5,953 crore reached the Senior Citizens' Welfare Fund.",
-    "hi_tries": 1,
     "hi_ver": 2
   }
 ]
