@@ -1,6 +1,118 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "DRUSHTI REALTORS",
+    "title": "NCLT admits Mumbai developer Drushti Realtors into insolvency over contractor dues",
+    "summary": "The NCLT Mumbai bench on 7 December 2026 admitted Drushti Realtors into insolvency on a contractor's petition over unpaid dues for its Ghatkopar project, and declared a moratorium.",
+    "source": "Oquilia",
+    "published": "2026-12-16T13:34:36.572000+00:00",
+    "ago": "8h",
+    "impact": "Negative",
+    "why": "Insolvency admission indicates financial distress and projec",
+    "url": "https://www.oquilia.com/news/nclt-admits-drushti-realtors-insolvency-contractor-dues",
+    "chips": {
+      "Date": "7 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Mumbai developer Drushti Realtors into insolvency over contractor dues",
+    "src_summary": "The NCLT Mumbai bench on 7 December 2026 admitted Drushti Realtors into insolvency on a contractor's petition over unpaid dues for its Ghatkopar project, and declared a moratorium.",
+    "title_hi": "NCLT ने ठेकेदार के ब बकाये पर मुंबई के डेवलपर Drushti Realtors को दिवालिया घोषित किया",
+    "summary_hi": "NCLT मुंबई बेंच ने 7 दिसंबर 2026 को अपने घाटकोपर प्रोजेक्ट के लिए अवैतनिक बकाये पर एक ठेकेदार की याचिका पर Drushti Realtors को दिवालिया घोषित किया और एक रोक की घोषणा की।",
+    "why_hi": "दिवालियापन से वित्तीय संकट का संकेत मिलता है।",
+    "chips_hi": {
+      "तारीख": "7 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.9% lower at 25,666.70 as PSU banks and IT stocks slide",
+    "summary": "The Nifty 50 closed at 25,666.70 on 16 December 2026, down 233.90 points or 0.90%. On NSE, 1,980 stocks declined, 789 advanced and 35 were unchanged.",
+    "source": "Oquilia",
+    "published": "2026-12-16T13:33:23.160000+00:00",
+    "ago": "8h",
+    "impact": "Negative",
+    "why": "Nifty 50 declines due to heavy selling.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-16-december-2026",
+    "chips": {
+      "Nifty 50": "25,666.70",
+      "Decline": "0.9%",
+      "Date": "16 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": true,
+    "src_title": "Nifty 50 ends 0.9% lower at 25,666.70 as PSU banks and IT stocks slide",
+    "src_summary": "The Nifty 50 closed at 25,666.70 on 16 December 2026, down 233.90 points or 0.90%. On NSE, 1,980 stocks declined, 789 advanced and 35 were unchanged.",
+    "title_hi": "PSU बैंकों और IT शेयरों में गिरावट के साथ Nifty 50 0.9% टूटकर 25,666.70 पर बंद हुआ",
+    "summary_hi": "Nifty 50 16 दिसंबर 2026 को 233.90 अंक या 0.90% की गिरावट के साथ 25,666.70 पर बंद हुआ। NSE पर 1,980 शेयर गिरे, 789 बढ़े और 35 अपरिवर्तित रहे।",
+    "why_hi": "भारी बिकवाली के कारण Nifty 50 में गिरावट।",
+    "chips_hi": {
+      "Nifty 50": "25,666.70",
+      "गिरावट": "0.9%",
+      "तारीख": "16 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "MANGALAM DRUGS",
+    "title": "Mangalam Drugs discloses loan default to Bank of Baroda, Bank of Maharashtra",
+    "summary": "Mangalam Drugs And Organics said in a filing with the NSE that it has defaulted for over 30 days on cash credit loans from Bank of Maharashtra and Bank of Baroda.",
+    "source": "Oquilia",
+    "published": "2026-12-16T12:46:15.965000+00:00",
+    "ago": "9h",
+    "impact": "Negative",
+    "why": "Loan default indicates severe financial stress.",
+    "url": "https://www.oquilia.com/news/mangalam-drugs-and-organics-default-bank-of-baroda-bank-of-maharashtra",
+    "chips": {
+      "Default Period": "30 days"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Mangalam Drugs discloses loan default to Bank of Baroda, Bank of Maharashtra",
+    "src_summary": "Mangalam Drugs And Organics said in a filing with the NSE that it has defaulted for over 30 days on cash credit loans from Bank of Maharashtra and Bank of Baroda.",
+    "title_hi": "Mangalam Drugs ने Bank of Baroda और Bank of Maharashtra को लोन डिफ़ॉल्ट की जानकारी दी",
+    "summary_hi": "Mangalam Drugs And Organics ने NSE को दी गई जानकारी में बताया कि उसने Bank of Maharashtra और Bank of Baroda के कैश क्रेडिट लोन पर 30 दिन से अधिक समय तक डिफ़ॉल्ट किया है।",
+    "why_hi": "लोन डिफ़ॉल्ट गंभीर वित्तीय संकट दर्शाता है।",
+    "chips_hi": {
+      "डिफ़ॉल्ट अवधि": "30 दिन"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
     "title": "SEBI brings gold ETF and bullion derivative vaults under rules from 7 January 2027",
@@ -33,7 +145,9 @@
     "why_hi": "गोल्ड वॉल्ट्स के लिए विनियामक अपडेट",
     "chips_hi": {
       "तारीख": "7 जनवरी 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -71,7 +185,9 @@
     "chips_hi": {
       "दिवालिया तिथि": "7 December 2026",
       "दावे की समयसीमा": "21 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -104,7 +220,8 @@
     "verbatim": false,
     "src_title": "House-rich but cash-poor at 60-plus: how a reverse mortgage loan works, per the RBI's own FAQ for borrowers",
     "src_summary": "How a reverse mortgage works for homeowners above 60, per RBI's FAQ: no repayment while you live, a 15-year payment cap, tax-free receipts, and a worked drawdown against SCSS at 8.2%.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -133,7 +250,8 @@
     "verbatim": false,
     "src_title": "Why your NRE fixed deposit gets no senior-citizen extra: RBI's 2025 interest-rate directions on NRE and NRO deposits, penalties and the one-year minimum",
     "src_summary": "RBI's 2025 interest-rate Directions bar the senior-citizen extra on NRE and NRO deposits, set a one-year NRE minimum, ban liens on NRE savings and fix penalty rules.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -169,7 +287,9 @@
     "why_hi": "CFO का इस्तीफा एक सामान्य कॉर्प्रेट बदलाव है।",
     "chips_hi": {
       "अंतिम दिन": "13 जनवरी 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -207,7 +327,9 @@
     "chips_hi": {
       "लागत": "Rs 4.18 crore",
       "तारीख": "15 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -243,7 +365,9 @@
     "why_hi": "एक्विजिशन से ग्लोबल मार्केट का विस्तार होगा।",
     "chips_hi": {
       "टेंडर ऑफर": "38.6 अरब JPY"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -279,7 +403,9 @@
     "why_hi": "टैक्स छूट मिली और जुर्माना हटा।",
     "chips_hi": {
       "जुर्माना हटाया": "Rs 8,64,130"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -317,7 +443,9 @@
     "chips_hi": {
       "Nifty 50": "25,900.6",
       "India VIX": "14.25"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -349,14 +477,15 @@
     "verbatim": false,
     "src_title": "Company flat taxed as a perk? Arun Kumar (SC, 2006) on Rule 3 valuation and the 'concession in rent' test for salaried staff",
     "src_summary": "Arun Kumar (SC, 2006) upheld Rule 3 but let employees argue there was no rent concession. Finance Act 2007 closed that gap from 1 April 2002. Worked example at 10% of salary.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "क्या कंपनी फ्लैट पर एक पर्क के रूप में टैक्स लगता है? Arun Kumar (SC, 2006) Rule 3 मूल्यांकन पर",
     "summary_hi": "Arun Kumar (SC, 2006) ने Rule 3 को बरकरार रखा लेकिन कर्मचारियों को यह तर्क देने की अनुमति दी कि कोई किराया रियायत नहीं थी। Finance Act 2007 ने 1 April 2002 से उस कमी को दूर कर दिया। वेतन के 10% पर काम का उदाहरण।",
     "why_hi": "बुनियादी प्रभाव के बिना कर कानून का स्पष्टीकरण।",
     "chips_hi": {
       "वर्ष": "2006",
       "दर": "10%"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -507,7 +636,7 @@
     "verbatim": false,
     "src_title": "SEBI drops named pay disclosures for AMC staff, moves to consolidated remuneration data",
     "src_summary": "SEBI said on 15 December 2026 that fund houses will disclose executive pay in consolidated form instead of naming employees, and will give unitholders fund manager pay on request.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -741,6 +870,255 @@
     },
     "hi_tries": 0,
     "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Moving back to India with a house, shares and bank account abroad? FEMA section 6(4) and RBI's 2014 clarification on what you may keep and reinvest",
+    "summary": "Returning to India with a foreign house, shares or bank account? FEMA section 6(4) and RBI Circular No. 90 of 9 January 2014 say what you may keep, and how you may reinvest it abroad.",
+    "source": "Oquilia",
+    "published": "2026-12-15T09:04:04.143000+00:00",
+    "ago": "1d",
+    "impact": "Neutral",
+    "why": "General regulatory guidance on returning NRIs.",
+    "url": "https://www.oquilia.com/news/oquilia-research-returning-nri-foreign-house-shares-bank-account-fema-section-6-4",
+    "chips": {
+      "FEMA Section": "6(4)",
+      "RBI Circular": "No. 90"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Moving back to India with a house, shares and bank account abroad? FEMA section 6(4) and RBI's 2014 clarification on what you may keep and reinvest",
+    "src_summary": "Returning to India with a foreign house, shares or bank account? FEMA section 6(4) and RBI Circular No. 90 of 9 January 2014 say what you may keep, and how you may reinvest it abroad.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "TVS Motor to invest Rs 500 crore for 44.64% of RCB bid vehicle",
+    "summary": "TVS Motor Company said in an NSE filing it will invest Rs 500 crore in cash for about 44.64% of Times Cricket LLP, part of a consortium that proposes to acquire the RCB franchise.",
+    "source": "Oquilia",
+    "published": "2026-12-15T08:46:12.797000+00:00",
+    "ago": "1d",
+    "impact": "Neutral",
+    "why": "Investment in cricket franchise vehicle has unclear impact.",
+    "url": "https://www.oquilia.com/news/tvs-motor-invests-rs-500-crore-times-cricket-llp-rcb",
+    "chips": {
+      "Investment": "Rs 500 crore",
+      "Stake": "44.64%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "TVS Motor to invest Rs 500 crore for 44.64% of RCB bid vehicle Times Cricket LLP",
+    "src_summary": "TVS Motor Company said in an NSE filing it will invest Rs 500 crore in cash for about 44.64% of Times Cricket LLP, part of a consortium that proposes to acquire the RCB franchise.",
+    "title_hi": "TVS Motor RCB बोली वाहन में 44.64% हिस्सेदारी के लिए 500 करोड़ रुपये का निवेश करेगी",
+    "summary_hi": "TVS Motor Company ने NSE फाइलिंग में कहा कि वह RCB फ्रेंचाइजी का अधिग्रहण करने का प्रस्ताव रखने वाले कंसोर्टियम के हिस्से, Times Cricket LLP में लगभग 44.64% हिस्सेदारी के लिए नकद में 500 करोड़ रुपये का निवेश करेगी।",
+    "why_hi": "क्रिकेट फ्रेंचाइजी वाहन में निवेश का प्रभाव स्पष्ट नहीं है।",
+    "chips_hi": {
+      "निवेश": "500 करोड़ रुपये",
+      "हिस्सेदारी": "44.64%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Financial creditors claimed Rs 9,134.4 crore in 42 insolvency admissions",
+    "summary": "Financial creditors claimed Rs 9,134.4 crore of the Rs 9,223.36 crore in stated claims across 42 insolvency admissions; 12 petitions by operational creditors came to Rs 49.27 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-15T06:53:48.922000+00:00",
+    "ago": "1d",
+    "impact": "Neutral",
+    "why": "Insolvency data update for financial sector",
+    "url": "https://www.oquilia.com/news/financial-creditors-claimed-rs-9134-crore-in-42-insolvencies-15-december-2026",
+    "chips": {
+      "Financial claims": "Rs 9,134.4 crore",
+      "Insolvency admission": "42"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Financial creditors claimed Rs 9,134.4 crore of Rs 9,223.36 crore in 42 insolvency admissions",
+    "src_summary": "Financial creditors claimed Rs 9,134.4 crore of the Rs 9,223.36 crore in stated claims across 42 insolvency admissions; 12 petitions by operational creditors came to Rs 49.27 crore.",
+    "title_hi": "Financial creditors ने 42 इंसॉल्वेंसी एडमिशन में Rs 9,134.4 करोड़ का दावा किया",
+    "summary_hi": "Financial creditors ने 42 इंसॉल्वेंसी एडमिशन में बताए गए Rs 9,223.36 करोड़ में से Rs 9,134.4 करोड़ का दावा किया; operational creditors की 12 याचिकाएं Rs 49.27 करोड़ रहीं।",
+    "why_hi": "वित्तीय क्षेत्र के इंसॉल्वेंसी आंकड़े",
+    "chips_hi": {
+      "Financial claims": "Rs 9,134.4 crore",
+      "Insolvency admission": "42"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "ADANI GREEN",
+    "title": "Adani Green Energy outlook revised to Positive by India Ratings, AA reaffirmed",
+    "summary": "Adani Green Energy said in an NSE filing that India Ratings and Research reaffirmed its long-term issuer rating at AA and revised the outlook to Positive from Stable.",
+    "source": "Oquilia",
+    "published": "2026-12-15T04:45:57.759000+00:00",
+    "ago": "1d",
+    "impact": "Positive",
+    "why": "Credit rating outlook upgraded to positive.",
+    "url": "https://www.oquilia.com/news/adani-green-energy-outlook-revised-positive-india-ratings-aa-reaffirmed",
+    "chips": {},
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Adani Green Energy outlook revised to Positive by India Ratings, AA reaffirmed",
+    "src_summary": "Adani Green Energy said in an NSE filing that India Ratings and Research reaffirmed its long-term issuer rating at AA and revised the outlook to Positive from Stable.",
+    "title_hi": "India Ratings ने Adani Green Energy का आउटलुक Positive किया, AA रेटिंग बरकरार",
+    "summary_hi": "Adani Green Energy ने NSE को दी जानकारी में बताया कि India Ratings and Research ने इसकी लॉन्ग-ترم इश्यूअर रेटिंग AA पर बरकरार रखी है और आउटलुक Stable से बदलकर Positive कर दिया है।",
+    "why_hi": "क्रेडिट रेटिंग आउटलुक पॉजिटिव हुआ।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "OYO",
+    "title": "OYO parent PRISM's Rs 3,350 crore fresh-issue IPO closes for bids today",
+    "summary": "Oravel Stays, which trades as PRISM, closes bidding on its Rs 3,350 crore fresh-issue IPO on December 15, per the RHP dated December 5, 2026. No shareholder is selling in the offer.",
+    "source": "Oquilia",
+    "published": "2026-12-15T04:22:58.496000+00:00",
+    "ago": "1d",
+    "impact": "Neutral",
+    "why": "Routine IPO bidding closure event.",
+    "url": "https://www.oquilia.com/news/oyo-parent-prism-rs-3350-crore-ipo-bidding-closes-december-15",
+    "chips": {
+      "IPO Size": "Rs 3,350 crore",
+      "Close Date": "December 15"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "OYO parent PRISM's Rs 3,350 crore fresh-issue IPO closes for bids today",
+    "src_summary": "Oravel Stays, which trades as PRISM, closes bidding on its Rs 3,350 crore fresh-issue IPO on December 15, per the RHP dated December 5, 2026. No shareholder is selling in the offer.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Kalpataru Projects secures new orders worth Rs 2,534 crore with Swedish arm",
+    "summary": "Kalpataru Projects International said in an NSE filing that it and its Swedish subsidiary have won new orders and award notifications worth about Rs 2,534 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-15T03:46:02.449000+00:00",
+    "ago": "1d",
+    "impact": "Positive",
+    "why": "New orders worth Rs 2,534 crore secured.",
+    "url": "https://www.oquilia.com/news/kalpataru-projects-secures-new-orders-rs-2534-crore-swedish-arm",
+    "chips": {
+      "Order Value": "Rs 2,534 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Kalpataru Projects secures new orders worth Rs 2,534 crore with Swedish arm",
+    "src_summary": "Kalpataru Projects International said in an NSE filing that it and its Swedish subsidiary have won new orders and award notifications worth about Rs 2,534 crore.",
+    "hi_tries": 1,
+    "title_hi": "Kalpataru Projects ने स्वीडिश यूनिट के साथ Rs 2,534 करोड़ के नए ऑर्डर हासिल किए",
+    "summary_hi": "Kalpataru Projects International ने NSE को दी गई जानकारी में बताया कि उसने और उसकी स्वीडिश सहायक कंपनी ने लगभग Rs 2,534 करोड़ के नए ऑर्डर और पुरस्कार सूचनाएं हासिल की हैं।",
+    "why_hi": "Rs 2,534 करोड़ के नए ऑर्डर हासिल हुए।",
+    "chips_hi": {
+      "ऑर्डर का मूल्य": "Rs 2,534 करोड़"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 at 25,931.50 after flat Monday and weak breadth",
+    "summary": "The Nifty 50 closed at 25,931.50 on Monday, 14 December, up 0.04%, but 1,793 NSE stocks fell against 967 that rose. PSU banks lost 2.59% while realty gained 1.46%.",
+    "source": "Oquilia",
+    "published": "2026-12-15T02:33:43.132000+00:00",
+    "ago": "1d",
+    "impact": "Neutral",
+    "why": "Mixed market breadth with flat index movement.",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-15-december-2026",
+    "chips": {
+      "Nifty 50": "25,931.50",
+      "PSU banks": "-2.59%",
+      "Realty": "+1.46%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,931.50 after a flat Monday and weak breadth",
+    "src_summary": "The Nifty 50 closed at 25,931.50 on Monday, 14 December, up 0.04%, but 1,793 NSE stocks fell against 967 that rose. PSU banks lost 2.59% while realty gained 1.46%.",
+    "title_hi": "प्री-मार्केट: फ्लैट सोमवार और कमजोर ब्रेड्थ के बाद Nifty 50, 25,931.50 पर",
+    "summary_hi": "Nifty 50 सोमवार, 14 दिसंबर को 25,931.50 पर बंद हुआ, जो 0.04% ऊपर था, लेकिन 967 शेयरों के मुकाबले 1,793 NSE शेयर गिरे। PSU बैंक 2.59% गिरे जबकि रियल्टी 1.46% बढ़ा।",
+    "why_hi": "मिला-जुला बाजार और फ्लैट इंडेक्स मूवमेंट।",
+    "chips_hi": {
+      "Nifty 50": "25,931.50",
+      "PSU बैंक": "-2.59%",
+      "रियल्टी": "+1.46%"
+    }
   },
   {
     "v": 3,
@@ -1128,387 +1506,6 @@
     "why_hi": "दिवालिया प्रक्रिया से फंडामेंटल प्रभावित।",
     "chips_hi": {
       "दिनांक": "10 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "India and Canada conclude CEPA talks; Canada to scrap tariffs on 97.77% of lines",
-    "summary": "India and Canada have concluded negotiations for a trade agreement under which Canada will end tariffs on 97.77% of tariff lines, the commerce ministry said. Signing is targeted for 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-13T11:16:27.233000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Tariffs to be scrapped on most lines.",
-    "url": "https://www.oquilia.com/news/india-canada-conclude-cepa-talks-canada-scrap-tariffs",
-    "chips": {
-      "Tariff lines": "97.77%",
-      "Target year": "2027"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "India and Canada conclude CEPA talks; Canada to scrap tariffs on 97.77% of lines",
-    "src_summary": "India and Canada have concluded negotiations for a trade agreement under which Canada will end tariffs on 97.77% of tariff lines, the commerce ministry said. Signing is targeted for 2027.",
-    "title_hi": "India और Canada ने CEPA वार्ता समाप्त की; Canada 97.77% लाइनों पर टैरिफ हटाएगा",
-    "summary_hi": "India और Canada ने ट्रेड समझौते के लिए बातचीत पूरी कर ली है, जिसके तहत Canada 97.77% टैरिफ लाइनों पर शुल्क समाप्त कर देगा, ऐसा वाणिज्य मंत्रालय ने कहा। हस्ताक्षर का लक्ष्य 2027 तय किया गया है।",
-    "why_hi": "ज्यादातर लाइनों पर टैरिफ हटेगा।",
-    "chips_hi": {
-      "टैरिफ लाइनें": "97.77%",
-      "लक्ष्य वर्ष": "2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Gratuity withheld during criminal case earns interest from due date upon acquittal: Supreme Court",
-    "summary": "Gratuity withheld during a criminal case earns interest from the date it fell due once you are acquitted, the Supreme Court held in Y.K. Singla v PNB (2012). How it works and what it is worth.",
-    "source": "Oquilia",
-    "published": "2026-12-13T10:33:36.030000+00:00",
-    "ago": "4h",
-    "impact": "Positive",
-    "why": "Employees get interest on delayed gratuity.",
-    "url": "https://www.oquilia.com/news/oquilia-research-gratuity-withheld-during-criminal-case-interest-after-acquittal-yk-singla",
-    "chips": {
-      "Section": "7(3A)",
-      "Year": "2012"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Gratuity held back for years over a criminal case and you are acquitted: interest under Section 7(3A) per Supreme Court in Y.K. Singla v PNB",
-    "src_summary": "Gratuity withheld during a criminal case earns interest from the date it fell due once you are acquitted, the Supreme Court held in Y.K. Singla v PNB (2012). How it works and what it is worth.",
-    "title_hi": "क्रिमिनल केस के दौरान रोकी गई ग्रेच्युटी बरी होने पर देय तिथि से ब्याज के साथ मिलेगी: Supreme Court",
-    "summary_hi": "क्रिमिनल केस के दौरान रोकी गई ग्रेच्युटी बरी होने पर देय तिथि से ब्याज के साथ मिलेगी, ऐसा Supreme Court ने Y.K. Singla v PNB (2012) मामले में फैसला दिया।",
-    "why_hi": "कर्मचारियों को देरी से मिली ग्रेच्युटी पर ब्याज मिलेगा।",
-    "chips_hi": {
-      "धारा": "7(3A)",
-      "वर्ष": "2012"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Gifting shares or mutual fund units to an NRI child or sibling: RBI prior approval, the USD 50,000 yearly cap and the 5% limit",
-    "summary": "A resident gifting shares or mutual fund units to an NRI relative needs RBI prior approval under para 7.7.1 of the Master Direction, within a USD 50,000 yearly cap and a 5% limit.",
-    "source": "Oquilia",
-    "published": "2026-12-13T09:03:59.905000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Regulatory guidelines for NRI gifting.",
-    "url": "https://www.oquilia.com/news/oquilia-research-gift-shares-mutual-fund-units-to-nri-relative-rbi-approval-usd-50000",
-    "chips": {
-      "Yearly cap": "USD 50,000",
-      "Limit": "5%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Gifting shares or mutual fund units to an NRI child or sibling: RBI prior approval, the USD 50,000 yearly cap and the 5% limit",
-    "src_summary": "A resident gifting shares or mutual fund units to an NRI relative needs RBI prior approval under para 7.7.1 of the Master Direction, within a USD 50,000 yearly cap and a 5% limit.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "PRIME FOCUS",
-    "title": "Prime Focus says Brahma AI Holdings ceases to be its subsidiary in Multiples deal",
-    "summary": "Prime Focus told the National Stock Exchange that Brahma AI Holdings ceased to be its step-down subsidiary on 11 December 2026, a step towards a USD 100 million investment by Multiples.",
-    "source": "Oquilia",
-    "published": "2026-12-13T08:46:07.439000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Subsidiary status change as part of investment.",
-    "url": "https://www.oquilia.com/news/prime-focus-brahma-ai-holdings-ceases-subsidiary-multiples-deal",
-    "chips": {
-      "Investment": "USD 100 million",
-      "Date": "11 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Prime Focus says Brahma AI Holdings ceases to be its subsidiary in Multiples deal",
-    "src_summary": "Prime Focus told the National Stock Exchange that Brahma AI Holdings ceased to be its step-down subsidiary on 11 December 2026, a step towards a USD 100 million investment by Multiples.",
-    "title_hi": "Prime Focus ने कहा कि Multiples सौदे में Brahma AI Holdings इसकी सहायक कंपनी नहीं रही",
-    "summary_hi": "Prime Focus ने नेशनल स्टॉक एक्सचेंज को बताया कि Multiples द्वारा 100 मिलियन अमेरिकी डॉलर के निवेश की दिशा में एक कदम के रूप में, Brahma AI Holdings 11 दिसंबर 2026 को इसकी स्टेप-डाउन सहायक कंपनी नहीं रही।",
-    "why_hi": "निवेश के तहत सहायक कंपनी की स्थिति में बदलाव।",
-    "chips_hi": {
-      "निवेश": "USD 100 million",
-      "तारीख": "11 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Supreme Court orders banks to update retiree pensions on RBI formula in three months",
-    "summary": "The Supreme Court held that banks in the Indian Banks' Association in 1993 must update eligible retirees' pensions on the RBI pattern, with arrears to the appellants from 1 March 2019.",
-    "source": "Oquilia",
-    "published": "2026-12-13T08:16:22.095000+00:00",
-    "ago": "6h",
-    "impact": "Negative",
-    "why": "Increased pension liabilities for banks.",
-    "url": "https://www.oquilia.com/news/supreme-court-orders-banks-update-retiree-pensions-rbi-formula",
-    "chips": {
-      "Deadline": "3 months",
-      "Date": "1 March 2019"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Supreme Court orders banks to update retiree pensions on RBI formula in three months",
-    "src_summary": "The Supreme Court held that banks in the Indian Banks' Association in 1993 must update eligible retirees' pensions on the RBI pattern, with arrears to the appellants from 1 March 2019.",
-    "title_hi": "Supreme Court ने बैंकों को तीन महीने में RBI फॉर्मूले पर retiree pensions अपडेट करने का आदेश दिया",
-    "summary_hi": "Supreme Court ने कहा कि 1993 में Indian Banks' Association के बैंकों को योग्य retirees की pensions RBI पैटर्न पर अपडेट करनी होंगी, और appellants को 1 मार्च 2019 से बकाया देना होगा।",
-    "why_hi": "बैंकों पर पेंशन देनदारी बढ़ी।",
-    "chips_hi": {
-      "समय सीमा": "3 महीने",
-      "तारीख": "1 मार्च 2019"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "PM-Kisan instalment stuck: the three steps official rules require of farmers",
-    "summary": "Under PM-Kisan rules set out by the government, a farmer family gets Rs 6,000 a year only after land records are seeded, the bank account is Aadhaar-linked and e-KYC is done.",
-    "source": "Oquilia",
-    "published": "2026-12-13T06:16:25.923000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Informational guide on scheme requirements.",
-    "url": "https://www.oquilia.com/news/pm-kisan-instalment-held-up-what-official-rules-say",
-    "chips": {
-      "Annual Amount": "Rs 6,000"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "PM-Kisan instalment stuck: the three steps official rules require of farmers",
-    "src_summary": "Under PM-Kisan rules set out by the government, a farmer family gets Rs 6,000 a year only after land records are seeded, the bank account is Aadhaar-linked and e-KYC is done.",
-    "hi_tries": 0,
-    "title_hi": "PM-Kisan किस्त फंसी: आधिकारिक नियमों के अनुसार किसानों को उठाने होंगे ये तीन कदम",
-    "summary_hi": "सरकार द्वारा तय किए गए PM-Kisan नियमों के तहत, एक किसान परिवार को साल में 6,000 रुपये तभी मिलते हैं जब भूमि रिकॉर्ड सीडेड हों, बैंक खाता आधार-लिंक्ड हो और e-KYC पूरी हो गई हो।",
-    "why_hi": "योजना की आवश्यकताओं पर सूचनात्मक मार्गदर्शिका।",
-    "chips_hi": {
-      "वार्षिक राशि": "Rs 6,000"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "SILLVERTON",
-    "title": "Sillverton Industries files RHP for IPO with Rs 255.80 crore fresh issue",
-    "summary": "Paper maker Sillverton Industries' IPO, with a Rs 255.80 crore fresh issue and a 2.35 crore-share offer for sale, runs 16-18 December, per its SEBI-filed RHP.",
-    "source": "Oquilia",
-    "published": "2026-12-13T04:26:31.567000+00:00",
-    "ago": "10h",
-    "impact": "Neutral",
-    "why": "IPO details filed with SEBI.",
-    "url": "https://www.oquilia.com/news/sillverton-industries-rhp-ipo-opens-december-16-rs-255-crore-fresh-issue",
-    "chips": {
-      "Fresh Issue": "Rs 255.80 crore",
-      "Dates": "16-18 December"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Sillverton Industries files RHP for IPO with Rs 255.80 crore fresh issue",
-    "src_summary": "Paper maker Sillverton Industries' IPO, with a Rs 255.80 crore fresh issue and a 2.35 crore-share offer for sale, runs 16-18 December, per its SEBI-filed RHP.",
-    "title_hi": "Sillverton Industries ने 255.80 करोड़ रुपये के फ्रेश इश्यू के साथ IPO के लिए RHP दाखिल किया",
-    "summary_hi": "पेपर निर्माता Sillverton Industries का IPO, 255.80 करोड़ रुपये के फ्रेश इश्यू और 2.35 करोड़ शेयरों की ऑफर फॉर सेल के साथ, SEBI में दाखिल RHP के अनुसार 16-18 दिसंबर तक चलेगा।",
-    "why_hi": "SEBI के पास IPO विवरण दाखिल।",
-    "chips_hi": {
-      "फ्रेश इश्यू": "255.80 करोड़ रुपये",
-      "तारीख": "16-18 दिसंबर"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "When advance tax kicks in: the Rs 10,000 threshold and 234B/234C interest for FY 2025-26",
-    "summary": "Advance tax applies when tax after TDS is Rs 10,000 or more. A worked example shows how 234B and 234C interest adds up for FY 2025-26, and what changes for tax year 2026-27.",
-    "source": "Oquilia",
-    "published": "2026-12-13T00:36:55.671000+00:00",
-    "ago": "14h",
-    "impact": "Neutral",
-    "why": "General tax information without financial impact.",
-    "url": "https://www.oquilia.com/news/oquilia-research-diag-advance-tax-10000-threshold-fy2025-26",
-    "chips": {
-      "Threshold": "Rs 10,000"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "When advance tax kicks in: the Rs 10,000 threshold and 234B/234C interest for FY 2025-26",
-    "src_summary": "Advance tax applies when tax after TDS is Rs 10,000 or more. A worked example shows how 234B and 234C interest adds up for FY 2025-26, and what changes for tax year 2026-27.",
-    "hi_tries": 0,
-    "title_hi": "जब एडवांस टैक्स लागू होता है: FY 2025-26 के लिए Rs 10,000 की सीमा और 234B/234C ब्याज",
-    "summary_hi": "एडवांस टैक्स तब लागू होता है जब TDS के बाद टैक्स Rs 10,000 या उससे अधिक होता है। एक उदाहरण से पता चलता है कि FY 2025-26 के लिए 234B और 234C का ब्याज कैसे जुड़ता है, और टैक्स वर्ष 2026-27 के लिए क्या बदलता है।",
-    "why_hi": "वित्तीय प्रभाव के बिना सामान्य कर जानकारी।",
-    "chips_hi": {
-      "सीमा": "Rs 10,000"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "DYNAMIC SERVICES",
-    "title": "Dynamic Services & Security says auditor S.K. Basu & Co. resigned, names new auditor",
-    "summary": "Dynamic Services & Security Limited said in a filing with the National Stock Exchange that its statutory auditor, S.K. Basu & Co., resigned, and its board approved Sambhu N. De & Co. to fill the vacancy.",
-    "source": "Oquilia",
-    "published": "2026-12-12T10:46:06.583000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Auditor change is a routine administrative process.",
-    "url": "https://www.oquilia.com/news/dynamic-services-security-auditor-sk-basu-resigns-new-auditor-named",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Dynamic Services & Security says auditor S.K. Basu & Co. resigned, names new auditor",
-    "src_summary": "Dynamic Services & Security Limited said in a filing with the National Stock Exchange that its statutory auditor, S.K. Basu & Co., resigned, and its board approved Sambhu N. De & Co. to fill the vacancy.",
-    "title_hi": "Dynamic Services & Security ने कहा कि ऑडिटर S.K. Basu & Co. ने इस्तीफा दिया, नए ऑडिटर की नियुक्ति की",
-    "summary_hi": "Dynamic Services & Security Limited ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में कहा कि इसके वैधानिक ऑडिटर S.K. Basu & Co. ने इस्तीफा दे दिया है, और इसके बोर्ड ने इस रिक्ति को भरने के लिए Sambhu N. De & Co. को मंजूरी दे दी है।",
-    "why_hi": "ऑडिटर बदलना एक सामान्य प्रशासनिक प्रक्रिया है।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Child adopted by pensioner's widow after death gets no family pension: Supreme Court",
-    "summary": "The Supreme Court held on 17 January 2023 that a child adopted by a government servant's widow after his death is not 'family' under CCS Pension Rule 54(14)(b) and gets no family pension.",
-    "source": "Oquilia",
-    "published": "2026-12-12T10:32:26.718000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Supreme Court clarifies family pension eligibility rules.",
-    "url": "https://www.oquilia.com/news/oquilia-research-family-pension-child-adopted-by-widow-after-death-ccs-rule-54-chimurkar",
-    "chips": {
-      "Date": "17 January 2023"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Child adopted by a pensioner's widow after his death gets no family pension: the Supreme Court on CCS Pension Rule 54(14)(b)",
-    "src_summary": "The Supreme Court held on 17 January 2023 that a child adopted by a government servant's widow after his death is not 'family' under CCS Pension Rule 54(14)(b) and gets no family pension.",
-    "title_hi": "పెन्షనర్ widow द्वारा पति की मृत्यु के बाद गोद लिया गया बच्चा family pension के योग्य नहीं: Supreme Court",
-    "summary_hi": "Supreme Court ने 17 January 2023 को माना कि सरकारी कर्मचारी की widow द्वारा पति की मृत्यु के बाद गोद लिया गया बच्चा CCS Pension Rule 54(14)(b) के तहत 'family' नहीं है और उसे family pension नहीं मिलती।",
-    "why_hi": "Supreme Court ने family pension पात्रता नियम स्पष्ट किए।",
-    "chips_hi": {
-      "तारीख": "17 January 2023"
     },
     "hi_tries": 0,
     "hi_ver": 2
