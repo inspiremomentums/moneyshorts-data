@@ -3,6 +3,365 @@
     "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
+    "title": "SEBI brings gold ETF and bullion derivative vaults under rules from 7 January 2027",
+    "summary": "SEBI has issued a framework that brings vaults holding gold behind bullion ETFs, bullion derivatives and electronic gold receipts under its oversight from 7 January 2027, with vault managers liable to make good lost…",
+    "source": "Oquilia",
+    "published": "2026-12-16T12:35:49.640000+00:00",
+    "ago": "3m",
+    "impact": "Neutral",
+    "why": "Regulatory update for gold vaults",
+    "url": "https://www.oquilia.com/news/sebi-brings-gold-etf-bullion-vaults-under-rules",
+    "chips": {
+      "Date": "7 January 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI brings gold ETF and bullion derivative vaults under its rules from 7 January 2027",
+    "src_summary": "SEBI has issued a framework that brings vaults holding gold behind bullion ETFs, bullion derivatives and electronic gold receipts under its oversight from 7 January 2027, with vault managers liable to make good lost…",
+    "title_hi": "SEBI 7 जनवरी 2027 से gold ETF और bullion derivative वॉल्ट्स को अपने नियमों के दायरे में लाया",
+    "summary_hi": "SEBI ने एक फ्रेमवर्क जारी किया है जो 7 जनवरी 2027 से bullion ETFs, bullion derivatives और electronic gold receipts के पीछे सोना रखने वाले वॉल्ट्स को उसकी निगरानी में लाता है, जिसमें वॉल्ट मैनेजर नुकसान की भरपाई करने के लिए उत्तरदायी हैं...",
+    "why_hi": "गोल्ड वॉल्ट्स के लिए विनियामक अपडेट",
+    "chips_hi": {
+      "तारीख": "7 जनवरी 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "HALDIA COKE AND",
+    "title": "Haldia Coke and Chemicals, four subsidiaries enter insolvency; claims due 21 December",
+    "summary": "The NCLT has admitted Haldia Coke and Chemicals Private Limited and its four subsidiaries into insolvency from 7 December 2026, per an IBBI public announcement. Creditors must file claims by 21 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-16T12:34:49.341000+00:00",
+    "ago": "4m",
+    "impact": "Negative",
+    "why": "Subsidiaries admitted to insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/haldia-coke-and-chemicals-subsidiaries-group-insolvency-claims",
+    "chips": {
+      "Insolvency Date": "7 December 2026",
+      "Claims Deadline": "21 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Haldia Coke and Chemicals, four subsidiaries enter insolvency; claims due 21 December",
+    "src_summary": "The NCLT has admitted Haldia Coke and Chemicals Private Limited and its four subsidiaries into insolvency from 7 December 2026, per an IBBI public announcement. Creditors must file claims by 21 December 2026.",
+    "title_hi": "Haldia Coke and Chemicals और चार सहायक कंपनियां दिवालिया प्रक्रिया में दाखिल, दावे 21 दिसंबर तक",
+    "summary_hi": "IBBI की सार्वजनिक घोषणा के अनुसार NCLT ने 7 दिसंबर 2026 से Haldia Coke and Chemicals Private Limited और उसकी चार सहायक कंपनियों को दिवालिया प्रक्रिया में स्वीकार कर लिया है। लेनदारों को 21 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "सहायक कंपनियों के दिवालिया प्रक्रिया में जाने से असर",
+    "chips_hi": {
+      "दिवालिया तिथि": "7 December 2026",
+      "दावे की समयसीमा": "21 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "How a reverse mortgage loan works for senior citizens per RBI FAQ",
+    "summary": "How a reverse mortgage works for homeowners above 60, per RBI's FAQ: no repayment while you live, a 15-year payment cap, tax-free receipts, and a worked drawdown against SCSS at 8.2%.",
+    "source": "Oquilia",
+    "published": "2026-12-16T10:32:42.840000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Informational guide on reverse mortgage loans.",
+    "url": "https://www.oquilia.com/news/oquilia-research-reverse-mortgage-loan-senior-citizens-rbi-faq-house-rich-cash-poor",
+    "chips": {
+      "Age limit": "60-plus",
+      "Payment cap": "15-year",
+      "SCSS rate": "8.2%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "House-rich but cash-poor at 60-plus: how a reverse mortgage loan works, per the RBI's own FAQ for borrowers",
+    "src_summary": "How a reverse mortgage works for homeowners above 60, per RBI's FAQ: no repayment while you live, a 15-year payment cap, tax-free receipts, and a worked drawdown against SCSS at 8.2%.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI 2025 directions bar senior-citizen extra on NRE and NRO deposits",
+    "summary": "RBI's 2025 interest-rate Directions bar the senior-citizen extra on NRE and NRO deposits, set a one-year NRE minimum, ban liens on NRE savings and fix penalty rules.",
+    "source": "Oquilia",
+    "published": "2026-12-16T09:04:14.371000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Regulatory update affecting deposit rules.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nre-nro-fd-rbi-interest-directions-2025-no-senior-citizen-premium-penalty",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Why your NRE fixed deposit gets no senior-citizen extra: RBI's 2025 interest-rate directions on NRE and NRO deposits, penalties and the one-year minimum",
+    "src_summary": "RBI's 2025 interest-rate Directions bar the senior-citizen extra on NRE and NRO deposits, set a one-year NRE minimum, ban liens on NRE savings and fix penalty rules.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SONA MACHINERY",
+    "title": "Sona Machinery CFO Sanjiv Kumar resigns",
+    "summary": "Sona Machinery said in a filing with the National Stock Exchange that Sanjiv Kumar, its chief financial officer, has resigned to pursue other career opportunities.",
+    "source": "Oquilia",
+    "published": "2026-12-16T08:45:58.490000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "CFO resignation is a routine corporate change.",
+    "url": "https://www.oquilia.com/news/sona-machinery-cfo-sanjiv-kumar-resigns",
+    "chips": {
+      "Last Day": "13 January 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sona Machinery CFO Sanjiv Kumar resigns, last working day 13 January 2027",
+    "src_summary": "Sona Machinery said in a filing with the National Stock Exchange that Sanjiv Kumar, its chief financial officer, has resigned to pursue other career opportunities.",
+    "title_hi": "Sona Machinery के CFO संजीव कुमार ने दिया इस्तीफा",
+    "summary_hi": "Sona Machinery ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि मुख्य वित्तीय अधिकारी संजीव कुमार ने अन्य करियर अवसरों को तलाशने के लिए इस्तीफा दे दिया है।",
+    "why_hi": "CFO का इस्तीफा एक सामान्य कॉर्प्रेट बदलाव है।",
+    "chips_hi": {
+      "अंतिम दिन": "13 जनवरी 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Power Grid acquires Pune West Power Transmission for about Rs 4.18 crore",
+    "summary": "Power Grid Corporation of India said in a filing that it acquired Pune West Power Transmission Limited on 15 December 2026 for about Rs 4.18 crore after winning a competitive tariff bid.",
+    "source": "Oquilia",
+    "published": "2026-12-16T06:46:32.767000+00:00",
+    "ago": "5h",
+    "impact": "Positive",
+    "why": "Acquisition expands transmission business and assets.",
+    "url": "https://www.oquilia.com/news/power-grid-acquires-pune-west-power-transmission-tariff-bid",
+    "chips": {
+      "Cost": "Rs 4.18 crore",
+      "Date": "15 December 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Power Grid acquires Pune West Power Transmission for about Rs 4.18 crore after winning bid",
+    "src_summary": "Power Grid Corporation of India said in a filing that it acquired Pune West Power Transmission Limited on 15 December 2026 for about Rs 4.18 crore after winning a competitive tariff bid.",
+    "title_hi": "Power Grid ने लगभग 4.18 करोड़ रुपये में Pune West Power Transmission का अधिग्रहण किया",
+    "summary_hi": "Power Grid Corporation of India ने एक फाइलिंग में कहा कि उसने प्रतिस्पर्धी टैरिफ बोली जीतने के बाद 15 दिसंबर 2026 को Pune West Power Transmission Limited का अधिग्रहण लगभग 4.18 करोड़ रुपये में किया।",
+    "why_hi": "अधिग्रहण से ट्रांसमिशन कारोबार का विस्तार होता है।",
+    "chips_hi": {
+      "लागत": "Rs 4.18 crore",
+      "तारीख": "15 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Samvardhana Motherson to buy Japan's Akebono Brake via tender offer of up to JPY 38.6 bn",
+    "summary": "Samvardhana Motherson International's board on 16 December 2026 approved buying control of Tokyo-listed Akebono Brake Industry through a cash tender offer, the company said in a filing.",
+    "source": "Oquilia",
+    "published": "2026-12-16T06:46:12.717000+00:00",
+    "ago": "5h",
+    "impact": "Positive",
+    "why": "Acquiring control expands global market presence.",
+    "url": "https://www.oquilia.com/news/samvardhana-motherson-to-acquire-akebono-brake-industry-japan-tender-offer",
+    "chips": {
+      "Tender Offer": "JPY 38.6 bn"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Samvardhana Motherson to buy Japan's Akebono Brake via tender offer of up to JPY 38.6 bn",
+    "src_summary": "Samvardhana Motherson International's board on 16 December 2026 approved buying control of Tokyo-listed Akebono Brake Industry through a cash tender offer, the company said in a filing.",
+    "title_hi": "Samvardhana Motherson Japan की Akebono Brake को 38.6 अरब JPY तक के टेंडर ऑफर से खरीदेगी",
+    "summary_hi": "Samvardhana Motherson International के बोर्ड ने 16 December 2026 को टोक्यो-लिस्टेड Akebono Brake Industry में कैश टेंडर ऑफर के जरिए नियंत्रण खरीदने को मंजूरी दी, कंपनी ने फाइलिंग में बताया।",
+    "why_hi": "एक्विजिशन से ग्लोबल मार्केट का विस्तार होगा।",
+    "chips_hi": {
+      "टेंडर ऑफर": "38.6 अरब JPY"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "ITAT allows Koppal teachers' credit society tax deduction on bank deposit interest",
+    "summary": "The ITAT's Bangalore bench held a Koppal teachers' co-operative credit society can deduct interest earned on co-operative bank deposits under section 80P, and deleted a Rs 8,64,130 penalty.",
+    "source": "Oquilia",
+    "published": "2026-12-16T03:34:31.052000+00:00",
+    "ago": "9h",
+    "impact": "Positive",
+    "why": "Tax deduction allowed and penalty deleted.",
+    "url": "https://www.oquilia.com/news/itat-koppal-teachers-credit-society-80p-deduction-bank-deposit-interest",
+    "chips": {
+      "Penalty deleted": "Rs 8,64,130"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "ITAT allows Koppal teachers' credit society tax deduction on bank deposit interest",
+    "src_summary": "The ITAT's Bangalore bench held a Koppal teachers' co-operative credit society can deduct interest earned on co-operative bank deposits under section 80P, and deleted a Rs 8,64,130 penalty.",
+    "title_hi": "ITAT ने Koppal टीचर्स क्रेडिट सोसाइटी को बैंक डिपाजिट ब्याज पर टैक्स छूट दी",
+    "summary_hi": "ITAT की बेंगलुरु बेंच ने माना कि Koppal टीचर्स कोऑपरेटिव क्रेडिट सोसाइटी सेक्शन 80P के तहत कोऑपरेटिव बैंक डिपाजिट पर मिले ब्याज की कटौती पा सकती है, और 8,64,130 रुपये का जुर्माना हटा दिया।",
+    "why_hi": "टैक्स छूट मिली और जुर्माना हटा।",
+    "chips_hi": {
+      "जुर्माना हटाया": "Rs 8,64,130"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 at 25,900.6 after slim Tuesday dip as India VIX eases 4.83%",
+    "summary": "The Nifty 50 closed at 25,900.6 on Tuesday, 15 December, down 0.12%, as 1,470 NSE stocks fell against 1,285 that rose and India VIX dropped 4.83% to 14.25.",
+    "source": "Oquilia",
+    "published": "2026-12-16T02:33:24.085000+00:00",
+    "ago": "10h",
+    "impact": "Neutral",
+    "why": "Market movement is routine.",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-16-december-2026",
+    "chips": {
+      "Nifty 50": "25,900.6",
+      "India VIX": "14.25"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,900.6 after a slim Tuesday dip as India VIX eases 4.83%",
+    "src_summary": "The Nifty 50 closed at 25,900.6 on Tuesday, 15 December, down 0.12%, as 1,470 NSE stocks fell against 1,285 that rose and India VIX dropped 4.83% to 14.25.",
+    "title_hi": "प्री-मार्केट: Nifty 50 मंगलवार की मामूली गिरावट के बाद 25,900.6 पर, India VIX 4.83% कम हुआ",
+    "summary_hi": "Nifty 50 मंगलवार, 15 दिसंबर को 0.12% गिरकर 25,900.6 पर बंद हुआ, क्योंकि 1,470 NSE शेयर गिरे जबकि 1,285 चढ़े और India VIX 4.83% घटकर 14.25 पर आ गया।",
+    "why_hi": "बाजार की गति सामान्य है।",
+    "chips_hi": {
+      "Nifty 50": "25,900.6",
+      "India VIX": "14.25"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Company flat taxed as a perk? Arun Kumar (SC, 2006) on Rule 3 valuation",
+    "summary": "Arun Kumar (SC, 2006) upheld Rule 3 but let employees argue there was no rent concession. Finance Act 2007 closed that gap from 1 April 2002. Worked example at 10% of salary.",
+    "source": "Oquilia",
+    "published": "2026-12-16T00:35:57.456000+00:00",
+    "ago": "12h",
+    "impact": "Neutral",
+    "why": "Tax law clarification without fundamental impact.",
+    "url": "https://www.oquilia.com/news/oquilia-research-arun-kumar-rent-free-accommodation-perquisite-concession-test",
+    "chips": {
+      "Year": "2006",
+      "Rate": "10%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Company flat taxed as a perk? Arun Kumar (SC, 2006) on Rule 3 valuation and the 'concession in rent' test for salaried staff",
+    "src_summary": "Arun Kumar (SC, 2006) upheld Rule 3 but let employees argue there was no rent concession. Finance Act 2007 closed that gap from 1 April 2002. Worked example at 10% of salary.",
+    "hi_tries": 1,
+    "title_hi": "क्या कंपनी फ्लैट पर एक पर्क के रूप में टैक्स लगता है? Arun Kumar (SC, 2006) Rule 3 मूल्यांकन पर",
+    "summary_hi": "Arun Kumar (SC, 2006) ने Rule 3 को बरकरार रखा लेकिन कर्मचारियों को यह तर्क देने की अनुमति दी कि कोई किराया रियायत नहीं थी। Finance Act 2007 ने 1 April 2002 से उस कमी को दूर कर दिया। वेतन के 10% पर काम का उदाहरण।",
+    "why_hi": "बुनियादी प्रभाव के बिना कर कानून का स्पष्टीकरण।",
+    "chips_hi": {
+      "वर्ष": "2006",
+      "दर": "10%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
     "title": "NSE to suspend Hitech Corporation shares on 22 December, delist them on 30 December",
     "summary": "The National Stock Exchange said Hitech Corporation Limited's shares will be suspended from trading on 22 December 2026 and delisted on 30 December 2026, after the company applied for voluntary delisting.",
     "source": "Oquilia",
@@ -29,14 +388,15 @@
     "verbatim": false,
     "src_title": "NSE to suspend Hitech Corporation shares on 22 December, delist them on 30 December",
     "src_summary": "The National Stock Exchange said Hitech Corporation Limited's shares will be suspended from trading on 22 December 2026 and delisted on 30 December 2026, after the company applied for voluntary delisting.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NSE 22 दिसंबर को Hitech Corporation के शेयरों को निलंबित करेगा, 30 दिसंबर को डीलिस्ट करेगा",
     "summary_hi": "National Stock Exchange ने कहा कि Hitech Corporation Limited के शेयर 22 दिसंबर 2026 को ट्रेडिंग से निलंबित कर दिए जाएंगे और 30 दिसंबर 2026 को डीलिस्ट कर दिए जाएंगे, क्योंकि कंपनी ने स्वेच्छा से डीलिस्टिंग के लिए आवेदन किया था।",
     "why_hi": "डीलिस्टिंग से स्टॉक की तरलता और पहुंच कम हो जाती है।",
     "chips_hi": {
       "निलंबन तिथि": "22 दिसंबर 2026",
       "डीलिस्टिंग तिथि": "30 दिसंबर 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -74,7 +434,9 @@
     "chips_hi": {
       "Nifty 50": "25,900.60",
       "बदलाव": "-0.12%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -112,7 +474,9 @@
     "chips_hi": {
       "क्लेम समयसीमा": "23 December 2026",
       "आदेश तिथि": "9 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -143,7 +507,8 @@
     "verbatim": false,
     "src_title": "SEBI drops named pay disclosures for AMC staff, moves to consolidated remuneration data",
     "src_summary": "SEBI said on 15 December 2026 that fund houses will disclose executive pay in consolidated form instead of naming employees, and will give unitholders fund manager pay on request.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -174,7 +539,14 @@
     "verbatim": false,
     "src_title": "RBI lets banks settle FCNR(B) swap deposits if depositor dies during lock-in",
     "src_summary": "RBI said on 15 December 2026 that banks may settle the claim on an FCNR(B) deposit raised under its swap scheme if the depositor dies before the one-year lock-in ends.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2,
+    "title_hi": "RBI ने बैंकों को FCNR(B) स्वैप डिपॉजिट के निपटान की अनुमति दी यदि लॉकर-इन के दौरान depositor की मृत्यु हो जाती है",
+    "summary_hi": "RBI ने 15 December 2026 को कहा कि बैंक अपनी स्वैप योजना के तहत उठाए गए FCNR(B) डिपॉजिट पर दावे का निपटान कर सकते हैं यदि एक साल का lock-in समाप्त होने से पहले depositor की मृत्यु हो जाती है।",
+    "why_hi": "बैंक डिपॉजिट निपटान के लिए नियामक अपडेट।",
+    "chips_hi": {
+      "तारीख": "15 December 2026"
+    }
   },
   {
     "v": 3,
@@ -210,7 +582,9 @@
     "why_hi": "प्रमुख भारतीय निर्यात को शुल्क लाभ।",
     "chips_hi": {
       "निर्यात मूल्य": "USD 30 billion"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -248,7 +622,9 @@
     "chips_hi": {
       "बेरोजगारी दर": "4.7%",
       "शहरी दर": "6.3%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -284,7 +660,9 @@
     "why_hi": "डिजिटल बीमा वितरण चैनल का विस्तार।",
     "chips_hi": {
       "बीमाकर्ता": "12"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -322,7 +700,9 @@
     "chips_hi": {
       "हिस्सेदारी": "51%",
       "राशि": "Rs 27 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -358,7 +738,9 @@
     "why_hi": "पेंशन संशोधन नियमों पर कानूनी मिसाल।",
     "chips_hi": {
       "फैसले की तारीख": "17 दिसंबर 1982"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1127,387 +1509,6 @@
     "why_hi": "Supreme Court ने family pension पात्रता नियम स्पष्ट किए।",
     "chips_hi": {
       "तारीख": "17 January 2023"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "What happens to PPF and NSC accounts when you become an NRI",
-    "summary": "Under Rule 4(3) of the 2018 small savings rules, a PPF, NSC or post office account opened while resident runs to maturity on a non-repatriation basis, with no extension and no interest after maturity.",
-    "source": "Oquilia",
-    "published": "2026-12-12T09:04:34.620000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Rules for NRI small savings clarified.",
-    "url": "https://www.oquilia.com/news/oquilia-research-became-nri-small-savings-ppf-nsc-gspr-2018-rule-4-3",
-    "chips": {
-      "Rule": "4(3)",
-      "Year": "2018"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Moved abroad with a PPF, NSC or post office deposit? What the Government Savings Promotion General Rules 2018 say happens when you become an NRI",
-    "src_summary": "Under Rule 4(3) of the 2018 small savings rules, a PPF, NSC or post office account opened while resident runs to maturity on a non-repatriation basis, with no extension and no interest after maturity.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "VEDANTA IRON AND",
-    "title": "Vedanta Iron and Steel board approves merger of ESL Steel and two Sesa units",
-    "summary": "Vedanta Iron and Steel said in an NSE filing that its board approved a scheme to merge ESL Steel, Sesa Resources and Sesa Mining Corporation into the company, with 107 shares issued for every 196 ESL shares.",
-    "source": "Oquilia",
-    "published": "2026-12-12T08:46:01.066000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Internal corporate restructuring with share swaps.",
-    "url": "https://www.oquilia.com/news/vedanta-iron-and-steel-board-approves-merger-esl-steel-sesa-units",
-    "chips": {
-      "Share Ratio": "107:196"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Vedanta Iron and Steel board approves merger of ESL Steel and two Sesa units",
-    "src_summary": "Vedanta Iron and Steel said in an NSE filing that its board approved a scheme to merge ESL Steel, Sesa Resources and Sesa Mining Corporation into the company, with 107 shares issued for every 196 ESL shares.",
-    "title_hi": "Vedanta Iron and Steel बोर्ड ने ESL Steel और दो Sesa यूनिट्स के विलय को मंजूरी दी",
-    "summary_hi": "Vedanta Iron and Steel ने NSE फाइलिंग में कहा कि उसके बोर्ड ने ESL Steel, Sesa Resources और Sesa Mining Corporation के कंपनी में विलय की योजना को मंजूरी दे दी है, जिसमें हर 196 ESL शेयरों के लिए 107 शेयर जारी किए जाएंगे।",
-    "why_hi": "आंतरिक कॉर्पोरेट पुन restructuring शेयर स्वैप के साथ।",
-    "chips_hi": {
-      "शेयर अनुपात": "107:196"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Stock market this week: Nifty 50 gains 0.87% as IT stocks lead, media lags",
-    "summary": "The Nifty 50 rose 0.87% to 25,921.80 in the week of 7 December, but 1,590 NSE stocks fell against 1,048 that rose. Nifty IT led sectors with a 3.85% gain; Swiggy jumped 22.48%.",
-    "source": "Oquilia",
-    "published": "2026-12-12T04:40:06.510000+00:00",
-    "ago": "11h",
-    "impact": "Neutral",
-    "why": "Mixed weekly market performance across sectors",
-    "url": "https://www.oquilia.com/news/stock-market-this-week-11-december-2026",
-    "chips": {
-      "Nifty 50 gain": "0.87%",
-      "Nifty IT gain": "3.85%",
-      "Swiggy jump": "22.48%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Stock market this week: Nifty 50 gains 0.87% as IT stocks lead, media lags",
-    "src_summary": "The Nifty 50 rose 0.87% to 25,921.80 in the week of 7 December, but 1,590 NSE stocks fell against 1,048 that rose. Nifty IT led sectors with a 3.85% gain; Swiggy jumped 22.48%.",
-    "hi_tries": 0,
-    "title_hi": "इस सप्ताह शेयर बाजार: IT शेयरों की अगुवाई और मीडिया के पिछड़ने से Nifty 50 में 0.87% की तेजी",
-    "summary_hi": "7 दिसंबर के सप्ताह में Nifty 50 0.87% बढ़कर 25,921.80 पर पहुंच गया, लेकिन 1,048 शेयरों की बढ़त के मुकाबले 1,048 के गिरने के विपरीत 1,590 NSE शेयर गिरे। Nifty IT ने 3.85% की बढ़त के साथ सेक्टरों का नेतृत्व किया; Swiggy में 22.48% की छलांग आई।",
-    "why_hi": "सेक्टरों में मिला-जुला साप्ताहिक बाजार प्रदर्शन",
-    "chips_hi": {
-      "Nifty 50 बढ़त": "0.87%",
-      "Nifty IT बढ़त": "3.85%",
-      "Swiggy उछाल": "22.48%"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "SVATANTRA",
-    "title": "Svatantra Microfin files RHP for Rs 2,115 crore IPO opening December 16",
-    "summary": "Svatantra Microfin's RHP sets a Rs 2,115 crore IPO, with a Rs 1,365 crore fresh issue and Rs 750 crore offer for sale, open from 16 to 18 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-12T04:23:17.968000+00:00",
-    "ago": "11h",
-    "impact": "Positive",
-    "why": "New capital raised through IPO for growth.",
-    "url": "https://www.oquilia.com/news/svatantra-microfin-rhp-rs-2115-crore-ipo-december-16",
-    "chips": {
-      "IPO Size": "Rs 2,115 crore",
-      "Fresh Issue": "Rs 1,365 crore",
-      "Opening Date": "December 16"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Svatantra Microfin files RHP for Rs 2,115 crore IPO opening December 16",
-    "src_summary": "Svatantra Microfin's RHP sets a Rs 2,115 crore IPO, with a Rs 1,365 crore fresh issue and Rs 750 crore offer for sale, open from 16 to 18 December 2026.",
-    "hi_tries": 0,
-    "title_hi": "Svatantra Microfin ने 16 दिसंबर को खुलने वाले 2,115 करोड़ रुपये के IPO के लिए RHP दाखिल किया",
-    "summary_hi": "Svatantra Microfin के RHP में 2,115 करोड़ रुपये के IPO का निर्धारण किया गया है, जिसमें 1,365 करोड़ रुपये का फ्रेश इश्यू और 750 करोड़ रुपये की ऑफर फॉर सेल शामिल है, जो 16 से 18 दिसंबर 2026 तक खुला रहेगा।",
-    "why_hi": "विकास के लिए IPO के माध्यम से जुटाई गई नई पूंजी।",
-    "chips_hi": {
-      "IPO साइज़": "Rs 2,115 करोड़",
-      "फ्रेश इश्यू": "Rs 1,365 करोड़",
-      "खुलने की तारीख": "16 दिसंबर"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Supreme Court on the year extra land-acquisition compensation and interest are taxed",
-    "summary": "Supreme Court in Ghanshyam (2009): enhanced land-acquisition compensation and Section 28 interest are taxed under Section 45(5) in the year received, even if withdrawn against security.",
-    "source": "Oquilia",
-    "published": "2026-12-12T00:35:57.128000+00:00",
-    "ago": "15h",
-    "impact": "Neutral",
-    "why": "Tax timing clarification for compensation.",
-    "url": "https://www.oquilia.com/news/oquilia-research-enhanced-land-compensation-taxed-in-year-of-receipt-ghanshyam",
-    "chips": {
-      "Case": "Ghanshyam (2009)",
-      "Section": "45(5)"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Govt acquired your land and a court raised the compensation? Ghanshyam (SC, 2009) on the year the extra money and its interest are taxed",
-    "src_summary": "Supreme Court in Ghanshyam (2009): enhanced land-acquisition compensation and Section 28 interest are taxed under Section 45(5) in the year received, even if withdrawn against security.",
-    "hi_tries": 0,
-    "title_hi": "अतिरिक्त भूमि-अधिग्रहण मुआवज़े और ब्याज़ पर टैक्स लगाए जाने वाले वर्ष पर Supreme Court का फैसला",
-    "summary_hi": "Supreme Court ने Ghanshyam (2009) मामले में कहा कि बढ़ा हुआ भूमि-अधिग्रहण मुआवज़ा और Section 28 का ब्याज़, Section 45(5) के तहत मिलने वाले वर्ष में ही टैक्स योग्य होता है, भले ही उसे सिक्योरिटी के एवज में निकाला गया हो।",
-    "why_hi": "मुआवज़े पर टैक्स के समय का स्पष्टीकरण।",
-    "chips_hi": {
-      "मामला": "Ghanshyam (2009)",
-      "धारा": "45(5)"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT Ahmedabad admits Surat's Satyam Designers into insolvency over Rs 1.25 crore dues",
-    "summary": "The NCLT's Ahmedabad bench on 3 December 2026 admitted Surat-based Satyam Designers Private Limited into insolvency on a supplier's plea over unpaid service dues.",
-    "source": "Oquilia",
-    "published": "2026-12-11T15:34:56.509000+00:00",
-    "ago": "1h",
-    "impact": "Negative",
-    "why": "Insolvency admission indicates severe financial distress.",
-    "url": "https://www.oquilia.com/news/nclt-ahmedabad-admits-satyam-designers-into-insolvency",
-    "chips": {
-      "Dues": "Rs 1.25 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Ahmedabad admits Surat's Satyam Designers into insolvency over Rs 1.25 crore dues",
-    "src_summary": "The NCLT's Ahmedabad bench on 3 December 2026 admitted Surat-based Satyam Designers Private Limited into insolvency on a supplier's plea over unpaid service dues.",
-    "title_hi": "NCLT Ahmedabad ने Surat की Satyam Designers को 1.25 crore रुपये के बकाया पर दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की Ahmedabad बेंच ने 3 December 2026 को Surat स्थित Satyam Designers Private Limited को एक आपूर्तिकर्ता की याचिका पर भुगतान न किए गए सेवा बकाये के कारण दिवालिया प्रक्रिया में स्वीकार कर लिया।",
-    "why_hi": "दिवालिया प्रक्रिया गंभीर वित्तीय संकट दर्शाती है।",
-    "chips_hi": {
-      "बकाया": "Rs 1.25 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "KAMAKSHI",
-    "title": "NCLT admits Kamakshi Suedpack into insolvency over SML Films claim",
-    "summary": "The NCLT Ahmedabad bench has admitted Kamakshi Suedpack into insolvency on a petition by supplier SML Films, which claimed Rs 1.82 crore in unpaid invoices and interest.",
-    "source": "Oquilia",
-    "published": "2026-12-11T14:37:55.966000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Insolvency admission pressures the company.",
-    "url": "https://www.oquilia.com/news/nclt-admits-kamakshi-suedpack-insolvency-sml-films-claim",
-    "chips": {
-      "Claim Amount": "Rs 1.82 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Kamakshi Suedpack into insolvency on supplier SML Films' Rs 1.82 crore claim",
-    "src_summary": "The NCLT Ahmedabad bench has admitted Kamakshi Suedpack into insolvency on a petition by supplier SML Films, which claimed Rs 1.82 crore in unpaid invoices and interest.",
-    "title_hi": "NCLT ने SML Films के दावे पर Kamakshi Suedpack को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की अहमदाबाद बेंच ने सप्लायर SML Films की याचिका पर Kamakshi Suedpack को दिवालिया प्रक्रिया में स्वीकार कर लिया है, जिसने 1.82 करोड़ रुपये के बकाया चालान और ब्याज का दावा किया था।",
-    "why_hi": "दिवालिया प्रक्रिया से कंपनी पर दबाव।",
-    "chips_hi": {
-      "दावे की राशि": "Rs 1.82 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "DRUSHTI REALTORS",
-    "title": "NCLT admits Drushti Realtors into insolvency",
-    "summary": "The NCLT Mumbai bench has admitted Drushti Realtors, which built the Sapphire housing project in Ghatkopar, into insolvency on its contractor's claim of Rs 1.73 crore in unpaid bills.",
-    "source": "Oquilia",
-    "published": "2026-12-11T14:36:42.305000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Developer faces insolvency over unpaid bills.",
-    "url": "https://www.oquilia.com/news/nclt-admits-drushti-realtors-sapphire-ghatkopar-insolvency",
-    "chips": {
-      "Claim Amount": "Rs 1.73 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Drushti Realtors, developer of Ghatkopar's Sapphire project, into insolvency",
-    "src_summary": "The NCLT Mumbai bench has admitted Drushti Realtors, which built the Sapphire housing project in Ghatkopar, into insolvency on its contractor's claim of Rs 1.73 crore in unpaid bills.",
-    "title_hi": "NCLT ने Drushti Realtors को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की मुंबई पीठ ने घाटकोपर में Sapphire आवास परियोजना का निर्माण करने वाली Drushti Realtors को, उसके ठेकेदार के 1.73 करोड़ रुपये के बकाया बिलों के दावे पर, दिवालिया प्रक्रिया में स्वीकार कर लिया है।",
-    "why_hi": "बकाया बिलों के कारण दिवालियापन सामना।",
-    "chips_hi": {
-      "दावा राशि": "1.73 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "ORO FINANCIAL",
-    "title": "SEBI censures online bond platform provider Oro Financial Consultants",
-    "summary": "SEBI has issued a regulatory censure against stockbroker Oro Financial Consultants after finding it broke online bond platform rules on naming, order routing and sharing user data.",
-    "source": "Oquilia",
-    "published": "2026-12-11T14:34:28.078000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Regulatory censure for compliance breach.",
-    "url": "https://www.oquilia.com/news/sebi-censures-online-bond-platform-provider-oro-financial-consultants",
-    "chips": {},
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI censures online bond platform provider Oro Financial Consultants",
-    "src_summary": "SEBI has issued a regulatory censure against stockbroker Oro Financial Consultants after finding it broke online bond platform rules on naming, order routing and sharing user data.",
-    "title_hi": "SEBI ने ऑनलाइन बॉंड प्लेटफॉर्म प्रदाता Oro Financial Consultants की निंदा की",
-    "summary_hi": "SEBI ने स्टॉक ब्रोकर Oro Financial Consultants के खिलाफ विनियामक निंदा जारी की है क्योंकि उसने नामकरण, ऑर्डर रूटिंग और उपयोगकर्ता डेटा साझा करने पर ऑनलाइन बॉंड प्लेटफॉर्म के नियमों को तोड़ा था।",
-    "why_hi": "अनुपालन उल्लंघन के लिए विनियामक निंदा।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "HDFC ERGO",
-    "title": "IRDAI fines HDFC Ergo Rs 2 crore, orders refund of excess loan-linked premium",
-    "summary": "IRDAI has fined HDFC Ergo General Insurance Rs 2 crore and ordered it to refund premium it found was charged above filed rates to HDFC Bank loan customers under the Sarv Suraksha plan.",
-    "source": "Oquilia",
-    "published": "2026-12-11T14:33:51.092000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Penalty and refund order from regulator.",
-    "url": "https://www.oquilia.com/news/irdai-fines-hdfc-ergo-orders-refund-excess-loan-linked-premium",
-    "chips": {
-      "Fine": "Rs 2 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRDAI fines HDFC Ergo Rs 2 crore, orders refund of excess loan-linked premium",
-    "src_summary": "IRDAI has fined HDFC Ergo General Insurance Rs 2 crore and ordered it to refund premium it found was charged above filed rates to HDFC Bank loan customers under the Sarv Suraksha plan.",
-    "title_hi": "IRDAI ने HDFC Ergo पर 2 करोड़ रुपये का जुर्माना लगाया, अतिरिक्त प्रीमियम रिफंड करने का आदेश दिया",
-    "summary_hi": "IRDAI ने HDFC Ergo General Insurance पर 2 करोड़ रुपये का जुर्माना लगाया है और Sarv Suraksha योजना के तहत HDFC Bank ऋण ग्राहकों से दाखिल दरों से अधिक वसूले गए प्रीमियम को वापस करने का आदेश दिया है।",
-    "why_hi": "नियामक से जुर्माना और रिफंड आदेश।",
-    "chips_hi": {
-      "जुर्माना": "Rs 2 crore"
     },
     "hi_tries": 0,
     "hi_ver": 2
