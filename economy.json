@@ -2,8 +2,8 @@
   "source": "World Bank",
   "licence": "CC BY 4.0",
   "attribution": "The World Bank: World Development Indicators (CC BY 4.0). Not endorsed by The World Bank.",
-  "updated": "2026-12-15T20:38:57.689491+00:00",
-  "complete": false,
+  "updated": "2026-12-17T07:28:39.525104+00:00",
+  "complete": true,
   "items": [
     {
       "id": "NY.GDP.MKTP.KD.ZG",
@@ -105,7 +105,7 @@
       "id": "NE.EXP.GNFS.ZS",
       "name": "Exports of goods and services (% of GDP)",
       "name_hi": "वस्तुओं और सेवाओं का निर्यात (जीडीपी का %)",
-      "display": "22.3%",
+      "display": "22.2%",
       "year": 2025,
       "explain": "The value of goods and services India sells abroad, compared with the size of the economy.",
       "explain_hi": "भारत जो वस्तुएँ और सेवाएँ विदेश में बेचता है उनका मूल्य, अर्थव्यवस्था के आकार की तुलना में।",
@@ -129,24 +129,24 @@
       "id": "NE.GDI.TOTL.ZS",
       "name": "Gross capital formation (% of GDP)",
       "name_hi": "सकल पूँजी निर्माण (जीडीपी का %)",
-      "display": "34.6%",
+      "display": "34.9%",
       "year": 2025,
       "explain": "How much of the economy goes into new factories, roads, machines and homes.",
       "explain_hi": "अर्थव्यवस्था का कितना हिस्सा नए कारखानों, सड़कों, मशीनों और मकानों में जाता है।",
       "url": "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS?locations=IN",
-      "prev_display": "34.3%",
+      "prev_display": "34.4%",
       "prev_year": 2024
     },
     {
       "id": "NY.GNS.ICTR.ZS",
       "name": "Gross savings (% of GDP)",
       "name_hi": "सकल बचत (जीडीपी का %)",
-      "display": "34.7%",
+      "display": "34.5%",
       "year": 2025,
       "explain": "How much of the country's income is saved instead of spent. Savings help fund investment.",
       "explain_hi": "देश की आमदनी का कितना हिस्सा खर्च होने के बजाय बचाया जाता है। बचत निवेश के लिए पैसा जुटाने में मदद करती है।",
       "url": "https://data.worldbank.org/indicator/NY.GNS.ICTR.ZS?locations=IN",
-      "prev_display": "34.7%",
+      "prev_display": "34.2%",
       "prev_year": 2024
     }
   ]

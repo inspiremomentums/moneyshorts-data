@@ -33,7 +33,9 @@
     "why_hi": "दिवालियापन से वित्तीय संकट का संकेत मिलता है।",
     "chips_hi": {
       "तारीख": "7 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -73,7 +75,9 @@
       "Nifty 50": "25,666.70",
       "गिरावट": "0.9%",
       "तारीख": "16 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -109,7 +113,9 @@
     "why_hi": "लोन डिफ़ॉल्ट गंभीर वित्तीय संकट दर्शाता है।",
     "chips_hi": {
       "डिफ़ॉल्ट अवधि": "30 दिन"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -220,7 +226,7 @@
     "verbatim": false,
     "src_title": "House-rich but cash-poor at 60-plus: how a reverse mortgage loan works, per the RBI's own FAQ for borrowers",
     "src_summary": "How a reverse mortgage works for homeowners above 60, per RBI's FAQ: no repayment while you live, a 15-year payment cap, tax-free receipts, and a worked drawdown against SCSS at 8.2%.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -250,7 +256,7 @@
     "verbatim": false,
     "src_title": "Why your NRE fixed deposit gets no senior-citizen extra: RBI's 2025 interest-rate directions on NRE and NRO deposits, penalties and the one-year minimum",
     "src_summary": "RBI's 2025 interest-rate Directions bar the senior-citizen extra on NRE and NRO deposits, set a one-year NRE minimum, ban liens on NRE savings and fix penalty rules.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -901,7 +907,8 @@
     "verbatim": false,
     "src_title": "Moving back to India with a house, shares and bank account abroad? FEMA section 6(4) and RBI's 2014 clarification on what you may keep and reinvest",
     "src_summary": "Returning to India with a foreign house, shares or bank account? FEMA section 6(4) and RBI Circular No. 90 of 9 January 2014 say what you may keep, and how you may reinvest it abroad.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -939,7 +946,9 @@
     "chips_hi": {
       "निवेश": "500 करोड़ रुपये",
       "हिस्सेदारी": "44.64%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -977,7 +986,9 @@
     "chips_hi": {
       "Financial claims": "Rs 9,134.4 crore",
       "Insolvency admission": "42"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1009,7 +1020,9 @@
     "title_hi": "India Ratings ने Adani Green Energy का आउटलुक Positive किया, AA रेटिंग बरकरार",
     "summary_hi": "Adani Green Energy ने NSE को दी जानकारी में बताया कि India Ratings and Research ने इसकी लॉन्ग-ترم इश्यूअर रेटिंग AA पर बरकरार रखी है और आउटलुक Stable से बदलकर Positive कर दिया है।",
     "why_hi": "क्रेडिट रेटिंग आउटलुक पॉजिटिव हुआ।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1041,7 +1054,8 @@
     "verbatim": false,
     "src_title": "OYO parent PRISM's Rs 3,350 crore fresh-issue IPO closes for bids today",
     "src_summary": "Oravel Stays, which trades as PRISM, closes bidding on its Rs 3,350 crore fresh-issue IPO on December 15, per the RHP dated December 5, 2026. No shareholder is selling in the offer.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1072,13 +1086,14 @@
     "verbatim": false,
     "src_title": "Kalpataru Projects secures new orders worth Rs 2,534 crore with Swedish arm",
     "src_summary": "Kalpataru Projects International said in an NSE filing that it and its Swedish subsidiary have won new orders and award notifications worth about Rs 2,534 crore.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Kalpataru Projects ने स्वीडिश यूनिट के साथ Rs 2,534 करोड़ के नए ऑर्डर हासिल किए",
     "summary_hi": "Kalpataru Projects International ने NSE को दी गई जानकारी में बताया कि उसने और उसकी स्वीडिश सहायक कंपनी ने लगभग Rs 2,534 करोड़ के नए ऑर्डर और पुरस्कार सूचनाएं हासिल की हैं।",
     "why_hi": "Rs 2,534 करोड़ के नए ऑर्डर हासिल हुए।",
     "chips_hi": {
       "ऑर्डर का मूल्य": "Rs 2,534 करोड़"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1118,6 +1133,46 @@
       "Nifty 50": "25,931.50",
       "PSU बैंक": "-2.59%",
       "रियल्टी": "+1.46%"
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "K.P. Varghese ruling on property sales to family below market value",
+    "summary": "In K.P. Varghese (1981), the Supreme Court held Section 52(2) applied only if the seller understated the price received, and the Revenue had to prove it. A Rs 48,500 addition fell.",
+    "source": "Oquilia",
+    "published": "2026-12-15T00:35:17.608000+00:00",
+    "ago": "2d",
+    "impact": "Neutral",
+    "why": "Landmark tax ruling clarifies statutory burden of proof.",
+    "url": "https://www.oquilia.com/news/oquilia-research-kp-varghese-understated-sale-price-burden-on-revenue",
+    "chips": {
+      "Ruling year": "1981",
+      "Addition amount": "Rs 48,500"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sold property to family below market value? K.P. Varghese (SC, 1981) on why the taxman must prove you hid part of the price",
+    "src_summary": "In K.P. Varghese (1981), the Supreme Court held Section 52(2) applied only if the seller understated the price received, and the Revenue had to prove it. A Rs 48,500 addition fell.",
+    "title_hi": "प्रॉपर्टी बिक्री पर के.पी. वर्गीज का फैसला",
+    "summary_hi": "के.पी. वर्गीज (1981) मामले में सुप्रीम कोर्ट ने माना कि धारा 52(2) तभी लागू होती है जब विक्रेता ने प्राप्त कीमत कम बताई हो, और आयकर विभाग को इसे साबित करना होगा। 48,500 रुपये की अतिरिक्त मांग खारिज हुई।",
+    "why_hi": "टैक्स के फैसले में साबित करने का बोझ स्पष्ट।",
+    "chips_hi": {
+      "फैसला वर्ष": "1981",
+      "राशि": "Rs 48,500"
     }
   },
   {
@@ -1470,44 +1525,6 @@
       "डिफॉल्ट": "Rs 24.42 crore",
       "तारीख": "10 December 2026"
     },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT Cuttack admits Bharat Benefication & Power into insolvency over unpaid coal dues",
-    "summary": "The NCLT Cuttack bench on 10 December 2026 admitted Raigarh-based Bharat Benefication & Power Private Limited into insolvency on a coal supplier's petition over unpaid dues.",
-    "source": "Oquilia",
-    "published": "2026-12-14T13:35:45.669000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Insolvency admission harms company fundamentals.",
-    "url": "https://www.oquilia.com/news/nclt-cuttack-admits-bharat-benefication-power-insolvency-coal-dues",
-    "chips": {
-      "Date": "10 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Cuttack admits Bharat Benefication & Power into insolvency over unpaid coal dues",
-    "src_summary": "The NCLT Cuttack bench on 10 December 2026 admitted Raigarh-based Bharat Benefication & Power Private Limited into insolvency on a coal supplier's petition over unpaid dues.",
-    "title_hi": "NCLT Cuttack ने बकाया कोयला बकाए पर Bharat Benefication & Power को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT Cuttack बेंच ने 10 दिसंबर 2026 को कोयला आपूर्तिकर्ता की याचिका पर बकाया बकाए के कारण रायगढ़ स्थित Bharat Benefication & Power Private Limited को दिवालिया प्रक्रिया में स्वीकार किया।",
-    "why_hi": "दिवालिया प्रक्रिया से फंडामेंटल प्रभावित।",
-    "chips_hi": {
-      "दिनांक": "10 दिसंबर 2026"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
