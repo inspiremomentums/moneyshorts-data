@@ -907,7 +907,7 @@
     "verbatim": false,
     "src_title": "Moving back to India with a house, shares and bank account abroad? FEMA section 6(4) and RBI's 2014 clarification on what you may keep and reinvest",
     "src_summary": "Returning to India with a foreign house, shares or bank account? FEMA section 6(4) and RBI Circular No. 90 of 9 January 2014 say what you may keep, and how you may reinvest it abroad.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1054,7 +1054,7 @@
     "verbatim": false,
     "src_title": "OYO parent PRISM's Rs 3,350 crore fresh-issue IPO closes for bids today",
     "src_summary": "Oravel Stays, which trades as PRISM, closes bidding on its Rs 3,350 crore fresh-issue IPO on December 15, per the RHP dated December 5, 2026. No shareholder is selling in the offer.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1173,7 +1173,9 @@
     "chips_hi": {
       "फैसला वर्ष": "1981",
       "राशि": "Rs 48,500"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
