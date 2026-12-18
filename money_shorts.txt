@@ -1,6 +1,369 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "India and EU sign free trade agreement covering over 99% of India's exports by value",
+    "summary": "India and the European Union signed their free trade agreement on 16 December 2026, the government said, giving preferential access to over 99% of India's exports to the EU by trade value.",
+    "source": "Oquilia",
+    "published": "2026-12-18T06:16:43.030000+00:00",
+    "ago": "35m",
+    "impact": "Positive",
+    "why": "Boosts exports and trade relations with EU.",
+    "url": "https://www.oquilia.com/news/india-eu-sign-free-trade-agreement-99-percent-exports",
+    "chips": {
+      "Exports covered": ">99%",
+      "Date": "16 Dec 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "India and EU sign free trade agreement covering over 99% of India's exports by value",
+    "src_summary": "India and the European Union signed their free trade agreement on 16 December 2026, the government said, giving preferential access to over 99% of India's exports to the EU by trade value.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "STAKEBOAT",
+    "title": "SEBI settles Stakeboat Capital Trust II case",
+    "summary": "SEBI settled alleged AIF rule violations by Stakeboat Capital Trust II, its manager and four key persons, including Chandrasekar Kandasamy, for Rs 15 lakh, without admission or denial of findings.",
+    "source": "Oquilia",
+    "published": "2026-12-18T05:51:15.472000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Routine regulatory settlement with no fundamental impact.",
+    "url": "https://www.oquilia.com/news/sebi-settles-stakeboat-capital-trust-ii-chandrasekar-kandasamy-aif-case",
+    "chips": {
+      "Settlement": "Rs 15 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI settles Stakeboat Capital Trust II case; Chandrasekar Kandasamy among applicants",
+    "src_summary": "SEBI settled alleged AIF rule violations by Stakeboat Capital Trust II, its manager and four key persons, including Chandrasekar Kandasamy, for Rs 15 lakh, without admission or denial of findings.",
+    "title_hi": "SEBI ने Stakeboat Capital Trust II मामले को सुलझाया",
+    "summary_hi": "SEBI ने Stakeboat Capital Trust II, उसके प्रबंधक और Chandrasekar Kandasamy सहित चार प्रमुख व्यक्तियों द्वारा कथित AIF नियमों के उल्लंघन के मामले को निष्कर्षों को स्वीकार या अस्वीकार किए बिना 15 लाख रुपये में सुलझा लिया।",
+    "why_hi": "मामले का नियमित नियामक निपटान।",
+    "chips_hi": {
+      "समझौता राशि": "15 लाख रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "HDFC SALES",
+    "title": "IRDAI fines HDFC Sales Rs 2 crore over sales records and payments",
+    "summary": "IRDAI has imposed penalties of Rs 2 crore on corporate agent HDFC Sales, finding gaps in its sales records and that it took payments from HDFC Life outside the commission rules.",
+    "source": "Oquilia",
+    "published": "2026-12-18T04:34:53.156000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Penalty imposed for regulatory violations.",
+    "url": "https://www.oquilia.com/news/irdai-fines-hdfc-sales-rs-2-crore-sales-records-hdfc-life-payments",
+    "chips": {
+      "Fine": "Rs 2 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI fines HDFC Sales Rs 2 crore over sales records and payments from HDFC Life",
+    "src_summary": "IRDAI has imposed penalties of Rs 2 crore on corporate agent HDFC Sales, finding gaps in its sales records and that it took payments from HDFC Life outside the commission rules.",
+    "title_hi": "IRDAI ने HDFC Sales पर बिक्री रिकॉर्ड और भुगतानों को लेकर 2 करोड़ रुपये का जुर्माना लगाया",
+    "summary_hi": "IRDAI ने कॉर्पोरेट एजेंट HDFC Sales पर 2 करोड़ रुपये का जुर्माना लगाया है, जिसमें उसके बिक्री रिकॉर्ड में कमियां पाई गईं और उसने कमीशन नियमों के बाहर HDFC Life से भुगतान लिया।",
+    "why_hi": "नियामक उल्लंघनों के लिए जुर्माना लगाया गया।",
+    "chips_hi": {
+      "जुर्माना": "2 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "IRDAI fines IndiaFirst Life Rs 1 crore over backdated policies",
+    "summary": "IRDAI has imposed a penalty of Rs 1 crore on India First Life Insurance Company, finding that it backdated policies without a basis in its Board-approved underwriting policy.",
+    "source": "Oquilia",
+    "published": "2026-12-18T04:34:21.844000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Regulatory penalty impacts financial health negatively.",
+    "url": "https://www.oquilia.com/news/irdai-fines-indiafirst-life-rs-1-crore-backdated-policies",
+    "chips": {
+      "Penalty": "Rs 1 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI fines IndiaFirst Life Rs 1 crore over backdated policies and underwriting lapses",
+    "src_summary": "IRDAI has imposed a penalty of Rs 1 crore on India First Life Insurance Company, finding that it backdated policies without a basis in its Board-approved underwriting policy.",
+    "title_hi": "IRDAI ने backdated policies के लिए IndiaFirst Life पर 1 करोड़ रुपये का जुर्माना लगाया",
+    "summary_hi": "IRDAI ने India First Life Insurance Company पर 1 करोड़ रुपये का जुर्माना लगाया है, यह पाते हुए कि उसने Board-approved underwriting policy में किसी आधार के बिना policies को backdate किया।",
+    "why_hi": "नियामक जुर्माने से वित्तीय सेहत पर असर।",
+    "chips_hi": {
+      "जुर्माना": "Rs 1 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "MARKETS",
+    "title": "Sagar Defence files RHP for Rs 3,409.5 crore IPO opening December 22",
+    "summary": "Sagar Defence Engineering's RHP with SEBI sets out a Rs 1,200 crore fresh issue and Rs 2,209.5 crore offer for sale, with bidding from December 22 to 24.",
+    "source": "Oquilia",
+    "published": "2026-12-18T04:22:42.142000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "IPO details filed, fundamental impact unclear.",
+    "url": "https://www.oquilia.com/news/sagar-defence-engineering-rhp-ipo-december-2026",
+    "chips": {
+      "IPO size": "Rs 3,409.5 crore",
+      "Fresh issue": "Rs 1,200 crore",
+      "Offer for sale": "Rs 2,209.5 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sagar Defence files RHP for Rs 3,409.5 crore IPO opening December 22",
+    "src_summary": "Sagar Defence Engineering's RHP with SEBI sets out a Rs 1,200 crore fresh issue and Rs 2,209.5 crore offer for sale, with bidding from December 22 to 24.",
+    "title_hi": "Sagar Defence ने 22 दिसंबर को खुलने वाले 3,409.5 करोड़ रुपये के IPO के लिए RHP दाखिल किया",
+    "summary_hi": "Sagar Defence Engineering के SEBI के साथ RHP में 1,200 करोड़ रुपये का नया इश्यू और 2,209.5 करोड़ रुपये की बिक्री के लिए पेशकश (OFS) शामिल है, जिसकी बोली 22 से 24 दिसंबर तक होगी।",
+    "why_hi": "IPO विवरण दाखिल, बुनियादी प्रभाव स्पष्ट नहीं।",
+    "chips_hi": {
+      "IPO का आकार": "Rs 3,409.5 crore",
+      "नया इश्यू": "Rs 1,200 crore",
+      "बिक्री के लिए पेशकश": "Rs 2,209.5 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "MARKOLINES",
+    "title": "Markolines Pavement Technologies independent director Rahul Ramkrishna Modak resigns",
+    "summary": "Rahul Ramkrishna Modak, an independent director of Markolines Pavement Technologies, resigned with effect from 17 December 2026, the company said in a filing with the NSE.",
+    "source": "Oquilia",
+    "published": "2026-12-18T03:47:13.603000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Routine board resignation without business impact.",
+    "url": "https://www.oquilia.com/news/markolines-pavement-technologies-director-rahul-ramkrishna-modak-resigns",
+    "chips": {
+      "Date": "17 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Markolines Pavement Technologies independent director Rahul Ramkrishna Modak resigns",
+    "src_summary": "Rahul Ramkrishna Modak, an independent director of Markolines Pavement Technologies, resigned with effect from 17 December 2026, the company said in a filing with the NSE.",
+    "hi_tries": 1,
+    "title_hi": "Markolines Pavement Technologies के स्वतंत्र निदेशक Rahul Ramkrishna Modak ने दिया इस्तीफा",
+    "summary_hi": "Markolines Pavement Technologies के स्वतंत्र निदेशक Rahul Ramkrishna Modak ने 17 December 2026 से प्रभावी इस्तीफा दे दिया है, कंपनी ने NSE को दी गई एक फाइलिंग में यह जानकारी दी।",
+    "why_hi": "व्यापारिक प्रभाव के बिना नियमित बोर्ड इस्तीफा।",
+    "chips_hi": {
+      "तारीख": "17 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "AMBUJA CEMENTS",
+    "title": "NCLT sanctions Orient Cement merger with Ambuja Cements",
+    "summary": "The NCLT's Ahmedabad bench sanctioned the amalgamation of Orient Cement into Ambuja Cements on 17 December 2026, Ambuja said in a filing with the National Stock Exchange.",
+    "source": "Oquilia",
+    "published": "2026-12-18T03:46:52.486000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Merger approved by NCLT.",
+    "url": "https://www.oquilia.com/news/nclt-sanctions-orient-cement-merger-with-ambuja-cements",
+    "chips": {
+      "Share ratio": "33 for 100",
+      "Date": "17 Dec 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT sanctions Orient Cement merger with Ambuja Cements: 33 shares for every 100",
+    "src_summary": "The NCLT's Ahmedabad bench sanctioned the amalgamation of Orient Cement into Ambuja Cements on 17 December 2026, Ambuja said in a filing with the National Stock Exchange.",
+    "title_hi": "NCLT ने Orient Cement और Ambuja Cements के विलय को दी मंजूरी",
+    "summary_hi": "NCLT की अहमदाबाद बेंच ने 17 दिसंबर 2026 को Orient Cement के Ambuja Cements में विलय को मंजूरी दे दी है, ऐसा Ambuja ने नेशनल स्टॉक एक्सचेंज को दी गई फाइलिंग में कहा।",
+    "why_hi": "NCLT द्वारा विलय स्वीकृत।",
+    "chips_hi": {
+      "शेयर अनुपात": "33 के बदले 100",
+      "तारीख": "17 दिस 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "WELSPUN CORP",
+    "title": "Welspun Corp's US unit bags Rs 2,200 crore line pipe order",
+    "summary": "Welspun Corp told the National Stock Exchange that its US subsidiary, Welspun Tubular LLC, has secured an order worth about Rs 2,200 crore to supply line pipes in the USA, to be executed in FY30.",
+    "source": "Oquilia",
+    "published": "2026-12-18T03:00:48.522000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Secured large line pipe order.",
+    "url": "https://www.oquilia.com/news/welspun-corp-us-subsidiary-bags-rs-2200-crore-line-pipe-order",
+    "chips": {
+      "Order Value": "Rs 2,200 crore",
+      "Execution": "FY30"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Welspun Corp's US unit bags Rs 2,200 crore line pipe order",
+    "src_summary": "Welspun Corp told the National Stock Exchange that its US subsidiary, Welspun Tubular LLC, has secured an order worth about Rs 2,200 crore to supply line pipes in the USA, to be executed in FY30.",
+    "title_hi": "Welspun Corp की US यूनिट को मिला Rs 2,200 करोड़ का लाइन पाइप ऑर्डर",
+    "summary_hi": "Welspun Corp ने National Stock Exchange को बताया कि उसकी US सहायक कंपनी Welspun Tubular LLC ने USA में लाइन पाइप की आपूर्ति के लिए लगभग Rs 2,200 करोड़ का ऑर्डर हासिल किया है, जिसे FY30 में निष्पादित किया जाना है।",
+    "why_hi": "बड़ा लाइन पाइप ऑर्डर मिला।",
+    "chips_hi": {
+      "ऑर्डर मूल्य": "Rs 2,200 crore",
+      "निष्पादन": "FY30"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "PUNJAB NATIONAL",
+    "title": "Punjab National Bank discloses SEBI administrative warning over insider trading rules",
+    "summary": "Punjab National Bank told the exchanges that SEBI issued an administrative warning to its former CFO and compliance officer over insider trading rules; the bank says the letter is cautionary and has no material impact.",
+    "source": "Oquilia",
+    "published": "2026-12-18T03:00:32.198000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "SEBI warning is cautionary with no impact.",
+    "url": "https://www.oquilia.com/news/punjab-national-bank-sebi-administrative-warning-insider-trading-rules",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Punjab National Bank discloses SEBI administrative warning over insider trading rules",
+    "src_summary": "Punjab National Bank told the exchanges that SEBI issued an administrative warning to its former CFO and compliance officer over insider trading rules; the bank says the letter is cautionary and has no material impact.",
+    "title_hi": "Punjab National Bank ने insider trading नियमों पर SEBI की प्रशासनिक चेतावनी का खुलासा किया",
+    "summary_hi": "Punjab National Bank ने exchanges को बताया कि SEBI ने insider trading नियमों पर इसके पूर्व CFO और compliance officer को एक प्रशासनिक चेतावनी जारी की है; बैंक का कहना है कि पत्र चेतावनी स्वरूप है और इसका कोई महत्वपूर्ण प्रभाव नहीं है।",
+    "why_hi": "SEBI चेतावनी का कोई भौतिक प्रभाव नहीं है।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 at 25,660 after flat Thursday as IT falls 2.1%",
+    "summary": "The Nifty 50 closed at 25,660.25 on 17 December, down 0.03%, as the Nifty IT index fell 2.1% while the NIFTY Smallcap 100 rose 0.92% and India VIX eased to 14.16.",
+    "source": "Oquilia",
+    "published": "2026-12-18T02:33:19.672000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Flat market movement with mixed sectoral trends.",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-18-december-2026",
+    "chips": {
+      "Nifty 50": "25,660.25",
+      "IT fall": "2.1%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,660 after flat Thursday as IT falls 2.1%",
+    "src_summary": "The Nifty 50 closed at 25,660.25 on 17 December, down 0.03%, as the Nifty IT index fell 2.1% while the NIFTY Smallcap 100 rose 0.92% and India VIX eased to 14.16.",
+    "title_hi": "IT शेयरों में 2.1% की गिरावट के बाद Nifty 50 25,660 पर रहा",
+    "summary_hi": "Nifty 50 17 दिसंबर को 0.03% गिरकर 25,660.25 पर बंद हुआ, क्योंकि Nifty IT इंडेक्स में 2.1% की गिरावट आई, जबकि NIFTY Smallcap 100 0.92% बढ़ा और India VIX घटकर 14.16 रह गया।",
+    "why_hi": "मिलाजुला रुख",
+    "chips_hi": {
+      "Nifty 50": "25,660.25",
+      "IT गिरावट": "2.1%"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Companies",
     "tk": "DRUSHTI REALTORS",
     "title": "NCLT admits Mumbai developer Drushti Realtors into insolvency over contractor dues",
@@ -1135,398 +1498,6 @@
       "रियल्टी": "+1.46%"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "K.P. Varghese ruling on property sales to family below market value",
-    "summary": "In K.P. Varghese (1981), the Supreme Court held Section 52(2) applied only if the seller understated the price received, and the Revenue had to prove it. A Rs 48,500 addition fell.",
-    "source": "Oquilia",
-    "published": "2026-12-15T00:35:17.608000+00:00",
-    "ago": "2d",
-    "impact": "Neutral",
-    "why": "Landmark tax ruling clarifies statutory burden of proof.",
-    "url": "https://www.oquilia.com/news/oquilia-research-kp-varghese-understated-sale-price-burden-on-revenue",
-    "chips": {
-      "Ruling year": "1981",
-      "Addition amount": "Rs 48,500"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Sold property to family below market value? K.P. Varghese (SC, 1981) on why the taxman must prove you hid part of the price",
-    "src_summary": "In K.P. Varghese (1981), the Supreme Court held Section 52(2) applied only if the seller understated the price received, and the Revenue had to prove it. A Rs 48,500 addition fell.",
-    "title_hi": "प्रॉपर्टी बिक्री पर के.पी. वर्गीज का फैसला",
-    "summary_hi": "के.पी. वर्गीज (1981) मामले में सुप्रीम कोर्ट ने माना कि धारा 52(2) तभी लागू होती है जब विक्रेता ने प्राप्त कीमत कम बताई हो, और आयकर विभाग को इसे साबित करना होगा। 48,500 रुपये की अतिरिक्त मांग खारिज हुई।",
-    "why_hi": "टैक्स के फैसले में साबित करने का बोझ स्पष्ट।",
-    "chips_hi": {
-      "फैसला वर्ष": "1981",
-      "राशि": "Rs 48,500"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "KASHYAPI",
-    "title": "NCLAT dismisses Kashyapi Infrastructure director Kamlesh Kumar Upadhyay's insolvency appeal",
-    "summary": "The NCLAT on 1 December 2026 dismissed an appeal by Kamlesh Kumar Upadhyay, suspended director of Kashyapi Infrastructure, and upheld the company's admission into insolvency over unpaid steel bills.",
-    "source": "Oquilia",
-    "published": "2026-12-14T15:38:23.699000+00:00",
-    "ago": "20m",
-    "impact": "Neutral",
-    "why": "Insolvency admission already underway for company.",
-    "url": "https://www.oquilia.com/news/nclat-dismisses-kashyapi-infrastructure-director-kamlesh-kumar-upadhyay-appeal",
-    "chips": {
-      "Date": "1 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLAT dismisses Kashyapi Infrastructure director Kamlesh Kumar Upadhyay's insolvency appeal",
-    "src_summary": "The NCLAT on 1 December 2026 dismissed an appeal by Kamlesh Kumar Upadhyay, suspended director of Kashyapi Infrastructure, and upheld the company's admission into insolvency over unpaid steel bills.",
-    "title_hi": "NCLAT ने Kashyapi Infrastructure के निदेशक Kamlesh Kumar Upadhyay की दिवाला अपील खारिज की",
-    "summary_hi": "NCLAT ने 1 दिसंबर 2026 को Kashyapi Infrastructure के निलंबित निदेशक Kamlesh Kumar Upadhyay की अपील को खारिज कर दिया और अवैतनिक स्टील बिलों पर कंपनी के दिवाला में प्रवेश को बरकरार रखा।",
-    "why_hi": "कंपनी के लिए दिवाला प्रक्रिया पहले से जारी।",
-    "chips_hi": {
-      "तारीख": "1 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT rejects liquidation of Cema Electric Lighting, names representative for workmen",
-    "summary": "The NCLT Chennai bench on 7 December 2026 dismissed a plea to liquidate Cema Electric Lighting Products India, replaced its resolution professional and gave its workmen an authorised representative.",
-    "source": "Oquilia",
-    "published": "2026-12-14T15:37:46.883000+00:00",
-    "ago": "21m",
-    "impact": "Neutral",
-    "why": "Liquidation plea dismissed, new representative appointed.",
-    "url": "https://www.oquilia.com/news/nclt-rejects-liquidation-cema-electric-lighting-workmen-representative",
-    "chips": {
-      "Date": "7 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT rejects liquidation of Cema Electric Lighting, names representative for its workmen",
-    "src_summary": "The NCLT Chennai bench on 7 December 2026 dismissed a plea to liquidate Cema Electric Lighting Products India, replaced its resolution professional and gave its workmen an authorised representative.",
-    "title_hi": "NCLT ने Cema Electric Lighting के परिसमापन को खारिज किया, कामगारों के लिए प्रतिनिधि नियुक्त किया",
-    "summary_hi": "NCLT की चेन्नई बेंच ने 7 दिसंबर 2026 को Cema Electric Lighting Products India को परिसमापन में भेजने की याचिका खारिज कर दी, इसके समाधान पेशेवर को बदल दिया और इसके कामगारों को एक अधिकृत प्रतिनिधि दिया।",
-    "why_hi": "परिसमापन याचिका खारिज, नया प्रतिनिधि नियुक्त।",
-    "chips_hi": {
-      "तारीख": "7 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT Chennai holds refunded land advance in Cema Electric insolvency is not a financial debt",
-    "summary": "The NCLT's Chennai bench on 7 December 2026 upheld the classification of a Rs 9,04,34,665 claim in Cema Electric Lighting's insolvency as operational, not financial, debt, ruling that later interest does not convert it.",
-    "source": "Oquilia",
-    "published": "2026-12-14T14:36:28.849000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Insolvency debt classification dispute",
-    "url": "https://www.oquilia.com/news/nclt-chennai-cema-electric-claim-not-financial-debt",
-    "chips": {
-      "Claim": "Rs 9,04,34,665",
-      "Date": "7 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Chennai holds refunded land advance in Cema Electric insolvency is not a financial debt",
-    "src_summary": "The NCLT's Chennai bench on 7 December 2026 upheld the classification of a Rs 9,04,34,665 claim in Cema Electric Lighting's insolvency as operational, not financial, debt, ruling that later interest does not convert it.",
-    "title_hi": "NCLT चेन्नई ने माना कि Cema Electric दिवालियापन में रिफंडेड भूमि अग्रिम वित्तीय ऋण नहीं है",
-    "summary_hi": "NCLT की चेन्नई पीठ ने 7 दिसंबर 2026 को Cema Electric Lighting के दिवालियापन में Rs 9,04,34,665 के दावे को वित्तीय नहीं, बल्कि परिचालन ऋण के रूप में वर्गीकृत करने को बरकरार रखा, और फैसला सुनाया कि बाद का ब्याज इसे नहीं बदलता है।",
-    "why_hi": "दिवालियापन ऋण वर्गीकरण विवाद",
-    "chips_hi": {
-      "दावा": "Rs 9,04,34,665",
-      "दिनांक": "7 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "WARDWIZ INDIA",
-    "title": "NCLT Mumbai admits WardWiz India Solutions into insolvency",
-    "summary": "The NCLT's Mumbai bench on 8 December 2026 admitted Pune-based WardWiz India Solutions into insolvency on a manpower supplier's petition, holding that unpaid dues for services were in default.",
-    "source": "Oquilia",
-    "published": "2026-12-14T14:35:49.541000+00:00",
-    "ago": "1h",
-    "impact": "Negative",
-    "why": "Insolvency admission severely impacts company operations.",
-    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-wardwiz-india-solutions-into-insolvency",
-    "chips": {
-      "Date": "8 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Mumbai admits antivirus seller WardWiz India Solutions into insolvency",
-    "src_summary": "The NCLT's Mumbai bench on 8 December 2026 admitted Pune-based WardWiz India Solutions into insolvency on a manpower supplier's petition, holding that unpaid dues for services were in default.",
-    "title_hi": "NCLT Mumbai ने WardWiz India Solutions को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की मुंबई पीठ ने 8 December 2026 को एक मैनपॉवर सप्लायर की याचिका पर पुणे स्थित WardWiz India Solutions को दिवालिया प्रक्रिया में स्वीकार कर लिया, यह मानते हुए कि सेवाओं के लिए भुगतान न किए गए बकाया डिफ़ॉल्ट में थे।",
-    "why_hi": "दिवालिया प्रक्रिया से संचालन पर बुरा असर पड़ेगा।",
-    "chips_hi": {
-      "दिनांक": "8 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "LAMIFABS &",
-    "title": "NCLT Mumbai admits Lamifabs & Papers into insolvency over unrefunded advance",
-    "summary": "The NCLT's Mumbai bench on 8 December 2026 admitted Aurangabad-based Lamifabs & Papers into insolvency on a supplier's claim of Rs 1,26,99,392.48, holding that an unrefunded advance is an operational debt.",
-    "source": "Oquilia",
-    "published": "2026-12-14T14:35:09.151000+00:00",
-    "ago": "1h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-lamifabs-papers-into-insolvency",
-    "chips": {
-      "Claim Amount": "Rs 1,26,99,392.48",
-      "Date": "8 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Mumbai admits Lamifabs & Papers into insolvency over unrefunded advance",
-    "src_summary": "The NCLT's Mumbai bench on 8 December 2026 admitted Aurangabad-based Lamifabs & Papers into insolvency on a supplier's claim of Rs 1,26,99,392.48, holding that an unrefunded advance is an operational debt.",
-    "title_hi": "NCLT मुंबई ने अप्रतिदेय अग्रिम पर Lamifabs & Papers को दिवालियापन में स्वीकार किया",
-    "summary_hi": "NCLT की मुंबई पीठ ने 8 दिसंबर 2026 को औरंगाबाद स्थित Lamifabs & Papers को एक आपूर्तिकर्ता के Rs 1,26,99,392.48 के दावे पर दिवालियापन में स्वीकार किया, यह मानते हुए कि अप्रतिदेय अग्रिम एक परिचालन ऋण है।",
-    "why_hi": "कंपनी को दिवालियापन कार्यवाही में स्वीकार किया गया।",
-    "chips_hi": {
-      "दावा राशि": "Rs 1,26,99,392.48",
-      "दिनांक": "8 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "AXIS SECURITIES",
-    "title": "Axis Securities pays Rs 2.51 crore to settle SEBI broker inspection case",
-    "summary": "SEBI has disposed of enquiry proceedings against stockbroker Axis Securities after it paid Rs 2,50,89,750 to settle alleged lapses found in a SEBI inspection, per a 14 December 2026 order.",
-    "source": "Oquilia",
-    "published": "2026-12-14T14:34:25.395000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Settlement of SEBI inspection case.",
-    "url": "https://www.oquilia.com/news/axis-securities-settles-sebi-broker-inspection-case",
-    "chips": {
-      "Settlement Amount": "Rs 2.51 crore",
-      "Date": "14 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": true,
-    "src_title": "Axis Securities pays Rs 2.51 crore to settle SEBI broker inspection case",
-    "src_summary": "SEBI has disposed of enquiry proceedings against stockbroker Axis Securities after it paid Rs 2,50,89,750 to settle alleged lapses found in a SEBI inspection, per a 14 December 2026 order.",
-    "title_hi": "Axis Securities ने SEBI ब्रोकर निरीक्षण मामले को सुलझाने के लिए Rs 2.51 करोड़ का भुगतान किया",
-    "summary_hi": "14 December 2026 के एक आदेश के अनुसार, SEBI ने स्टॉकब्रोकर Axis Securities के खिलाफ जांच की कार्यवाही को समाप्त कर दिया है, क्योंकि उसने SEBI के निरीक्षण में पाई गई कथित चूकों को सुलझाने के लिए Rs 2,50,89,750 का भुगतान कर दिया है।",
-    "why_hi": "SEBI निरीक्षण मामले का निपटान।",
-    "chips_hi": {
-      "समझौता राशि": "Rs 2.51 करोड़",
-      "दिनांक": "14 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "BERRYS AUTO",
-    "title": "NCLT Delhi admits auto parts maker Berrys Auto Ancillaries into insolvency",
-    "summary": "The NCLT New Delhi bench on 9 December 2026 admitted Berrys Auto Ancillaries Private Limited into insolvency on a bank's petition claiming a default of Rs 8.84 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-14T13:38:14.520000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/nclt-delhi-admits-berrys-auto-ancillaries-insolvency",
-    "chips": {
-      "Default": "Rs 8.84 crore",
-      "Date": "9 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Delhi admits auto parts maker Berrys Auto Ancillaries into insolvency",
-    "src_summary": "The NCLT New Delhi bench on 9 December 2026 admitted Berrys Auto Ancillaries Private Limited into insolvency on a bank's petition claiming a default of Rs 8.84 crore.",
-    "title_hi": "NCLT दिल्ली ने ऑटो पार्ट्स निर्माता Berrys Auto Ancillaries को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT नई दिल्ली बेंच ने 9 दिसंबर 2026 को 8.84 करोड़ रुपये के डिफॉल्ट का दावा करने वाली एक बैंक की याचिका पर Berrys Auto Ancillaries Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया।",
-    "why_hi": "कंपनी दिवालिया प्रक्रिया में स्वीकार की गई।",
-    "chips_hi": {
-      "डिफ़ॉल्ट": "8.84 करोड़ रुपये",
-      "दिनांक": "9 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "RASHMI HOUSING",
-    "title": "NCLT rejects Deepak P. Bosmiya consortium's Rashmi Housing plan",
-    "summary": "The NCLT Mumbai bench on 9 December 2026 held the consortium of Rashmi Housing SPV and Deepak P. Bosmiya ineligible under Section 29A and rejected its creditor-approved plan for Rashmi Housing.",
-    "source": "Oquilia",
-    "published": "2026-12-14T13:37:01.788000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Resolution plan rejected by NCLT.",
-    "url": "https://www.oquilia.com/news/nclt-rejects-deepak-p-bosmiya-consortium-rashmi-housing-plan",
-    "chips": {
-      "Date": "9 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT rejects Deepak P. Bosmiya consortium's Rashmi Housing plan, finds it ineligible",
-    "src_summary": "The NCLT Mumbai bench on 9 December 2026 held the consortium of Rashmi Housing SPV and Deepak P. Bosmiya ineligible under Section 29A and rejected its creditor-approved plan for Rashmi Housing.",
-    "title_hi": "NCLT ने Deepak P. Bosmiya कंसोर्टियम की Rashmi Housing योजना को खारिज किया",
-    "summary_hi": "NCLT मुंबई बेंच ने 9 दिसंबर 2026 को Rashmi Housing SPV और Deepak P. Bosmiya के कंसोर्टियम को धारा 29A के तहत अयोग्य माना और Rashmi Housing के लिए उसकी ऋणदाता-स्वीकृत योजना को खारिज कर दिया।",
-    "why_hi": "NCLT द्वारा समाधान योजना खारिज।",
-    "chips_hi": {
-      "तारीख": "9 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT Hyderabad admits SLN Projects into insolvency over Rs 24.42 crore bank default",
-    "summary": "The NCLT Hyderabad bench on 10 December 2026 admitted SLN Projects Private Limited into insolvency on a small finance bank's petition claiming a default of Rs 24.42 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-14T13:36:18.984000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Insolvency admission indicates severe financial distress.",
-    "url": "https://www.oquilia.com/news/nclt-hyderabad-admits-sln-projects-insolvency-bank-default",
-    "chips": {
-      "Default": "Rs 24.42 crore",
-      "Date": "10 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Hyderabad admits SLN Projects into insolvency over Rs 24.42 crore bank default",
-    "src_summary": "The NCLT Hyderabad bench on 10 December 2026 admitted SLN Projects Private Limited into insolvency on a small finance bank's petition claiming a default of Rs 24.42 crore.",
-    "hi_tries": 0,
-    "title_hi": "NCLT हैदराबाद ने 24.42 करोड़ रुपये के बैंक डिफॉल्ट पर SLN Projects को दिवालिया घोषित किया",
-    "summary_hi": "NCLT हैदराबाद बेंच ने 10 December 2026 को एक स्मॉल फाइनेंस बैंक की याचिका पर SLN Projects Private Limited को 24.42 करोड़ रुपये के डिफॉल्ट का दावा करते हुए दिवालिया प्रक्रिया में स्वीकार कर लिया।",
-    "why_hi": "दिवालियापन की स्वीकृति गंभीर वित्तीय संकट को दर्शाती है।",
-    "chips_hi": {
-      "डिफॉल्ट": "Rs 24.42 crore",
-      "तारीख": "10 December 2026"
-    },
     "hi_ver": 2
   }
 ]
