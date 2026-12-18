@@ -1,6 +1,376 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "KOTAK MAHINDRA",
+    "title": "NCLT admits Sachdeva and Sons Rice Mills into insolvency",
+    "summary": "The NCLT Chandigarh bench on 16 December 2026 admitted Amritsar's Sachdeva and Sons Rice Mills into insolvency on Kotak Mahindra Bank's claim of Rs 248.69 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-18T13:36:07.929000+00:00",
+    "ago": "2h",
+    "impact": "Positive",
+    "why": "Bank initiates insolvency to recover dues.",
+    "url": "https://www.oquilia.com/news/nclt-admits-sachdeva-and-sons-rice-mills-insolvency-kotak-mahindra-bank",
+    "chips": {
+      "Claim": "Rs 248.69 crore",
+      "Date": "16 December 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Sachdeva and Sons Rice Mills into insolvency on Kotak Mahindra Bank plea",
+    "src_summary": "The NCLT Chandigarh bench on 16 December 2026 admitted Amritsar's Sachdeva and Sons Rice Mills into insolvency on Kotak Mahindra Bank's claim of Rs 248.69 crore.",
+    "title_hi": "NCLT ने Sachdeva and Sons Rice Mills को दिवालियापन में स्वीकार किया",
+    "summary_hi": "NCLT चंडीगढ़ बेंच ने 16 दिसंबर 2026 को Kotak Mahindra Bank के 248.69 करोड़ रुपये के दावे पर अमृतसर के Sachdeva and Sons Rice Mills को दिवालियापन में स्वीकार किया।",
+    "why_hi": "बैंक ने बकाया वसूली के लिए दिवालियापन शुरू किया।",
+    "chips_hi": {
+      "दावा": "248.69 करोड़ रुपये",
+      "तारीख": "16 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SRS REAL ESTATE",
+    "title": "NCLT admits SRS Real Estate into insolvency over Palwal project",
+    "summary": "The NCLT Chandigarh bench has admitted SRS Real Estate into insolvency, limited to its SRS Palm Homes project in Palwal, on a petition by 105 homebuyers.",
+    "source": "Oquilia",
+    "published": "2026-12-18T13:35:34.633000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Insolvency admission pressures company operations.",
+    "url": "https://www.oquilia.com/news/nclt-admits-srs-real-estate-insolvency-palwal-homebuyers",
+    "chips": {
+      "Homebuyers": "105"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits SRS Real Estate into insolvency over Palwal project on homebuyers' plea",
+    "src_summary": "The NCLT Chandigarh bench has admitted SRS Real Estate into insolvency, limited to its SRS Palm Homes project in Palwal, on a petition by 105 homebuyers.",
+    "title_hi": "NCLT ने Palwal प्रोजेक्ट को लेकर SRS Real Estate को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की चंडीगढ़ बेंच ने 105 घर खरीदारों की याचिका पर Palwal में SRS Palm Homes प्रोजेक्ट तक सीमित रखते हुए SRS Real Estate को दिवालिया प्रक्रिया में स्वीकार कर लिया है।",
+    "why_hi": "दिवालिया प्रक्रिया स्वीकार होने से कंपनी पर दबाव।",
+    "chips_hi": {
+      "घर खरीदार": "105"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.27% higher at 25,728.55 as PSU banks jump 3.13%",
+    "summary": "The Nifty 50 closed at 25,728.55 on 18 December 2026, up 68.30 points or 0.27%, while 1,407 NSE stocks declined against 1,358 that advanced and 38 were unchanged.",
+    "source": "Oquilia",
+    "published": "2026-12-18T13:33:33.340000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Routine market close update",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026",
+    "chips": {
+      "Nifty 50": "25,728.55",
+      "Change": "+0.27%",
+      "PSU banks": "+3.13%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.27% higher at 25,728.55 as PSU banks jump 3.13%",
+    "src_summary": "The Nifty 50 closed at 25,728.55 on 18 December 2026, up 68.30 points or 0.27%, while 1,407 NSE stocks declined against 1,358 that advanced and 38 were unchanged.",
+    "title_hi": "Nifty 50 0.27% की बढ़त के साथ 25,728.55 पर बंद, PSU बैंक 3.13% चढ़े",
+    "summary_hi": "Nifty 50 18 दिसंबर 2026 को 68.30 अंक या 0.27% बढ़कर 25,728.55 पर बंद हुआ, जबकि 1,407 NSE शेयर गिरे और 1,358 चढ़े तथा 38 अपरिवर्तित रहे।",
+    "why_hi": "नियमित बाजार बंद अपडेट",
+    "chips_hi": {
+      "Nifty 50": "25,728.55",
+      "बदलाव": "+0.27%",
+      "PSU बैंक": "+3.13%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "SEBI sets common ad code for brokers, advisers and mutual funds from April 2027",
+    "summary": "SEBI says ads by brokers, advisers, research analysts, portfolio managers and mutual funds must carry standard warnings, and celebrity ads need prior approval, from 8 April 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-18T12:35:39.949000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "New regulatory advertising compliance norms introduced.",
+    "url": "https://www.oquilia.com/news/sebi-common-advertisement-code-brokers-advisers-mutual-funds",
+    "chips": {
+      "Date": "8 April 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI sets common ad code for brokers, advisers and mutual funds from April 2027",
+    "src_summary": "SEBI says ads by brokers, advisers, research analysts, portfolio managers and mutual funds must carry standard warnings, and celebrity ads need prior approval, from 8 April 2027.",
+    "hi_tries": 1,
+    "title_hi": "SEBI ने 8 अप्रैल 2027 से ब्रोकर्स, Advisers और म्यूचुअल फंड्स के लिए कॉमन एड कोड तय किया",
+    "summary_hi": "SEBI का कहना है कि ब्रोकर्स, Advisers, रिसर्च एनालिस्ट्स, पोर्टफोलियो मैनेजरों और म्यूचुअल फंड्स के विज्ञापनों में मानक चेतावनियां होनी चाहिए, और सेलिब्रिटी विज्ञापनों को 8 अप्रैल 2027 से पूर्व अनुमोदन की आवश्यकता होगी।",
+    "why_hi": "नए नियामक विज्ञापन अनुपालन मानदंड पेश किए गए।",
+    "chips_hi": {
+      "तारीख": "8 अप्रैल 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "AKG EXIM",
+    "title": "AKG Exim independent director Rakesh Mohan resigns",
+    "summary": "AKG Exim Limited said in a filing with the National Stock Exchange that Rakesh Mohan has resigned as an independent director with effect from 16 December 2026, citing personal reasons.",
+    "source": "Oquilia",
+    "published": "2026-12-18T11:46:07.478000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Director resignation due to personal reasons.",
+    "url": "https://www.oquilia.com/news/akg-exim-independent-director-rakesh-mohan-resigns",
+    "chips": {
+      "Resignation Date": "16 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "AKG Exim independent director Rakesh Mohan resigns, cites personal reasons",
+    "src_summary": "AKG Exim Limited said in a filing with the National Stock Exchange that Rakesh Mohan has resigned as an independent director with effect from 16 December 2026, citing personal reasons.",
+    "title_hi": "AKG Exim के स्वतंत्र निदेशक राकेश मोहन ने दिया इस्तीफा",
+    "summary_hi": "AKG Exim Limited ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि राकेश मोहन ने व्यक्तिगत कारणों का हवाला देते हुए 16 दिसंबर 2026 से स्वतंत्र निदेशक के पद से इस्तीफा दे दिया है।",
+    "why_hi": "व्यक्तिगत कारणों से निदेशक का इस्तीफा।",
+    "chips_hi": {
+      "इस्तीफे की तारीख": "16 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Finance Ministry releases India's Climate Finance Taxonomy framework for lenders and investors",
+    "summary": "The Department of Economic Affairs released the Framework of India's Climate Finance Taxonomy on 17 December 2026, a voluntary guide to which activities count as climate-aligned for finance.",
+    "source": "Oquilia",
+    "published": "2026-12-18T11:36:56.841000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Voluntary framework for climate finance guidance.",
+    "url": "https://www.oquilia.com/news/finance-ministry-releases-india-climate-finance-taxonomy-framework",
+    "chips": {
+      "Date": "17 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Finance Ministry releases India's Climate Finance Taxonomy framework for lenders and investors",
+    "src_summary": "The Department of Economic Affairs released the Framework of India's Climate Finance Taxonomy on 17 December 2026, a voluntary guide to which activities count as climate-aligned for finance.",
+    "title_hi": "Finance Ministry ने lenders और investors के लिए India's Climate Finance Taxonomy framework जारी किया",
+    "summary_hi": "Department of Economic Affairs ने 17 December 2026 को India's Climate Finance Taxonomy का Framework जारी किया, जो यह तय करने के लिए एक voluntary guide है कि कौन सी गतिविधियां finance के लिए climate-aligned मानी जाती हैं।",
+    "why_hi": "Climate finance के लिए voluntary guideline।",
+    "chips_hi": {
+      "तारीख": "17 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Claiming maintenance from your children at 60-plus: rules on tribunal, deadline, cap and lawyers",
+    "summary": "Under the Senior Citizens Act, 2007, parents can claim up to Rs 10,000 a month from adult children before a Maintenance Tribunal that must decide in 90 days, with no lawyers allowed.",
+    "source": "Oquilia",
+    "published": "2026-12-18T10:33:02.106000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Regulatory details for senior citizen maintenance claims.",
+    "url": "https://www.oquilia.com/news/oquilia-research-claim-maintenance-from-children-senior-citizens-act-tribunal-90-days-no-lawyers",
+    "chips": {
+      "Age limit": "60-plus",
+      "Cap": "Rs 10,000",
+      "Deadline": "90 days"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Claiming maintenance from your children at 60-plus: the Senior Citizens Act tribunal, 90-day deadline, Rs 10,000 cap and no-lawyer rule",
+    "src_summary": "Under the Senior Citizens Act, 2007, parents can claim up to Rs 10,000 a month from adult children before a Maintenance Tribunal that must decide in 90 days, with no lawyers allowed.",
+    "title_hi": "60 साल से अधिक उम्र के बच्चों से भरण-पोषण का दावा: ट्रिब्यूनल, समय सीमा, सीमा और वकीलों पर नियम",
+    "summary_hi": "सीनियर सिटीजन्स एक्ट, 2007 के तहत माता-पिता वयस्क बच्चों से प्रति माह 10,000 रुपये तक का दावा एक मेंटेनेंस ट्रिब्यूनल के समक्ष कर सकते हैं जिसे 90 दिनों में फैसला करना होगा, जिसमें वकीलों की अनुमति नहीं है।",
+    "why_hi": "वरिष्ठ नागरिक भरण-पोषण दावों के लिए नियामक विवरण।",
+    "chips_hi": {
+      "आयु सीमा": "60-plus",
+      "सीमा": "Rs 10,000",
+      "समय सीमा": "90 days"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "When an NRI depositor dies: how much interest heirs get on FCNR(B) and NRE fixed deposits, and why resident claimants are paid in rupees",
+    "summary": "RBI's 2025 deposit Directions set five interest rules for a deceased NRI's FCNR(B) deposit and one for NRE deposits: no pre-payment penalty, and resident heirs are paid in rupees from maturity.",
+    "source": "Oquilia",
+    "published": "2026-12-18T09:04:50.037000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Regulatory guidelines for deceased NRI deposits.",
+    "url": "https://www.oquilia.com/news/oquilia-research-deceased-nri-fcnr-nre-deposit-interest-to-heirs-rbi-2025-directions",
+    "chips": {
+      "Year": "2025"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "When an NRI depositor dies: how much interest heirs get on FCNR(B) and NRE fixed deposits, and why resident claimants are paid in rupees",
+    "src_summary": "RBI's 2025 deposit Directions set five interest rules for a deceased NRI's FCNR(B) deposit and one for NRE deposits: no pre-payment penalty, and resident heirs are paid in rupees from maturity.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "WARDWIZ INDIA",
+    "title": "NCLT Mumbai admits Wardwiz India Solutions into insolvency; claims due 22 December",
+    "summary": "The NCLT's Mumbai bench has admitted Pune-registered Wardwiz India Solutions into the insolvency resolution process. Creditors must file claims with the interim resolution professional by 22 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-18T08:38:02.446000+00:00",
+    "ago": "7h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency resolution process.",
+    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-wardwiz-india-solutions-insolvency-claims",
+    "chips": {
+      "Deadline": "22 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Mumbai admits Wardwiz India Solutions into insolvency; claims due 22 December",
+    "src_summary": "The NCLT's Mumbai bench has admitted Pune-registered Wardwiz India Solutions into the insolvency resolution process. Creditors must file claims with the interim resolution professional by 22 December 2026.",
+    "title_hi": "NCLT मुंबई ने Wardwiz India Solutions को दिवालियापन में स्वीकार किया; दावे 22 दिसंबर तक",
+    "summary_hi": "NCLT की मुंबई पीठ ने पुणे-पंजीकृत Wardwiz India Solutions को दिवालिया समाधान प्रक्रिया में स्वीकार कर लिया है। लेनदारों को 22 दिसंबर 2026 तक अंतरिम समाधान पेशेवर के पास दावे दर्ज कराने होंगे।",
+    "why_hi": "कंपनी दिवालिया समाधान प्रक्रिया में शामिल।",
+    "chips_hi": {
+      "अंतिम तिथि": "22 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "GABRIEL INDIA",
+    "title": "Gabriel India completes Rs 40 crore second tranche in Faurecia Anand Seating JV",
+    "summary": "Gabriel India said in an NSE filing that it completed a Rs 40 crore second tranche in joint venture Faurecia Anand Seating India on 17 December 2026, taking its stake to 50% less one share.",
+    "source": "Oquilia",
+    "published": "2026-12-18T07:46:39.799000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Increases JV stake as previously planned.",
+    "url": "https://www.oquilia.com/news/gabriel-india-completes-second-tranche-faurecia-anand-seating-jv",
+    "chips": {
+      "Tranche Amount": "Rs 40 crore",
+      "Date": "17 December 2026",
+      "Stake": "50% less one share"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Gabriel India completes Rs 40 crore second tranche in Faurecia Anand Seating JV",
+    "src_summary": "Gabriel India said in an NSE filing that it completed a Rs 40 crore second tranche in joint venture Faurecia Anand Seating India on 17 December 2026, taking its stake to 50% less one share.",
+    "title_hi": "Gabriel India ने Faurecia Anand Seating JV में 40 करोड़ रुपये की दूसरी किस्त पूरी की",
+    "summary_hi": "Gabriel India ने NSE फाइलिंग में कहा कि उसने 17 दिसंबर 2026 को संयुक्त उद्यम Faurecia Anand Seating India में 40 करोड़ रुपये की दूसरी किस्त पूरी कर ली है, जिससे उसकी हिस्सेदारी 50% से एक शेयर कम हो गई है।",
+    "why_hi": "पूर्व नियोजित अनुसार JV हिस्सेदारी बढ़ाई।",
+    "chips_hi": {
+      "किस्त राशि": "Rs 40 crore",
+      "तारीख": "17 December 2026",
+      "हिस्सेदारी": "50% less one share"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
     "title": "India and EU sign free trade agreement covering over 99% of India's exports by value",
@@ -29,7 +399,8 @@
     "verbatim": false,
     "src_title": "India and EU sign free trade agreement covering over 99% of India's exports by value",
     "src_summary": "India and the European Union signed their free trade agreement on 16 December 2026, the government said, giving preferential access to over 99% of India's exports to the EU by trade value.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -65,7 +436,9 @@
     "why_hi": "मामले का नियमित नियामक निपटान।",
     "chips_hi": {
       "समझौता राशि": "15 लाख रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -101,7 +474,9 @@
     "why_hi": "नियामक उल्लंघनों के लिए जुर्माना लगाया गया।",
     "chips_hi": {
       "जुर्माना": "2 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -137,7 +512,9 @@
     "why_hi": "नियामक जुर्माने से वित्तीय सेहत पर असर।",
     "chips_hi": {
       "जुर्माना": "Rs 1 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -177,7 +554,9 @@
       "IPO का आकार": "Rs 3,409.5 crore",
       "नया इश्यू": "Rs 1,200 crore",
       "बिक्री के लिए पेशकश": "Rs 2,209.5 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -208,13 +587,14 @@
     "verbatim": false,
     "src_title": "Markolines Pavement Technologies independent director Rahul Ramkrishna Modak resigns",
     "src_summary": "Rahul Ramkrishna Modak, an independent director of Markolines Pavement Technologies, resigned with effect from 17 December 2026, the company said in a filing with the NSE.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Markolines Pavement Technologies के स्वतंत्र निदेशक Rahul Ramkrishna Modak ने दिया इस्तीफा",
     "summary_hi": "Markolines Pavement Technologies के स्वतंत्र निदेशक Rahul Ramkrishna Modak ने 17 December 2026 से प्रभावी इस्तीफा दे दिया है, कंपनी ने NSE को दी गई एक फाइलिंग में यह जानकारी दी।",
     "why_hi": "व्यापारिक प्रभाव के बिना नियमित बोर्ड इस्तीफा।",
     "chips_hi": {
       "तारीख": "17 December 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -252,7 +632,9 @@
     "chips_hi": {
       "शेयर अनुपात": "33 के बदले 100",
       "तारीख": "17 दिस 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -290,7 +672,9 @@
     "chips_hi": {
       "ऑर्डर मूल्य": "Rs 2,200 crore",
       "निष्पादन": "FY30"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -322,7 +706,9 @@
     "title_hi": "Punjab National Bank ने insider trading नियमों पर SEBI की प्रशासनिक चेतावनी का खुलासा किया",
     "summary_hi": "Punjab National Bank ने exchanges को बताया कि SEBI ने insider trading नियमों पर इसके पूर्व CFO और compliance officer को एक प्रशासनिक चेतावनी जारी की है; बैंक का कहना है कि पत्र चेतावनी स्वरूप है और इसका कोई महत्वपूर्ण प्रभाव नहीं है।",
     "why_hi": "SEBI चेतावनी का कोई भौतिक प्रभाव नहीं है।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -360,7 +746,9 @@
     "chips_hi": {
       "Nifty 50": "25,660.25",
       "IT गिरावट": "2.1%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1120,382 +1508,6 @@
     "chips_hi": {
       "बेरोजगारी दर": "4.7%",
       "शहरी दर": "6.3%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "BIMA SUGAM",
-    "title": "Bima Sugam starts selling motor insurance for new vehicles, IRDAI says",
-    "summary": "IRDAI said Bima Sugam has begun selling Bima Vahan motor cover for new private cars and two-wheelers from 12 insurers, with quotes shown without a phone number.",
-    "source": "Oquilia",
-    "published": "2026-12-15T11:34:31.099000+00:00",
-    "ago": "9h",
-    "impact": "Positive",
-    "why": "Expands digital insurance distribution channel.",
-    "url": "https://www.oquilia.com/news/bima-sugam-starts-selling-motor-insurance-new-cars-two-wheelers",
-    "chips": {
-      "Insurers": "12"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Bima Sugam starts selling motor insurance for new cars and two-wheelers, IRDAI says",
-    "src_summary": "IRDAI said Bima Sugam has begun selling Bima Vahan motor cover for new private cars and two-wheelers from 12 insurers, with quotes shown without a phone number.",
-    "title_hi": "IRDAI का कहना है कि Bima Sugam ने नए वाहनों के लिए मोटर बीमा बेचना शुरू किया",
-    "summary_hi": "IRDAI ने कहा कि Bima Sugam ने 12 बीमाकर्ताओं से नए निजी कारों और दो-पहिया वाहनों के लिए Bima Vahan मोटर कवर बेचना शुरू कर दिया है, जिसमें बिना फोन नंबर के कोट दिखाए जाते हैं।",
-    "why_hi": "डिजिटल बीमा वितरण चैनल का विस्तार।",
-    "chips_hi": {
-      "बीमाकर्ता": "12"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "ZEE",
-    "title": "Zee Entertainment to buy 51% of live events firm Whitefox for up to Rs 27 crore",
-    "summary": "Zee Entertainment's board approved an investment of up to Rs 27 crore for a 51% stake in Whitefox Z Experiences, which is to take over White Fox Labs' live events business.",
-    "source": "Oquilia",
-    "published": "2026-12-15T10:45:59.038000+00:00",
-    "ago": "9h",
-    "impact": "Neutral",
-    "why": "Small acquisition relative to company size",
-    "url": "https://www.oquilia.com/news/zee-entertainment-51-percent-stake-whitefox-live-events",
-    "chips": {
-      "Stake": "51%",
-      "Amount": "Rs 27 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Zee Entertainment to buy 51% of live events firm Whitefox for up to Rs 27 crore",
-    "src_summary": "Zee Entertainment's board approved an investment of up to Rs 27 crore for a 51% stake in Whitefox Z Experiences, which is to take over White Fox Labs' live events business.",
-    "title_hi": "Zee Entertainment 27 करोड़ रुपये तक में live events फर्म Whitefox की 51% हिस्सेदारी खरीदेगी",
-    "summary_hi": "Zee Entertainment के बोर्ड ने Whitefox Z Experiences में 51% हिस्सेदारी के लिए 27 करोड़ रुपये तक के निवेश को मंजूरी दे दी है, जो White Fox Labs के live events कारोबार को संभालेगी।",
-    "why_hi": "कंपनी के आकार की तुलना में छोटा अधिग्रहण",
-    "chips_hi": {
-      "हिस्सेदारी": "51%",
-      "राशि": "Rs 27 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "D.S. Nakara ruling on pensioners being one class",
-    "summary": "In D.S. Nakara (17 December 1982) the Supreme Court held pensioners are one class: a liberalised formula cannot exclude earlier retirees by date, though arrears before the operative date are not due.",
-    "source": "Oquilia",
-    "published": "2026-12-15T10:32:46.767000+00:00",
-    "ago": "10h",
-    "impact": "Neutral",
-    "why": "Legal precedent regarding pension revision rules.",
-    "url": "https://www.oquilia.com/news/oquilia-research-pension-is-a-right-not-bounty-ds-nakara-retirement-date-cut-off",
-    "chips": {
-      "Ruling Date": "17 December 1982"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Retired before the cut-off date, so no pension revision? What D.S. Nakara (1982) says about pensioners being one class",
-    "src_summary": "In D.S. Nakara (17 December 1982) the Supreme Court held pensioners are one class: a liberalised formula cannot exclude earlier retirees by date, though arrears before the operative date are not due.",
-    "title_hi": "पेंशनभोगियों को एक वर्ग मानने पर D.S. Nakara का फैसला",
-    "summary_hi": "D.S. Nakara (17 दिसंबर 1982) में सुप्रीम कोर्ट ने माना कि pensioner एक वर्ग हैं: एक उदार फार्मूला पहले के retirees को तारीख के आधार पर बाहर नहीं कर सकता, हालांकि operative तारीख से पहले के एरियर देय नहीं हैं।",
-    "why_hi": "पेंशन संशोधन नियमों पर कानूनी मिसाल।",
-    "chips_hi": {
-      "फैसले की तारीख": "17 दिसंबर 1982"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Moving back to India with a house, shares and bank account abroad? FEMA section 6(4) and RBI's 2014 clarification on what you may keep and reinvest",
-    "summary": "Returning to India with a foreign house, shares or bank account? FEMA section 6(4) and RBI Circular No. 90 of 9 January 2014 say what you may keep, and how you may reinvest it abroad.",
-    "source": "Oquilia",
-    "published": "2026-12-15T09:04:04.143000+00:00",
-    "ago": "1d",
-    "impact": "Neutral",
-    "why": "General regulatory guidance on returning NRIs.",
-    "url": "https://www.oquilia.com/news/oquilia-research-returning-nri-foreign-house-shares-bank-account-fema-section-6-4",
-    "chips": {
-      "FEMA Section": "6(4)",
-      "RBI Circular": "No. 90"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Moving back to India with a house, shares and bank account abroad? FEMA section 6(4) and RBI's 2014 clarification on what you may keep and reinvest",
-    "src_summary": "Returning to India with a foreign house, shares or bank account? FEMA section 6(4) and RBI Circular No. 90 of 9 January 2014 say what you may keep, and how you may reinvest it abroad.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "TVS Motor to invest Rs 500 crore for 44.64% of RCB bid vehicle",
-    "summary": "TVS Motor Company said in an NSE filing it will invest Rs 500 crore in cash for about 44.64% of Times Cricket LLP, part of a consortium that proposes to acquire the RCB franchise.",
-    "source": "Oquilia",
-    "published": "2026-12-15T08:46:12.797000+00:00",
-    "ago": "1d",
-    "impact": "Neutral",
-    "why": "Investment in cricket franchise vehicle has unclear impact.",
-    "url": "https://www.oquilia.com/news/tvs-motor-invests-rs-500-crore-times-cricket-llp-rcb",
-    "chips": {
-      "Investment": "Rs 500 crore",
-      "Stake": "44.64%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "TVS Motor to invest Rs 500 crore for 44.64% of RCB bid vehicle Times Cricket LLP",
-    "src_summary": "TVS Motor Company said in an NSE filing it will invest Rs 500 crore in cash for about 44.64% of Times Cricket LLP, part of a consortium that proposes to acquire the RCB franchise.",
-    "title_hi": "TVS Motor RCB बोली वाहन में 44.64% हिस्सेदारी के लिए 500 करोड़ रुपये का निवेश करेगी",
-    "summary_hi": "TVS Motor Company ने NSE फाइलिंग में कहा कि वह RCB फ्रेंचाइजी का अधिग्रहण करने का प्रस्ताव रखने वाले कंसोर्टियम के हिस्से, Times Cricket LLP में लगभग 44.64% हिस्सेदारी के लिए नकद में 500 करोड़ रुपये का निवेश करेगी।",
-    "why_hi": "क्रिकेट फ्रेंचाइजी वाहन में निवेश का प्रभाव स्पष्ट नहीं है।",
-    "chips_hi": {
-      "निवेश": "500 करोड़ रुपये",
-      "हिस्सेदारी": "44.64%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Financial creditors claimed Rs 9,134.4 crore in 42 insolvency admissions",
-    "summary": "Financial creditors claimed Rs 9,134.4 crore of the Rs 9,223.36 crore in stated claims across 42 insolvency admissions; 12 petitions by operational creditors came to Rs 49.27 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-15T06:53:48.922000+00:00",
-    "ago": "1d",
-    "impact": "Neutral",
-    "why": "Insolvency data update for financial sector",
-    "url": "https://www.oquilia.com/news/financial-creditors-claimed-rs-9134-crore-in-42-insolvencies-15-december-2026",
-    "chips": {
-      "Financial claims": "Rs 9,134.4 crore",
-      "Insolvency admission": "42"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Financial creditors claimed Rs 9,134.4 crore of Rs 9,223.36 crore in 42 insolvency admissions",
-    "src_summary": "Financial creditors claimed Rs 9,134.4 crore of the Rs 9,223.36 crore in stated claims across 42 insolvency admissions; 12 petitions by operational creditors came to Rs 49.27 crore.",
-    "title_hi": "Financial creditors ने 42 इंसॉल्वेंसी एडमिशन में Rs 9,134.4 करोड़ का दावा किया",
-    "summary_hi": "Financial creditors ने 42 इंसॉल्वेंसी एडमिशन में बताए गए Rs 9,223.36 करोड़ में से Rs 9,134.4 करोड़ का दावा किया; operational creditors की 12 याचिकाएं Rs 49.27 करोड़ रहीं।",
-    "why_hi": "वित्तीय क्षेत्र के इंसॉल्वेंसी आंकड़े",
-    "chips_hi": {
-      "Financial claims": "Rs 9,134.4 crore",
-      "Insolvency admission": "42"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "ADANI GREEN",
-    "title": "Adani Green Energy outlook revised to Positive by India Ratings, AA reaffirmed",
-    "summary": "Adani Green Energy said in an NSE filing that India Ratings and Research reaffirmed its long-term issuer rating at AA and revised the outlook to Positive from Stable.",
-    "source": "Oquilia",
-    "published": "2026-12-15T04:45:57.759000+00:00",
-    "ago": "1d",
-    "impact": "Positive",
-    "why": "Credit rating outlook upgraded to positive.",
-    "url": "https://www.oquilia.com/news/adani-green-energy-outlook-revised-positive-india-ratings-aa-reaffirmed",
-    "chips": {},
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Adani Green Energy outlook revised to Positive by India Ratings, AA reaffirmed",
-    "src_summary": "Adani Green Energy said in an NSE filing that India Ratings and Research reaffirmed its long-term issuer rating at AA and revised the outlook to Positive from Stable.",
-    "title_hi": "India Ratings ने Adani Green Energy का आउटलुक Positive किया, AA रेटिंग बरकरार",
-    "summary_hi": "Adani Green Energy ने NSE को दी जानकारी में बताया कि India Ratings and Research ने इसकी लॉन्ग-ترم इश्यूअर रेटिंग AA पर बरकरार रखी है और आउटलुक Stable से बदलकर Positive कर दिया है।",
-    "why_hi": "क्रेडिट रेटिंग आउटलुक पॉजिटिव हुआ।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "OYO",
-    "title": "OYO parent PRISM's Rs 3,350 crore fresh-issue IPO closes for bids today",
-    "summary": "Oravel Stays, which trades as PRISM, closes bidding on its Rs 3,350 crore fresh-issue IPO on December 15, per the RHP dated December 5, 2026. No shareholder is selling in the offer.",
-    "source": "Oquilia",
-    "published": "2026-12-15T04:22:58.496000+00:00",
-    "ago": "1d",
-    "impact": "Neutral",
-    "why": "Routine IPO bidding closure event.",
-    "url": "https://www.oquilia.com/news/oyo-parent-prism-rs-3350-crore-ipo-bidding-closes-december-15",
-    "chips": {
-      "IPO Size": "Rs 3,350 crore",
-      "Close Date": "December 15"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "OYO parent PRISM's Rs 3,350 crore fresh-issue IPO closes for bids today",
-    "src_summary": "Oravel Stays, which trades as PRISM, closes bidding on its Rs 3,350 crore fresh-issue IPO on December 15, per the RHP dated December 5, 2026. No shareholder is selling in the offer.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Kalpataru Projects secures new orders worth Rs 2,534 crore with Swedish arm",
-    "summary": "Kalpataru Projects International said in an NSE filing that it and its Swedish subsidiary have won new orders and award notifications worth about Rs 2,534 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-15T03:46:02.449000+00:00",
-    "ago": "1d",
-    "impact": "Positive",
-    "why": "New orders worth Rs 2,534 crore secured.",
-    "url": "https://www.oquilia.com/news/kalpataru-projects-secures-new-orders-rs-2534-crore-swedish-arm",
-    "chips": {
-      "Order Value": "Rs 2,534 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Kalpataru Projects secures new orders worth Rs 2,534 crore with Swedish arm",
-    "src_summary": "Kalpataru Projects International said in an NSE filing that it and its Swedish subsidiary have won new orders and award notifications worth about Rs 2,534 crore.",
-    "hi_tries": 0,
-    "title_hi": "Kalpataru Projects ने स्वीडिश यूनिट के साथ Rs 2,534 करोड़ के नए ऑर्डर हासिल किए",
-    "summary_hi": "Kalpataru Projects International ने NSE को दी गई जानकारी में बताया कि उसने और उसकी स्वीडिश सहायक कंपनी ने लगभग Rs 2,534 करोड़ के नए ऑर्डर और पुरस्कार सूचनाएं हासिल की हैं।",
-    "why_hi": "Rs 2,534 करोड़ के नए ऑर्डर हासिल हुए।",
-    "chips_hi": {
-      "ऑर्डर का मूल्य": "Rs 2,534 करोड़"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 at 25,931.50 after flat Monday and weak breadth",
-    "summary": "The Nifty 50 closed at 25,931.50 on Monday, 14 December, up 0.04%, but 1,793 NSE stocks fell against 967 that rose. PSU banks lost 2.59% while realty gained 1.46%.",
-    "source": "Oquilia",
-    "published": "2026-12-15T02:33:43.132000+00:00",
-    "ago": "1d",
-    "impact": "Neutral",
-    "why": "Mixed market breadth with flat index movement.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-15-december-2026",
-    "chips": {
-      "Nifty 50": "25,931.50",
-      "PSU banks": "-2.59%",
-      "Realty": "+1.46%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,931.50 after a flat Monday and weak breadth",
-    "src_summary": "The Nifty 50 closed at 25,931.50 on Monday, 14 December, up 0.04%, but 1,793 NSE stocks fell against 967 that rose. PSU banks lost 2.59% while realty gained 1.46%.",
-    "title_hi": "प्री-मार्केट: फ्लैट सोमवार और कमजोर ब्रेड्थ के बाद Nifty 50, 25,931.50 पर",
-    "summary_hi": "Nifty 50 सोमवार, 14 दिसंबर को 25,931.50 पर बंद हुआ, जो 0.04% ऊपर था, लेकिन 967 शेयरों के मुकाबले 1,793 NSE शेयर गिरे। PSU बैंक 2.59% गिरे जबकि रियल्टी 1.46% बढ़ा।",
-    "why_hi": "मिला-जुला बाजार और फ्लैट इंडेक्स मूवमेंट।",
-    "chips_hi": {
-      "Nifty 50": "25,931.50",
-      "PSU बैंक": "-2.59%",
-      "रियल्टी": "+1.46%"
     },
     "hi_tries": 0,
     "hi_ver": 2
