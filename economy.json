@@ -2,8 +2,8 @@
   "source": "World Bank",
   "licence": "CC BY 4.0",
   "attribution": "The World Bank: World Development Indicators (CC BY 4.0). Not endorsed by The World Bank.",
-  "updated": "2026-12-18T06:52:21.186393+00:00",
-  "complete": true,
+  "updated": "2026-12-19T06:37:06.212764+00:00",
+  "complete": false,
   "items": [
     {
       "id": "NY.GDP.MKTP.KD.ZG",

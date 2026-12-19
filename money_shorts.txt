@@ -1,6 +1,379 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "ITAT deletes Rs 45 lakh disallowance on trust's COO salary",
+    "summary": "The Income Tax Appellate Tribunal in Delhi deleted a Rs 45 lakh disallowance on salary a charitable trust paid its chief operating officer, holding the tax officer cited no comparable salaries.",
+    "source": "Oquilia",
+    "published": "2026-12-19T06:36:21.218000+00:00",
+    "ago": "1m",
+    "impact": "Positive",
+    "why": "Tax disallowance deleted for charitable trust.",
+    "url": "https://www.oquilia.com/news/itat-deletes-rs-45-lakh-disallowance-charitable-trust-coo-salary",
+    "chips": {
+      "Disallowance": "Rs 45 lakh"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "ITAT deletes Rs 45 lakh disallowance on charitable trust's salary to its COO",
+    "src_summary": "The Income Tax Appellate Tribunal in Delhi deleted a Rs 45 lakh disallowance on salary a charitable trust paid its chief operating officer, holding the tax officer cited no comparable salaries.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "INDIAN BANK",
+    "title": "Punjab and Haryana High Court orders Mohali officials to hand Indian Bank possession of shops",
+    "summary": "The Punjab and Haryana High Court directed Mohali's district officials to carry out a 2024 SARFAESI possession order for Indian Bank within 30 days, saying such orders must be executed on time.",
+    "source": "Oquilia",
+    "published": "2026-12-19T06:35:51.165000+00:00",
+    "ago": "2m",
+    "impact": "Positive",
+    "why": "Bank secures property possession order execution.",
+    "url": "https://www.oquilia.com/news/punjab-haryana-high-court-indian-bank-sarfaesi-possession-mohali",
+    "chips": {
+      "Deadline": "30 days",
+      "Year": "2024"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Punjab and Haryana High Court orders Mohali officials to hand Indian Bank possession of shops",
+    "src_summary": "The Punjab and Haryana High Court directed Mohali's district officials to carry out a 2024 SARFAESI possession order for Indian Bank within 30 days, saying such orders must be executed on time.",
+    "title_hi": "Punjab and Haryana High Court ने Mohali अधिकारियों को Indian Bank को दुकानों का कब्जा सौंपने का आदेश दिया",
+    "summary_hi": "Punjab and Haryana High Court ने Mohali के जिला अधिकारियों को Indian Bank के लिए 2024 के SARFAESI कब्जा आदेश को 30 दिनों के भीतर पूरा करने का निर्देश दिया, और कहा कि ऐसे आदेशों का समय पर पालन किया जाना चाहिए।",
+    "why_hi": "बैंक को संपत्ति का कब्जा मिला।",
+    "chips_hi": {
+      "समय सीमा": "30 days",
+      "वर्ष": "2024"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "RBI MPC minutes: five of six members backed 50 bps repo hike to 6.00%",
+    "summary": "Minutes of the 2-4 December MPC meeting show a 5-1 vote to raise the repo rate by 50 bps to 6.00%, with Dr Nagesh Kumar preferring 25 bps and Prof Ram Singh a neutral stance.",
+    "source": "Oquilia",
+    "published": "2026-12-19T05:51:44.059000+00:00",
+    "ago": "46m",
+    "impact": "Negative",
+    "why": "Higher repo rate increases borrowing costs.",
+    "url": "https://www.oquilia.com/news/rbi-mpc-minutes-december-2026-repo-hike-6-percent-vote-5-1",
+    "chips": {
+      "Repo hike": "50 bps",
+      "Repo rate": "6.00%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI MPC minutes: five of six members backed 50 bps repo hike to 6.00%",
+    "src_summary": "Minutes of the 2-4 December MPC meeting show a 5-1 vote to raise the repo rate by 50 bps to 6.00%, with Dr Nagesh Kumar preferring 25 bps and Prof Ram Singh a neutral stance.",
+    "title_hi": "RBI MPC minutes: 5 में से 6 सदस्यों ने 6.00% तक 50 bps रेपो बढ़ोतरी का समर्थन किया",
+    "summary_hi": "2-4 दिसंबर की MPC बैठक के मिनट्स से पता चलता है कि रेपो रेट को 50 bps बढ़ाकर 6.00% करने के लिए 5-1 से वोटिंग हुई, जिसमें डॉ. नागेश कुमार ने 25 bps और प्रो. राम सिंह ने तटस्थ रुख का समर्थन किया।",
+    "why_hi": "ब्याज दर बढ़ने से कर्ज महंगा होगा।",
+    "chips_hi": {
+      "रेपो बढ़ोतरी": "50 bps",
+      "रेपो रेट": "6.00%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "HFCL",
+    "title": "CARE Ratings puts HFCL bank facility ratings on watch with positive implications",
+    "summary": "HFCL told the NSE that CARE Ratings has placed its CARE A and CARE A1 bank facility ratings on Rating Watch with Positive Implications after its proposed EPC demerger.",
+    "source": "Oquilia",
+    "published": "2026-12-19T05:46:12.948000+00:00",
+    "ago": "52m",
+    "impact": "Positive",
+    "why": "Rating watch with positive implications announced.",
+    "url": "https://www.oquilia.com/news/care-ratings-puts-hfcl-bank-facility-ratings-on-watch-positive",
+    "chips": {
+      "Rating": "CARE1"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "CARE Ratings puts HFCL bank facility ratings on watch with positive implications",
+    "src_summary": "HFCL told the NSE that CARE Ratings has placed its CARE A and CARE A1 bank facility ratings on Rating Watch with Positive Implications after its proposed EPC demerger.",
+    "title_hi": "CARE Ratings ने HFCL के बैंक सुविधा रेटिंग को सकारात्मक निहितार्थ के साथ निगरानी में रखा",
+    "summary_hi": "HFCL ने NSE को बताया कि CARE Ratings ने इसके प्रस्तावित EPC डिमर्जर के बाद इसके CARE A और CARE A1 बैंक सुविधा रेटिंग को सकारात्मक निहितार्थ के साथ रेटिंग वॉच पर रखा है।",
+    "why_hi": "सकारात्मक निहितार्थ के साथ रेटिंग वॉच घोषित।",
+    "chips_hi": {
+      "रेटिंग": "CARE1"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "AUROBINDO PHARMA",
+    "title": "Aurobindo Pharma buys 70% of US supplements firm for USD 115.5 million",
+    "summary": "Aurobindo Pharma told the NSE that a US subsidiary has bought 70% of Florida-based supplements maker Lightning Intermediate I for USD 115.5 million plus a USD 7 million milestone.",
+    "source": "Oquilia",
+    "published": "2026-12-19T05:45:56.750000+00:00",
+    "ago": "52m",
+    "impact": "Positive",
+    "why": "Acquisition expands US supplement market presence.",
+    "url": "https://www.oquilia.com/news/aurobindo-pharma-buys-70-percent-us-supplements-firm-lightning-intermediate",
+    "chips": {
+      "Stake": "70%",
+      "Amount": "USD 115.5M"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Aurobindo Pharma buys 70% of US supplements firm for USD 115.5 million in cash",
+    "src_summary": "Aurobindo Pharma told the NSE that a US subsidiary has bought 70% of Florida-based supplements maker Lightning Intermediate I for USD 115.5 million plus a USD 7 million milestone.",
+    "title_hi": "Aurobindo Pharma ने USD 115.5 मिलियन में US सप्लीमेंट्स फर्म का 70% अधिग्रहण किया",
+    "summary_hi": "Aurobindo Pharma ने NSE को बताया कि उसकी US सहायक कंपनी ने फ्लोरिडा स्थित सप्लीमेंट्स निर्माता Lightning Intermediate I का 70% हिस्सा USD 115.5 मिलियन और USD 7 मिलियन के मील के पत्थर के भुगतान के साथ खरीदा है।",
+    "why_hi": "अधिग्रहण से US बाजार में विस्तार।",
+    "chips_hi": {
+      "हिस्सेदारी": "70%",
+      "राशि": "USD 115.5M"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Stock market this week: Nifty 50 falls 0.75% as IT slides 4.38%, pharma leads",
+    "summary": "The Nifty 50 fell 0.75% to 25,728.55 in the week to 18 December 2026 as 1,740 NSE stocks declined against 909 that rose; Nifty Pharma led with +4.86%, Nifty IT fell 4.38%.",
+    "source": "Oquilia",
+    "published": "2026-12-19T04:34:50.146000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Mixed sectoral performance in the market",
+    "url": "https://www.oquilia.com/news/stock-market-this-week-18-december-2026",
+    "chips": {
+      "Nifty 50": "-0.75%",
+      "IT index": "-4.38%",
+      "Pharma index": "+4.86%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Stock market this week: Nifty 50 falls 0.75% as IT slides 4.38%, pharma leads",
+    "src_summary": "The Nifty 50 fell 0.75% to 25,728.55 in the week to 18 December 2026 as 1,740 NSE stocks declined against 909 that rose; Nifty Pharma led with +4.86%, Nifty IT fell 4.38%.",
+    "hi_tries": 1,
+    "title_hi": "इस हफ्ते शेयर बाजार: IT में 4.38% की गिरावट और फार्मा की अगुवाई से Nifty 50 0.75% गिरा",
+    "summary_hi": "18 दिसंबर 2026 को समाप्त सप्ताह में Nifty 50 0.75% गिरकर 25,728.55 पर आ गया, क्योंकि NSE के 909 शेयरों की बढ़त के मुकाबले 1,740 शेयरों में गिरावट आई; Nifty Pharma ने +4.86% के साथ अगुवाई की, जबकि Nifty IT 4.38% गिर गया।",
+    "why_hi": "बाजार में मिला-जुला क्षेत्रीय प्रदर्शन",
+    "chips_hi": {
+      "Nifty 50": "-0.75%",
+      "IT index": "-4.38%",
+      "Pharma index": "+4.86%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "CARLSBERG INDIA",
+    "title": "Carlsberg India RHP sets December 17-21 bidding for 86.4 million share OFS",
+    "summary": "Carlsberg India's RHP dated December 12 sets bidding from December 17 to 21 for an offer for sale of up to 86,418,887 shares by promoter South Asian Breweries.",
+    "source": "Oquilia",
+    "published": "2026-12-19T04:24:57.672000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Promoter share sale does not impact fundamentals.",
+    "url": "https://www.oquilia.com/news/carlsberg-india-rhp-ipo-offer-for-sale-december-17-21",
+    "chips": {
+      "Shares": "86.4 million",
+      "Dates": "Dec 17-21"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Carlsberg India RHP sets December 17-21 bidding for 86.4 million share OFS",
+    "src_summary": "Carlsberg India's RHP dated December 12 sets bidding from December 17 to 21 for an offer for sale of up to 86,418,887 shares by promoter South Asian Breweries.",
+    "title_hi": "Carlsberg India RHP ने 86.4 million शेयर OFS के लिए 17-21 दिसंबर bidding तय की",
+    "summary_hi": "Carlsberg India के 12 दिसंबर के RHP के अनुसार promoter South Asian Breweries द्वारा 86,418,887 तक के shares के offer for sale के लिए bidding 17 से 21 दिसंबर तक होगी।",
+    "why_hi": "प्रमोटर शेयर बिक्री से फंडामेंटल्स पर असर नहीं।",
+    "chips_hi": {
+      "शेयर": "86.4 million",
+      "तारीखें": "17-21 Dec"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "TECH MAHINDRA",
+    "title": "Tech Mahindra unit raises stake in Italy's Pininfarina to 98.05%",
+    "summary": "Tech Mahindra said its subsidiary PF Holdings bought 5.44% of Pininfarina S.p.A. for EUR 5.139 million on 18 December 2026, taking its stake to 98.05%.",
+    "source": "Oquilia",
+    "published": "2026-12-19T03:46:02.115000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Subsidiary increased stake, normal business transaction.",
+    "url": "https://www.oquilia.com/news/tech-mahindra-unit-raises-stake-in-pininfarina-to-98-percent-tender-offer-ends",
+    "chips": {
+      "Stake": "98.05%",
+      "Amount": "EUR 5.139M"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Tech Mahindra unit raises stake in Italy's Pininfarina to 98.05% as tender offer ends",
+    "src_summary": "Tech Mahindra said its subsidiary PF Holdings bought 5.44% of Pininfarina S.p.A. for EUR 5.139 million on 18 December 2026, taking its stake to 98.05%.",
+    "title_hi": "Tech Mahindra की यूनिट ने इटली की Pininfarina में हिस्सेदारी बढ़ाकर 98.05% की",
+    "summary_hi": "Tech Mahindra ने कहा कि उसकी सहायक कंपनी PF Holdings ने 18 दिसंबर 2026 को EUR 5.139 मिलियन में Pininfarina S.p.A. का 5.44% खरीदा, जिससे उसकी हिस्सेदारी 98.05% हो गई।",
+    "why_hi": "सहायक कंपनी ने हिस्सेदारी बढ़ाई",
+    "chips_hi": {
+      "हिस्सेदारी": "98.05%",
+      "राशि": "EUR 5.139M"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Sarifabibi SC ruling on farmland capital gains tax",
+    "summary": "In Sarifabibi (14 Sep 1993) the Supreme Court held Surat land sold in 1969 was no longer agricultural, so the gain was taxable. The facts that decided it, and what they mean for sellers today.",
+    "source": "Oquilia",
+    "published": "2026-12-19T00:35:23.344000+00:00",
+    "ago": "6h",
+    "impact": "Negative",
+    "why": "Land sale gains deemed taxable.",
+    "url": "https://www.oquilia.com/news/oquilia-research-sarifabibi-when-farmland-stops-being-agricultural-capital-gains",
+    "chips": {
+      "Ruling Year": "1993"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Is your 'farmland' still agricultural when you sell? Sarifabibi (SC, 1993) on the facts that make the gain taxable",
+    "src_summary": "In Sarifabibi (14 Sep 1993) the Supreme Court held Surat land sold in 1969 was no longer agricultural, so the gain was taxable. The facts that decided it, and what they mean for sellers today.",
+    "hi_tries": 1,
+    "title_hi": "खेती की जमीन के कैपिटल गेंस टैक्स पर Sarifabibi सुप्रीम कोर्ट का फैसला",
+    "summary_hi": "Sarifabibi (14 सितंबर 1993) में सुप्रीम कोर्ट ने माना कि 1969 में बेची गई सूरत की जमीन अब कृषि योग्य नहीं थी, इसलिए लाभ कर योग्य था। जिन तथ्यों ने इसका फैसला किया, और आज के विक्रेताओं के लिए उनका क्या अर्थ है।",
+    "why_hi": "जमीन की बिक्री से होने वाले मुनाफे को कर योग्य माना गया।",
+    "chips_hi": {
+      "फैसले का वर्ष": "1993"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "BAJAJ GENERAL",
+    "title": "IRDAI fines Bajaj General Insurance Rs 3 crore",
+    "summary": "IRDAI imposed a Rs 3 crore penalty on Bajaj General Insurance on 18 December 2026, finding it changed group health premium rates without filing them and breached premium-receipt rules.",
+    "source": "Oquilia",
+    "published": "2026-12-18T17:35:41.306000+00:00",
+    "ago": "13h",
+    "impact": "Negative",
+    "why": "Penalty imposed for regulatory violations.",
+    "url": "https://www.oquilia.com/news/irdai-penalty-bajaj-general-insurance-rs-3-crore",
+    "chips": {
+      "Penalty": "Rs 3 crore",
+      "Date": "18 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI fines Bajaj General Insurance Rs 3 crore over health pricing and premium rules",
+    "src_summary": "IRDAI imposed a Rs 3 crore penalty on Bajaj General Insurance on 18 December 2026, finding it changed group health premium rates without filing them and breached premium-receipt rules.",
+    "title_hi": "IRDAI ने Bajaj General Insurance पर 3 करोड़ रुपये का जुर्माना लगाया",
+    "summary_hi": "IRDAI ने 18 December 2026 को Bajaj General Insurance पर 3 करोड़ रुपये का जुर्माना लगाया, क्योंकि उसने बिना फाइल किए ग्रुप हेल्थ प्रीमियम दरों में बदलाव किया और प्रीमियम-रसीद नियमों का उल्लंघन किया।",
+    "why_hi": "नियामक उल्लंघनों के लिए जुर्माना लगाया गया।",
+    "chips_hi": {
+      "जुर्माना": "3 करोड़ रुपये",
+      "तारीख": "18 December 2026"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Companies",
     "tk": "KOTAK MAHINDRA",
     "title": "NCLT admits Sachdeva and Sons Rice Mills into insolvency",
@@ -35,7 +408,9 @@
     "chips_hi": {
       "दावा": "248.69 करोड़ रुपये",
       "तारीख": "16 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -71,7 +446,9 @@
     "why_hi": "दिवालिया प्रक्रिया स्वीकार होने से कंपनी पर दबाव।",
     "chips_hi": {
       "घर खरीदार": "105"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -111,7 +488,9 @@
       "Nifty 50": "25,728.55",
       "बदलाव": "+0.27%",
       "PSU बैंक": "+3.13%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -142,13 +521,14 @@
     "verbatim": false,
     "src_title": "SEBI sets common ad code for brokers, advisers and mutual funds from April 2027",
     "src_summary": "SEBI says ads by brokers, advisers, research analysts, portfolio managers and mutual funds must carry standard warnings, and celebrity ads need prior approval, from 8 April 2027.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "SEBI ने 8 अप्रैल 2027 से ब्रोकर्स, Advisers और म्यूचुअल फंड्स के लिए कॉमन एड कोड तय किया",
     "summary_hi": "SEBI का कहना है कि ब्रोकर्स, Advisers, रिसर्च एनालिस्ट्स, पोर्टफोलियो मैनेजरों और म्यूचुअल फंड्स के विज्ञापनों में मानक चेतावनियां होनी चाहिए, और सेलिब्रिटी विज्ञापनों को 8 अप्रैल 2027 से पूर्व अनुमोदन की आवश्यकता होगी।",
     "why_hi": "नए नियामक विज्ञापन अनुपालन मानदंड पेश किए गए।",
     "chips_hi": {
       "तारीख": "8 अप्रैल 2027"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -184,7 +564,9 @@
     "why_hi": "व्यक्तिगत कारणों से निदेशक का इस्तीफा।",
     "chips_hi": {
       "इस्तीफे की तारीख": "16 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -220,7 +602,9 @@
     "why_hi": "Climate finance के लिए voluntary guideline।",
     "chips_hi": {
       "तारीख": "17 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -260,7 +644,9 @@
       "आयु सीमा": "60-plus",
       "सीमा": "Rs 10,000",
       "समय सीमा": "90 days"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -291,7 +677,8 @@
     "verbatim": false,
     "src_title": "When an NRI depositor dies: how much interest heirs get on FCNR(B) and NRE fixed deposits, and why resident claimants are paid in rupees",
     "src_summary": "RBI's 2025 deposit Directions set five interest rules for a deceased NRI's FCNR(B) deposit and one for NRE deposits: no pre-payment penalty, and resident heirs are paid in rupees from maturity.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -327,7 +714,9 @@
     "why_hi": "कंपनी दिवालिया समाधान प्रक्रिया में शामिल।",
     "chips_hi": {
       "अंतिम तिथि": "22 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -367,7 +756,9 @@
       "किस्त राशि": "Rs 40 crore",
       "तारीख": "17 December 2026",
       "हिस्सेदारी": "50% less one share"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -399,7 +790,7 @@
     "verbatim": false,
     "src_title": "India and EU sign free trade agreement covering over 99% of India's exports by value",
     "src_summary": "India and the European Union signed their free trade agreement on 16 December 2026, the government said, giving preferential access to over 99% of India's exports to the EU by trade value.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1122,392 +1513,6 @@
     "why_hi": "एक्विजिशन से ग्लोबल मार्केट का विस्तार होगा।",
     "chips_hi": {
       "टेंडर ऑफर": "38.6 अरब JPY"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "ITAT allows Koppal teachers' credit society tax deduction on bank deposit interest",
-    "summary": "The ITAT's Bangalore bench held a Koppal teachers' co-operative credit society can deduct interest earned on co-operative bank deposits under section 80P, and deleted a Rs 8,64,130 penalty.",
-    "source": "Oquilia",
-    "published": "2026-12-16T03:34:31.052000+00:00",
-    "ago": "9h",
-    "impact": "Positive",
-    "why": "Tax deduction allowed and penalty deleted.",
-    "url": "https://www.oquilia.com/news/itat-koppal-teachers-credit-society-80p-deduction-bank-deposit-interest",
-    "chips": {
-      "Penalty deleted": "Rs 8,64,130"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "ITAT allows Koppal teachers' credit society tax deduction on bank deposit interest",
-    "src_summary": "The ITAT's Bangalore bench held a Koppal teachers' co-operative credit society can deduct interest earned on co-operative bank deposits under section 80P, and deleted a Rs 8,64,130 penalty.",
-    "title_hi": "ITAT ने Koppal टीचर्स क्रेडिट सोसाइटी को बैंक डिपाजिट ब्याज पर टैक्स छूट दी",
-    "summary_hi": "ITAT की बेंगलुरु बेंच ने माना कि Koppal टीचर्स कोऑपरेटिव क्रेडिट सोसाइटी सेक्शन 80P के तहत कोऑपरेटिव बैंक डिपाजिट पर मिले ब्याज की कटौती पा सकती है, और 8,64,130 रुपये का जुर्माना हटा दिया।",
-    "why_hi": "टैक्स छूट मिली और जुर्माना हटा।",
-    "chips_hi": {
-      "जुर्माना हटाया": "Rs 8,64,130"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 at 25,900.6 after slim Tuesday dip as India VIX eases 4.83%",
-    "summary": "The Nifty 50 closed at 25,900.6 on Tuesday, 15 December, down 0.12%, as 1,470 NSE stocks fell against 1,285 that rose and India VIX dropped 4.83% to 14.25.",
-    "source": "Oquilia",
-    "published": "2026-12-16T02:33:24.085000+00:00",
-    "ago": "10h",
-    "impact": "Neutral",
-    "why": "Market movement is routine.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-16-december-2026",
-    "chips": {
-      "Nifty 50": "25,900.6",
-      "India VIX": "14.25"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,900.6 after a slim Tuesday dip as India VIX eases 4.83%",
-    "src_summary": "The Nifty 50 closed at 25,900.6 on Tuesday, 15 December, down 0.12%, as 1,470 NSE stocks fell against 1,285 that rose and India VIX dropped 4.83% to 14.25.",
-    "title_hi": "प्री-मार्केट: Nifty 50 मंगलवार की मामूली गिरावट के बाद 25,900.6 पर, India VIX 4.83% कम हुआ",
-    "summary_hi": "Nifty 50 मंगलवार, 15 दिसंबर को 0.12% गिरकर 25,900.6 पर बंद हुआ, क्योंकि 1,470 NSE शेयर गिरे जबकि 1,285 चढ़े और India VIX 4.83% घटकर 14.25 पर आ गया।",
-    "why_hi": "बाजार की गति सामान्य है।",
-    "chips_hi": {
-      "Nifty 50": "25,900.6",
-      "India VIX": "14.25"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Company flat taxed as a perk? Arun Kumar (SC, 2006) on Rule 3 valuation",
-    "summary": "Arun Kumar (SC, 2006) upheld Rule 3 but let employees argue there was no rent concession. Finance Act 2007 closed that gap from 1 April 2002. Worked example at 10% of salary.",
-    "source": "Oquilia",
-    "published": "2026-12-16T00:35:57.456000+00:00",
-    "ago": "12h",
-    "impact": "Neutral",
-    "why": "Tax law clarification without fundamental impact.",
-    "url": "https://www.oquilia.com/news/oquilia-research-arun-kumar-rent-free-accommodation-perquisite-concession-test",
-    "chips": {
-      "Year": "2006",
-      "Rate": "10%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Company flat taxed as a perk? Arun Kumar (SC, 2006) on Rule 3 valuation and the 'concession in rent' test for salaried staff",
-    "src_summary": "Arun Kumar (SC, 2006) upheld Rule 3 but let employees argue there was no rent concession. Finance Act 2007 closed that gap from 1 April 2002. Worked example at 10% of salary.",
-    "hi_tries": 0,
-    "title_hi": "क्या कंपनी फ्लैट पर एक पर्क के रूप में टैक्स लगता है? Arun Kumar (SC, 2006) Rule 3 मूल्यांकन पर",
-    "summary_hi": "Arun Kumar (SC, 2006) ने Rule 3 को बरकरार रखा लेकिन कर्मचारियों को यह तर्क देने की अनुमति दी कि कोई किराया रियायत नहीं थी। Finance Act 2007 ने 1 April 2002 से उस कमी को दूर कर दिया। वेतन के 10% पर काम का उदाहरण।",
-    "why_hi": "बुनियादी प्रभाव के बिना कर कानून का स्पष्टीकरण।",
-    "chips_hi": {
-      "वर्ष": "2006",
-      "दर": "10%"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "NSE to suspend Hitech Corporation shares on 22 December, delist them on 30 December",
-    "summary": "The National Stock Exchange said Hitech Corporation Limited's shares will be suspended from trading on 22 December 2026 and delisted on 30 December 2026, after the company applied for voluntary delisting.",
-    "source": "Oquilia",
-    "published": "2026-12-15T15:34:38.753000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Delisting reduces stock liquidity and accessibility.",
-    "url": "https://www.oquilia.com/news/nse-suspends-delists-hitech-corporation-shares-voluntary-delisting",
-    "chips": {
-      "Suspension Date": "22 December 2026",
-      "Delisting Date": "30 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NSE to suspend Hitech Corporation shares on 22 December, delist them on 30 December",
-    "src_summary": "The National Stock Exchange said Hitech Corporation Limited's shares will be suspended from trading on 22 December 2026 and delisted on 30 December 2026, after the company applied for voluntary delisting.",
-    "hi_tries": 0,
-    "title_hi": "NSE 22 दिसंबर को Hitech Corporation के शेयरों को निलंबित करेगा, 30 दिसंबर को डीलिस्ट करेगा",
-    "summary_hi": "National Stock Exchange ने कहा कि Hitech Corporation Limited के शेयर 22 दिसंबर 2026 को ट्रेडिंग से निलंबित कर दिए जाएंगे और 30 दिसंबर 2026 को डीलिस्ट कर दिए जाएंगे, क्योंकि कंपनी ने स्वेच्छा से डीलिस्टिंग के लिए आवेदन किया था।",
-    "why_hi": "डीलिस्टिंग से स्टॉक की तरलता और पहुंच कम हो जाती है।",
-    "chips_hi": {
-      "निलंबन तिथि": "22 दिसंबर 2026",
-      "डीलिस्टिंग तिथि": "30 दिसंबर 2026"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.12% lower at 25,900.60 as pharma gains and oil and gas slips",
-    "summary": "The Nifty 50 closed at 25,900.60 on 15 December 2026, down 30.90 points or 0.12%. On NSE, 1,285 stocks rose, 1,470 fell and 48 were unchanged.",
-    "source": "Oquilia",
-    "published": "2026-12-15T13:33:09.982000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Market closed marginally lower with mixed trends.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-15-december-2026",
-    "chips": {
-      "Nifty 50": "25,900.60",
-      "Change": "-0.12%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.12% lower at 25,900.60 as pharma gains and oil and gas slips",
-    "src_summary": "The Nifty 50 closed at 25,900.60 on 15 December 2026, down 30.90 points or 0.12%. On NSE, 1,285 stocks rose, 1,470 fell and 48 were unchanged.",
-    "title_hi": "Pharma की तेजी और oil and gas की गिरावट से Nifty 50 0.12% गिरकर 25,900.60 पर बंद हुआ",
-    "summary_hi": "Nifty 50 15 December 2026 को 25,900.60 पर बंद हुआ, जो 30.90 अंक या 0.12% नीचे है। NSE पर 1,285 शेयर चढ़े, 1,470 गिरे और 48 अपरिवर्तित रहे।",
-    "why_hi": "बाजार मामूली गिरावट और मिले-जुले रुख के साथ बंद हुआ।",
-    "chips_hi": {
-      "Nifty 50": "25,900.60",
-      "बदलाव": "-0.12%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Shri Kardhar Stonex enters insolvency; NCLT sets 23 December claims deadline",
-    "summary": "The NCLT ordered insolvency proceedings against Rajsamand-based Shri Kardhar Stonex Private Limited on 9 December 2026, and creditors must file claims by 23 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-15T12:35:29.684000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Company faces insolvency proceedings",
-    "url": "https://www.oquilia.com/news/shri-kardhar-stonex-enters-insolvency-claims-deadline",
-    "chips": {
-      "Claim deadline": "23 December 2026",
-      "Order date": "9 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Shri Kardhar Stonex enters insolvency; NCLT sets 23 December claims deadline",
-    "src_summary": "The NCLT ordered insolvency proceedings against Rajsamand-based Shri Kardhar Stonex Private Limited on 9 December 2026, and creditors must file claims by 23 December 2026.",
-    "title_hi": "Shri Kardhar Stonex दिवालिया प्रक्रिया में दाखिल; NCLT ने 23 दिसंबर क्लेम की समयसीमा तय की",
-    "summary_hi": "NCLT ने 9 दिसंबर 2026 को राजसमंद स्थित Shri Kardhar Stonex Private Limited के खिलाफ दिवालिया कार्यवाही का आदेश दिया, और लेनदारों को 23 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
-    "why_hi": "कंपनी दिवालिया कार्यवाही का सामना कर रही है",
-    "chips_hi": {
-      "क्लेम समयसीमा": "23 December 2026",
-      "आदेश तिथि": "9 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "SEBI drops named pay disclosures for AMC staff, moves to consolidated remuneration data",
-    "summary": "SEBI said on 15 December 2026 that fund houses will disclose executive pay in consolidated form instead of naming employees, and will give unitholders fund manager pay on request.",
-    "source": "Oquilia",
-    "published": "2026-12-15T12:34:59.422000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Regulatory change on AMC pay disclosures.",
-    "url": "https://www.oquilia.com/news/sebi-drops-named-pay-disclosures-amc-staff-consolidated-remuneration",
-    "chips": {
-      "Date": "15 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI drops named pay disclosures for AMC staff, moves to consolidated remuneration data",
-    "src_summary": "SEBI said on 15 December 2026 that fund houses will disclose executive pay in consolidated form instead of naming employees, and will give unitholders fund manager pay on request.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI lets banks settle FCNR(B) swap deposits if depositor dies during lock-in",
-    "summary": "RBI said on 15 December 2026 that banks may settle the claim on an FCNR(B) deposit raised under its swap scheme if the depositor dies before the one-year lock-in ends.",
-    "source": "Oquilia",
-    "published": "2026-12-15T12:34:21.664000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Regulatory update for bank deposit settlements.",
-    "url": "https://www.oquilia.com/news/rbi-lets-banks-settle-fcnr-b-swap-deposits-depositor-death-lock-in",
-    "chips": {
-      "Date": "15 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI lets banks settle FCNR(B) swap deposits if depositor dies during lock-in",
-    "src_summary": "RBI said on 15 December 2026 that banks may settle the claim on an FCNR(B) deposit raised under its swap scheme if the depositor dies before the one-year lock-in ends.",
-    "hi_tries": 1,
-    "hi_ver": 2,
-    "title_hi": "RBI ने बैंकों को FCNR(B) स्वैप डिपॉजिट के निपटान की अनुमति दी यदि लॉकर-इन के दौरान depositor की मृत्यु हो जाती है",
-    "summary_hi": "RBI ने 15 December 2026 को कहा कि बैंक अपनी स्वैप योजना के तहत उठाए गए FCNR(B) डिपॉजिट पर दावे का निपटान कर सकते हैं यदि एक साल का lock-in समाप्त होने से पहले depositor की मृत्यु हो जाती है।",
-    "why_hi": "बैंक डिपॉजिट निपटान के लिए नियामक अपडेट।",
-    "chips_hi": {
-      "तारीख": "15 December 2026"
-    }
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "India, US conclude interim trade deal talks; exports to gain",
-    "summary": "The commerce ministry said India and the US have substantially concluded an interim trade agreement giving tariff advantages to about USD 30 billion of labour-intensive exports.",
-    "source": "Oquilia",
-    "published": "2026-12-15T12:16:25.298000+00:00",
-    "ago": "8h",
-    "impact": "Positive",
-    "why": "Tariff advantages for major Indian exports.",
-    "url": "https://www.oquilia.com/news/india-us-conclude-interim-trade-deal-talks-textiles-gems-marine-exports",
-    "chips": {
-      "Exports Value": "USD 30 billion"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "India, US conclude interim trade deal talks; textiles, gems and marine exports to gain",
-    "src_summary": "The commerce ministry said India and the US have substantially concluded an interim trade agreement giving tariff advantages to about USD 30 billion of labour-intensive exports.",
-    "title_hi": "भारत, अमेरिका ने अंतरिम व्यापार समझौते की वार्ता पूरी की",
-    "summary_hi": "वाणिज्य मंत्रालय ने कहा कि भारत और अमेरिका ने लगभग 30 अरब डॉलर के श्रम-प्रधान निर्यात को शुल्क लाभ देने वाले एक अंतरिम व्यापार समझौते को काफी हद तक पूरा कर लिया है।",
-    "why_hi": "प्रमुख भारतीय निर्यात को शुल्क लाभ।",
-    "chips_hi": {
-      "निर्यात मूल्य": "USD 30 billion"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Unemployment rate falls to 4.7% in November 2026",
-    "summary": "India's unemployment rate fell to 4.7% in November 2026 from 4.9% in October, and the urban rate to 6.3%, the statistics ministry's monthly labour force survey shows.",
-    "source": "Oquilia",
-    "published": "2026-12-15T11:35:00.116000+00:00",
-    "ago": "9h",
-    "impact": "Positive",
-    "why": "Joblessness declines across the country.",
-    "url": "https://www.oquilia.com/news/unemployment-rate-falls-to-4-7-percent-november-2026-plfs",
-    "chips": {
-      "Unemployment rate": "4.7%",
-      "Urban rate": "6.3%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Unemployment rate falls to 4.7% in November 2026, urban rate at one-year low: PLFS",
-    "src_summary": "India's unemployment rate fell to 4.7% in November 2026 from 4.9% in October, and the urban rate to 6.3%, the statistics ministry's monthly labour force survey shows.",
-    "title_hi": "नवंबर 2026 में बेरोजगारी दर गिरकर 4.7% हुई",
-    "summary_hi": "सांख्यिकी मंत्रालय के मासिक श्रम बल सर्वेक्षण से पता चलता है कि भारत की बेरोजगारी दर अक्टूबर में 4.9% से घटकर नवंबर 2026 में 4.7% हो गई, और शहरी दर 6.3% हो गई।",
-    "why_hi": "देश भर में बेरोजगारी में गिरावट आई।",
-    "chips_hi": {
-      "बेरोजगारी दर": "4.7%",
-      "शहरी दर": "6.3%"
     },
     "hi_tries": 0,
     "hi_ver": 2
