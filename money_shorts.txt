@@ -3,6 +3,183 @@
     "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
+    "title": "PFRDA updates NPS scheme rules, ending split and adding risk meter",
+    "summary": "PFRDA has ended the NPS Common vs MSF split from 28 Aug 2026, capped pension funds at 2 schemes per category per Tier and made a Risk-o-meter mandatory. What changes for retirees.",
+    "source": "Oquilia",
+    "published": "2026-12-19T10:33:07.899000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Regulatory changes affect NPS structure.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nps-common-vs-msf-schemes-merged-pfrda-2026-scheme-menu",
+    "chips": {
+      "Effective date": "28 Aug 2026",
+      "Fund cap": "2 per category"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NPS scheme menu rebuilt: PFRDA ends the Common vs MSF split, caps pension funds at two schemes per category and adds a Risk-o-meter",
+    "src_summary": "PFRDA has ended the NPS Common vs MSF split from 28 Aug 2026, capped pension funds at 2 schemes per category per Tier and made a Risk-o-meter mandatory. What changes for retirees.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Claiming a deceased parent's bank deposits in India from abroad: RBI's 2026 claim rules, the Rs 15 lakh threshold and the 15-day settlement clock",
+    "summary": "From 1 April 2026, RBI rules fix a Rs 15 lakh threshold for heirs' paperwork, a 15-day settlement deadline and five ways to certify a death abroad. What NRI heirs need to know.",
+    "source": "Oquilia",
+    "published": "2026-12-19T09:04:30.017000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "New procedural rules for NRI bank claims",
+    "url": "https://www.oquilia.com/news/oquilia-research-nri-claim-deceased-parent-bank-account-india-15-day-rule-2026",
+    "chips": {
+      "Threshold": "Rs 15 lakh",
+      "Deadline": "15 days",
+      "Effective Date": "1 April 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Claiming a deceased parent's bank deposits in India from abroad: RBI's 2026 claim rules, the Rs 15 lakh threshold and the 15-day settlement clock",
+    "src_summary": "From 1 April 2026, RBI rules fix a Rs 15 lakh threshold for heirs' paperwork, a 15-day settlement deadline and five ways to certify a death abroad. What NRI heirs need to know.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Dezire Loan charged 1% a day on a Rs 28,000 loan, then denied its own WhatsApp number",
+    "summary": "A borrower of the Dezire Loan app, which lends for the RBI-registered NBFC Labhkari Fincap, got Rs 24,696 and was asked for Rs 39,200 after 39 days. The lender's own papers show 1% daily interest, 2% daily 'penal…",
+    "source": "Oquilia",
+    "published": "2026-12-19T08:58:41.535000+00:00",
+    "ago": "6h",
+    "impact": "Negative",
+    "why": "High interest and predatory lending practices reported.",
+    "url": "https://www.oquilia.com/news/dezire-loan-labhkari-fincap-1-percent-a-day-recovery-complaint",
+    "chips": {
+      "Loan": "Rs 28,000",
+      "Daily Interest": "1%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Dezire Loan charged 1% a day on a Rs 28,000 loan, then denied its own WhatsApp number",
+    "src_summary": "A borrower of the Dezire Loan app, which lends for the RBI-registered NBFC Labhkari Fincap, got Rs 24,696 and was asked for Rs 39,200 after 39 days. The lender's own papers show 1% daily interest, 2% daily 'penal…",
+    "title_hi": "Dezire Loan ने 28,000 रुपये के लोन पर प्रतिदिन 1% ब्याज लिया, फिर अपना WhatsApp नंबर नकारा",
+    "summary_hi": "RBI-पंजीकृत NBFC Labhkari Fincap के लिए लोन देने वाले Dezire Loan ऐप के एक उधारकर्ता को 24,696 रुपये मिले और 39 दिन बाद 39,200 रुपये मांगे गए। ऋणदाता के अपने कागजात में प्रतिदिन 1% ब्याज और 2% दैनिक जुर्माना दिखाया गया है।",
+    "why_hi": "उच्च ब्याज और शिकारी ऋण देने की प्रथाएं।",
+    "chips_hi": {
+      "लोन": "Rs 28,000",
+      "दैनिक ब्याज": "1%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Finance Ministry asks public sector banks to grow export credit by at least 20%",
+    "summary": "The Finance Ministry said on 19 December 2026 that public sector banks have been advised to grow export financing by at least 20% by March 2027 and process exporters' requests quickly.",
+    "source": "Oquilia",
+    "published": "2026-12-19T08:34:25.889000+00:00",
+    "ago": "6h",
+    "impact": "Positive",
+    "why": "Higher credit growth boosts banking sector business.",
+    "url": "https://www.oquilia.com/news/finance-ministry-asks-public-sector-banks-to-grow-export-credit-20-percent",
+    "chips": {
+      "Target Growth": "20%",
+      "Deadline": "March 2027"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Finance Ministry asks public sector banks to grow export credit by at least 20%",
+    "src_summary": "The Finance Ministry said on 19 December 2026 that public sector banks have been advised to grow export financing by at least 20% by March 2027 and process exporters' requests quickly.",
+    "title_hi": "Finance Ministry ने सार्वजनिक क्षेत्र के बैंकों से निर्यात क्रेडिट कम से कम 20% बढ़ाने को कहा",
+    "summary_hi": "Finance Ministry ने 19 December 2026 को कहा कि सार्वजनिक क्षेत्र के बैंकों को March 2027 तक निर्यात वित्तपोषण कम से कम 20% बढ़ाने और निर्यातकों के अनुरोधों को तेजी से संसाधित करने की सलाह दी गई है।",
+    "why_hi": "उच्च क्रेडिट वृद्धि बैंकिंग क्षेत्र के व्यवसाय को बढ़ावा देती है।",
+    "chips_hi": {
+      "लक्ष्य वृद्धि": "20%",
+      "समय सीमा": "March 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "ITAT Bangalore allows teachers' credit society's 80P claim on bank interest, drops penalty",
+    "summary": "The Income Tax Appellate Tribunal in Bangalore held on 8 December 2026 that a Koppal teachers' credit society can deduct interest earned on bank deposits under Section 80P(2)(a)(i), and deleted a Rs 8,64,130 penalty.",
+    "source": "Oquilia",
+    "published": "2026-12-19T07:35:11.166000+00:00",
+    "ago": "7h",
+    "impact": "Positive",
+    "why": "Penalty dropped and tax deduction allowed",
+    "url": "https://www.oquilia.com/news/itat-bangalore-teachers-credit-society-80p-bank-interest-penalty",
+    "chips": {
+      "Penalty": "Rs 8,64,130"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "ITAT Bangalore allows teachers' credit society's 80P claim on bank interest, drops penalty",
+    "src_summary": "The Income Tax Appellate Tribunal in Bangalore held on 8 December 2026 that a Koppal teachers' credit society can deduct interest earned on bank deposits under Section 80P(2)(a)(i), and deleted a Rs 8,64,130 penalty.",
+    "title_hi": "ITAT Bangalore ने टीचर्स क्रेडिट सोसाइटी का बैंक ब्याज पर 80P दावा मंजूर किया, जुर्माना हटाया",
+    "summary_hi": "बेंगलुरु में इनकम टैक्स अपीलेटे ट्रिब्यूनल ने 8 दिसंबर 2026 को फैसला दिया कि कोप्पप्पाल टीचर्स क्रेडिट सोसाइटी सेक्शन 80P(2)(a)(i) के तहत बैंक जमा पर मिले ब्याज की कटौती का दावा कर सकती है, और 8,64,130 रुपये का जुर्माना हटा दिया।",
+    "why_hi": "जुर्माना हटा और टैक्स छूट मंजूर",
+    "chips_hi": {
+      "जुर्माना": "8,64,130 रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
     "title": "ITAT deletes Rs 45 lakh disallowance on trust's COO salary",
     "summary": "The Income Tax Appellate Tribunal in Delhi deleted a Rs 45 lakh disallowance on salary a charitable trust paid its chief operating officer, holding the tax officer cited no comparable salaries.",
     "source": "Oquilia",
@@ -28,7 +205,8 @@
     "verbatim": false,
     "src_title": "ITAT deletes Rs 45 lakh disallowance on charitable trust's salary to its COO",
     "src_summary": "The Income Tax Appellate Tribunal in Delhi deleted a Rs 45 lakh disallowance on salary a charitable trust paid its chief operating officer, holding the tax officer cited no comparable salaries.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -66,7 +244,9 @@
     "chips_hi": {
       "समय सीमा": "30 days",
       "वर्ष": "2024"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -104,7 +284,9 @@
     "chips_hi": {
       "रेपो बढ़ोतरी": "50 bps",
       "रेपो रेट": "6.00%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -140,7 +322,9 @@
     "why_hi": "सकारात्मक निहितार्थ के साथ रेटिंग वॉच घोषित।",
     "chips_hi": {
       "रेटिंग": "CARE1"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -178,7 +362,9 @@
     "chips_hi": {
       "हिस्सेदारी": "70%",
       "राशि": "USD 115.5M"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -211,7 +397,7 @@
     "verbatim": false,
     "src_title": "Stock market this week: Nifty 50 falls 0.75% as IT slides 4.38%, pharma leads",
     "src_summary": "The Nifty 50 fell 0.75% to 25,728.55 in the week to 18 December 2026 as 1,740 NSE stocks declined against 909 that rose; Nifty Pharma led with +4.86%, Nifty IT fell 4.38%.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "इस हफ्ते शेयर बाजार: IT में 4.38% की गिरावट और फार्मा की अगुवाई से Nifty 50 0.75% गिरा",
     "summary_hi": "18 दिसंबर 2026 को समाप्त सप्ताह में Nifty 50 0.75% गिरकर 25,728.55 पर आ गया, क्योंकि NSE के 909 शेयरों की बढ़त के मुकाबले 1,740 शेयरों में गिरावट आई; Nifty Pharma ने +4.86% के साथ अगुवाई की, जबकि Nifty IT 4.38% गिर गया।",
     "why_hi": "बाजार में मिला-जुला क्षेत्रीय प्रदर्शन",
@@ -219,7 +405,8 @@
       "Nifty 50": "-0.75%",
       "IT index": "-4.38%",
       "Pharma index": "+4.86%"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -257,7 +444,9 @@
     "chips_hi": {
       "शेयर": "86.4 million",
       "तारीखें": "17-21 Dec"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -295,7 +484,9 @@
     "chips_hi": {
       "हिस्सेदारी": "98.05%",
       "राशि": "EUR 5.139M"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -326,13 +517,14 @@
     "verbatim": false,
     "src_title": "Is your 'farmland' still agricultural when you sell? Sarifabibi (SC, 1993) on the facts that make the gain taxable",
     "src_summary": "In Sarifabibi (14 Sep 1993) the Supreme Court held Surat land sold in 1969 was no longer agricultural, so the gain was taxable. The facts that decided it, and what they mean for sellers today.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "खेती की जमीन के कैपिटल गेंस टैक्स पर Sarifabibi सुप्रीम कोर्ट का फैसला",
     "summary_hi": "Sarifabibi (14 सितंबर 1993) में सुप्रीम कोर्ट ने माना कि 1969 में बेची गई सूरत की जमीन अब कृषि योग्य नहीं थी, इसलिए लाभ कर योग्य था। जिन तथ्यों ने इसका फैसला किया, और आज के विक्रेताओं के लिए उनका क्या अर्थ है।",
     "why_hi": "जमीन की बिक्री से होने वाले मुनाफे को कर योग्य माना गया।",
     "chips_hi": {
       "फैसले का वर्ष": "1993"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -370,7 +562,41 @@
     "chips_hi": {
       "जुर्माना": "3 करोड़ रुपये",
       "तारीख": "18 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Sejal Doshi, three other Suumaya audit panel members settle SEBI case",
+    "summary": "Sejal Doshi, Sharad Jain, Satish Khimawat and Ishtiaq Ali, audit committee members of Suumaya Industries, settled SEBI proceedings without admitting or denying its findings, per a SEBI order.",
+    "source": "Oquilia",
+    "published": "2026-12-18T16:34:14.895000+00:00",
+    "ago": "22h",
+    "impact": "Neutral",
+    "why": "Audit members settled proceedings without admission.",
+    "url": "https://www.oquilia.com/news/sejal-doshi-suumaya-audit-panel-members-settle-sebi-case",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sejal Doshi, three other Suumaya audit panel members settle SEBI case",
+    "src_summary": "Sejal Doshi, Sharad Jain, Satish Khimawat and Ishtiaq Ali, audit committee members of Suumaya Industries, settled SEBI proceedings without admitting or denying its findings, per a SEBI order.",
+    "title_hi": "सेहल दोशी और Suumaya के तीन अन्य ऑडिट पैनल सदस्यों ने SEBI मामला निपटाया",
+    "summary_hi": "SEBI के आदेश के अनुसार, Suumaya Industries की ऑडिट समिति के सदस्यों सेहल दोशी, शरद जैन, सतीश खिमावत और इश्तिआक अली ने SEBI की कार्यवाही को बिना निष्कर्षों को स्वीकार या नकारे बिना निपटा लिया।",
+    "why_hi": "ऑडिट सदस्यों ने बिना स्वीकार किए मामले निपटाए।",
+    "chips_hi": {}
   },
   {
     "v": 3,
@@ -677,7 +903,7 @@
     "verbatim": false,
     "src_title": "When an NRI depositor dies: how much interest heirs get on FCNR(B) and NRE fixed deposits, and why resident claimants are paid in rupees",
     "src_summary": "RBI's 2025 deposit Directions set five interest rules for a deceased NRI's FCNR(B) deposit and one for NRE deposits: no pre-payment penalty, and resident heirs are paid in rupees from maturity.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1293,226 +1519,6 @@
     "why_hi": "गोल्ड वॉल्ट्स के लिए विनियामक अपडेट",
     "chips_hi": {
       "तारीख": "7 जनवरी 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "HALDIA COKE AND",
-    "title": "Haldia Coke and Chemicals, four subsidiaries enter insolvency; claims due 21 December",
-    "summary": "The NCLT has admitted Haldia Coke and Chemicals Private Limited and its four subsidiaries into insolvency from 7 December 2026, per an IBBI public announcement. Creditors must file claims by 21 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-16T12:34:49.341000+00:00",
-    "ago": "4m",
-    "impact": "Negative",
-    "why": "Subsidiaries admitted to insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/haldia-coke-and-chemicals-subsidiaries-group-insolvency-claims",
-    "chips": {
-      "Insolvency Date": "7 December 2026",
-      "Claims Deadline": "21 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Haldia Coke and Chemicals, four subsidiaries enter insolvency; claims due 21 December",
-    "src_summary": "The NCLT has admitted Haldia Coke and Chemicals Private Limited and its four subsidiaries into insolvency from 7 December 2026, per an IBBI public announcement. Creditors must file claims by 21 December 2026.",
-    "title_hi": "Haldia Coke and Chemicals और चार सहायक कंपनियां दिवालिया प्रक्रिया में दाखिल, दावे 21 दिसंबर तक",
-    "summary_hi": "IBBI की सार्वजनिक घोषणा के अनुसार NCLT ने 7 दिसंबर 2026 से Haldia Coke and Chemicals Private Limited और उसकी चार सहायक कंपनियों को दिवालिया प्रक्रिया में स्वीकार कर लिया है। लेनदारों को 21 दिसंबर 2026 तक दावे दाखिल करने होंगे।",
-    "why_hi": "सहायक कंपनियों के दिवालिया प्रक्रिया में जाने से असर",
-    "chips_hi": {
-      "दिवालिया तिथि": "7 December 2026",
-      "दावे की समयसीमा": "21 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "How a reverse mortgage loan works for senior citizens per RBI FAQ",
-    "summary": "How a reverse mortgage works for homeowners above 60, per RBI's FAQ: no repayment while you live, a 15-year payment cap, tax-free receipts, and a worked drawdown against SCSS at 8.2%.",
-    "source": "Oquilia",
-    "published": "2026-12-16T10:32:42.840000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Informational guide on reverse mortgage loans.",
-    "url": "https://www.oquilia.com/news/oquilia-research-reverse-mortgage-loan-senior-citizens-rbi-faq-house-rich-cash-poor",
-    "chips": {
-      "Age limit": "60-plus",
-      "Payment cap": "15-year",
-      "SCSS rate": "8.2%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "House-rich but cash-poor at 60-plus: how a reverse mortgage loan works, per the RBI's own FAQ for borrowers",
-    "src_summary": "How a reverse mortgage works for homeowners above 60, per RBI's FAQ: no repayment while you live, a 15-year payment cap, tax-free receipts, and a worked drawdown against SCSS at 8.2%.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI 2025 directions bar senior-citizen extra on NRE and NRO deposits",
-    "summary": "RBI's 2025 interest-rate Directions bar the senior-citizen extra on NRE and NRO deposits, set a one-year NRE minimum, ban liens on NRE savings and fix penalty rules.",
-    "source": "Oquilia",
-    "published": "2026-12-16T09:04:14.371000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Regulatory update affecting deposit rules.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nre-nro-fd-rbi-interest-directions-2025-no-senior-citizen-premium-penalty",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Why your NRE fixed deposit gets no senior-citizen extra: RBI's 2025 interest-rate directions on NRE and NRO deposits, penalties and the one-year minimum",
-    "src_summary": "RBI's 2025 interest-rate Directions bar the senior-citizen extra on NRE and NRO deposits, set a one-year NRE minimum, ban liens on NRE savings and fix penalty rules.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SONA MACHINERY",
-    "title": "Sona Machinery CFO Sanjiv Kumar resigns",
-    "summary": "Sona Machinery said in a filing with the National Stock Exchange that Sanjiv Kumar, its chief financial officer, has resigned to pursue other career opportunities.",
-    "source": "Oquilia",
-    "published": "2026-12-16T08:45:58.490000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "CFO resignation is a routine corporate change.",
-    "url": "https://www.oquilia.com/news/sona-machinery-cfo-sanjiv-kumar-resigns",
-    "chips": {
-      "Last Day": "13 January 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Sona Machinery CFO Sanjiv Kumar resigns, last working day 13 January 2027",
-    "src_summary": "Sona Machinery said in a filing with the National Stock Exchange that Sanjiv Kumar, its chief financial officer, has resigned to pursue other career opportunities.",
-    "title_hi": "Sona Machinery के CFO संजीव कुमार ने दिया इस्तीफा",
-    "summary_hi": "Sona Machinery ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि मुख्य वित्तीय अधिकारी संजीव कुमार ने अन्य करियर अवसरों को तलाशने के लिए इस्तीफा दे दिया है।",
-    "why_hi": "CFO का इस्तीफा एक सामान्य कॉर्प्रेट बदलाव है।",
-    "chips_hi": {
-      "अंतिम दिन": "13 जनवरी 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Power Grid acquires Pune West Power Transmission for about Rs 4.18 crore",
-    "summary": "Power Grid Corporation of India said in a filing that it acquired Pune West Power Transmission Limited on 15 December 2026 for about Rs 4.18 crore after winning a competitive tariff bid.",
-    "source": "Oquilia",
-    "published": "2026-12-16T06:46:32.767000+00:00",
-    "ago": "5h",
-    "impact": "Positive",
-    "why": "Acquisition expands transmission business and assets.",
-    "url": "https://www.oquilia.com/news/power-grid-acquires-pune-west-power-transmission-tariff-bid",
-    "chips": {
-      "Cost": "Rs 4.18 crore",
-      "Date": "15 December 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Power Grid acquires Pune West Power Transmission for about Rs 4.18 crore after winning bid",
-    "src_summary": "Power Grid Corporation of India said in a filing that it acquired Pune West Power Transmission Limited on 15 December 2026 for about Rs 4.18 crore after winning a competitive tariff bid.",
-    "title_hi": "Power Grid ने लगभग 4.18 करोड़ रुपये में Pune West Power Transmission का अधिग्रहण किया",
-    "summary_hi": "Power Grid Corporation of India ने एक फाइलिंग में कहा कि उसने प्रतिस्पर्धी टैरिफ बोली जीतने के बाद 15 दिसंबर 2026 को Pune West Power Transmission Limited का अधिग्रहण लगभग 4.18 करोड़ रुपये में किया।",
-    "why_hi": "अधिग्रहण से ट्रांसमिशन कारोबार का विस्तार होता है।",
-    "chips_hi": {
-      "लागत": "Rs 4.18 crore",
-      "तारीख": "15 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Samvardhana Motherson to buy Japan's Akebono Brake via tender offer of up to JPY 38.6 bn",
-    "summary": "Samvardhana Motherson International's board on 16 December 2026 approved buying control of Tokyo-listed Akebono Brake Industry through a cash tender offer, the company said in a filing.",
-    "source": "Oquilia",
-    "published": "2026-12-16T06:46:12.717000+00:00",
-    "ago": "5h",
-    "impact": "Positive",
-    "why": "Acquiring control expands global market presence.",
-    "url": "https://www.oquilia.com/news/samvardhana-motherson-to-acquire-akebono-brake-industry-japan-tender-offer",
-    "chips": {
-      "Tender Offer": "JPY 38.6 bn"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Samvardhana Motherson to buy Japan's Akebono Brake via tender offer of up to JPY 38.6 bn",
-    "src_summary": "Samvardhana Motherson International's board on 16 December 2026 approved buying control of Tokyo-listed Akebono Brake Industry through a cash tender offer, the company said in a filing.",
-    "title_hi": "Samvardhana Motherson Japan की Akebono Brake को 38.6 अरब JPY तक के टेंडर ऑफर से खरीदेगी",
-    "summary_hi": "Samvardhana Motherson International के बोर्ड ने 16 December 2026 को टोक्यो-लिस्टेड Akebono Brake Industry में कैश टेंडर ऑफर के जरिए नियंत्रण खरीदने को मंजूरी दी, कंपनी ने फाइलिंग में बताया।",
-    "why_hi": "एक्विजिशन से ग्लोबल मार्केट का विस्तार होगा।",
-    "chips_hi": {
-      "टेंडर ऑफर": "38.6 अरब JPY"
     },
     "hi_tries": 0,
     "hi_ver": 2
