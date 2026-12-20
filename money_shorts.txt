@@ -1,6 +1,103 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI rules on doorstep banking and services for senior citizens over 70",
+    "summary": "RBI's 2025 Directions ask banks to offer doorstep cash, draft and life-certificate collection to customers above 70, accept life certificates at any branch and give 25 free cheque leaves a year.",
+    "source": "Oquilia",
+    "published": "2026-12-20T10:32:30.324000+00:00",
+    "ago": "4h",
+    "impact": "Positive",
+    "why": "Better services and ease for senior citizens.",
+    "url": "https://www.oquilia.com/news/oquilia-research-doorstep-banking-senior-citizens-over-70-rbi-rules-life-certificate-any-branch",
+    "chips": {
+      "Age limit": "70",
+      "Free cheques": "25"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Over 70 and finding branch visits hard? RBI rules on doorstep banking, life certificates at any branch and automatic senior-citizen accounts",
+    "src_summary": "RBI's 2025 Directions ask banks to offer doorstep cash, draft and life-certificate collection to customers above 70, accept life certificates at any branch and give 25 free cheque leaves a year.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Your old Indian savings account went inoperative while you lived abroad: how RBI rules let you reactivate it, including by video KYC, at no charge",
+    "summary": "RBI's 2025 conduct directions let an NRI reactivate an inoperative Indian account by KYC at any branch, with video KYC encouraged, no activation fee and no minimum-balance penalty.",
+    "source": "Oquilia",
+    "published": "2026-12-20T09:04:15.507000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Regulatory update affecting dormant bank accounts.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nri-inoperative-bank-account-india-reactivate-video-kyc",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Your old Indian savings account went inoperative while you lived abroad: how RBI rules let you reactivate it, including by video KYC, at no charge",
+    "src_summary": "RBI's 2025 conduct directions let an NRI reactivate an inoperative Indian account by KYC at any branch, with video KYC encouraged, no activation fee and no minimum-balance penalty.",
+    "title_hi": "आरबीआई नियमों के तहत एनआरआई निष्क्रिय बचत खाते कैसे पुनः सक्रिय कर सकते हैं",
+    "summary_hi": "आरबीआई के 2025 के आचरण निर्देश एनआरआई को किसी भी शाखा में केवाईसी द्वारा निष्क्रिय भारतीय खाते को फिर से सक्रिय करने की अनुमति देते हैं, जिसमें वीडियो केवाईसी को प्रोत्साहित किया जाता है, कोई सक्रियण शुल्क नहीं और कोई न्यूनतम-शेष जुर्माना नहीं है।",
+    "why_hi": "निष्क्रिय बैंक खातों को प्रभावित करने वाला विनियामक अपडेट।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Centre's 2026-27 disinvestment receipts reach Rs 60,261.85 crore, DIPAM data show",
+    "summary": "The Centre has received Rs 60,261.85 crore from disinvestment in 2026-27 so far, DIPAM's receipts table shows, with the sale of 6.5% of LIC bringing in Rs 31,514.89 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-20T08:16:53.968000+00:00",
+    "ago": "7h",
+    "impact": "Positive",
+    "why": "Government disinvestment receipts rise significantly.",
+    "url": "https://www.oquilia.com/news/centre-psu-stake-sales-2026-27-disinvestment-receipts-dipam",
+    "chips": {
+      "Disinvestment Receip": "Rs 60,261.85 crore",
+      "LIC Stake Sold": "6.5%",
+      "LIC Sale Proceeds": "Rs 31,514.89 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Centre's 2026-27 disinvestment receipts reach Rs 60,261.85 crore, DIPAM data show",
+    "src_summary": "The Centre has received Rs 60,261.85 crore from disinvestment in 2026-27 so far, DIPAM's receipts table shows, with the sale of 6.5% of LIC bringing in Rs 31,514.89 crore.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
     "title": "RailTel bags Rs 316 crore Department of Posts data centre order",
@@ -33,7 +130,9 @@
     "why_hi": "बड़ा सरकारी डेटा सेंटर ऑर्डर मिला।",
     "chips_hi": {
       "ऑर्डर मूल्य": "Rs 316.12 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -65,14 +164,15 @@
     "verbatim": false,
     "src_title": "NCDRC upholds refund order against Aditya Birla Sun Life, Deutsche Bank over ULIP sale",
     "src_summary": "The National Consumer Disputes Redressal Commission upheld orders that Aditya Birla Sun Life Insurance refund Rs 8.72 lakh and Deutsche Bank pay 12% interest to a retired investor sold two unit-linked policies.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NCDRC ने Aditya Birla Sun Life और Deutsche Bank के खिलाफ रिफंड आदेश को बरकरार रखा",
     "summary_hi": "National Consumer Disputes Redressal Commission ने उन आदेशों को बरकरार रखा है जिनके तहत Aditya Birla Sun Life Insurance को 8.72 लाख रुपये रिफंड करने और Deutsche Bank को एक सेवानिवृत्त निवेशक को, जिसे दो unit-linked policies बेची गई थीं, 12% ब्याज का भुगतान करने का निर्देश दिया गया है।",
     "why_hi": "रिफंड करने और ब्याज चुकाने का विनियामक आदेश।",
     "chips_hi": {
       "रिफंड": "8.72 लाख रुपये",
       "ब्याज": "12%"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -103,7 +203,8 @@
     "verbatim": false,
     "src_title": "SAT upholds SEBI penalty on Sanjay Jethalal Soni, four others over unanswered summons",
     "src_summary": "The Securities Appellate Tribunal upheld SEBI's Rs 1 lakh penalty each on Sanjay Jethalal Soni and four others, holding they failed to comply with a SEBI summons without reasonable cause.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -134,7 +235,8 @@
     "verbatim": false,
     "src_title": "Borrowed from your own closely held company? Miss P. Sarada (SC, 1997) on why a year-end adjustment does not undo deemed dividend",
     "src_summary": "In Miss P. Sarada (1997) the Supreme Court held Rs 93,027 drawn from a closely held company was deemed dividend on the date paid, so a year-end credit did not undo it.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -174,7 +276,9 @@
       "हिस्सेदारी": "70%",
       "राशि": "115.5 मिलियन डॉलर",
       "तारीख": "18 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -206,7 +310,7 @@
     "verbatim": false,
     "src_title": "NPS scheme menu rebuilt: PFRDA ends the Common vs MSF split, caps pension funds at two schemes per category and adds a Risk-o-meter",
     "src_summary": "PFRDA has ended the NPS Common vs MSF split from 28 Aug 2026, capped pension funds at 2 schemes per category per Tier and made a Risk-o-meter mandatory. What changes for retirees.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -240,7 +344,7 @@
     "verbatim": false,
     "src_title": "Claiming a deceased parent's bank deposits in India from abroad: RBI's 2026 claim rules, the Rs 15 lakh threshold and the 15-day settlement clock",
     "src_summary": "From 1 April 2026, RBI rules fix a Rs 15 lakh threshold for heirs' paperwork, a 15-day settlement deadline and five ways to certify a death abroad. What NRI heirs need to know.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1398,120 +1502,6 @@
     "chips_hi": {
       "तारीख": "17 December 2026"
     },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "AMBUJA CEMENTS",
-    "title": "NCLT sanctions Orient Cement merger with Ambuja Cements",
-    "summary": "The NCLT's Ahmedabad bench sanctioned the amalgamation of Orient Cement into Ambuja Cements on 17 December 2026, Ambuja said in a filing with the National Stock Exchange.",
-    "source": "Oquilia",
-    "published": "2026-12-18T03:46:52.486000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Merger approved by NCLT.",
-    "url": "https://www.oquilia.com/news/nclt-sanctions-orient-cement-merger-with-ambuja-cements",
-    "chips": {
-      "Share ratio": "33 for 100",
-      "Date": "17 Dec 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT sanctions Orient Cement merger with Ambuja Cements: 33 shares for every 100",
-    "src_summary": "The NCLT's Ahmedabad bench sanctioned the amalgamation of Orient Cement into Ambuja Cements on 17 December 2026, Ambuja said in a filing with the National Stock Exchange.",
-    "title_hi": "NCLT ने Orient Cement और Ambuja Cements के विलय को दी मंजूरी",
-    "summary_hi": "NCLT की अहमदाबाद बेंच ने 17 दिसंबर 2026 को Orient Cement के Ambuja Cements में विलय को मंजूरी दे दी है, ऐसा Ambuja ने नेशनल स्टॉक एक्सचेंज को दी गई फाइलिंग में कहा।",
-    "why_hi": "NCLT द्वारा विलय स्वीकृत।",
-    "chips_hi": {
-      "शेयर अनुपात": "33 के बदले 100",
-      "तारीख": "17 दिस 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "WELSPUN CORP",
-    "title": "Welspun Corp's US unit bags Rs 2,200 crore line pipe order",
-    "summary": "Welspun Corp told the National Stock Exchange that its US subsidiary, Welspun Tubular LLC, has secured an order worth about Rs 2,200 crore to supply line pipes in the USA, to be executed in FY30.",
-    "source": "Oquilia",
-    "published": "2026-12-18T03:00:48.522000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Secured large line pipe order.",
-    "url": "https://www.oquilia.com/news/welspun-corp-us-subsidiary-bags-rs-2200-crore-line-pipe-order",
-    "chips": {
-      "Order Value": "Rs 2,200 crore",
-      "Execution": "FY30"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Welspun Corp's US unit bags Rs 2,200 crore line pipe order",
-    "src_summary": "Welspun Corp told the National Stock Exchange that its US subsidiary, Welspun Tubular LLC, has secured an order worth about Rs 2,200 crore to supply line pipes in the USA, to be executed in FY30.",
-    "title_hi": "Welspun Corp की US यूनिट को मिला Rs 2,200 करोड़ का लाइन पाइप ऑर्डर",
-    "summary_hi": "Welspun Corp ने National Stock Exchange को बताया कि उसकी US सहायक कंपनी Welspun Tubular LLC ने USA में लाइन पाइप की आपूर्ति के लिए लगभग Rs 2,200 करोड़ का ऑर्डर हासिल किया है, जिसे FY30 में निष्पादित किया जाना है।",
-    "why_hi": "बड़ा लाइन पाइप ऑर्डर मिला।",
-    "chips_hi": {
-      "ऑर्डर मूल्य": "Rs 2,200 crore",
-      "निष्पादन": "FY30"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "PUNJAB NATIONAL",
-    "title": "Punjab National Bank discloses SEBI administrative warning over insider trading rules",
-    "summary": "Punjab National Bank told the exchanges that SEBI issued an administrative warning to its former CFO and compliance officer over insider trading rules; the bank says the letter is cautionary and has no material impact.",
-    "source": "Oquilia",
-    "published": "2026-12-18T03:00:32.198000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "SEBI warning is cautionary with no impact.",
-    "url": "https://www.oquilia.com/news/punjab-national-bank-sebi-administrative-warning-insider-trading-rules",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Punjab National Bank discloses SEBI administrative warning over insider trading rules",
-    "src_summary": "Punjab National Bank told the exchanges that SEBI issued an administrative warning to its former CFO and compliance officer over insider trading rules; the bank says the letter is cautionary and has no material impact.",
-    "title_hi": "Punjab National Bank ने insider trading नियमों पर SEBI की प्रशासनिक चेतावनी का खुलासा किया",
-    "summary_hi": "Punjab National Bank ने exchanges को बताया कि SEBI ने insider trading नियमों पर इसके पूर्व CFO और compliance officer को एक प्रशासनिक चेतावनी जारी की है; बैंक का कहना है कि पत्र चेतावनी स्वरूप है और इसका कोई महत्वपूर्ण प्रभाव नहीं है।",
-    "why_hi": "SEBI चेतावनी का कोई भौतिक प्रभाव नहीं है।",
-    "chips_hi": {},
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
