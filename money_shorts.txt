@@ -1,6 +1,183 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "RailTel bags Rs 316 crore Department of Posts data centre order",
+    "summary": "RailTel Corporation of India told the National Stock Exchange it received an order from the Department of Posts' Financial Services Division with an estimated size of Rs 316.12 crore, including tax.",
+    "source": "Oquilia",
+    "published": "2026-12-20T02:48:42.664000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Secured a large government data centre order.",
+    "url": "https://www.oquilia.com/news/railtel-bags-rs-316-crore-department-of-posts-data-centre-order",
+    "chips": {
+      "Order Value": "Rs 316.12 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RailTel bags Rs 316 crore Department of Posts data centre order",
+    "src_summary": "RailTel Corporation of India told the National Stock Exchange it received an order from the Department of Posts' Financial Services Division with an estimated size of Rs 316.12 crore, including tax.",
+    "title_hi": "RailTel को मिला Rs 316 करोड़ का Department of Posts डेटा सेंटर ऑर्डर",
+    "summary_hi": "RailTel Corporation of India ने National Stock Exchange को बताया कि उसे Department of Posts के Financial Services Division से टैक्स सहित अनुमानित Rs 316.12 करोड़ का ऑर्डर मिला है।",
+    "why_hi": "बड़ा सरकारी डेटा सेंटर ऑर्डर मिला।",
+    "chips_hi": {
+      "ऑर्डर मूल्य": "Rs 316.12 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "ADITYA BIRLA SUN",
+    "title": "NCDRC upholds refund order against Aditya Birla Sun Life and Deutsche Bank",
+    "summary": "The National Consumer Disputes Redressal Commission upheld orders that Aditya Birla Sun Life Insurance refund Rs 8.72 lakh and Deutsche Bank pay 12% interest to a retired investor sold two unit-linked policies.",
+    "source": "Oquilia",
+    "published": "2026-12-20T01:36:43.015000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Regulatory order to refund and pay interest.",
+    "url": "https://www.oquilia.com/news/ncdrc-upholds-refund-aditya-birla-sun-life-deutsche-bank-ulip",
+    "chips": {
+      "Refund": "Rs 8.72 lakh",
+      "Interest": "12%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCDRC upholds refund order against Aditya Birla Sun Life, Deutsche Bank over ULIP sale",
+    "src_summary": "The National Consumer Disputes Redressal Commission upheld orders that Aditya Birla Sun Life Insurance refund Rs 8.72 lakh and Deutsche Bank pay 12% interest to a retired investor sold two unit-linked policies.",
+    "hi_tries": 1,
+    "title_hi": "NCDRC ने Aditya Birla Sun Life और Deutsche Bank के खिलाफ रिफंड आदेश को बरकरार रखा",
+    "summary_hi": "National Consumer Disputes Redressal Commission ने उन आदेशों को बरकरार रखा है जिनके तहत Aditya Birla Sun Life Insurance को 8.72 लाख रुपये रिफंड करने और Deutsche Bank को एक सेवानिवृत्त निवेशक को, जिसे दो unit-linked policies बेची गई थीं, 12% ब्याज का भुगतान करने का निर्देश दिया गया है।",
+    "why_hi": "रिफंड करने और ब्याज चुकाने का विनियामक आदेश।",
+    "chips_hi": {
+      "रिफंड": "8.72 लाख रुपये",
+      "ब्याज": "12%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "SAT upholds SEBI penalty on Sanjay Jethalal Soni, four others over unanswered summons",
+    "summary": "The Securities Appellate Tribunal upheld SEBI's Rs 1 lakh penalty each on Sanjay Jethalal Soni and four others, holding they failed to comply with a SEBI summons without reasonable cause.",
+    "source": "Oquilia",
+    "published": "2026-12-20T01:35:41.553000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Regulatory penalty for procedural non-compliance.",
+    "url": "https://www.oquilia.com/news/sat-upholds-sebi-penalty-sanjay-jethalal-soni-summons",
+    "chips": {
+      "Penalty": "Rs 1 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SAT upholds SEBI penalty on Sanjay Jethalal Soni, four others over unanswered summons",
+    "src_summary": "The Securities Appellate Tribunal upheld SEBI's Rs 1 lakh penalty each on Sanjay Jethalal Soni and four others, holding they failed to comply with a SEBI summons without reasonable cause.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Borrowed from your own closely held company? Miss P. Sarada (SC, 1997) on why a year-end adjustment does not undo deemed dividend",
+    "summary": "In Miss P. Sarada (1997) the Supreme Court held Rs 93,027 drawn from a closely held company was deemed dividend on the date paid, so a year-end credit did not undo it.",
+    "source": "Oquilia",
+    "published": "2026-12-20T00:35:59.204000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Tax ruling on closely held company loans.",
+    "url": "https://www.oquilia.com/news/oquilia-research-p-sarada-loan-from-own-company-deemed-dividend-date-of-payment",
+    "chips": {
+      "Amount": "Rs 93,027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Borrowed from your own closely held company? Miss P. Sarada (SC, 1997) on why a year-end adjustment does not undo deemed dividend",
+    "src_summary": "In Miss P. Sarada (1997) the Supreme Court held Rs 93,027 drawn from a closely held company was deemed dividend on the date paid, so a year-end credit did not undo it.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "AUROBINDO PHARMA",
+    "title": "Aurobindo Pharma subsidiary Vespyr Brands acquires 70% of Lightning Intermediate I",
+    "summary": "Aurobindo Pharma said in an exchange filing that its step-down US subsidiary bought 70% of a Florida-based vitamins and supplements company for $115.5 million in cash on 18 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-19T16:16:50.456000+00:00",
+    "ago": "14h",
+    "impact": "Positive",
+    "why": "Subsidiary acquisition expands business footprint.",
+    "url": "https://www.oquilia.com/news/aurobindo-pharma-vespyr-brands-acquires-lightning-intermediate-i",
+    "chips": {
+      "Stake": "70%",
+      "Amount": "$115.5 million",
+      "Date": "18 December 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Aurobindo Pharma subsidiary Vespyr Brands acquires 70% of Lightning Intermediate I",
+    "src_summary": "Aurobindo Pharma said in an exchange filing that its step-down US subsidiary bought 70% of a Florida-based vitamins and supplements company for $115.5 million in cash on 18 December 2026.",
+    "title_hi": "Aurobindo Pharma की सहायक कंपनी Vespyr Brands ने Lightning Intermediate I में 70% हिस्सेदारी खरीदी",
+    "summary_hi": "Aurobindo Pharma ने एक्सचेंज फाइलिंग में कहा कि उसकी अमेरिकी स्टेप-डाउन सहायक कंपनी ने 18 दिसंबर 2026 को 115.5 मिलियन डॉलर नकद में फ्लोरिडा स्थित विटामिन और सप्लीमेंट कंपनी का 70% हिस्सा खरीदा।",
+    "why_hi": "सहायक कंपनी के अधिग्रहण से व्यवसाय का विस्तार हुआ।",
+    "chips_hi": {
+      "हिस्सेदारी": "70%",
+      "राशि": "115.5 मिलियन डॉलर",
+      "तारीख": "18 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
     "title": "PFRDA updates NPS scheme rules, ending split and adding risk meter",
@@ -29,7 +206,8 @@
     "verbatim": false,
     "src_title": "NPS scheme menu rebuilt: PFRDA ends the Common vs MSF split, caps pension funds at two schemes per category and adds a Risk-o-meter",
     "src_summary": "PFRDA has ended the NPS Common vs MSF split from 28 Aug 2026, capped pension funds at 2 schemes per category per Tier and made a Risk-o-meter mandatory. What changes for retirees.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -62,7 +240,8 @@
     "verbatim": false,
     "src_title": "Claiming a deceased parent's bank deposits in India from abroad: RBI's 2026 claim rules, the Rs 15 lakh threshold and the 15-day settlement clock",
     "src_summary": "From 1 April 2026, RBI rules fix a Rs 15 lakh threshold for heirs' paperwork, a 15-day settlement deadline and five ways to certify a death abroad. What NRI heirs need to know.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -100,7 +279,9 @@
     "chips_hi": {
       "लोन": "Rs 28,000",
       "दैनिक ब्याज": "1%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -138,7 +319,9 @@
     "chips_hi": {
       "लक्ष्य वृद्धि": "20%",
       "समय सीमा": "March 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -174,7 +357,9 @@
     "why_hi": "जुर्माना हटा और टैक्स छूट मंजूर",
     "chips_hi": {
       "जुर्माना": "8,64,130 रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -205,7 +390,7 @@
     "verbatim": false,
     "src_title": "ITAT deletes Rs 45 lakh disallowance on charitable trust's salary to its COO",
     "src_summary": "The Income Tax Appellate Tribunal in Delhi deleted a Rs 45 lakh disallowance on salary a charitable trust paid its chief operating officer, holding the tax officer cited no comparable salaries.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -596,7 +781,9 @@
     "title_hi": "सेहल दोशी और Suumaya के तीन अन्य ऑडिट पैनल सदस्यों ने SEBI मामला निपटाया",
     "summary_hi": "SEBI के आदेश के अनुसार, Suumaya Industries की ऑडिट समिति के सदस्यों सेहल दोशी, शरद जैन, सतीश खिमावत और इश्तिआक अली ने SEBI की कार्यवाही को बिना निष्कर्षों को स्वीकार या नकारे बिना निपटा लिया।",
     "why_hi": "ऑडिट सदस्यों ने बिना स्वीकार किए मामले निपटाए।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1324,202 +1511,6 @@
     "summary_hi": "Punjab National Bank ने exchanges को बताया कि SEBI ने insider trading नियमों पर इसके पूर्व CFO और compliance officer को एक प्रशासनिक चेतावनी जारी की है; बैंक का कहना है कि पत्र चेतावनी स्वरूप है और इसका कोई महत्वपूर्ण प्रभाव नहीं है।",
     "why_hi": "SEBI चेतावनी का कोई भौतिक प्रभाव नहीं है।",
     "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 at 25,660 after flat Thursday as IT falls 2.1%",
-    "summary": "The Nifty 50 closed at 25,660.25 on 17 December, down 0.03%, as the Nifty IT index fell 2.1% while the NIFTY Smallcap 100 rose 0.92% and India VIX eased to 14.16.",
-    "source": "Oquilia",
-    "published": "2026-12-18T02:33:19.672000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Flat market movement with mixed sectoral trends.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-18-december-2026",
-    "chips": {
-      "Nifty 50": "25,660.25",
-      "IT fall": "2.1%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,660 after flat Thursday as IT falls 2.1%",
-    "src_summary": "The Nifty 50 closed at 25,660.25 on 17 December, down 0.03%, as the Nifty IT index fell 2.1% while the NIFTY Smallcap 100 rose 0.92% and India VIX eased to 14.16.",
-    "title_hi": "IT शेयरों में 2.1% की गिरावट के बाद Nifty 50 25,660 पर रहा",
-    "summary_hi": "Nifty 50 17 दिसंबर को 0.03% गिरकर 25,660.25 पर बंद हुआ, क्योंकि Nifty IT इंडेक्स में 2.1% की गिरावट आई, जबकि NIFTY Smallcap 100 0.92% बढ़ा और India VIX घटकर 14.16 रह गया।",
-    "why_hi": "मिलाजुला रुख",
-    "chips_hi": {
-      "Nifty 50": "25,660.25",
-      "IT गिरावट": "2.1%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "DRUSHTI REALTORS",
-    "title": "NCLT admits Mumbai developer Drushti Realtors into insolvency over contractor dues",
-    "summary": "The NCLT Mumbai bench on 7 December 2026 admitted Drushti Realtors into insolvency on a contractor's petition over unpaid dues for its Ghatkopar project, and declared a moratorium.",
-    "source": "Oquilia",
-    "published": "2026-12-16T13:34:36.572000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Insolvency admission indicates financial distress and projec",
-    "url": "https://www.oquilia.com/news/nclt-admits-drushti-realtors-insolvency-contractor-dues",
-    "chips": {
-      "Date": "7 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Mumbai developer Drushti Realtors into insolvency over contractor dues",
-    "src_summary": "The NCLT Mumbai bench on 7 December 2026 admitted Drushti Realtors into insolvency on a contractor's petition over unpaid dues for its Ghatkopar project, and declared a moratorium.",
-    "title_hi": "NCLT ने ठेकेदार के ब बकाये पर मुंबई के डेवलपर Drushti Realtors को दिवालिया घोषित किया",
-    "summary_hi": "NCLT मुंबई बेंच ने 7 दिसंबर 2026 को अपने घाटकोपर प्रोजेक्ट के लिए अवैतनिक बकाये पर एक ठेकेदार की याचिका पर Drushti Realtors को दिवालिया घोषित किया और एक रोक की घोषणा की।",
-    "why_hi": "दिवालियापन से वित्तीय संकट का संकेत मिलता है।",
-    "chips_hi": {
-      "तारीख": "7 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.9% lower at 25,666.70 as PSU banks and IT stocks slide",
-    "summary": "The Nifty 50 closed at 25,666.70 on 16 December 2026, down 233.90 points or 0.90%. On NSE, 1,980 stocks declined, 789 advanced and 35 were unchanged.",
-    "source": "Oquilia",
-    "published": "2026-12-16T13:33:23.160000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Nifty 50 declines due to heavy selling.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-16-december-2026",
-    "chips": {
-      "Nifty 50": "25,666.70",
-      "Decline": "0.9%",
-      "Date": "16 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": true,
-    "src_title": "Nifty 50 ends 0.9% lower at 25,666.70 as PSU banks and IT stocks slide",
-    "src_summary": "The Nifty 50 closed at 25,666.70 on 16 December 2026, down 233.90 points or 0.90%. On NSE, 1,980 stocks declined, 789 advanced and 35 were unchanged.",
-    "title_hi": "PSU बैंकों और IT शेयरों में गिरावट के साथ Nifty 50 0.9% टूटकर 25,666.70 पर बंद हुआ",
-    "summary_hi": "Nifty 50 16 दिसंबर 2026 को 233.90 अंक या 0.90% की गिरावट के साथ 25,666.70 पर बंद हुआ। NSE पर 1,980 शेयर गिरे, 789 बढ़े और 35 अपरिवर्तित रहे।",
-    "why_hi": "भारी बिकवाली के कारण Nifty 50 में गिरावट।",
-    "chips_hi": {
-      "Nifty 50": "25,666.70",
-      "गिरावट": "0.9%",
-      "तारीख": "16 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "MANGALAM DRUGS",
-    "title": "Mangalam Drugs discloses loan default to Bank of Baroda, Bank of Maharashtra",
-    "summary": "Mangalam Drugs And Organics said in a filing with the NSE that it has defaulted for over 30 days on cash credit loans from Bank of Maharashtra and Bank of Baroda.",
-    "source": "Oquilia",
-    "published": "2026-12-16T12:46:15.965000+00:00",
-    "ago": "9h",
-    "impact": "Negative",
-    "why": "Loan default indicates severe financial stress.",
-    "url": "https://www.oquilia.com/news/mangalam-drugs-and-organics-default-bank-of-baroda-bank-of-maharashtra",
-    "chips": {
-      "Default Period": "30 days"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Mangalam Drugs discloses loan default to Bank of Baroda, Bank of Maharashtra",
-    "src_summary": "Mangalam Drugs And Organics said in a filing with the NSE that it has defaulted for over 30 days on cash credit loans from Bank of Maharashtra and Bank of Baroda.",
-    "title_hi": "Mangalam Drugs ने Bank of Baroda और Bank of Maharashtra को लोन डिफ़ॉल्ट की जानकारी दी",
-    "summary_hi": "Mangalam Drugs And Organics ने NSE को दी गई जानकारी में बताया कि उसने Bank of Maharashtra और Bank of Baroda के कैश क्रेडिट लोन पर 30 दिन से अधिक समय तक डिफ़ॉल्ट किया है।",
-    "why_hi": "लोन डिफ़ॉल्ट गंभीर वित्तीय संकट दर्शाता है।",
-    "chips_hi": {
-      "डिफ़ॉल्ट अवधि": "30 दिन"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SEBI brings gold ETF and bullion derivative vaults under rules from 7 January 2027",
-    "summary": "SEBI has issued a framework that brings vaults holding gold behind bullion ETFs, bullion derivatives and electronic gold receipts under its oversight from 7 January 2027, with vault managers liable to make good lost…",
-    "source": "Oquilia",
-    "published": "2026-12-16T12:35:49.640000+00:00",
-    "ago": "3m",
-    "impact": "Neutral",
-    "why": "Regulatory update for gold vaults",
-    "url": "https://www.oquilia.com/news/sebi-brings-gold-etf-bullion-vaults-under-rules",
-    "chips": {
-      "Date": "7 January 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI brings gold ETF and bullion derivative vaults under its rules from 7 January 2027",
-    "src_summary": "SEBI has issued a framework that brings vaults holding gold behind bullion ETFs, bullion derivatives and electronic gold receipts under its oversight from 7 January 2027, with vault managers liable to make good lost…",
-    "title_hi": "SEBI 7 जनवरी 2027 से gold ETF और bullion derivative वॉल्ट्स को अपने नियमों के दायरे में लाया",
-    "summary_hi": "SEBI ने एक फ्रेमवर्क जारी किया है जो 7 जनवरी 2027 से bullion ETFs, bullion derivatives और electronic gold receipts के पीछे सोना रखने वाले वॉल्ट्स को उसकी निगरानी में लाता है, जिसमें वॉल्ट मैनेजर नुकसान की भरपाई करने के लिए उत्तरदायी हैं...",
-    "why_hi": "गोल्ड वॉल्ट्स के लिए विनियामक अपडेट",
-    "chips_hi": {
-      "तारीख": "7 जनवरी 2027"
-    },
     "hi_tries": 0,
     "hi_ver": 2
   }
