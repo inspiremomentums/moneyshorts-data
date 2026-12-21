@@ -2,6 +2,191 @@
   {
     "v": 3,
     "cat": "Finance",
+    "tk": "ORIENTAL",
+    "title": "Oriental Insurance was in 5 of 30 consumer commission insurance orders and won none",
+    "summary": "Oriental Insurance was the insurer in 5 of 30 consumer commission orders counted over a month; policyholders won 3 and 2 were partly allowed. Stated sums total Rs 21.97 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-21T06:52:38.814000+00:00",
+    "ago": "38m",
+    "impact": "Negative",
+    "why": "Lost multiple consumer commission insurance cases.",
+    "url": "https://www.oquilia.com/news/oriental-insurance-in-5-of-30-consumer-commission-orders-21-december-2026",
+    "chips": {
+      "Orders": "5",
+      "Total Orders": "30",
+      "Stated Sums": "Rs 21.97 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Oriental Insurance was in 5 of 30 consumer commission insurance orders and won none",
+    "src_summary": "Oriental Insurance was the insurer in 5 of 30 consumer commission orders counted over a month; policyholders won 3 and 2 were partly allowed. Stated sums total Rs 21.97 crore.",
+    "title_hi": "Oriental Insurance 30 में से 5 उपभोक्ता आयोग बीमा आदेशों में शामिल थी और एक भी नहीं जीता",
+    "summary_hi": "Oriental Insurance एक महीने में गिने गए 30 उपभोक्ता आयोग के आदेशों में से 5 में बीमाकर्ता थी; पॉलिसीधारकों ने 3 जीते और 2 आंशिक रूप से स्वीकार किए गए। बताई गई कुल राशि 21.97 करोड़ रुपये है।",
+    "why_hi": "कई उपभोक्ता आयोग बीमा मामले हारे।",
+    "chips_hi": {
+      "आदेश": "5",
+      "कुल आदेश": "30",
+      "राशि": "Rs 21.97 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI's new Kisan Credit Card rules apply to loans from 1 January 2027",
+    "summary": "The RBI has issued new Kisan Credit Card directions for commercial and small finance banks, covering KCC loans sanctioned from 1 January 2027 through a six-year composite facility.",
+    "source": "Oquilia",
+    "published": "2026-12-21T04:16:47.189000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Regulatory update with future implementation date.",
+    "url": "https://www.oquilia.com/news/rbi-new-kisan-credit-card-directions-collateral-free-flexi-kcc",
+    "chips": {
+      "Effective date": "1 January 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI's new Kisan Credit Card rules apply to loans from 1 January 2027",
+    "src_summary": "The RBI has issued new Kisan Credit Card directions for commercial and small finance banks, covering KCC loans sanctioned from 1 January 2027 through a six-year composite facility.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "AZAD ENGINEERING",
+    "title": "Azad Engineering extends GE Vernova airfoil supply deal to 2032",
+    "summary": "Azad Engineering said in a filing with the National Stock Exchange that it has amended its supply agreement with GE Steam Power Switzerland, extending it to 2032 with an incremental value of about Rs 1,481 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-21T03:45:52.017000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Deal extension adds Rs 1,481 crore revenue.",
+    "url": "https://www.oquilia.com/news/azad-engineering-extends-ge-vernova-airfoil-supply-deal-to-2032",
+    "chips": {
+      "Deal Value": "Rs 1,481 crore",
+      "Extended To": "2032"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Azad Engineering extends GE Vernova airfoil supply deal to 2032, adds Rs 1,481 crore",
+    "src_summary": "Azad Engineering said in a filing with the National Stock Exchange that it has amended its supply agreement with GE Steam Power Switzerland, extending it to 2032 with an incremental value of about Rs 1,481 crore.",
+    "title_hi": "Azad Engineering ने GE Vernova एयरफाइल आपूर्ति समझौता 2032 तक बढ़ाया",
+    "summary_hi": "Azad Engineering ने National Stock Exchange में दी गई जानकारी में बताया कि उसने GE Steam Power Switzerland के साथ अपने आपूर्ति समझौते में संशोधन किया है, जिसे लगभग 1,481 करोड़ रुपये के अतिरिक्त मूल्य के साथ 2032 तक बढ़ा दिया गया है।",
+    "why_hi": "समझौते से राजस्व बढ़ा।",
+    "chips_hi": {
+      "डील मूल्य": "Rs 1,481 crore",
+      "तक बढ़ाया": "2032"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 starts the week at 25,728.55 after Friday gain",
+    "summary": "The Nifty 50 closed at 25,728.55 on Friday, 18 December, up 0.27%, while NSE decliners outnumbered advancers 1,407 to 1,358 and India VIX fell 5.44% to 13.39.",
+    "source": "Oquilia",
+    "published": "2026-12-21T02:33:25.782000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Routine market opening update.",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-21-december-2026",
+    "chips": {
+      "Nifty 50": "25,728.55",
+      "Change": "+0.27%",
+      "India VIX": "13.39"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 starts the week at 25,728.55 after a narrow Friday gain",
+    "src_summary": "The Nifty 50 closed at 25,728.55 on Friday, 18 December, up 0.27%, while NSE decliners outnumbered advancers 1,407 to 1,358 and India VIX fell 5.44% to 13.39.",
+    "title_hi": "शुक्रवार की तेजी के बाद Nifty 50 ने 25,728.55 पर की हफ्ते की शुरुआत",
+    "summary_hi": "Nifty 50 शुक्रवार, 18 दिसंबर को 0.27% की बढ़त के साथ 25,728.55 पर बंद हुआ, जबकि NSE पर गिरने वाले शेयरों की संख्या 1,407 और बढ़ने वालों की 1,358 रही तथा India VIX 5.44% गिरकर 13.39 पर आ गया।",
+    "why_hi": "नियमित बाजार अपडेट।",
+    "chips_hi": {
+      "Nifty 50": "25,728.55",
+      "बदलाव": "+0.27%",
+      "India VIX": "13.39"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Taking VRS? Section 19 of the Income-tax Act 2025 shields up to Rs 5 lakh of the payout, only once in a lifetime",
+    "summary": "Section 19 of the Income-tax Act 2025 lets you deduct VRS compensation up to Rs 5 lakh from tax year 2026-27, once in a lifetime, and not on any amount already given section 157 arrears relief.",
+    "source": "Oquilia",
+    "published": "2026-12-21T00:35:20.101000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Tax rule change applies generally.",
+    "url": "https://www.oquilia.com/news/oquilia-research-vrs-compensation-rs-5-lakh-once-in-lifetime-section-19-income-tax-act-2025",
+    "chips": {
+      "VRS exemption": "Rs 5 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Taking VRS? Section 19 of the Income-tax Act 2025 shields up to Rs 5 lakh of the payout, only once in a lifetime",
+    "src_summary": "Section 19 of the Income-tax Act 2025 lets you deduct VRS compensation up to Rs 5 lakh from tax year 2026-27, once in a lifetime, and not on any amount already given section 157 arrears relief.",
+    "title_hi": "VRS ले रहे हैं? Income-tax Act 2025 की धारा 19 इस भुगतान पर जीवन में केवल एक बार 5 लाख रुपये तक की छूट देती है",
+    "summary_hi": "Income-tax Act 2025 की धारा 2026-27 कर वर्ष से VRS मुआवजे पर जीवन में एक बार 5 लाख रुपये तक की कटौती की अनुमति देती है, और किसी भी ऐसी राशि पर नहीं जिस पर पहले से धारा 157 बकाया राहत दी जा चुकी हो।",
+    "why_hi": "कर नियम सामान्य रूप से लागू होता है।",
+    "chips_hi": {
+      "VRS छूट": "5 लाख रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
     "tk": "FINANCE",
     "title": "RBI rules on doorstep banking and services for senior citizens over 70",
     "summary": "RBI's 2025 Directions ask banks to offer doorstep cash, draft and life-certificate collection to customers above 70, accept life certificates at any branch and give 25 free cheque leaves a year.",
@@ -29,7 +214,8 @@
     "verbatim": false,
     "src_title": "Over 70 and finding branch visits hard? RBI rules on doorstep banking, life certificates at any branch and automatic senior-citizen accounts",
     "src_summary": "RBI's 2025 Directions ask banks to offer doorstep cash, draft and life-certificate collection to customers above 70, accept life certificates at any branch and give 25 free cheque leaves a year.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -61,7 +247,9 @@
     "title_hi": "आरबीआई नियमों के तहत एनआरआई निष्क्रिय बचत खाते कैसे पुनः सक्रिय कर सकते हैं",
     "summary_hi": "आरबीआई के 2025 के आचरण निर्देश एनआरआई को किसी भी शाखा में केवाईसी द्वारा निष्क्रिय भारतीय खाते को फिर से सक्रिय करने की अनुमति देते हैं, जिसमें वीडियो केवाईसी को प्रोत्साहित किया जाता है, कोई सक्रियण शुल्क नहीं और कोई न्यूनतम-शेष जुर्माना नहीं है।",
     "why_hi": "निष्क्रिय बैंक खातों को प्रभावित करने वाला विनियामक अपडेट।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -94,7 +282,16 @@
     "verbatim": false,
     "src_title": "Centre's 2026-27 disinvestment receipts reach Rs 60,261.85 crore, DIPAM data show",
     "src_summary": "The Centre has received Rs 60,261.85 crore from disinvestment in 2026-27 so far, DIPAM's receipts table shows, with the sale of 6.5% of LIC bringing in Rs 31,514.89 crore.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2,
+    "title_hi": "DIPAM के आंकड़ों के अनुसार केंद्र की 2026-27 की विनिवेश प्राप्तियां Rs 60,261.85 crore तक पहुँचीं",
+    "summary_hi": "DIPAM की प्राप्तियों की तालिका से पता चलता है कि केंद्र को 2026-27 में अब तक विनिवेश से Rs 60,261.85 crore प्राप्त हुए हैं, जिसमें LIC के 6.5% की बिक्री से Rs 31,514.89 crore मिले हैं।",
+    "why_hi": "सरकारी विनिवेश प्राप्तियों में उल्लेखनीय वृद्धि हुई है।",
+    "chips_hi": {
+      "विनिवेश प्राप्तियां": "Rs 60,261.85 crore",
+      "LIC हिस्सेदारी बेची ": "6.5%",
+      "LIC बिक्री से आय": "Rs 31,514.89 crore"
+    }
   },
   {
     "v": 3,
@@ -203,7 +400,7 @@
     "verbatim": false,
     "src_title": "SAT upholds SEBI penalty on Sanjay Jethalal Soni, four others over unanswered summons",
     "src_summary": "The Securities Appellate Tribunal upheld SEBI's Rs 1 lakh penalty each on Sanjay Jethalal Soni and four others, holding they failed to comply with a SEBI summons without reasonable cause.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -235,7 +432,7 @@
     "verbatim": false,
     "src_title": "Borrowed from your own closely held company? Miss P. Sarada (SC, 1997) on why a year-end adjustment does not undo deemed dividend",
     "src_summary": "In Miss P. Sarada (1997) the Supreme Court held Rs 93,027 drawn from a closely held company was deemed dividend on the date paid, so a year-end credit did not undo it.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -345,46 +542,6 @@
     "src_title": "Claiming a deceased parent's bank deposits in India from abroad: RBI's 2026 claim rules, the Rs 15 lakh threshold and the 15-day settlement clock",
     "src_summary": "From 1 April 2026, RBI rules fix a Rs 15 lakh threshold for heirs' paperwork, a 15-day settlement deadline and five ways to certify a death abroad. What NRI heirs need to know.",
     "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Dezire Loan charged 1% a day on a Rs 28,000 loan, then denied its own WhatsApp number",
-    "summary": "A borrower of the Dezire Loan app, which lends for the RBI-registered NBFC Labhkari Fincap, got Rs 24,696 and was asked for Rs 39,200 after 39 days. The lender's own papers show 1% daily interest, 2% daily 'penal…",
-    "source": "Oquilia",
-    "published": "2026-12-19T08:58:41.535000+00:00",
-    "ago": "6h",
-    "impact": "Negative",
-    "why": "High interest and predatory lending practices reported.",
-    "url": "https://www.oquilia.com/news/dezire-loan-labhkari-fincap-1-percent-a-day-recovery-complaint",
-    "chips": {
-      "Loan": "Rs 28,000",
-      "Daily Interest": "1%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Dezire Loan charged 1% a day on a Rs 28,000 loan, then denied its own WhatsApp number",
-    "src_summary": "A borrower of the Dezire Loan app, which lends for the RBI-registered NBFC Labhkari Fincap, got Rs 24,696 and was asked for Rs 39,200 after 39 days. The lender's own papers show 1% daily interest, 2% daily 'penal…",
-    "title_hi": "Dezire Loan ने 28,000 रुपये के लोन पर प्रतिदिन 1% ब्याज लिया, फिर अपना WhatsApp नंबर नकारा",
-    "summary_hi": "RBI-पंजीकृत NBFC Labhkari Fincap के लिए लोन देने वाले Dezire Loan ऐप के एक उधारकर्ता को 24,696 रुपये मिले और 39 दिन बाद 39,200 रुपये मांगे गए। ऋणदाता के अपने कागजात में प्रतिदिन 1% ब्याज और 2% दैनिक जुर्माना दिखाया गया है।",
-    "why_hi": "उच्च ब्याज और शिकारी ऋण देने की प्रथाएं।",
-    "chips_hi": {
-      "लोन": "Rs 28,000",
-      "दैनिक ब्याज": "1%"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   },
   {
@@ -1346,162 +1503,6 @@
       "समझौता राशि": "15 लाख रुपये"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "HDFC SALES",
-    "title": "IRDAI fines HDFC Sales Rs 2 crore over sales records and payments",
-    "summary": "IRDAI has imposed penalties of Rs 2 crore on corporate agent HDFC Sales, finding gaps in its sales records and that it took payments from HDFC Life outside the commission rules.",
-    "source": "Oquilia",
-    "published": "2026-12-18T04:34:53.156000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Penalty imposed for regulatory violations.",
-    "url": "https://www.oquilia.com/news/irdai-fines-hdfc-sales-rs-2-crore-sales-records-hdfc-life-payments",
-    "chips": {
-      "Fine": "Rs 2 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRDAI fines HDFC Sales Rs 2 crore over sales records and payments from HDFC Life",
-    "src_summary": "IRDAI has imposed penalties of Rs 2 crore on corporate agent HDFC Sales, finding gaps in its sales records and that it took payments from HDFC Life outside the commission rules.",
-    "title_hi": "IRDAI ने HDFC Sales पर बिक्री रिकॉर्ड और भुगतानों को लेकर 2 करोड़ रुपये का जुर्माना लगाया",
-    "summary_hi": "IRDAI ने कॉर्पोरेट एजेंट HDFC Sales पर 2 करोड़ रुपये का जुर्माना लगाया है, जिसमें उसके बिक्री रिकॉर्ड में कमियां पाई गईं और उसने कमीशन नियमों के बाहर HDFC Life से भुगतान लिया।",
-    "why_hi": "नियामक उल्लंघनों के लिए जुर्माना लगाया गया।",
-    "chips_hi": {
-      "जुर्माना": "2 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "IRDAI fines IndiaFirst Life Rs 1 crore over backdated policies",
-    "summary": "IRDAI has imposed a penalty of Rs 1 crore on India First Life Insurance Company, finding that it backdated policies without a basis in its Board-approved underwriting policy.",
-    "source": "Oquilia",
-    "published": "2026-12-18T04:34:21.844000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Regulatory penalty impacts financial health negatively.",
-    "url": "https://www.oquilia.com/news/irdai-fines-indiafirst-life-rs-1-crore-backdated-policies",
-    "chips": {
-      "Penalty": "Rs 1 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRDAI fines IndiaFirst Life Rs 1 crore over backdated policies and underwriting lapses",
-    "src_summary": "IRDAI has imposed a penalty of Rs 1 crore on India First Life Insurance Company, finding that it backdated policies without a basis in its Board-approved underwriting policy.",
-    "title_hi": "IRDAI ने backdated policies के लिए IndiaFirst Life पर 1 करोड़ रुपये का जुर्माना लगाया",
-    "summary_hi": "IRDAI ने India First Life Insurance Company पर 1 करोड़ रुपये का जुर्माना लगाया है, यह पाते हुए कि उसने Board-approved underwriting policy में किसी आधार के बिना policies को backdate किया।",
-    "why_hi": "नियामक जुर्माने से वित्तीय सेहत पर असर।",
-    "chips_hi": {
-      "जुर्माना": "Rs 1 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "MARKETS",
-    "title": "Sagar Defence files RHP for Rs 3,409.5 crore IPO opening December 22",
-    "summary": "Sagar Defence Engineering's RHP with SEBI sets out a Rs 1,200 crore fresh issue and Rs 2,209.5 crore offer for sale, with bidding from December 22 to 24.",
-    "source": "Oquilia",
-    "published": "2026-12-18T04:22:42.142000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "IPO details filed, fundamental impact unclear.",
-    "url": "https://www.oquilia.com/news/sagar-defence-engineering-rhp-ipo-december-2026",
-    "chips": {
-      "IPO size": "Rs 3,409.5 crore",
-      "Fresh issue": "Rs 1,200 crore",
-      "Offer for sale": "Rs 2,209.5 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Sagar Defence files RHP for Rs 3,409.5 crore IPO opening December 22",
-    "src_summary": "Sagar Defence Engineering's RHP with SEBI sets out a Rs 1,200 crore fresh issue and Rs 2,209.5 crore offer for sale, with bidding from December 22 to 24.",
-    "title_hi": "Sagar Defence ने 22 दिसंबर को खुलने वाले 3,409.5 करोड़ रुपये के IPO के लिए RHP दाखिल किया",
-    "summary_hi": "Sagar Defence Engineering के SEBI के साथ RHP में 1,200 करोड़ रुपये का नया इश्यू और 2,209.5 करोड़ रुपये की बिक्री के लिए पेशकश (OFS) शामिल है, जिसकी बोली 22 से 24 दिसंबर तक होगी।",
-    "why_hi": "IPO विवरण दाखिल, बुनियादी प्रभाव स्पष्ट नहीं।",
-    "chips_hi": {
-      "IPO का आकार": "Rs 3,409.5 crore",
-      "नया इश्यू": "Rs 1,200 crore",
-      "बिक्री के लिए पेशकश": "Rs 2,209.5 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "MARKOLINES",
-    "title": "Markolines Pavement Technologies independent director Rahul Ramkrishna Modak resigns",
-    "summary": "Rahul Ramkrishna Modak, an independent director of Markolines Pavement Technologies, resigned with effect from 17 December 2026, the company said in a filing with the NSE.",
-    "source": "Oquilia",
-    "published": "2026-12-18T03:47:13.603000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Routine board resignation without business impact.",
-    "url": "https://www.oquilia.com/news/markolines-pavement-technologies-director-rahul-ramkrishna-modak-resigns",
-    "chips": {
-      "Date": "17 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Markolines Pavement Technologies independent director Rahul Ramkrishna Modak resigns",
-    "src_summary": "Rahul Ramkrishna Modak, an independent director of Markolines Pavement Technologies, resigned with effect from 17 December 2026, the company said in a filing with the NSE.",
-    "hi_tries": 0,
-    "title_hi": "Markolines Pavement Technologies के स्वतंत्र निदेशक Rahul Ramkrishna Modak ने दिया इस्तीफा",
-    "summary_hi": "Markolines Pavement Technologies के स्वतंत्र निदेशक Rahul Ramkrishna Modak ने 17 December 2026 से प्रभावी इस्तीफा दे दिया है, कंपनी ने NSE को दी गई एक फाइलिंग में यह जानकारी दी।",
-    "why_hi": "व्यापारिक प्रभाव के बिना नियमित बोर्ड इस्तीफा।",
-    "chips_hi": {
-      "तारीख": "17 December 2026"
-    },
     "hi_ver": 2
   }
 ]
