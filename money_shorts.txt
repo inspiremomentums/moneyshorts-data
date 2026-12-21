@@ -1,6 +1,368 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "ZYDUS",
+    "title": "Zydus Lifesciences to buy Hospira stake in oncology JV for USD 1",
+    "summary": "Zydus Lifesciences said in a filing with the National Stock Exchange that it will buy Hospira's 50% stake in Zydus Hospira Oncology for USD 1, making the joint venture a wholly owned subsidiary.",
+    "source": "Oquilia",
+    "published": "2026-12-21T13:46:32.948000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Nominal acquisition value of USD 1.",
+    "url": "https://www.oquilia.com/news/zydus-lifesciences-buys-hospira-stake-oncology-jv-usd-1",
+    "chips": {
+      "Stake": "50%",
+      "Price": "USD 1"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Zydus Lifesciences to buy Hospira's 50% stake in flood-hit oncology JV for USD 1",
+    "src_summary": "Zydus Lifesciences said in a filing with the National Stock Exchange that it will buy Hospira's 50% stake in Zydus Hospira Oncology for USD 1, making the joint venture a wholly owned subsidiary.",
+    "title_hi": "Zydus Lifesciences oncology JV में Hospira की हिस्सेदारी USD 1 में खरीदेगी",
+    "summary_hi": "Zydus Lifesciences ने National Stock Exchange को दी गई जानकारी में कहा कि वह Zydus Hospira Oncology में Hospira की 50% हिस्सेदारी USD 1 में खरीदेगी, जिससे यह संयुक्त उद्यम पूरी तरह स्वामित्व वाली सहायक कंपनी बन जाएगी।",
+    "why_hi": "नाममात्र अधिग्रहण मूल्य",
+    "chips_hi": {
+      "हिस्सेदारी": "50%",
+      "कीमत": "USD 1"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SILVER MINE SILK",
+    "title": "NCLT Chennai admits Silver Mine Silk Processors into insolvency",
+    "summary": "The NCLT Chennai bench admitted Silver Mine Silk Processors into insolvency on 15 December 2026 on the company's own application, finding it in default on debts of more than Rs 1 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-21T13:37:47.207000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency over debt default.",
+    "url": "https://www.oquilia.com/news/nclt-chennai-admits-silver-mine-silk-processors-insolvency-own-plea",
+    "chips": {
+      "Default Debt": "Rs 1 crore",
+      "Date": "15 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Chennai admits Udumalpet's Silver Mine Silk Processors into insolvency on own plea",
+    "src_summary": "The NCLT Chennai bench admitted Silver Mine Silk Processors into insolvency on 15 December 2026 on the company's own application, finding it in default on debts of more than Rs 1 crore.",
+    "title_hi": "NCLT चेन्नई ने Silver Mine Silk Processors को दिवालियापन में स्वीकार किया",
+    "summary_hi": "NCLT चेन्नई बेंच ने 15 December 2026 को Silver Mine Silk Processors के अपने आवेदन पर उसे दिवालियापन में स्वीकार कर लिया, क्योंकि कंपनी 1 करोड़ रुपये से अधिक के कर्ज के डिफ़ॉल्ट में पाई गई।",
+    "why_hi": "कर्ज डिफ़ॉल्ट पर कंपनी दिवालिया घोषित।",
+    "chips_hi": {
+      "डिफ़ॉल्ट कर्ज": "Rs 1 crore",
+      "तारीख": "15 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "JSB CEMENT LLP",
+    "title": "NCLT Guwahati admits JSB Cement LLP into insolvency over guarantee claim",
+    "summary": "The NCLT Guwahati bench admitted JSB Cement LLP into insolvency on 15 December 2026, holding that it defaulted as guarantor for J.U.D. Cements' Rs 155 crore debentures.",
+    "source": "Oquilia",
+    "published": "2026-12-21T13:37:10.294000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Insolvency admission pressures company fundamentals.",
+    "url": "https://www.oquilia.com/news/nclt-guwahati-admits-jsb-cement-llp-insolvency-guarantee",
+    "chips": {
+      "Claim": "Rs 196.69 crore",
+      "Debentures": "Rs 155 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Guwahati admits JSB Cement LLP into insolvency over Rs 196.69 crore guarantee claim",
+    "src_summary": "The NCLT Guwahati bench admitted JSB Cement LLP into insolvency on 15 December 2026, holding that it defaulted as guarantor for J.U.D. Cements' Rs 155 crore debentures.",
+    "title_hi": "NCLT गुवाहाटी ने गारंटी दावे पर JSB Cement LLP को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT गुवाहाटी बेंच ने 15 दिसंबर 2026 को JSB Cement LLP को दिवालिया प्रक्रिया में स्वीकार कर लिया, यह मानते हुए कि इसने J.U.D. Cements के 155 करोड़ रुपये के डिबेंचर्स के गारंटर के रूप में चूक की थी।",
+    "why_hi": "दिवालिया प्रक्रिया से कंपनी के फंडामेंटल्स पर दबाव।",
+    "chips_hi": {
+      "दावा": "Rs 196.69 करोड़",
+      "डिबेंचर्स": "Rs 155 करोड़"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "SHREE SWAMI",
+    "title": "Ahmedabad's Shree Swami Enterprise enters insolvency; creditors must claim by 30 December",
+    "summary": "The NCLT Ahmedabad bench has admitted Shree Swami Enterprise Private Limited into insolvency from 16 December 2026, and creditors must file claims by 30 December 2026, per an IBBI notice.",
+    "source": "Oquilia",
+    "published": "2026-12-21T13:36:32.807000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency proceedings",
+    "url": "https://www.oquilia.com/news/shree-swami-enterprise-ahmedabad-insolvency-claims-deadline",
+    "chips": {
+      "Claim deadline": "30 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Ahmedabad's Shree Swami Enterprise enters insolvency; creditors must claim by 30 December",
+    "src_summary": "The NCLT Ahmedabad bench has admitted Shree Swami Enterprise Private Limited into insolvency from 16 December 2026, and creditors must file claims by 30 December 2026, per an IBBI notice.",
+    "title_hi": "Ahmedabad की Shree Swami Enterprise दिवालिया प्रक्रिया में दाखिल, लेनदार 30 December तक करें दावा",
+    "summary_hi": "NCLT Ahmedabad बेंच ने IBBI नोटिस के अनुसार, Shree Swami Enterprise Private Limited को 16 December 2026 से दिवालिया प्रक्रिया में स्वीकार कर लिया है, और लेनदारों को 30 December 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल",
+    "chips_hi": {
+      "दावे की अंतिम तिथि": "30 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Bharat Benefication & Power enters insolvency; claims due by 24 December",
+    "summary": "The NCLT Cuttack bench has admitted Bharat Benefication & Power Private Limited into insolvency from 10 December 2026, and creditors must file claims by 24 December 2026, per an IBBI notice.",
+    "source": "Oquilia",
+    "published": "2026-12-21T13:36:03.874000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/bharat-benefication-power-raigarh-insolvency-claims-deadline",
+    "chips": {
+      "Claim Deadline": "24 December 2026",
+      "Insolvency Date": "10 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Raigarh's Bharat Benefication & Power enters insolvency; claims due by 24 December",
+    "src_summary": "The NCLT Cuttack bench has admitted Bharat Benefication & Power Private Limited into insolvency from 10 December 2026, and creditors must file claims by 24 December 2026, per an IBBI notice.",
+    "title_hi": "Bharat Benefication & Power दिवालिया प्रक्रिया में दाखिल; 24 दिसंबर तक दावे प्रस्तुत करने होंगे",
+    "summary_hi": "NCLT की कटक बेंच ने IBBI के नोटिस के अनुसार, Bharat Benefication & Power Private Limited को 10 दिसंबर 2026 से दिवालिया प्रक्रिया में स्वीकार कर लिया है, और लेनदारों को 24 दिसंबर 2026 तक अपने दावे प्रस्तुत करने होंगे।",
+    "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल।",
+    "chips_hi": {
+      "दावे की अंतिम तिथि": "24 December 2026",
+      "दिवालिया तिथि": "10 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Pune's Niramaya Hospitals enters insolvency; creditors must file claims by 29 December",
+    "summary": "The NCLT Mumbai bench has admitted Niramaya Hospitals Private Limited into insolvency from 15 December 2026, and its creditors must file claims by 29 December 2026, per an IBBI public notice.",
+    "source": "Oquilia",
+    "published": "2026-12-21T13:35:35.206000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/niramaya-hospitals-pune-insolvency-creditors-claims-deadline",
+    "chips": {
+      "Claim deadline": "29 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pune's Niramaya Hospitals enters insolvency; creditors must file claims by 29 December",
+    "src_summary": "The NCLT Mumbai bench has admitted Niramaya Hospitals Private Limited into insolvency from 15 December 2026, and its creditors must file claims by 29 December 2026, per an IBBI public notice.",
+    "title_hi": "Pune के Niramaya Hospitals ने दिवालियापन में प्रवेश किया; लेनदारों को 29 December तक दावे दर्ज करने होंगे",
+    "summary_hi": "NCLT Mumbai बेंच ने IBBI के एक सार्वजनिक नोटिस के अनुसार, Niramaya Hospitals Private Limited को 15 December 2026 से दिवालिया घोषित कर दिया है, और इसके लेनदारों को 29 December 2026 तक अपने दावे दर्ज करने होंगे।",
+    "why_hi": "कंपनी दिवालियापन की कार्यवाही में दाखिल।",
+    "chips_hi": {
+      "दावा समय सीमा": "29 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "FORTUNE'S SPARSH",
+    "title": "NCLT admits Pune's Fortune's Sparsh Healthcare into insolvency on Canara Bank plea",
+    "summary": "The NCLT Mumbai bench admitted Fortune's Sparsh Healthcare into insolvency on 18 December 2026 after it held that the company did not honour a settlement with Canara Bank.",
+    "source": "Oquilia",
+    "published": "2026-12-21T13:35:02.384000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Insolvency admission negatively impacts the company.",
+    "url": "https://www.oquilia.com/news/nclt-admits-fortunes-sparsh-healthcare-insolvency-canara-bank",
+    "chips": {
+      "Date": "18 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Pune's Fortune's Sparsh Healthcare into insolvency on Canara Bank plea",
+    "src_summary": "The NCLT Mumbai bench admitted Fortune's Sparsh Healthcare into insolvency on 18 December 2026 after it held that the company did not honour a settlement with Canara Bank.",
+    "title_hi": "NCLT ने Canara Bank की याचिका पर Pune की Fortune's Sparsh Healthcare को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT मुंबई बेंच ने 18 December 2026 को Fortune's Sparsh Healthcare को दिवालिया प्रक्रिया में स्वीकार किया, क्योंकि यह माना गया कि कंपनी ने Canara Bank के साथ समझौते का सम्मान नहीं किया।",
+    "why_hi": "दिवालिया प्रक्रिया से कंपनी पर नकारात्मक असर",
+    "chips_hi": {
+      "तारीख": "18 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.65% lower at 25,562.55 as PSU banks slide 4.3%",
+    "summary": "The Nifty 50 closed at 25,562.55 on 21 December 2026, down 166.00 points or 0.65%, as 2,028 NSE stocks fell and 769 rose. Nifty PSU Bank lost 4.30%.",
+    "source": "Oquilia",
+    "published": "2026-12-21T13:33:28.184000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Broader market and PSU banks declined.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-21-december-2026",
+    "chips": {
+      "Nifty 50": "25,562.55",
+      "Decline": "0.65%",
+      "PSU Bank": "-4.30%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.65% lower at 25,562.55 as PSU banks slide 4.3%",
+    "src_summary": "The Nifty 50 closed at 25,562.55 on 21 December 2026, down 166.00 points or 0.65%, as 2,028 NSE stocks fell and 769 rose. Nifty PSU Bank lost 4.30%.",
+    "title_hi": "Nifty 50 0.65% की गिरावट के साथ 25,562.55 पर बंद, PSU बैंक 4.3% फिसले",
+    "summary_hi": "Nifty 50 21 दिसंबर 2026 को 166.00 अंक या 0.65% की गिरावट के साथ 25,562.55 पर बंद हुआ, क्योंकि NSE के 2,028 शेयर गिरे और 769 चढ़े। Nifty PSU बैंक में 4.30% की गिरावट आई।",
+    "why_hi": "व्यापक बाजार और PSU बैंकों में गिरावट।",
+    "chips_hi": {
+      "Nifty 50": "25,562.55",
+      "गिरावट": "0.65%",
+      "PSU बैंक": "-4.30%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "SEBI cautions investors against unregulated fractional real estate platforms",
+    "summary": "SEBI said on 21 December 2026 that platforms selling fractional ownership in real estate through shares, units or digital tokens are not regulated by it, and investors have no SEBI recourse.",
+    "source": "Oquilia",
+    "published": "2026-12-21T12:34:24.820000+00:00",
+    "ago": "6h",
+    "impact": "Negative",
+    "why": "Regulatory warning increases risk for fractional platforms.",
+    "url": "https://www.oquilia.com/news/sebi-cautions-investors-unregulated-fractional-real-estate-platforms",
+    "chips": {
+      "Date": "21 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI cautions investors against unregulated fractional real estate platforms",
+    "src_summary": "SEBI said on 21 December 2026 that platforms selling fractional ownership in real estate through shares, units or digital tokens are not regulated by it, and investors have no SEBI recourse.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "MSME ministry sets out new delayed-payment rules as 84,277 cases stay pending",
+    "summary": "The MSME ministry told the Rajya Sabha that the MSMED (Amendment) Act, 2026 sets timelines for payment disputes and penalties for buyers, while 84,277 delayed-payment cases remain pending.",
+    "source": "Oquilia",
+    "published": "2026-12-21T11:35:16.236000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Regulatory update on payment rules for MSMEs.",
+    "url": "https://www.oquilia.com/news/msmed-amendment-act-2026-delayed-payment-rules-pending-cases",
+    "chips": {
+      "Pending cases": "84,277"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "MSME ministry sets out new delayed-payment rules as 84,277 cases stay pending",
+    "src_summary": "The MSME ministry told the Rajya Sabha that the MSMED (Amendment) Act, 2026 sets timelines for payment disputes and penalties for buyers, while 84,277 delayed-payment cases remain pending.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "ORIENTAL",
     "title": "Oriental Insurance was in 5 of 30 consumer commission insurance orders and won none",
@@ -37,7 +399,9 @@
       "आदेश": "5",
       "कुल आदेश": "30",
       "राशि": "Rs 21.97 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -68,7 +432,8 @@
     "verbatim": false,
     "src_title": "RBI's new Kisan Credit Card rules apply to loans from 1 January 2027",
     "src_summary": "The RBI has issued new Kisan Credit Card directions for commercial and small finance banks, covering KCC loans sanctioned from 1 January 2027 through a six-year composite facility.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -106,7 +471,9 @@
     "chips_hi": {
       "डील मूल्य": "Rs 1,481 crore",
       "तक बढ़ाया": "2032"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -146,7 +513,9 @@
       "Nifty 50": "25,728.55",
       "बदलाव": "+0.27%",
       "India VIX": "13.39"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -182,7 +551,9 @@
     "why_hi": "कर नियम सामान्य रूप से लागू होता है।",
     "chips_hi": {
       "VRS छूट": "5 लाख रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -214,7 +585,7 @@
     "verbatim": false,
     "src_title": "Over 70 and finding branch visits hard? RBI rules on doorstep banking, life certificates at any branch and automatic senior-citizen accounts",
     "src_summary": "RBI's 2025 Directions ask banks to offer doorstep cash, draft and life-certificate collection to customers above 70, accept life certificates at any branch and give 25 free cheque leaves a year.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1120,387 +1491,6 @@
     "why_hi": "दिवालिया प्रक्रिया स्वीकार होने से कंपनी पर दबाव।",
     "chips_hi": {
       "घर खरीदार": "105"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.27% higher at 25,728.55 as PSU banks jump 3.13%",
-    "summary": "The Nifty 50 closed at 25,728.55 on 18 December 2026, up 68.30 points or 0.27%, while 1,407 NSE stocks declined against 1,358 that advanced and 38 were unchanged.",
-    "source": "Oquilia",
-    "published": "2026-12-18T13:33:33.340000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Routine market close update",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026",
-    "chips": {
-      "Nifty 50": "25,728.55",
-      "Change": "+0.27%",
-      "PSU banks": "+3.13%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.27% higher at 25,728.55 as PSU banks jump 3.13%",
-    "src_summary": "The Nifty 50 closed at 25,728.55 on 18 December 2026, up 68.30 points or 0.27%, while 1,407 NSE stocks declined against 1,358 that advanced and 38 were unchanged.",
-    "title_hi": "Nifty 50 0.27% की बढ़त के साथ 25,728.55 पर बंद, PSU बैंक 3.13% चढ़े",
-    "summary_hi": "Nifty 50 18 दिसंबर 2026 को 68.30 अंक या 0.27% बढ़कर 25,728.55 पर बंद हुआ, जबकि 1,407 NSE शेयर गिरे और 1,358 चढ़े तथा 38 अपरिवर्तित रहे।",
-    "why_hi": "नियमित बाजार बंद अपडेट",
-    "chips_hi": {
-      "Nifty 50": "25,728.55",
-      "बदलाव": "+0.27%",
-      "PSU बैंक": "+3.13%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SEBI sets common ad code for brokers, advisers and mutual funds from April 2027",
-    "summary": "SEBI says ads by brokers, advisers, research analysts, portfolio managers and mutual funds must carry standard warnings, and celebrity ads need prior approval, from 8 April 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-18T12:35:39.949000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "New regulatory advertising compliance norms introduced.",
-    "url": "https://www.oquilia.com/news/sebi-common-advertisement-code-brokers-advisers-mutual-funds",
-    "chips": {
-      "Date": "8 April 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI sets common ad code for brokers, advisers and mutual funds from April 2027",
-    "src_summary": "SEBI says ads by brokers, advisers, research analysts, portfolio managers and mutual funds must carry standard warnings, and celebrity ads need prior approval, from 8 April 2027.",
-    "hi_tries": 0,
-    "title_hi": "SEBI ने 8 अप्रैल 2027 से ब्रोकर्स, Advisers और म्यूचुअल फंड्स के लिए कॉमन एड कोड तय किया",
-    "summary_hi": "SEBI का कहना है कि ब्रोकर्स, Advisers, रिसर्च एनालिस्ट्स, पोर्टफोलियो मैनेजरों और म्यूचुअल फंड्स के विज्ञापनों में मानक चेतावनियां होनी चाहिए, और सेलिब्रिटी विज्ञापनों को 8 अप्रैल 2027 से पूर्व अनुमोदन की आवश्यकता होगी।",
-    "why_hi": "नए नियामक विज्ञापन अनुपालन मानदंड पेश किए गए।",
-    "chips_hi": {
-      "तारीख": "8 अप्रैल 2027"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "AKG EXIM",
-    "title": "AKG Exim independent director Rakesh Mohan resigns",
-    "summary": "AKG Exim Limited said in a filing with the National Stock Exchange that Rakesh Mohan has resigned as an independent director with effect from 16 December 2026, citing personal reasons.",
-    "source": "Oquilia",
-    "published": "2026-12-18T11:46:07.478000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Director resignation due to personal reasons.",
-    "url": "https://www.oquilia.com/news/akg-exim-independent-director-rakesh-mohan-resigns",
-    "chips": {
-      "Resignation Date": "16 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "AKG Exim independent director Rakesh Mohan resigns, cites personal reasons",
-    "src_summary": "AKG Exim Limited said in a filing with the National Stock Exchange that Rakesh Mohan has resigned as an independent director with effect from 16 December 2026, citing personal reasons.",
-    "title_hi": "AKG Exim के स्वतंत्र निदेशक राकेश मोहन ने दिया इस्तीफा",
-    "summary_hi": "AKG Exim Limited ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि राकेश मोहन ने व्यक्तिगत कारणों का हवाला देते हुए 16 दिसंबर 2026 से स्वतंत्र निदेशक के पद से इस्तीफा दे दिया है।",
-    "why_hi": "व्यक्तिगत कारणों से निदेशक का इस्तीफा।",
-    "chips_hi": {
-      "इस्तीफे की तारीख": "16 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Finance Ministry releases India's Climate Finance Taxonomy framework for lenders and investors",
-    "summary": "The Department of Economic Affairs released the Framework of India's Climate Finance Taxonomy on 17 December 2026, a voluntary guide to which activities count as climate-aligned for finance.",
-    "source": "Oquilia",
-    "published": "2026-12-18T11:36:56.841000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Voluntary framework for climate finance guidance.",
-    "url": "https://www.oquilia.com/news/finance-ministry-releases-india-climate-finance-taxonomy-framework",
-    "chips": {
-      "Date": "17 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Finance Ministry releases India's Climate Finance Taxonomy framework for lenders and investors",
-    "src_summary": "The Department of Economic Affairs released the Framework of India's Climate Finance Taxonomy on 17 December 2026, a voluntary guide to which activities count as climate-aligned for finance.",
-    "title_hi": "Finance Ministry ने lenders और investors के लिए India's Climate Finance Taxonomy framework जारी किया",
-    "summary_hi": "Department of Economic Affairs ने 17 December 2026 को India's Climate Finance Taxonomy का Framework जारी किया, जो यह तय करने के लिए एक voluntary guide है कि कौन सी गतिविधियां finance के लिए climate-aligned मानी जाती हैं।",
-    "why_hi": "Climate finance के लिए voluntary guideline।",
-    "chips_hi": {
-      "तारीख": "17 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Claiming maintenance from your children at 60-plus: rules on tribunal, deadline, cap and lawyers",
-    "summary": "Under the Senior Citizens Act, 2007, parents can claim up to Rs 10,000 a month from adult children before a Maintenance Tribunal that must decide in 90 days, with no lawyers allowed.",
-    "source": "Oquilia",
-    "published": "2026-12-18T10:33:02.106000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Regulatory details for senior citizen maintenance claims.",
-    "url": "https://www.oquilia.com/news/oquilia-research-claim-maintenance-from-children-senior-citizens-act-tribunal-90-days-no-lawyers",
-    "chips": {
-      "Age limit": "60-plus",
-      "Cap": "Rs 10,000",
-      "Deadline": "90 days"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Claiming maintenance from your children at 60-plus: the Senior Citizens Act tribunal, 90-day deadline, Rs 10,000 cap and no-lawyer rule",
-    "src_summary": "Under the Senior Citizens Act, 2007, parents can claim up to Rs 10,000 a month from adult children before a Maintenance Tribunal that must decide in 90 days, with no lawyers allowed.",
-    "title_hi": "60 साल से अधिक उम्र के बच्चों से भरण-पोषण का दावा: ट्रिब्यूनल, समय सीमा, सीमा और वकीलों पर नियम",
-    "summary_hi": "सीनियर सिटीजन्स एक्ट, 2007 के तहत माता-पिता वयस्क बच्चों से प्रति माह 10,000 रुपये तक का दावा एक मेंटेनेंस ट्रिब्यूनल के समक्ष कर सकते हैं जिसे 90 दिनों में फैसला करना होगा, जिसमें वकीलों की अनुमति नहीं है।",
-    "why_hi": "वरिष्ठ नागरिक भरण-पोषण दावों के लिए नियामक विवरण।",
-    "chips_hi": {
-      "आयु सीमा": "60-plus",
-      "सीमा": "Rs 10,000",
-      "समय सीमा": "90 days"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "When an NRI depositor dies: how much interest heirs get on FCNR(B) and NRE fixed deposits, and why resident claimants are paid in rupees",
-    "summary": "RBI's 2025 deposit Directions set five interest rules for a deceased NRI's FCNR(B) deposit and one for NRE deposits: no pre-payment penalty, and resident heirs are paid in rupees from maturity.",
-    "source": "Oquilia",
-    "published": "2026-12-18T09:04:50.037000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Regulatory guidelines for deceased NRI deposits.",
-    "url": "https://www.oquilia.com/news/oquilia-research-deceased-nri-fcnr-nre-deposit-interest-to-heirs-rbi-2025-directions",
-    "chips": {
-      "Year": "2025"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "When an NRI depositor dies: how much interest heirs get on FCNR(B) and NRE fixed deposits, and why resident claimants are paid in rupees",
-    "src_summary": "RBI's 2025 deposit Directions set five interest rules for a deceased NRI's FCNR(B) deposit and one for NRE deposits: no pre-payment penalty, and resident heirs are paid in rupees from maturity.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "WARDWIZ INDIA",
-    "title": "NCLT Mumbai admits Wardwiz India Solutions into insolvency; claims due 22 December",
-    "summary": "The NCLT's Mumbai bench has admitted Pune-registered Wardwiz India Solutions into the insolvency resolution process. Creditors must file claims with the interim resolution professional by 22 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-18T08:38:02.446000+00:00",
-    "ago": "7h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency resolution process.",
-    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-wardwiz-india-solutions-insolvency-claims",
-    "chips": {
-      "Deadline": "22 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Mumbai admits Wardwiz India Solutions into insolvency; claims due 22 December",
-    "src_summary": "The NCLT's Mumbai bench has admitted Pune-registered Wardwiz India Solutions into the insolvency resolution process. Creditors must file claims with the interim resolution professional by 22 December 2026.",
-    "title_hi": "NCLT मुंबई ने Wardwiz India Solutions को दिवालियापन में स्वीकार किया; दावे 22 दिसंबर तक",
-    "summary_hi": "NCLT की मुंबई पीठ ने पुणे-पंजीकृत Wardwiz India Solutions को दिवालिया समाधान प्रक्रिया में स्वीकार कर लिया है। लेनदारों को 22 दिसंबर 2026 तक अंतरिम समाधान पेशेवर के पास दावे दर्ज कराने होंगे।",
-    "why_hi": "कंपनी दिवालिया समाधान प्रक्रिया में शामिल।",
-    "chips_hi": {
-      "अंतिम तिथि": "22 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "GABRIEL INDIA",
-    "title": "Gabriel India completes Rs 40 crore second tranche in Faurecia Anand Seating JV",
-    "summary": "Gabriel India said in an NSE filing that it completed a Rs 40 crore second tranche in joint venture Faurecia Anand Seating India on 17 December 2026, taking its stake to 50% less one share.",
-    "source": "Oquilia",
-    "published": "2026-12-18T07:46:39.799000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Increases JV stake as previously planned.",
-    "url": "https://www.oquilia.com/news/gabriel-india-completes-second-tranche-faurecia-anand-seating-jv",
-    "chips": {
-      "Tranche Amount": "Rs 40 crore",
-      "Date": "17 December 2026",
-      "Stake": "50% less one share"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Gabriel India completes Rs 40 crore second tranche in Faurecia Anand Seating JV",
-    "src_summary": "Gabriel India said in an NSE filing that it completed a Rs 40 crore second tranche in joint venture Faurecia Anand Seating India on 17 December 2026, taking its stake to 50% less one share.",
-    "title_hi": "Gabriel India ने Faurecia Anand Seating JV में 40 करोड़ रुपये की दूसरी किस्त पूरी की",
-    "summary_hi": "Gabriel India ने NSE फाइलिंग में कहा कि उसने 17 दिसंबर 2026 को संयुक्त उद्यम Faurecia Anand Seating India में 40 करोड़ रुपये की दूसरी किस्त पूरी कर ली है, जिससे उसकी हिस्सेदारी 50% से एक शेयर कम हो गई है।",
-    "why_hi": "पूर्व नियोजित अनुसार JV हिस्सेदारी बढ़ाई।",
-    "chips_hi": {
-      "किस्त राशि": "Rs 40 crore",
-      "तारीख": "17 December 2026",
-      "हिस्सेदारी": "50% less one share"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "India and EU sign free trade agreement covering over 99% of India's exports by value",
-    "summary": "India and the European Union signed their free trade agreement on 16 December 2026, the government said, giving preferential access to over 99% of India's exports to the EU by trade value.",
-    "source": "Oquilia",
-    "published": "2026-12-18T06:16:43.030000+00:00",
-    "ago": "35m",
-    "impact": "Positive",
-    "why": "Boosts exports and trade relations with EU.",
-    "url": "https://www.oquilia.com/news/india-eu-sign-free-trade-agreement-99-percent-exports",
-    "chips": {
-      "Exports covered": ">99%",
-      "Date": "16 Dec 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "India and EU sign free trade agreement covering over 99% of India's exports by value",
-    "src_summary": "India and the European Union signed their free trade agreement on 16 December 2026, the government said, giving preferential access to over 99% of India's exports to the EU by trade value.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "STAKEBOAT",
-    "title": "SEBI settles Stakeboat Capital Trust II case",
-    "summary": "SEBI settled alleged AIF rule violations by Stakeboat Capital Trust II, its manager and four key persons, including Chandrasekar Kandasamy, for Rs 15 lakh, without admission or denial of findings.",
-    "source": "Oquilia",
-    "published": "2026-12-18T05:51:15.472000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Routine regulatory settlement with no fundamental impact.",
-    "url": "https://www.oquilia.com/news/sebi-settles-stakeboat-capital-trust-ii-chandrasekar-kandasamy-aif-case",
-    "chips": {
-      "Settlement": "Rs 15 lakh"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI settles Stakeboat Capital Trust II case; Chandrasekar Kandasamy among applicants",
-    "src_summary": "SEBI settled alleged AIF rule violations by Stakeboat Capital Trust II, its manager and four key persons, including Chandrasekar Kandasamy, for Rs 15 lakh, without admission or denial of findings.",
-    "title_hi": "SEBI ने Stakeboat Capital Trust II मामले को सुलझाया",
-    "summary_hi": "SEBI ने Stakeboat Capital Trust II, उसके प्रबंधक और Chandrasekar Kandasamy सहित चार प्रमुख व्यक्तियों द्वारा कथित AIF नियमों के उल्लंघन के मामले को निष्कर्षों को स्वीकार या अस्वीकार किए बिना 15 लाख रुपये में सुलझा लिया।",
-    "why_hi": "मामले का नियमित नियामक निपटान।",
-    "chips_hi": {
-      "समझौता राशि": "15 लाख रुपये"
     },
     "hi_tries": 0,
     "hi_ver": 2
