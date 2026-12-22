@@ -1,6 +1,374 @@
 [
   {
     "v": 3,
+    "cat": "IPO",
+    "tk": "MARKETS",
+    "title": "SEBI halves minimum SME IPO application to Rs 1 lakh, allows one-share trading lots",
+    "summary": "SEBI's board on 22 December 2026 cut the minimum SME IPO application from Rs 2 lakh to Rs 1 lakh, set one-share trading lots and made monitoring agencies compulsory for all issues.",
+    "source": "Oquilia",
+    "published": "2026-12-22T15:35:57.782000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Regulatory changes for SME IPOs.",
+    "url": "https://www.oquilia.com/news/sebi-halves-minimum-sme-ipo-application-one-share-trading-lot",
+    "chips": {
+      "New Application": "Rs 1 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI halves minimum SME IPO application to Rs 1 lakh, allows one-share trading lots",
+    "src_summary": "SEBI's board on 22 December 2026 cut the minimum SME IPO application from Rs 2 lakh to Rs 1 lakh, set one-share trading lots and made monitoring agencies compulsory for all issues.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "SAHARA",
+    "title": "Sahara refund portal has paid Rs 10,658.98 crore to 49,38,795 depositors: ministry",
+    "summary": "The Ministry of Cooperation told the Lok Sabha that Rs 10,658.98 crore had been paid to 49,38,795 depositors of four Sahara cooperative societies as on 16 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-22T15:35:19.883000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Routine government data release on refunds.",
+    "url": "https://www.oquilia.com/news/sahara-refund-portal-pays-rs-10658-crore-to-depositors",
+    "chips": {
+      "Refund Amount": "Rs 10,658.98 crore",
+      "Depositors": "49,38,795"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sahara refund portal has paid Rs 10,658.98 crore to 49,38,795 depositors: ministry",
+    "src_summary": "The Ministry of Cooperation told the Lok Sabha that Rs 10,658.98 crore had been paid to 49,38,795 depositors of four Sahara cooperative societies as on 16 December 2026.",
+    "hi_tries": 1,
+    "title_hi": "सहारा रिफंड पोर्टल ने 49,38,795 जमाकर्ताओं को 10,658.98 करोड़ रुपये का भुगतान किया है: मंत्रालय",
+    "summary_hi": "सहकारिता मंत्रालय ने लोकसभा को बताया कि 16 दिसंबर 2026 तक चार सहारा सहकारी समितियों के 49,38,795 जमाकर्ताओं को 10,658.98 करोड़ रुपये का भुगतान किया जा चुका है।",
+    "why_hi": "रिफंड पर नियमित सरकारी डेटा जारी करना।",
+    "chips_hi": {
+      "रिफंड राशि": "10,658.98 करोड़ रुपय",
+      "जमाकर्ता": "49,38,795"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "NCLT admits News Line Publications into insolvency over Rs 5.09 crore loan default",
+    "summary": "The NCLT New Delhi bench on 17 December 2026 admitted News Line Publications Private Limited into insolvency on a lender's petition alleging a default of Rs 5.09 crore on inter-corporate loans.",
+    "source": "Oquilia",
+    "published": "2026-12-22T13:39:32.982000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Insolvency admission indicates severe financial distress.",
+    "url": "https://www.oquilia.com/news/nclt-admits-news-line-publications-insolvency",
+    "chips": {
+      "Default": "Rs 5.09 crore",
+      "Date": "17 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits News Line Publications into insolvency over Rs 5.09 crore loan default",
+    "src_summary": "The NCLT New Delhi bench on 17 December 2026 admitted News Line Publications Private Limited into insolvency on a lender's petition alleging a default of Rs 5.09 crore on inter-corporate loans.",
+    "title_hi": "NCLT ने 5.09 करोड़ रुपये के लोन डिफॉल्ट पर News Line Publications को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की नई दिल्ली बेंच ने 17 December 2026 को इंटर-कॉर्पोरेट लोन पर 5.09 करोड़ रुपये के डिफॉल्ट के आरोप वाली एक ऋणदाता की याचिका पर News Line Publications Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया।",
+    "why_hi": "दिवालिया प्रक्रिया गंभीर वित्तीय संकट दर्शाती है।",
+    "chips_hi": {
+      "डिफॉल्ट": "Rs 5.09 करोड़",
+      "दिनांक": "17 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "ADHIRAJ",
+    "title": "NCLT admits Adhiraj Constructions into insolvency over Rs 12.79 crore unpaid dues",
+    "summary": "The NCLT Mumbai bench on 18 December 2026 admitted Adhiraj Constructions Pvt Ltd into insolvency on a contractor's petition over Rs 12.79 crore of dues that, the tribunal held, the company had acknowledged.",
+    "source": "Oquilia",
+    "published": "2026-12-22T13:39:24.234000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Insolvency admission indicates severe financial distress.",
+    "url": "https://www.oquilia.com/news/nclt-admits-adhiraj-constructions-insolvency",
+    "chips": {
+      "Unpaid Dues": "Rs 12.79 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Adhiraj Constructions into insolvency over Rs 12.79 crore unpaid dues",
+    "src_summary": "The NCLT Mumbai bench on 18 December 2026 admitted Adhiraj Constructions Pvt Ltd into insolvency on a contractor's petition over Rs 12.79 crore of dues that, the tribunal held, the company had acknowledged.",
+    "hi_tries": 1,
+    "title_hi": "NCLT ने 12.79 करोड़ रुपये के बकाया भुगतान न होने पर Adhiraj Constructions को दिवालिया प्रक्रिया में शामिल किया",
+    "summary_hi": "NCLT की मुंबई बेंच ने 18 December 2026 को एक ठेकेदार की याचिका पर Adhiraj Constructions Pvt Ltd को 12.79 करोड़ रुपये के बकाया के मामले में दिवालिया प्रक्रिया में शामिल किया, जिसे ट्रिब्यूनल के अनुसार कंपनी ने स्वीकार किया था।",
+    "why_hi": "दिवालिया प्रक्रिया में शामिल होना गंभीर वित्तीय संकट को दर्शाता है।",
+    "chips_hi": {
+      "बकाया राशि": "12.79 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.38% lower at 25,465.20 as smallcaps slide 1.15%",
+    "summary": "The Nifty 50 closed at 25,465.20 on 22 December 2026, down 97.35 points or 0.38%, while 2,108 NSE stocks declined against 683 that advanced and 28 unchanged.",
+    "source": "Oquilia",
+    "published": "2026-12-22T13:33:21.847000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Market indices close lower amid broad decline.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-22-december-2026",
+    "chips": {
+      "Nifty 50": "25,465.20",
+      "Decline": "0.38%",
+      "Smallcaps slide": "1.15%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": true,
+    "src_title": "Nifty 50 ends 0.38% lower at 25,465.20 as smallcaps slide 1.15%",
+    "src_summary": "The Nifty 50 closed at 25,465.20 on 22 December 2026, down 97.35 points or 0.38%, while 2,108 NSE stocks declined against 683 that advanced and 28 unchanged.",
+    "title_hi": "Nifty 50 सूचकांक 0.38% गिरकर 25,465.20 पर बंद हुआ क्योंकि स्मॉलकैप में 1.15% की गिरावट आई",
+    "summary_hi": "Nifty 50, 22 दिसंबर 2026 को 25,465.20 पर बंद हुआ, जो 97.35 अंक या 0.38% नीचे था, जबकि NSE के 2,108 शेयर गिरे और 683 चढ़े तथा 28 अपरिवर्तित रहे।",
+    "why_hi": "बाजार सूचकांक में व्यापक गिरावट के साथ बंद।",
+    "chips_hi": {
+      "Nifty 50": "25,465.20",
+      "गिरावट": "0.38%",
+      "स्मॉलकैप गिरावट": "1.15%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Green Ocean Shipping enters insolvency, NCLT Chennai sets 26 December claims deadline",
+    "summary": "The NCLT Chennai Bench admitted Green Ocean Shipping Private Limited into insolvency on 11 December 2026, according to an IBBI public announcement. Creditors must file claims by 26 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-22T12:37:19.664000+00:00",
+    "ago": "4h",
+    "impact": "Negative",
+    "why": "Company faces insolvency proceedings and creditor claims.",
+    "url": "https://www.oquilia.com/news/green-ocean-shipping-insolvency-nclt-chennai-claims-deadline",
+    "chips": {
+      "Deadline": "26 December 2026",
+      "Admission Date": "11 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Green Ocean Shipping enters insolvency, NCLT Chennai sets 26 December claims deadline",
+    "src_summary": "The NCLT Chennai Bench admitted Green Ocean Shipping Private Limited into insolvency on 11 December 2026, according to an IBBI public announcement. Creditors must file claims by 26 December 2026.",
+    "title_hi": "Green Ocean Shipping दिवालिया प्रक्रिया में दाखिल, NCLT चेन्नई ने तय की समय सीमा",
+    "summary_hi": "IBBI की सार्वजनिक घोषणा के अनुसार, NCLT चेन्नई बेंच ने 11 December 2026 को Green Ocean Shipping Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया। लेनदारों को 26 December 2026 तक दावे दाखिल करने होंगे।",
+    "why_hi": "कंपनी दिवालिया प्रक्रिया और लेनदारों के दावों का सामना कर रही है।",
+    "chips_hi": {
+      "अंतिम तिथि": "26 December 2026",
+      "स्वीकृति तिथि": "11 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "SMC GLOBAL",
+    "title": "SEBI fines broker SMC Global Securities Rs 3 lakh over sub-broker oversight lapses",
+    "summary": "SEBI imposed a Rs 3 lakh penalty on SMC Global Securities on 22 December 2026, finding it did not inspect authorised persons as required and that its client records did not match exchange data.",
+    "source": "Oquilia",
+    "published": "2026-12-22T12:36:39.606000+00:00",
+    "ago": "4h",
+    "impact": "Negative",
+    "why": "Penalty imposed for regulatory lapses.",
+    "url": "https://www.oquilia.com/news/sebi-fines-smc-global-securities-rs-3-lakh-authorised-person-oversight",
+    "chips": {
+      "Fine": "Rs 3 lakh",
+      "Date": "22 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI fines broker SMC Global Securities Rs 3 lakh over sub-broker oversight lapses",
+    "src_summary": "SEBI imposed a Rs 3 lakh penalty on SMC Global Securities on 22 December 2026, finding it did not inspect authorised persons as required and that its client records did not match exchange data.",
+    "title_hi": "SEBI ने सब-ब्रोकर देखरेख में चूक पर ब्रोकर SMC Global Securities पर 3 लाख रुपये का जुर्माना लगाया",
+    "summary_hi": "SEBI ने 22 December 2026 को SMC Global Securities पर 3 लाख रुपये का जुर्माना लगाया, यह पाते हुए कि उसने आवश्यकतानुसार अधिकृत व्यक्तियों का निरीक्षण नहीं किया और उसके ग्राहक रिकॉर्ड एक्सचेंज डेटा से मेल नहीं खाते थे।",
+    "why_hi": "नियामक चूकों के लिए जुर्माना लगाया गया।",
+    "chips_hi": {
+      "जुर्माना": "Rs 3 lakh",
+      "तारीख": "22 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "WILLIAMSON MAGOR",
+    "title": "Williamson Magor independent director Lyla Cherian and director Lakshman Singh resign",
+    "summary": "Williamson Magor & Co. said in a filing that Lyla Cherian, an independent director, and Lakshman Singh, a non-independent director, resigned with effect from 22 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-22T11:46:57.751000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Routine board changes do not impact fundamentals.",
+    "url": "https://www.oquilia.com/news/williamson-magor-independent-director-lyla-cherian-lakshman-singh-resign",
+    "chips": {
+      "Resignation Date": "22 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Williamson Magor independent director Lyla Cherian and director Lakshman Singh resign",
+    "src_summary": "Williamson Magor & Co. said in a filing that Lyla Cherian, an independent director, and Lakshman Singh, a non-independent director, resigned with effect from 22 December 2026.",
+    "hi_tries": 1,
+    "title_hi": "Williamson Magor की स्वतंत्र निदेशक Lyla Cherian और निदेशक Lakshman Singh ने इस्तीफा दिया",
+    "summary_hi": "Williamson Magor & Co. ने एक फाइलिंग में कहा कि स्वतंत्र निदेशक Lyla Cherian और गैर-स्वतंत्र निदेशक Lakshman Singh ने 22 दिसंबर 2026 से प्रभावी इस्तीफा दे दिया है।",
+    "why_hi": "नियमित बोर्ड बदलाव बुनियादी बातों को प्रभावित नहीं करते हैं।",
+    "chips_hi": {
+      "इस्तीफे की तारीख": "22 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "VEDANTA",
+    "title": "Vedanta Aluminium Metal board approves Rs 3,400 crore buyback at Rs 425 a share",
+    "summary": "Vedanta Aluminium Metal's board on 22 December 2026 approved buying back up to 8 crore shares at Rs 425 each through a tender offer, with 29 December 2026 as the record date.",
+    "source": "Oquilia",
+    "published": "2026-12-22T11:46:17.389000+00:00",
+    "ago": "5h",
+    "impact": "Positive",
+    "why": "Share buyback at premium price enhances value.",
+    "url": "https://www.oquilia.com/news/vedanta-aluminium-metal-board-approves-rs-3400-crore-buyback",
+    "chips": {
+      "Buyback Size": "Rs 3,400 crore",
+      "Price": "Rs 425"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Vedanta Aluminium Metal board approves Rs 3,400 crore buyback at Rs 425 a share",
+    "src_summary": "Vedanta Aluminium Metal's board on 22 December 2026 approved buying back up to 8 crore shares at Rs 425 each through a tender offer, with 29 December 2026 as the record date.",
+    "title_hi": "Vedanta Aluminium Metal board ने Rs 425 प्रति शेयर पर Rs 3,400 करोड़ के बायबैक को दी मंजूरी",
+    "summary_hi": "Vedanta Aluminium Metal के बोर्ड ने 22 December 2026 को tender offer के जरिए 29 December 2026 की record date के साथ, Rs 425 प्रति मूल्य पर 8 करोड़ शेयर तक खरीदने को मंजूरी दी।",
+    "why_hi": "शेयर बायबैक से वैल्यू बढ़ेगी।",
+    "chips_hi": {
+      "बायबैक साइज़": "Rs 3,400 करोड़",
+      "कीमत": "Rs 425"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "CAG finds Rs 33,463.77 crore revenue arrears in Uttar Pradesh, flags GST lapses",
+    "summary": "The CAG found Uttar Pradesh's revenue arrears stood at Rs 33,463.77 crore on 31 March 2024 and put the financial impact of its revenue audit findings at Rs 4,062.80 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-22T11:36:32.313000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Audit findings highlight state revenue arrears and lapses.",
+    "url": "https://www.oquilia.com/news/cag-uttar-pradesh-revenue-arrears-gst-audit-report",
+    "chips": {
+      "Revenue arrears": "Rs 33,463.77 cr",
+      "Audit impact": "Rs 4,062.80 cr"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "CAG finds Rs 33,463.77 crore revenue arrears in Uttar Pradesh, flags GST lapses",
+    "src_summary": "The CAG found Uttar Pradesh's revenue arrears stood at Rs 33,463.77 crore on 31 March 2024 and put the financial impact of its revenue audit findings at Rs 4,062.80 crore.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
     "cat": "Companies",
     "tk": "COMPANIES",
     "title": "Real estate firms were 10 of 47 insolvency admissions in a month; median claim Rs 8.89 crore",
@@ -35,7 +403,9 @@
     "chips_hi": {
       "दिवाला प्रवेश": "10 of 47",
       "औसत दावा": "Rs 8.89 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -67,14 +437,15 @@
     "verbatim": false,
     "src_title": "Supreet Chemicals opens Rs 400 crore IPO, all fresh issue, bids till Dec 24",
     "src_summary": "Vapi-based Supreet Chemicals opened its Rs 400 crore IPO on December 22, a pure fresh issue per its RHP, with Rs 272.5 crore earmarked for a new plant. Bidding closes December 24.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Supreet Chemicals ने 400 करोड़ रुपये का IPO खोला, 24 दिसंबर तक करें आवेदन",
     "summary_hi": "वापी स्थित Supreet Chemicals ने 22 दिसंबर को अपना 400 करोड़ रुपये का IPO खोला, जो RHP के अनुसार पूरी तरह से फ्रेश इश्यू है, जिसमें 272.5 करोड़ रुपये नए प्लांट के लिए निर्धारित हैं। बोलियाँ 24 दिसंबर को बंद होंगी।",
     "why_hi": "नए प्लांट के जरिए विकास के लिए पूंजी जुटाना।",
     "chips_hi": {
       "IPO साइज़": "400 करोड़ रुपये",
       "प्लांट फंड": "272.5 करोड़ रुपये"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -112,7 +483,9 @@
     "chips_hi": {
       "Nifty 50": "25,562.55",
       "गिरावट": "0.65%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -148,7 +521,9 @@
     "why_hi": "बुनियादी असर के बिना टैक्स नियम स्पष्टीकरण।",
     "chips_hi": {
       "धारा": "19"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -495,7 +870,7 @@
     "verbatim": false,
     "src_title": "SEBI cautions investors against unregulated fractional real estate platforms",
     "src_summary": "SEBI said on 21 December 2026 that platforms selling fractional ownership in real estate through shares, units or digital tokens are not regulated by it, and investors have no SEBI recourse.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -566,7 +941,8 @@
     "verbatim": false,
     "src_title": "What your NPS record-keeper charges: PFRDA's April 2026 rules on per-scheme AMC, the 10% rate for dormant accounts and no fee for a new Tier",
     "src_summary": "PFRDA's 29 April 2026 circular: each NPS scheme in a PRAN pays its own CRA maintenance charge, dormant accounts pay 10% of it, and a new Tier inside a PRAN costs nothing to open.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -602,7 +978,9 @@
     "why_hi": "NRE डिपॉजिट के लिए विनियामक दिशानिर्देश अपडेट।",
     "chips_hi": {
       "डिपॉजिट सीमा": "Rs 1 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -638,7 +1016,9 @@
     "why_hi": "व्यक्तिगत कारणों से CFO का इस्तीफा।",
     "chips_hi": {
       "छोड़ने की तिथि": "28 फरवरी 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1125,383 +1505,6 @@
       "तारीख": "18 दिसंबर 2026"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "PFRDA updates NPS scheme rules, ending split and adding risk meter",
-    "summary": "PFRDA has ended the NPS Common vs MSF split from 28 Aug 2026, capped pension funds at 2 schemes per category per Tier and made a Risk-o-meter mandatory. What changes for retirees.",
-    "source": "Oquilia",
-    "published": "2026-12-19T10:33:07.899000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Regulatory changes affect NPS structure.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nps-common-vs-msf-schemes-merged-pfrda-2026-scheme-menu",
-    "chips": {
-      "Effective date": "28 Aug 2026",
-      "Fund cap": "2 per category"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NPS scheme menu rebuilt: PFRDA ends the Common vs MSF split, caps pension funds at two schemes per category and adds a Risk-o-meter",
-    "src_summary": "PFRDA has ended the NPS Common vs MSF split from 28 Aug 2026, capped pension funds at 2 schemes per category per Tier and made a Risk-o-meter mandatory. What changes for retirees.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Claiming a deceased parent's bank deposits in India from abroad: RBI's 2026 claim rules, the Rs 15 lakh threshold and the 15-day settlement clock",
-    "summary": "From 1 April 2026, RBI rules fix a Rs 15 lakh threshold for heirs' paperwork, a 15-day settlement deadline and five ways to certify a death abroad. What NRI heirs need to know.",
-    "source": "Oquilia",
-    "published": "2026-12-19T09:04:30.017000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "New procedural rules for NRI bank claims",
-    "url": "https://www.oquilia.com/news/oquilia-research-nri-claim-deceased-parent-bank-account-india-15-day-rule-2026",
-    "chips": {
-      "Threshold": "Rs 15 lakh",
-      "Deadline": "15 days",
-      "Effective Date": "1 April 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Claiming a deceased parent's bank deposits in India from abroad: RBI's 2026 claim rules, the Rs 15 lakh threshold and the 15-day settlement clock",
-    "src_summary": "From 1 April 2026, RBI rules fix a Rs 15 lakh threshold for heirs' paperwork, a 15-day settlement deadline and five ways to certify a death abroad. What NRI heirs need to know.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Finance Ministry asks public sector banks to grow export credit by at least 20%",
-    "summary": "The Finance Ministry said on 19 December 2026 that public sector banks have been advised to grow export financing by at least 20% by March 2027 and process exporters' requests quickly.",
-    "source": "Oquilia",
-    "published": "2026-12-19T08:34:25.889000+00:00",
-    "ago": "6h",
-    "impact": "Positive",
-    "why": "Higher credit growth boosts banking sector business.",
-    "url": "https://www.oquilia.com/news/finance-ministry-asks-public-sector-banks-to-grow-export-credit-20-percent",
-    "chips": {
-      "Target Growth": "20%",
-      "Deadline": "March 2027"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Finance Ministry asks public sector banks to grow export credit by at least 20%",
-    "src_summary": "The Finance Ministry said on 19 December 2026 that public sector banks have been advised to grow export financing by at least 20% by March 2027 and process exporters' requests quickly.",
-    "title_hi": "Finance Ministry ने सार्वजनिक क्षेत्र के बैंकों से निर्यात क्रेडिट कम से कम 20% बढ़ाने को कहा",
-    "summary_hi": "Finance Ministry ने 19 December 2026 को कहा कि सार्वजनिक क्षेत्र के बैंकों को March 2027 तक निर्यात वित्तपोषण कम से कम 20% बढ़ाने और निर्यातकों के अनुरोधों को तेजी से संसाधित करने की सलाह दी गई है।",
-    "why_hi": "उच्च क्रेडिट वृद्धि बैंकिंग क्षेत्र के व्यवसाय को बढ़ावा देती है।",
-    "chips_hi": {
-      "लक्ष्य वृद्धि": "20%",
-      "समय सीमा": "March 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "ITAT Bangalore allows teachers' credit society's 80P claim on bank interest, drops penalty",
-    "summary": "The Income Tax Appellate Tribunal in Bangalore held on 8 December 2026 that a Koppal teachers' credit society can deduct interest earned on bank deposits under Section 80P(2)(a)(i), and deleted a Rs 8,64,130 penalty.",
-    "source": "Oquilia",
-    "published": "2026-12-19T07:35:11.166000+00:00",
-    "ago": "7h",
-    "impact": "Positive",
-    "why": "Penalty dropped and tax deduction allowed",
-    "url": "https://www.oquilia.com/news/itat-bangalore-teachers-credit-society-80p-bank-interest-penalty",
-    "chips": {
-      "Penalty": "Rs 8,64,130"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "ITAT Bangalore allows teachers' credit society's 80P claim on bank interest, drops penalty",
-    "src_summary": "The Income Tax Appellate Tribunal in Bangalore held on 8 December 2026 that a Koppal teachers' credit society can deduct interest earned on bank deposits under Section 80P(2)(a)(i), and deleted a Rs 8,64,130 penalty.",
-    "title_hi": "ITAT Bangalore ने टीचर्स क्रेडिट सोसाइटी का बैंक ब्याज पर 80P दावा मंजूर किया, जुर्माना हटाया",
-    "summary_hi": "बेंगलुरु में इनकम टैक्स अपीलेटे ट्रिब्यूनल ने 8 दिसंबर 2026 को फैसला दिया कि कोप्पप्पाल टीचर्स क्रेडिट सोसाइटी सेक्शन 80P(2)(a)(i) के तहत बैंक जमा पर मिले ब्याज की कटौती का दावा कर सकती है, और 8,64,130 रुपये का जुर्माना हटा दिया।",
-    "why_hi": "जुर्माना हटा और टैक्स छूट मंजूर",
-    "chips_hi": {
-      "जुर्माना": "8,64,130 रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "ITAT deletes Rs 45 lakh disallowance on trust's COO salary",
-    "summary": "The Income Tax Appellate Tribunal in Delhi deleted a Rs 45 lakh disallowance on salary a charitable trust paid its chief operating officer, holding the tax officer cited no comparable salaries.",
-    "source": "Oquilia",
-    "published": "2026-12-19T06:36:21.218000+00:00",
-    "ago": "1m",
-    "impact": "Positive",
-    "why": "Tax disallowance deleted for charitable trust.",
-    "url": "https://www.oquilia.com/news/itat-deletes-rs-45-lakh-disallowance-charitable-trust-coo-salary",
-    "chips": {
-      "Disallowance": "Rs 45 lakh"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "ITAT deletes Rs 45 lakh disallowance on charitable trust's salary to its COO",
-    "src_summary": "The Income Tax Appellate Tribunal in Delhi deleted a Rs 45 lakh disallowance on salary a charitable trust paid its chief operating officer, holding the tax officer cited no comparable salaries.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "INDIAN BANK",
-    "title": "Punjab and Haryana High Court orders Mohali officials to hand Indian Bank possession of shops",
-    "summary": "The Punjab and Haryana High Court directed Mohali's district officials to carry out a 2024 SARFAESI possession order for Indian Bank within 30 days, saying such orders must be executed on time.",
-    "source": "Oquilia",
-    "published": "2026-12-19T06:35:51.165000+00:00",
-    "ago": "2m",
-    "impact": "Positive",
-    "why": "Bank secures property possession order execution.",
-    "url": "https://www.oquilia.com/news/punjab-haryana-high-court-indian-bank-sarfaesi-possession-mohali",
-    "chips": {
-      "Deadline": "30 days",
-      "Year": "2024"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Punjab and Haryana High Court orders Mohali officials to hand Indian Bank possession of shops",
-    "src_summary": "The Punjab and Haryana High Court directed Mohali's district officials to carry out a 2024 SARFAESI possession order for Indian Bank within 30 days, saying such orders must be executed on time.",
-    "title_hi": "Punjab and Haryana High Court ने Mohali अधिकारियों को Indian Bank को दुकानों का कब्जा सौंपने का आदेश दिया",
-    "summary_hi": "Punjab and Haryana High Court ने Mohali के जिला अधिकारियों को Indian Bank के लिए 2024 के SARFAESI कब्जा आदेश को 30 दिनों के भीतर पूरा करने का निर्देश दिया, और कहा कि ऐसे आदेशों का समय पर पालन किया जाना चाहिए।",
-    "why_hi": "बैंक को संपत्ति का कब्जा मिला।",
-    "chips_hi": {
-      "समय सीमा": "30 days",
-      "वर्ष": "2024"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "RBI MPC minutes: five of six members backed 50 bps repo hike to 6.00%",
-    "summary": "Minutes of the 2-4 December MPC meeting show a 5-1 vote to raise the repo rate by 50 bps to 6.00%, with Dr Nagesh Kumar preferring 25 bps and Prof Ram Singh a neutral stance.",
-    "source": "Oquilia",
-    "published": "2026-12-19T05:51:44.059000+00:00",
-    "ago": "46m",
-    "impact": "Negative",
-    "why": "Higher repo rate increases borrowing costs.",
-    "url": "https://www.oquilia.com/news/rbi-mpc-minutes-december-2026-repo-hike-6-percent-vote-5-1",
-    "chips": {
-      "Repo hike": "50 bps",
-      "Repo rate": "6.00%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI MPC minutes: five of six members backed 50 bps repo hike to 6.00%",
-    "src_summary": "Minutes of the 2-4 December MPC meeting show a 5-1 vote to raise the repo rate by 50 bps to 6.00%, with Dr Nagesh Kumar preferring 25 bps and Prof Ram Singh a neutral stance.",
-    "title_hi": "RBI MPC minutes: 5 में से 6 सदस्यों ने 6.00% तक 50 bps रेपो बढ़ोतरी का समर्थन किया",
-    "summary_hi": "2-4 दिसंबर की MPC बैठक के मिनट्स से पता चलता है कि रेपो रेट को 50 bps बढ़ाकर 6.00% करने के लिए 5-1 से वोटिंग हुई, जिसमें डॉ. नागेश कुमार ने 25 bps और प्रो. राम सिंह ने तटस्थ रुख का समर्थन किया।",
-    "why_hi": "ब्याज दर बढ़ने से कर्ज महंगा होगा।",
-    "chips_hi": {
-      "रेपो बढ़ोतरी": "50 bps",
-      "रेपो रेट": "6.00%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "HFCL",
-    "title": "CARE Ratings puts HFCL bank facility ratings on watch with positive implications",
-    "summary": "HFCL told the NSE that CARE Ratings has placed its CARE A and CARE A1 bank facility ratings on Rating Watch with Positive Implications after its proposed EPC demerger.",
-    "source": "Oquilia",
-    "published": "2026-12-19T05:46:12.948000+00:00",
-    "ago": "52m",
-    "impact": "Positive",
-    "why": "Rating watch with positive implications announced.",
-    "url": "https://www.oquilia.com/news/care-ratings-puts-hfcl-bank-facility-ratings-on-watch-positive",
-    "chips": {
-      "Rating": "CARE1"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "CARE Ratings puts HFCL bank facility ratings on watch with positive implications",
-    "src_summary": "HFCL told the NSE that CARE Ratings has placed its CARE A and CARE A1 bank facility ratings on Rating Watch with Positive Implications after its proposed EPC demerger.",
-    "title_hi": "CARE Ratings ने HFCL के बैंक सुविधा रेटिंग को सकारात्मक निहितार्थ के साथ निगरानी में रखा",
-    "summary_hi": "HFCL ने NSE को बताया कि CARE Ratings ने इसके प्रस्तावित EPC डिमर्जर के बाद इसके CARE A और CARE A1 बैंक सुविधा रेटिंग को सकारात्मक निहितार्थ के साथ रेटिंग वॉच पर रखा है।",
-    "why_hi": "सकारात्मक निहितार्थ के साथ रेटिंग वॉच घोषित।",
-    "chips_hi": {
-      "रेटिंग": "CARE1"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "AUROBINDO PHARMA",
-    "title": "Aurobindo Pharma buys 70% of US supplements firm for USD 115.5 million",
-    "summary": "Aurobindo Pharma told the NSE that a US subsidiary has bought 70% of Florida-based supplements maker Lightning Intermediate I for USD 115.5 million plus a USD 7 million milestone.",
-    "source": "Oquilia",
-    "published": "2026-12-19T05:45:56.750000+00:00",
-    "ago": "52m",
-    "impact": "Positive",
-    "why": "Acquisition expands US supplement market presence.",
-    "url": "https://www.oquilia.com/news/aurobindo-pharma-buys-70-percent-us-supplements-firm-lightning-intermediate",
-    "chips": {
-      "Stake": "70%",
-      "Amount": "USD 115.5M"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Aurobindo Pharma buys 70% of US supplements firm for USD 115.5 million in cash",
-    "src_summary": "Aurobindo Pharma told the NSE that a US subsidiary has bought 70% of Florida-based supplements maker Lightning Intermediate I for USD 115.5 million plus a USD 7 million milestone.",
-    "title_hi": "Aurobindo Pharma ने USD 115.5 मिलियन में US सप्लीमेंट्स फर्म का 70% अधिग्रहण किया",
-    "summary_hi": "Aurobindo Pharma ने NSE को बताया कि उसकी US सहायक कंपनी ने फ्लोरिडा स्थित सप्लीमेंट्स निर्माता Lightning Intermediate I का 70% हिस्सा USD 115.5 मिलियन और USD 7 मिलियन के मील के पत्थर के भुगतान के साथ खरीदा है।",
-    "why_hi": "अधिग्रहण से US बाजार में विस्तार।",
-    "chips_hi": {
-      "हिस्सेदारी": "70%",
-      "राशि": "USD 115.5M"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Stock market this week: Nifty 50 falls 0.75% as IT slides 4.38%, pharma leads",
-    "summary": "The Nifty 50 fell 0.75% to 25,728.55 in the week to 18 December 2026 as 1,740 NSE stocks declined against 909 that rose; Nifty Pharma led with +4.86%, Nifty IT fell 4.38%.",
-    "source": "Oquilia",
-    "published": "2026-12-19T04:34:50.146000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Mixed sectoral performance in the market",
-    "url": "https://www.oquilia.com/news/stock-market-this-week-18-december-2026",
-    "chips": {
-      "Nifty 50": "-0.75%",
-      "IT index": "-4.38%",
-      "Pharma index": "+4.86%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Stock market this week: Nifty 50 falls 0.75% as IT slides 4.38%, pharma leads",
-    "src_summary": "The Nifty 50 fell 0.75% to 25,728.55 in the week to 18 December 2026 as 1,740 NSE stocks declined against 909 that rose; Nifty Pharma led with +4.86%, Nifty IT fell 4.38%.",
-    "hi_tries": 0,
-    "title_hi": "इस हफ्ते शेयर बाजार: IT में 4.38% की गिरावट और फार्मा की अगुवाई से Nifty 50 0.75% गिरा",
-    "summary_hi": "18 दिसंबर 2026 को समाप्त सप्ताह में Nifty 50 0.75% गिरकर 25,728.55 पर आ गया, क्योंकि NSE के 909 शेयरों की बढ़त के मुकाबले 1,740 शेयरों में गिरावट आई; Nifty Pharma ने +4.86% के साथ अगुवाई की, जबकि Nifty IT 4.38% गिर गया।",
-    "why_hi": "बाजार में मिला-जुला क्षेत्रीय प्रदर्शन",
-    "chips_hi": {
-      "Nifty 50": "-0.75%",
-      "IT index": "-4.38%",
-      "Pharma index": "+4.86%"
-    },
     "hi_ver": 2
   }
 ]
