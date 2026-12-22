@@ -1,6 +1,157 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Real estate firms were 10 of 47 insolvency admissions in a month; median claim Rs 8.89 crore",
+    "summary": "Real estate companies were 10 of the 47 companies admitted to insolvency in a month of NCLT orders and IBBI notices, with no other identified sector above 2.",
+    "source": "Oquilia",
+    "published": "2026-12-22T06:53:22.234000+00:00",
+    "ago": "48m",
+    "impact": "Negative",
+    "why": "High insolvency admissions in real estate.",
+    "url": "https://www.oquilia.com/news/real-estate-firms-10-of-47-insolvency-admissions-22-december-2026",
+    "chips": {
+      "Insolvency admission": "10 of 47",
+      "Median claim": "Rs 8.89 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Real estate firms were 10 of 47 insolvency admissions in a month; median claim Rs 8.89 crore",
+    "src_summary": "Real estate companies were 10 of the 47 companies admitted to insolvency in a month of NCLT orders and IBBI notices, with no other identified sector above 2.",
+    "title_hi": "एक महीने में 47 में से 10 दिवाला प्रवेश रियल एस्टेट फर्मों के थे",
+    "summary_hi": "NCLT के आदेशों और IBBI के नोटिस के एक महीने में दिवाला के लिए स्वीकार की गई 47 कंपनियों में से 10 रियल एस्टेट कंपनियां थीं, जिसमें 2 से ऊपर कोई अन्य पहचाना गया क्षेत्र नहीं था।",
+    "why_hi": "रियल एस्टेट में अधिक दिवाला प्रवेश।",
+    "chips_hi": {
+      "दिवाला प्रवेश": "10 of 47",
+      "औसत दावा": "Rs 8.89 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "SUPREET",
+    "title": "Supreet Chemicals opens Rs 400 crore IPO, bids till Dec 24",
+    "summary": "Vapi-based Supreet Chemicals opened its Rs 400 crore IPO on December 22, a pure fresh issue per its RHP, with Rs 272.5 crore earmarked for a new plant. Bidding closes December 24.",
+    "source": "Oquilia",
+    "published": "2026-12-22T04:23:19.357000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Capital raise for growth through new plant.",
+    "url": "https://www.oquilia.com/news/supreet-chemicals-ipo-opens-rs-400-crore-fresh-issue",
+    "chips": {
+      "IPO Size": "Rs 400 crore",
+      "Plant Fund": "Rs 272.5 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Supreet Chemicals opens Rs 400 crore IPO, all fresh issue, bids till Dec 24",
+    "src_summary": "Vapi-based Supreet Chemicals opened its Rs 400 crore IPO on December 22, a pure fresh issue per its RHP, with Rs 272.5 crore earmarked for a new plant. Bidding closes December 24.",
+    "hi_tries": 1,
+    "title_hi": "Supreet Chemicals ने 400 करोड़ रुपये का IPO खोला, 24 दिसंबर तक करें आवेदन",
+    "summary_hi": "वापी स्थित Supreet Chemicals ने 22 दिसंबर को अपना 400 करोड़ रुपये का IPO खोला, जो RHP के अनुसार पूरी तरह से फ्रेश इश्यू है, जिसमें 272.5 करोड़ रुपये नए प्लांट के लिए निर्धारित हैं। बोलियाँ 24 दिसंबर को बंद होंगी।",
+    "why_hi": "नए प्लांट के जरिए विकास के लिए पूंजी जुटाना।",
+    "chips_hi": {
+      "IPO साइज़": "400 करोड़ रुपये",
+      "प्लांट फंड": "272.5 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 at 25,562.55 after PSU banks lead a broad Monday sell-off",
+    "summary": "The Nifty 50 fell 166 points, or 0.65%, to 25,562.55 on Monday, 21 December, as 2,028 NSE stocks declined against 769 advances and Nifty PSU Bank lost 4.30%.",
+    "source": "Oquilia",
+    "published": "2026-12-22T02:33:14.797000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Market indices fell amid broad sell-off.",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-22-december-2026",
+    "chips": {
+      "Nifty 50": "25,562.55",
+      "Decline": "0.65%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,562.55 after PSU banks lead a broad Monday sell-off",
+    "src_summary": "The Nifty 50 fell 166 points, or 0.65%, to 25,562.55 on Monday, 21 December, as 2,028 NSE stocks declined against 769 advances and Nifty PSU Bank lost 4.30%.",
+    "title_hi": "प्री-मार्केट: PSU बैंकों की अगुवाई में सोमवार की बिकवाली के बाद Nifty 50, 25,562.55 पर",
+    "summary_hi": "सोमवार, 21 दिसंबर को Nifty 50, 166 अंक या 0.65% गिरकर 25,562.55 पर बंद हुआ, क्योंकि 2,028 NSE शेयर चढ़ने वाले 769 शेयरों के मुकाबले गिर गए और Nifty PSU Bank में 4.30% की गिरावट आई।",
+    "why_hi": "व्यापक बिकवाली के बीच बाजार सूचकांक गिरे।",
+    "chips_hi": {
+      "Nifty 50": "25,562.55",
+      "गिरावट": "0.65%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Commuting your pension: tax rules under section 19 of the Income-tax Act 2025",
+    "summary": "Section 19 of the Income-tax Act 2025 exempts the full commuted pension for government staff, but caps private-sector retirees at the value of one-third or one-half of the pension.",
+    "source": "Oquilia",
+    "published": "2026-12-22T00:35:08.123000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Tax rule clarification without fundamental business impact.",
+    "url": "https://www.oquilia.com/news/oquilia-research-commuted-pension-tax-one-third-one-half-section-19-act-2025",
+    "chips": {
+      "Section": "19"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Commuting your pension: when the lump sum is fully tax-free and when only one-third or one-half is, under section 19 of the Income-tax Act 2025",
+    "src_summary": "Section 19 of the Income-tax Act 2025 exempts the full commuted pension for government staff, but caps private-sector retirees at the value of one-third or one-half of the pension.",
+    "title_hi": "पेंशन का कम्युटेशन: Income-tax Act 2025 की धारा 19 के तहत टैक्स नियम",
+    "summary_hi": "Income-tax Act 2025 की धारा 19 सरकारी कर्मचारियों के लिए पूरी कम्युटेड पेंशन को छूट देती है, लेकिन प्राइवेट सेक्टर के रिटायर होने वाले कर्मचारियों के लिए पेंशन के एक-तिहाई या आधे हिस्से की सीमा तय करती है।",
+    "why_hi": "बुनियादी असर के बिना टैक्स नियम स्पष्टीकरण।",
+    "chips_hi": {
+      "धारा": "19"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "ZYDUS",
     "title": "Zydus Lifesciences to buy Hospira stake in oncology JV for USD 1",
@@ -35,7 +186,9 @@
     "chips_hi": {
       "हिस्सेदारी": "50%",
       "कीमत": "USD 1"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -73,7 +226,9 @@
     "chips_hi": {
       "डिफ़ॉल्ट कर्ज": "Rs 1 crore",
       "तारीख": "15 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -111,7 +266,9 @@
     "chips_hi": {
       "दावा": "Rs 196.69 करोड़",
       "डिबेंचर्स": "Rs 155 करोड़"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -147,7 +304,9 @@
     "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल",
     "chips_hi": {
       "दावे की अंतिम तिथि": "30 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -185,7 +344,9 @@
     "chips_hi": {
       "दावे की अंतिम तिथि": "24 December 2026",
       "दिवालिया तिथि": "10 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -221,7 +382,9 @@
     "why_hi": "कंपनी दिवालियापन की कार्यवाही में दाखिल।",
     "chips_hi": {
       "दावा समय सीमा": "29 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -257,7 +420,9 @@
     "why_hi": "दिवालिया प्रक्रिया से कंपनी पर नकारात्मक असर",
     "chips_hi": {
       "तारीख": "18 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -297,7 +462,9 @@
       "Nifty 50": "25,562.55",
       "गिरावट": "0.65%",
       "PSU बैंक": "-4.30%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -328,7 +495,8 @@
     "verbatim": false,
     "src_title": "SEBI cautions investors against unregulated fractional real estate platforms",
     "src_summary": "SEBI said on 21 December 2026 that platforms selling fractional ownership in real estate through shares, units or digital tokens are not regulated by it, and investors have no SEBI recourse.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -359,7 +527,118 @@
     "verbatim": false,
     "src_title": "MSME ministry sets out new delayed-payment rules as 84,277 cases stay pending",
     "src_summary": "The MSME ministry told the Rajya Sabha that the MSMED (Amendment) Act, 2026 sets timelines for payment disputes and penalties for buyers, while 84,277 delayed-payment cases remain pending.",
+    "hi_tries": 1,
+    "hi_ver": 2,
+    "title_hi": "MSME मंत्रालय ने नए delayed-payment नियम तय किए क्योंकि 84,277 मामले लंबित हैं",
+    "summary_hi": "MSME मंत्रालय ने राज्यसभा को बताया कि MSMED (Amendment) Act, 2026 भुगतान विवादों के लिए समय-सीमा और खरीदारों के लिए जुर्माने तय करता है, जबकि 84,277 delayed-payment मामले लंबित हैं।",
+    "why_hi": "MSMEs के लिए भुगतान नियमों पर नियामक अपडेट।",
+    "chips_hi": {
+      "लंबित मामले": "84,277"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "What your NPS record-keeper charges: PFRDA's April 2026 rules on per-scheme AMC, the 10% rate for dormant accounts and no fee for a new Tier",
+    "summary": "PFRDA's 29 April 2026 circular: each NPS scheme in a PRAN pays its own CRA maintenance charge, dormant accounts pay 10% of it, and a new Tier inside a PRAN costs nothing to open.",
+    "source": "Oquilia",
+    "published": "2026-12-21T10:33:01.808000+00:00",
+    "ago": "21h",
+    "impact": "Neutral",
+    "why": "New operational rules for NPS record-keeping fees.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nps-cra-annual-maintenance-charge-dormant-account-10-percent-per-scheme",
+    "chips": {
+      "Effective date": "29 April 2026",
+      "Dormant fee": "10%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "What your NPS record-keeper charges: PFRDA's April 2026 rules on per-scheme AMC, the 10% rate for dormant accounts and no fee for a new Tier",
+    "src_summary": "PFRDA's 29 April 2026 circular: each NPS scheme in a PRAN pays its own CRA maintenance charge, dormant accounts pay 10% of it, and a new Tier inside a PRAN costs nothing to open.",
     "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "NRE fixed deposits: why NRIs get no senior citizen rate and rules on withdrawal",
+    "summary": "RBI's 2025 deposit Directions bar the senior-citizen rate on NRE deposits, set a one-year minimum, and require early withdrawal on individual deposits up to Rs 1 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-21T09:04:11.962000+00:00",
+    "ago": "22h",
+    "impact": "Neutral",
+    "why": "Regulatory guidelines update for NRE deposits.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nre-term-deposit-no-senior-citizen-rate-premature-withdrawal-rules",
+    "chips": {
+      "Deposit limit": "Rs 1 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NRE fixed deposits: why NRIs get no senior-citizen rate, the one-year minimum, and when banks cannot penalise early withdrawal",
+    "src_summary": "RBI's 2025 deposit Directions bar the senior-citizen rate on NRE deposits, set a one-year minimum, and require early withdrawal on individual deposits up to Rs 1 crore.",
+    "title_hi": "NRE fixed deposits: NRI को सीनियर सिटीजन रेट क्यों नहीं और निकासी के नियम",
+    "summary_hi": "RBI के 2025 के डिपॉजिट निर्देशों के तहत NRE डिपॉजिट पर सीनियर सिटीजन रेट नहीं मिलेगा, एक साल की न्यूनतम अवधि तय की गई है और 1 करोड़ रुपये तक के व्यक्तिगत डिपॉजिट पर समयपूर्व निकासी की अनुमति है।",
+    "why_hi": "NRE डिपॉजिट के लिए विनियामक दिशानिर्देश अपडेट।",
+    "chips_hi": {
+      "डिपॉजिट सीमा": "Rs 1 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "ENDURANCE",
+    "title": "Endurance Technologies CFO R. S. Raja Gopal Sastry resigns",
+    "summary": "Endurance Technologies said in a filing with the National Stock Exchange that R. S. Raja Gopal Sastry, its Group Chief Financial Officer, has resigned and will leave on 28 February 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-21T07:46:22.926000+00:00",
+    "ago": "1d",
+    "impact": "Neutral",
+    "why": "CFO resignation due to personal reasons.",
+    "url": "https://www.oquilia.com/news/endurance-technologies-cfo-r-s-raja-gopal-sastry-resigns",
+    "chips": {
+      "Leaving Date": "28 February 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Endurance Technologies CFO R. S. Raja Gopal Sastry resigns, citing family reasons",
+    "src_summary": "Endurance Technologies said in a filing with the National Stock Exchange that R. S. Raja Gopal Sastry, its Group Chief Financial Officer, has resigned and will leave on 28 February 2027.",
+    "title_hi": "Endurance Technologies के CFO R. S. Raja Gopal Sastry का इस्तीफा",
+    "summary_hi": "Endurance Technologies ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि इसके ग्रुप चीफ फाइनेंशियल ऑफिसर R. S. Raja Gopal Sastry ने इस्तीफा दे दिया है और वह 28 फरवरी 2027 को पद छोड़ेंगे।",
+    "why_hi": "व्यक्तिगत कारणों से CFO का इस्तीफा।",
+    "chips_hi": {
+      "छोड़ने की तिथि": "28 फरवरी 2027"
+    }
   },
   {
     "v": 3,
@@ -432,7 +711,7 @@
     "verbatim": false,
     "src_title": "RBI's new Kisan Credit Card rules apply to loans from 1 January 2027",
     "src_summary": "The RBI has issued new Kisan Credit Card directions for commercial and small finance banks, covering KCC loans sanctioned from 1 January 2027 through a six-year composite facility.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1223,276 +1502,6 @@
       "IT index": "-4.38%",
       "Pharma index": "+4.86%"
     },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "CARLSBERG INDIA",
-    "title": "Carlsberg India RHP sets December 17-21 bidding for 86.4 million share OFS",
-    "summary": "Carlsberg India's RHP dated December 12 sets bidding from December 17 to 21 for an offer for sale of up to 86,418,887 shares by promoter South Asian Breweries.",
-    "source": "Oquilia",
-    "published": "2026-12-19T04:24:57.672000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Promoter share sale does not impact fundamentals.",
-    "url": "https://www.oquilia.com/news/carlsberg-india-rhp-ipo-offer-for-sale-december-17-21",
-    "chips": {
-      "Shares": "86.4 million",
-      "Dates": "Dec 17-21"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Carlsberg India RHP sets December 17-21 bidding for 86.4 million share OFS",
-    "src_summary": "Carlsberg India's RHP dated December 12 sets bidding from December 17 to 21 for an offer for sale of up to 86,418,887 shares by promoter South Asian Breweries.",
-    "title_hi": "Carlsberg India RHP ने 86.4 million शेयर OFS के लिए 17-21 दिसंबर bidding तय की",
-    "summary_hi": "Carlsberg India के 12 दिसंबर के RHP के अनुसार promoter South Asian Breweries द्वारा 86,418,887 तक के shares के offer for sale के लिए bidding 17 से 21 दिसंबर तक होगी।",
-    "why_hi": "प्रमोटर शेयर बिक्री से फंडामेंटल्स पर असर नहीं।",
-    "chips_hi": {
-      "शेयर": "86.4 million",
-      "तारीखें": "17-21 Dec"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "TECH MAHINDRA",
-    "title": "Tech Mahindra unit raises stake in Italy's Pininfarina to 98.05%",
-    "summary": "Tech Mahindra said its subsidiary PF Holdings bought 5.44% of Pininfarina S.p.A. for EUR 5.139 million on 18 December 2026, taking its stake to 98.05%.",
-    "source": "Oquilia",
-    "published": "2026-12-19T03:46:02.115000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Subsidiary increased stake, normal business transaction.",
-    "url": "https://www.oquilia.com/news/tech-mahindra-unit-raises-stake-in-pininfarina-to-98-percent-tender-offer-ends",
-    "chips": {
-      "Stake": "98.05%",
-      "Amount": "EUR 5.139M"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Tech Mahindra unit raises stake in Italy's Pininfarina to 98.05% as tender offer ends",
-    "src_summary": "Tech Mahindra said its subsidiary PF Holdings bought 5.44% of Pininfarina S.p.A. for EUR 5.139 million on 18 December 2026, taking its stake to 98.05%.",
-    "title_hi": "Tech Mahindra की यूनिट ने इटली की Pininfarina में हिस्सेदारी बढ़ाकर 98.05% की",
-    "summary_hi": "Tech Mahindra ने कहा कि उसकी सहायक कंपनी PF Holdings ने 18 दिसंबर 2026 को EUR 5.139 मिलियन में Pininfarina S.p.A. का 5.44% खरीदा, जिससे उसकी हिस्सेदारी 98.05% हो गई।",
-    "why_hi": "सहायक कंपनी ने हिस्सेदारी बढ़ाई",
-    "chips_hi": {
-      "हिस्सेदारी": "98.05%",
-      "राशि": "EUR 5.139M"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Sarifabibi SC ruling on farmland capital gains tax",
-    "summary": "In Sarifabibi (14 Sep 1993) the Supreme Court held Surat land sold in 1969 was no longer agricultural, so the gain was taxable. The facts that decided it, and what they mean for sellers today.",
-    "source": "Oquilia",
-    "published": "2026-12-19T00:35:23.344000+00:00",
-    "ago": "6h",
-    "impact": "Negative",
-    "why": "Land sale gains deemed taxable.",
-    "url": "https://www.oquilia.com/news/oquilia-research-sarifabibi-when-farmland-stops-being-agricultural-capital-gains",
-    "chips": {
-      "Ruling Year": "1993"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Is your 'farmland' still agricultural when you sell? Sarifabibi (SC, 1993) on the facts that make the gain taxable",
-    "src_summary": "In Sarifabibi (14 Sep 1993) the Supreme Court held Surat land sold in 1969 was no longer agricultural, so the gain was taxable. The facts that decided it, and what they mean for sellers today.",
-    "hi_tries": 0,
-    "title_hi": "खेती की जमीन के कैपिटल गेंस टैक्स पर Sarifabibi सुप्रीम कोर्ट का फैसला",
-    "summary_hi": "Sarifabibi (14 सितंबर 1993) में सुप्रीम कोर्ट ने माना कि 1969 में बेची गई सूरत की जमीन अब कृषि योग्य नहीं थी, इसलिए लाभ कर योग्य था। जिन तथ्यों ने इसका फैसला किया, और आज के विक्रेताओं के लिए उनका क्या अर्थ है।",
-    "why_hi": "जमीन की बिक्री से होने वाले मुनाफे को कर योग्य माना गया।",
-    "chips_hi": {
-      "फैसले का वर्ष": "1993"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "BAJAJ GENERAL",
-    "title": "IRDAI fines Bajaj General Insurance Rs 3 crore",
-    "summary": "IRDAI imposed a Rs 3 crore penalty on Bajaj General Insurance on 18 December 2026, finding it changed group health premium rates without filing them and breached premium-receipt rules.",
-    "source": "Oquilia",
-    "published": "2026-12-18T17:35:41.306000+00:00",
-    "ago": "13h",
-    "impact": "Negative",
-    "why": "Penalty imposed for regulatory violations.",
-    "url": "https://www.oquilia.com/news/irdai-penalty-bajaj-general-insurance-rs-3-crore",
-    "chips": {
-      "Penalty": "Rs 3 crore",
-      "Date": "18 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRDAI fines Bajaj General Insurance Rs 3 crore over health pricing and premium rules",
-    "src_summary": "IRDAI imposed a Rs 3 crore penalty on Bajaj General Insurance on 18 December 2026, finding it changed group health premium rates without filing them and breached premium-receipt rules.",
-    "title_hi": "IRDAI ने Bajaj General Insurance पर 3 करोड़ रुपये का जुर्माना लगाया",
-    "summary_hi": "IRDAI ने 18 December 2026 को Bajaj General Insurance पर 3 करोड़ रुपये का जुर्माना लगाया, क्योंकि उसने बिना फाइल किए ग्रुप हेल्थ प्रीमियम दरों में बदलाव किया और प्रीमियम-रसीद नियमों का उल्लंघन किया।",
-    "why_hi": "नियामक उल्लंघनों के लिए जुर्माना लगाया गया।",
-    "chips_hi": {
-      "जुर्माना": "3 करोड़ रुपये",
-      "तारीख": "18 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Sejal Doshi, three other Suumaya audit panel members settle SEBI case",
-    "summary": "Sejal Doshi, Sharad Jain, Satish Khimawat and Ishtiaq Ali, audit committee members of Suumaya Industries, settled SEBI proceedings without admitting or denying its findings, per a SEBI order.",
-    "source": "Oquilia",
-    "published": "2026-12-18T16:34:14.895000+00:00",
-    "ago": "22h",
-    "impact": "Neutral",
-    "why": "Audit members settled proceedings without admission.",
-    "url": "https://www.oquilia.com/news/sejal-doshi-suumaya-audit-panel-members-settle-sebi-case",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Sejal Doshi, three other Suumaya audit panel members settle SEBI case",
-    "src_summary": "Sejal Doshi, Sharad Jain, Satish Khimawat and Ishtiaq Ali, audit committee members of Suumaya Industries, settled SEBI proceedings without admitting or denying its findings, per a SEBI order.",
-    "title_hi": "सेहल दोशी और Suumaya के तीन अन्य ऑडिट पैनल सदस्यों ने SEBI मामला निपटाया",
-    "summary_hi": "SEBI के आदेश के अनुसार, Suumaya Industries की ऑडिट समिति के सदस्यों सेहल दोशी, शरद जैन, सतीश खिमावत और इश्तिआक अली ने SEBI की कार्यवाही को बिना निष्कर्षों को स्वीकार या नकारे बिना निपटा लिया।",
-    "why_hi": "ऑडिट सदस्यों ने बिना स्वीकार किए मामले निपटाए।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "KOTAK MAHINDRA",
-    "title": "NCLT admits Sachdeva and Sons Rice Mills into insolvency",
-    "summary": "The NCLT Chandigarh bench on 16 December 2026 admitted Amritsar's Sachdeva and Sons Rice Mills into insolvency on Kotak Mahindra Bank's claim of Rs 248.69 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-18T13:36:07.929000+00:00",
-    "ago": "2h",
-    "impact": "Positive",
-    "why": "Bank initiates insolvency to recover dues.",
-    "url": "https://www.oquilia.com/news/nclt-admits-sachdeva-and-sons-rice-mills-insolvency-kotak-mahindra-bank",
-    "chips": {
-      "Claim": "Rs 248.69 crore",
-      "Date": "16 December 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Sachdeva and Sons Rice Mills into insolvency on Kotak Mahindra Bank plea",
-    "src_summary": "The NCLT Chandigarh bench on 16 December 2026 admitted Amritsar's Sachdeva and Sons Rice Mills into insolvency on Kotak Mahindra Bank's claim of Rs 248.69 crore.",
-    "title_hi": "NCLT ने Sachdeva and Sons Rice Mills को दिवालियापन में स्वीकार किया",
-    "summary_hi": "NCLT चंडीगढ़ बेंच ने 16 दिसंबर 2026 को Kotak Mahindra Bank के 248.69 करोड़ रुपये के दावे पर अमृतसर के Sachdeva and Sons Rice Mills को दिवालियापन में स्वीकार किया।",
-    "why_hi": "बैंक ने बकाया वसूली के लिए दिवालियापन शुरू किया।",
-    "chips_hi": {
-      "दावा": "248.69 करोड़ रुपये",
-      "तारीख": "16 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SRS REAL ESTATE",
-    "title": "NCLT admits SRS Real Estate into insolvency over Palwal project",
-    "summary": "The NCLT Chandigarh bench has admitted SRS Real Estate into insolvency, limited to its SRS Palm Homes project in Palwal, on a petition by 105 homebuyers.",
-    "source": "Oquilia",
-    "published": "2026-12-18T13:35:34.633000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Insolvency admission pressures company operations.",
-    "url": "https://www.oquilia.com/news/nclt-admits-srs-real-estate-insolvency-palwal-homebuyers",
-    "chips": {
-      "Homebuyers": "105"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits SRS Real Estate into insolvency over Palwal project on homebuyers' plea",
-    "src_summary": "The NCLT Chandigarh bench has admitted SRS Real Estate into insolvency, limited to its SRS Palm Homes project in Palwal, on a petition by 105 homebuyers.",
-    "title_hi": "NCLT ने Palwal प्रोजेक्ट को लेकर SRS Real Estate को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की चंडीगढ़ बेंच ने 105 घर खरीदारों की याचिका पर Palwal में SRS Palm Homes प्रोजेक्ट तक सीमित रखते हुए SRS Real Estate को दिवालिया प्रक्रिया में स्वीकार कर लिया है।",
-    "why_hi": "दिवालिया प्रक्रिया स्वीकार होने से कंपनी पर दबाव।",
-    "chips_hi": {
-      "घर खरीदार": "105"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
