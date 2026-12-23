@@ -2,6 +2,152 @@
   {
     "v": 3,
     "cat": "IPO",
+    "tk": "OSWAL CABLES",
+    "title": "Oswal Cables files RHP for IPO with Rs 300 crore fresh issue, opens 28 Dec",
+    "summary": "Oswal Cables' RHP dated 21 December sets a 28-30 December bid window for an IPO combining a Rs 3,000 million fresh issue with a promoter group offer for sale.",
+    "source": "Oquilia",
+    "published": "2026-12-23T04:24:10.407000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Fundraising through IPO has neutral fundamental impact.",
+    "url": "https://www.oquilia.com/news/oswal-cables-ipo-rhp-filed-issue-opens-28-december",
+    "chips": {
+      "Fresh Issue": "Rs 300 crore",
+      "Opens On": "28 Dec"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Oswal Cables files RHP for IPO with Rs 300 crore fresh issue, opens 28 Dec",
+    "src_summary": "Oswal Cables' RHP dated 21 December sets a 28-30 December bid window for an IPO combining a Rs 3,000 million fresh issue with a promoter group offer for sale.",
+    "title_hi": "Oswal Cables ने 300 करोड़ रुपये के फ्रेश इश्यू के साथ IPO के लिए RHP दाखिल किया, 28 दिसंबर को खुलेगा",
+    "summary_hi": "Oswal Cables का 21 दिसंबर का RHP 28-30 दिसंबर का बिड विंडो तय करता है, जिसमें 3,000 मिलियन रुपये का फ्रेश इश्यू और प्रमोटर ग्रुप का ऑफर फॉर सेल शामिल है।",
+    "why_hi": "फंड जुटाने का तटस्थ प्रभाव होता है।",
+    "chips_hi": {
+      "फ्रेश इश्यू": "300 करोड़ रुपये",
+      "तारीख": "28 दिसंबर"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "EPFO rules explained: Rs 25,000 wage ceiling, 75% PF withdrawal and amnesty deadline",
+    "summary": "The government has approved raising EPFO's mandatory wage ceiling to Rs 25,000 a month, and a one-time amnesty for PF trusts is open until 28 December 2026, according to PIB.",
+    "source": "Oquilia",
+    "published": "2026-12-23T04:18:04.337000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Policy update without direct corporate impact.",
+    "url": "https://www.oquilia.com/news/epfo-rules-explained-25000-wage-ceiling-pf-withdrawal-amnesty",
+    "chips": {
+      "Wage ceiling": "Rs 25,000",
+      "Deadline": "28 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "EPFO rules explained: Rs 25,000 wage ceiling, 75% PF withdrawal and amnesty deadline",
+    "src_summary": "The government has approved raising EPFO's mandatory wage ceiling to Rs 25,000 a month, and a one-time amnesty for PF trusts is open until 28 December 2026, according to PIB.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 at 25,465 after Tuesday fall led by smallcaps",
+    "summary": "The Nifty 50 closed at 25,465.20 on Tuesday, down 0.38%, while the NIFTY Smallcap 100 fell 1.15% and 2,108 NSE stocks declined against 683 that advanced.",
+    "source": "Oquilia",
+    "published": "2026-12-23T02:33:22.012000+00:00",
+    "ago": "4h",
+    "impact": "Negative",
+    "why": "Broad market decline led by smallcaps.",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-23-december-2026",
+    "chips": {
+      "Nifty 50": "25,465.20",
+      "Decline": "-0.38%",
+      "Smallcap 100": "-1.15%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,465 after Tuesday's broad fall led by smallcaps",
+    "src_summary": "The Nifty 50 closed at 25,465.20 on Tuesday, down 0.38%, while the NIFTY Smallcap 100 fell 1.15% and 2,108 NSE stocks declined against 683 that advanced.",
+    "title_hi": "मंगलवार की गिरावट के बाद Nifty 50 25,465 पर",
+    "summary_hi": "मंगलवार को Nifty 50 0.38% गिरकर 25,465.20 पर बंद हुआ, जबकि NIFTY Smallcap 100 में 1.15% की गिरावट आई और NSE के 2,108 शेयर गिरे जबकि 683 चढ़े।",
+    "why_hi": "स्मॉलकैप के नेतृत्व में व्यापक बाजार गिरावट।",
+    "chips_hi": {
+      "Nifty 50": "25,465.20",
+      "गिरावट": "-0.38%",
+      "Smallcap 100": "-1.15%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Income-tax Act 2025 caps house-property loss set-off at Rs 2 lakh",
+    "summary": "A house-property loss can cut salary income by only Rs 2 lakh a year under section 109 of the Income-tax Act 2025. Section 110 carries the rest for eight tax years, against house property only.",
+    "source": "Oquilia",
+    "published": "2026-12-23T00:37:19.806000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Tax rule change with no fundamental impact.",
+    "url": "https://www.oquilia.com/news/oquilia-research-house-property-loss-rs-2-lakh-set-off-eight-year-carry-forward-section-110",
+    "chips": {
+      "Cap": "Rs 2 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Home-loan interest bigger than your rent? Sections 109 and 110 of the Income-tax Act 2025 cap the set-off at Rs 2 lakh and carry the rest for eight years",
+    "src_summary": "A house-property loss can cut salary income by only Rs 2 lakh a year under section 109 of the Income-tax Act 2025. Section 110 carries the rest for eight tax years, against house property only.",
+    "title_hi": "Income-tax Act 2025 के तहत हाउस-प्रॉपर्टी लॉस सेट-ऑफ की सीमा 2 लाख रुपये तय",
+    "summary_hi": "Income-tax Act 2025 के सेक्शन 109 के तहत हाउस-प्रॉपर्टी लॉस साल में केवल 2 लाख रुपये तक सैलरी इनकम को कम कर सकता है। सेक्शन 110 बाकी नुकसान को केवल हाउस-प्रॉपर्टी के खिलाफ आठ टैक्स वर्षों तक आगे ले जाता है।",
+    "why_hi": "फंडामेंटल प्रभाव के बिना टैक्स नियम में बदलाव।",
+    "chips_hi": {
+      "सीमा": "Rs 2 lakh"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
     "tk": "MARKETS",
     "title": "SEBI halves minimum SME IPO application to Rs 1 lakh, allows one-share trading lots",
     "summary": "SEBI's board on 22 December 2026 cut the minimum SME IPO application from Rs 2 lakh to Rs 1 lakh, set one-share trading lots and made monitoring agencies compulsory for all issues.",
@@ -28,7 +174,8 @@
     "verbatim": false,
     "src_title": "SEBI halves minimum SME IPO application to Rs 1 lakh, allows one-share trading lots",
     "src_summary": "SEBI's board on 22 December 2026 cut the minimum SME IPO application from Rs 2 lakh to Rs 1 lakh, set one-share trading lots and made monitoring agencies compulsory for all issues.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -60,14 +207,15 @@
     "verbatim": false,
     "src_title": "Sahara refund portal has paid Rs 10,658.98 crore to 49,38,795 depositors: ministry",
     "src_summary": "The Ministry of Cooperation told the Lok Sabha that Rs 10,658.98 crore had been paid to 49,38,795 depositors of four Sahara cooperative societies as on 16 December 2026.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "सहारा रिफंड पोर्टल ने 49,38,795 जमाकर्ताओं को 10,658.98 करोड़ रुपये का भुगतान किया है: मंत्रालय",
     "summary_hi": "सहकारिता मंत्रालय ने लोकसभा को बताया कि 16 दिसंबर 2026 तक चार सहारा सहकारी समितियों के 49,38,795 जमाकर्ताओं को 10,658.98 करोड़ रुपये का भुगतान किया जा चुका है।",
     "why_hi": "रिफंड पर नियमित सरकारी डेटा जारी करना।",
     "chips_hi": {
       "रिफंड राशि": "10,658.98 करोड़ रुपय",
       "जमाकर्ता": "49,38,795"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -105,7 +253,9 @@
     "chips_hi": {
       "डिफॉल्ट": "Rs 5.09 करोड़",
       "दिनांक": "17 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -136,13 +286,14 @@
     "verbatim": false,
     "src_title": "NCLT admits Adhiraj Constructions into insolvency over Rs 12.79 crore unpaid dues",
     "src_summary": "The NCLT Mumbai bench on 18 December 2026 admitted Adhiraj Constructions Pvt Ltd into insolvency on a contractor's petition over Rs 12.79 crore of dues that, the tribunal held, the company had acknowledged.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NCLT ने 12.79 करोड़ रुपये के बकाया भुगतान न होने पर Adhiraj Constructions को दिवालिया प्रक्रिया में शामिल किया",
     "summary_hi": "NCLT की मुंबई बेंच ने 18 December 2026 को एक ठेकेदार की याचिका पर Adhiraj Constructions Pvt Ltd को 12.79 करोड़ रुपये के बकाया के मामले में दिवालिया प्रक्रिया में शामिल किया, जिसे ट्रिब्यूनल के अनुसार कंपनी ने स्वीकार किया था।",
     "why_hi": "दिवालिया प्रक्रिया में शामिल होना गंभीर वित्तीय संकट को दर्शाता है।",
     "chips_hi": {
       "बकाया राशि": "12.79 करोड़ रुपये"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -182,7 +333,9 @@
       "Nifty 50": "25,465.20",
       "गिरावट": "0.38%",
       "स्मॉलकैप गिरावट": "1.15%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -220,7 +373,9 @@
     "chips_hi": {
       "अंतिम तिथि": "26 December 2026",
       "स्वीकृति तिथि": "11 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -258,7 +413,9 @@
     "chips_hi": {
       "जुर्माना": "Rs 3 lakh",
       "तारीख": "22 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -289,13 +446,14 @@
     "verbatim": false,
     "src_title": "Williamson Magor independent director Lyla Cherian and director Lakshman Singh resign",
     "src_summary": "Williamson Magor & Co. said in a filing that Lyla Cherian, an independent director, and Lakshman Singh, a non-independent director, resigned with effect from 22 December 2026.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Williamson Magor की स्वतंत्र निदेशक Lyla Cherian और निदेशक Lakshman Singh ने इस्तीफा दिया",
     "summary_hi": "Williamson Magor & Co. ने एक फाइलिंग में कहा कि स्वतंत्र निदेशक Lyla Cherian और गैर-स्वतंत्र निदेशक Lakshman Singh ने 22 दिसंबर 2026 से प्रभावी इस्तीफा दे दिया है।",
     "why_hi": "नियमित बोर्ड बदलाव बुनियादी बातों को प्रभावित नहीं करते हैं।",
     "chips_hi": {
       "इस्तीफे की तारीख": "22 दिसंबर 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -333,7 +491,9 @@
     "chips_hi": {
       "बायबैक साइज़": "Rs 3,400 करोड़",
       "कीमत": "Rs 425"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -365,7 +525,171 @@
     "verbatim": false,
     "src_title": "CAG finds Rs 33,463.77 crore revenue arrears in Uttar Pradesh, flags GST lapses",
     "src_summary": "The CAG found Uttar Pradesh's revenue arrears stood at Rs 33,463.77 crore on 31 March 2024 and put the financial impact of its revenue audit findings at Rs 4,062.80 crore.",
+    "hi_tries": 1,
+    "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI sets new risk, compliance and audit rules for urban co-operative banks from April 2027",
+    "summary": "RBI has issued amendment directions requiring urban co-operative banks to run independent compliance and audit functions, and larger ones a chief risk officer, from 1 April 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-22T10:35:17.387000+00:00",
+    "ago": "20h",
+    "impact": "Neutral",
+    "why": "New regulatory compliance norms introduced for UCBs.",
+    "url": "https://www.oquilia.com/news/rbi-urban-cooperative-banks-risk-compliance-audit-rules-april-2027",
+    "chips": {
+      "Date": "1 April 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI sets new risk, compliance and audit rules for urban co-operative banks from April 2027",
+    "src_summary": "RBI has issued amendment directions requiring urban co-operative banks to run independent compliance and audit functions, and larger ones a chief risk officer, from 1 April 2027.",
     "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI tells NBFCs to set up independent risk, compliance and audit heads from April 2027",
+    "summary": "RBI has issued amendment directions requiring NBFCs to run independent compliance and internal audit functions, and larger ones a chief risk officer, from 1 April 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-22T10:34:47.412000+00:00",
+    "ago": "20h",
+    "impact": "Neutral",
+    "why": "Regulatory compliance change for NBFC sector",
+    "url": "https://www.oquilia.com/news/rbi-nbfc-independent-risk-compliance-audit-heads-april-2027",
+    "chips": {
+      "Deadline": "1 April 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI tells NBFCs to set up independent risk, compliance and audit heads from April 2027",
+    "src_summary": "RBI has issued amendment directions requiring NBFCs to run independent compliance and internal audit functions, and larger ones a chief risk officer, from 1 April 2027.",
+    "title_hi": "RBI ने NBFCs को अप्रैल 2027 से स्वतंत्र जोखिम, अनुपालन और ऑडिट प्रमुख नियुक्त करने को कहा",
+    "summary_hi": "RBI ने संशोधन निर्देश जारी किए हैं जिनके तहत NBFCs को 1 अप्रैल 2027 से स्वतंत्र अनुपालन और आंतरिक ऑडिट कार्य, तथा बड़ी कंपनियों को मुख्य जोखिम अधिकारी चलाने की आवश्यकता है।",
+    "why_hi": "NBFC क्षेत्र के लिए विनियामक अनुपालन बदलाव",
+    "chips_hi": {
+      "समय सीमा": "1 अप्रैल 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI rules bar banks from forcing new account for family pension",
+    "summary": "RBI's 2026 pension Directions bar agency banks from forcing a new account for family pension when the spouse opts for an existing joint account, and set PPO, slip and 8% delay rules.",
+    "source": "Oquilia",
+    "published": "2026-12-22T10:32:44.509000+00:00",
+    "ago": "20h",
+    "impact": "Neutral",
+    "why": "Regulatory guidelines for banks regarding family pensions.",
+    "url": "https://www.oquilia.com/news/oquilia-research-family-pension-after-pensioner-death-existing-joint-account-ppo-passbook-rbi",
+    "chips": {
+      "Delay interest": "8%",
+      "Directions year": "2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "After a government pensioner dies: why the bank cannot force a new account for family pension, and the PPO, slip and life-certificate rules that help",
+    "src_summary": "RBI's 2026 pension Directions bar agency banks from forcing a new account for family pension when the spouse opts for an existing joint account, and set PPO, slip and 8% delay rules.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Bank asking an NRI to re-do KYC? RBI's periodic-updation rules, the self-declaration route and who abroad can certify your documents",
+    "summary": "RBI's 2025 KYC Directions let NRIs re-do KYC from abroad by self-declaration, set 2, 8 and 10-year updation cycles, and list six certifiers abroad for documents.",
+    "source": "Oquilia",
+    "published": "2026-12-22T09:05:22.492000+00:00",
+    "ago": "22h",
+    "impact": "Neutral",
+    "why": "Regulatory guidelines for NRI KYC updation.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nri-re-kyc-indian-bank-account-from-abroad-self-declaration",
+    "chips": {
+      "KYC cycles": "2, 8 and 10-year"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Bank asking an NRI to re-do KYC? RBI's periodic-updation rules, the self-declaration route and who abroad can certify your documents",
+    "src_summary": "RBI's 2025 KYC Directions let NRIs re-do KYC from abroad by self-declaration, set 2, 8 and 10-year updation cycles, and list six certifiers abroad for documents.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "PRIVI SPECIALITY",
+    "title": "Crisil upgrades Privi Speciality Chemicals long-term rating to AA with stable outlook",
+    "summary": "Privi Speciality Chemicals said in a filing that Crisil Ratings upgraded its long-term bank loan rating to Crisil AA/Stable from AA-/Stable and reaffirmed its A1+ short-term rating.",
+    "source": "Oquilia",
+    "published": "2026-12-22T07:46:19.261000+00:00",
+    "ago": "23h",
+    "impact": "Positive",
+    "why": "Credit rating upgrade for long-term loan.",
+    "url": "https://www.oquilia.com/news/crisil-upgrades-privi-speciality-chemicals-long-term-rating-aa",
+    "chips": {},
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Crisil upgrades Privi Speciality Chemicals long-term rating to AA with stable outlook",
+    "src_summary": "Privi Speciality Chemicals said in a filing that Crisil Ratings upgraded its long-term bank loan rating to Crisil AA/Stable from AA-/Stable and reaffirmed its A1+ short-term rating.",
+    "hi_tries": 1,
+    "title_hi": "Crisil ने Privi Speciality Chemicals की लॉन्ग-टर्म रेटिंग को स्टेबल आउटलुक के साथ AA किया अपग्रेड",
+    "summary_hi": "Privi Speciality Chemicals ने एक फाइलिंग में कहा कि Crisil Ratings ने इसकी लॉन्ग-टर्म बैंक लोन रेटिंग को Crisil AA/Stable से AA-/Stable कर दिया है और इसकी A1+ शॉर्ट-टर्म रेटिंग को फिर से कन्फर्म किया है।",
+    "why_hi": "लॉन्ग-टर्म लोन के लिए क्रेडिट रेटिंग अपग्रेड।",
+    "chips_hi": {}
   },
   {
     "v": 3,
@@ -941,7 +1265,7 @@
     "verbatim": false,
     "src_title": "What your NPS record-keeper charges: PFRDA's April 2026 rules on per-scheme AMC, the 10% rate for dormant accounts and no fee for a new Tier",
     "src_summary": "PFRDA's 29 April 2026 circular: each NPS scheme in a PRAN pays its own CRA maintenance charge, dormant accounts pay 10% of it, and a new Tier inside a PRAN costs nothing to open.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1172,337 +1496,6 @@
       "Nifty 50": "25,728.55",
       "बदलाव": "+0.27%",
       "India VIX": "13.39"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Taking VRS? Section 19 of the Income-tax Act 2025 shields up to Rs 5 lakh of the payout, only once in a lifetime",
-    "summary": "Section 19 of the Income-tax Act 2025 lets you deduct VRS compensation up to Rs 5 lakh from tax year 2026-27, once in a lifetime, and not on any amount already given section 157 arrears relief.",
-    "source": "Oquilia",
-    "published": "2026-12-21T00:35:20.101000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Tax rule change applies generally.",
-    "url": "https://www.oquilia.com/news/oquilia-research-vrs-compensation-rs-5-lakh-once-in-lifetime-section-19-income-tax-act-2025",
-    "chips": {
-      "VRS exemption": "Rs 5 lakh"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Taking VRS? Section 19 of the Income-tax Act 2025 shields up to Rs 5 lakh of the payout, only once in a lifetime",
-    "src_summary": "Section 19 of the Income-tax Act 2025 lets you deduct VRS compensation up to Rs 5 lakh from tax year 2026-27, once in a lifetime, and not on any amount already given section 157 arrears relief.",
-    "title_hi": "VRS ले रहे हैं? Income-tax Act 2025 की धारा 19 इस भुगतान पर जीवन में केवल एक बार 5 लाख रुपये तक की छूट देती है",
-    "summary_hi": "Income-tax Act 2025 की धारा 2026-27 कर वर्ष से VRS मुआवजे पर जीवन में एक बार 5 लाख रुपये तक की कटौती की अनुमति देती है, और किसी भी ऐसी राशि पर नहीं जिस पर पहले से धारा 157 बकाया राहत दी जा चुकी हो।",
-    "why_hi": "कर नियम सामान्य रूप से लागू होता है।",
-    "chips_hi": {
-      "VRS छूट": "5 लाख रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI rules on doorstep banking and services for senior citizens over 70",
-    "summary": "RBI's 2025 Directions ask banks to offer doorstep cash, draft and life-certificate collection to customers above 70, accept life certificates at any branch and give 25 free cheque leaves a year.",
-    "source": "Oquilia",
-    "published": "2026-12-20T10:32:30.324000+00:00",
-    "ago": "4h",
-    "impact": "Positive",
-    "why": "Better services and ease for senior citizens.",
-    "url": "https://www.oquilia.com/news/oquilia-research-doorstep-banking-senior-citizens-over-70-rbi-rules-life-certificate-any-branch",
-    "chips": {
-      "Age limit": "70",
-      "Free cheques": "25"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Over 70 and finding branch visits hard? RBI rules on doorstep banking, life certificates at any branch and automatic senior-citizen accounts",
-    "src_summary": "RBI's 2025 Directions ask banks to offer doorstep cash, draft and life-certificate collection to customers above 70, accept life certificates at any branch and give 25 free cheque leaves a year.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Your old Indian savings account went inoperative while you lived abroad: how RBI rules let you reactivate it, including by video KYC, at no charge",
-    "summary": "RBI's 2025 conduct directions let an NRI reactivate an inoperative Indian account by KYC at any branch, with video KYC encouraged, no activation fee and no minimum-balance penalty.",
-    "source": "Oquilia",
-    "published": "2026-12-20T09:04:15.507000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Regulatory update affecting dormant bank accounts.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nri-inoperative-bank-account-india-reactivate-video-kyc",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Your old Indian savings account went inoperative while you lived abroad: how RBI rules let you reactivate it, including by video KYC, at no charge",
-    "src_summary": "RBI's 2025 conduct directions let an NRI reactivate an inoperative Indian account by KYC at any branch, with video KYC encouraged, no activation fee and no minimum-balance penalty.",
-    "title_hi": "आरबीआई नियमों के तहत एनआरआई निष्क्रिय बचत खाते कैसे पुनः सक्रिय कर सकते हैं",
-    "summary_hi": "आरबीआई के 2025 के आचरण निर्देश एनआरआई को किसी भी शाखा में केवाईसी द्वारा निष्क्रिय भारतीय खाते को फिर से सक्रिय करने की अनुमति देते हैं, जिसमें वीडियो केवाईसी को प्रोत्साहित किया जाता है, कोई सक्रियण शुल्क नहीं और कोई न्यूनतम-शेष जुर्माना नहीं है।",
-    "why_hi": "निष्क्रिय बैंक खातों को प्रभावित करने वाला विनियामक अपडेट।",
-    "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Centre's 2026-27 disinvestment receipts reach Rs 60,261.85 crore, DIPAM data show",
-    "summary": "The Centre has received Rs 60,261.85 crore from disinvestment in 2026-27 so far, DIPAM's receipts table shows, with the sale of 6.5% of LIC bringing in Rs 31,514.89 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-20T08:16:53.968000+00:00",
-    "ago": "7h",
-    "impact": "Positive",
-    "why": "Government disinvestment receipts rise significantly.",
-    "url": "https://www.oquilia.com/news/centre-psu-stake-sales-2026-27-disinvestment-receipts-dipam",
-    "chips": {
-      "Disinvestment Receip": "Rs 60,261.85 crore",
-      "LIC Stake Sold": "6.5%",
-      "LIC Sale Proceeds": "Rs 31,514.89 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Centre's 2026-27 disinvestment receipts reach Rs 60,261.85 crore, DIPAM data show",
-    "src_summary": "The Centre has received Rs 60,261.85 crore from disinvestment in 2026-27 so far, DIPAM's receipts table shows, with the sale of 6.5% of LIC bringing in Rs 31,514.89 crore.",
-    "hi_tries": 1,
-    "hi_ver": 2,
-    "title_hi": "DIPAM के आंकड़ों के अनुसार केंद्र की 2026-27 की विनिवेश प्राप्तियां Rs 60,261.85 crore तक पहुँचीं",
-    "summary_hi": "DIPAM की प्राप्तियों की तालिका से पता चलता है कि केंद्र को 2026-27 में अब तक विनिवेश से Rs 60,261.85 crore प्राप्त हुए हैं, जिसमें LIC के 6.5% की बिक्री से Rs 31,514.89 crore मिले हैं।",
-    "why_hi": "सरकारी विनिवेश प्राप्तियों में उल्लेखनीय वृद्धि हुई है।",
-    "chips_hi": {
-      "विनिवेश प्राप्तियां": "Rs 60,261.85 crore",
-      "LIC हिस्सेदारी बेची ": "6.5%",
-      "LIC बिक्री से आय": "Rs 31,514.89 crore"
-    }
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "RailTel bags Rs 316 crore Department of Posts data centre order",
-    "summary": "RailTel Corporation of India told the National Stock Exchange it received an order from the Department of Posts' Financial Services Division with an estimated size of Rs 316.12 crore, including tax.",
-    "source": "Oquilia",
-    "published": "2026-12-20T02:48:42.664000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Secured a large government data centre order.",
-    "url": "https://www.oquilia.com/news/railtel-bags-rs-316-crore-department-of-posts-data-centre-order",
-    "chips": {
-      "Order Value": "Rs 316.12 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RailTel bags Rs 316 crore Department of Posts data centre order",
-    "src_summary": "RailTel Corporation of India told the National Stock Exchange it received an order from the Department of Posts' Financial Services Division with an estimated size of Rs 316.12 crore, including tax.",
-    "title_hi": "RailTel को मिला Rs 316 करोड़ का Department of Posts डेटा सेंटर ऑर्डर",
-    "summary_hi": "RailTel Corporation of India ने National Stock Exchange को बताया कि उसे Department of Posts के Financial Services Division से टैक्स सहित अनुमानित Rs 316.12 करोड़ का ऑर्डर मिला है।",
-    "why_hi": "बड़ा सरकारी डेटा सेंटर ऑर्डर मिला।",
-    "chips_hi": {
-      "ऑर्डर मूल्य": "Rs 316.12 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "ADITYA BIRLA SUN",
-    "title": "NCDRC upholds refund order against Aditya Birla Sun Life and Deutsche Bank",
-    "summary": "The National Consumer Disputes Redressal Commission upheld orders that Aditya Birla Sun Life Insurance refund Rs 8.72 lakh and Deutsche Bank pay 12% interest to a retired investor sold two unit-linked policies.",
-    "source": "Oquilia",
-    "published": "2026-12-20T01:36:43.015000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Regulatory order to refund and pay interest.",
-    "url": "https://www.oquilia.com/news/ncdrc-upholds-refund-aditya-birla-sun-life-deutsche-bank-ulip",
-    "chips": {
-      "Refund": "Rs 8.72 lakh",
-      "Interest": "12%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCDRC upholds refund order against Aditya Birla Sun Life, Deutsche Bank over ULIP sale",
-    "src_summary": "The National Consumer Disputes Redressal Commission upheld orders that Aditya Birla Sun Life Insurance refund Rs 8.72 lakh and Deutsche Bank pay 12% interest to a retired investor sold two unit-linked policies.",
-    "hi_tries": 0,
-    "title_hi": "NCDRC ने Aditya Birla Sun Life और Deutsche Bank के खिलाफ रिफंड आदेश को बरकरार रखा",
-    "summary_hi": "National Consumer Disputes Redressal Commission ने उन आदेशों को बरकरार रखा है जिनके तहत Aditya Birla Sun Life Insurance को 8.72 लाख रुपये रिफंड करने और Deutsche Bank को एक सेवानिवृत्त निवेशक को, जिसे दो unit-linked policies बेची गई थीं, 12% ब्याज का भुगतान करने का निर्देश दिया गया है।",
-    "why_hi": "रिफंड करने और ब्याज चुकाने का विनियामक आदेश।",
-    "chips_hi": {
-      "रिफंड": "8.72 लाख रुपये",
-      "ब्याज": "12%"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SAT upholds SEBI penalty on Sanjay Jethalal Soni, four others over unanswered summons",
-    "summary": "The Securities Appellate Tribunal upheld SEBI's Rs 1 lakh penalty each on Sanjay Jethalal Soni and four others, holding they failed to comply with a SEBI summons without reasonable cause.",
-    "source": "Oquilia",
-    "published": "2026-12-20T01:35:41.553000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Regulatory penalty for procedural non-compliance.",
-    "url": "https://www.oquilia.com/news/sat-upholds-sebi-penalty-sanjay-jethalal-soni-summons",
-    "chips": {
-      "Penalty": "Rs 1 lakh"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SAT upholds SEBI penalty on Sanjay Jethalal Soni, four others over unanswered summons",
-    "src_summary": "The Securities Appellate Tribunal upheld SEBI's Rs 1 lakh penalty each on Sanjay Jethalal Soni and four others, holding they failed to comply with a SEBI summons without reasonable cause.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Borrowed from your own closely held company? Miss P. Sarada (SC, 1997) on why a year-end adjustment does not undo deemed dividend",
-    "summary": "In Miss P. Sarada (1997) the Supreme Court held Rs 93,027 drawn from a closely held company was deemed dividend on the date paid, so a year-end credit did not undo it.",
-    "source": "Oquilia",
-    "published": "2026-12-20T00:35:59.204000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Tax ruling on closely held company loans.",
-    "url": "https://www.oquilia.com/news/oquilia-research-p-sarada-loan-from-own-company-deemed-dividend-date-of-payment",
-    "chips": {
-      "Amount": "Rs 93,027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Borrowed from your own closely held company? Miss P. Sarada (SC, 1997) on why a year-end adjustment does not undo deemed dividend",
-    "src_summary": "In Miss P. Sarada (1997) the Supreme Court held Rs 93,027 drawn from a closely held company was deemed dividend on the date paid, so a year-end credit did not undo it.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "AUROBINDO PHARMA",
-    "title": "Aurobindo Pharma subsidiary Vespyr Brands acquires 70% of Lightning Intermediate I",
-    "summary": "Aurobindo Pharma said in an exchange filing that its step-down US subsidiary bought 70% of a Florida-based vitamins and supplements company for $115.5 million in cash on 18 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-19T16:16:50.456000+00:00",
-    "ago": "14h",
-    "impact": "Positive",
-    "why": "Subsidiary acquisition expands business footprint.",
-    "url": "https://www.oquilia.com/news/aurobindo-pharma-vespyr-brands-acquires-lightning-intermediate-i",
-    "chips": {
-      "Stake": "70%",
-      "Amount": "$115.5 million",
-      "Date": "18 December 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Aurobindo Pharma subsidiary Vespyr Brands acquires 70% of Lightning Intermediate I",
-    "src_summary": "Aurobindo Pharma said in an exchange filing that its step-down US subsidiary bought 70% of a Florida-based vitamins and supplements company for $115.5 million in cash on 18 December 2026.",
-    "title_hi": "Aurobindo Pharma की सहायक कंपनी Vespyr Brands ने Lightning Intermediate I में 70% हिस्सेदारी खरीदी",
-    "summary_hi": "Aurobindo Pharma ने एक्सचेंज फाइलिंग में कहा कि उसकी अमेरिकी स्टेप-डाउन सहायक कंपनी ने 18 दिसंबर 2026 को 115.5 मिलियन डॉलर नकद में फ्लोरिडा स्थित विटामिन और सप्लीमेंट कंपनी का 70% हिस्सा खरीदा।",
-    "why_hi": "सहायक कंपनी के अधिग्रहण से व्यवसाय का विस्तार हुआ।",
-    "chips_hi": {
-      "हिस्सेदारी": "70%",
-      "राशि": "115.5 मिलियन डॉलर",
-      "तारीख": "18 दिसंबर 2026"
     },
     "hi_tries": 0,
     "hi_ver": 2
