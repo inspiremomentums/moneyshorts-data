@@ -1,6 +1,357 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "1,097 multi-state cooperative societies yet to file FY26 returns, govt tells Rajya Sabha",
+    "summary": "The Ministry of Cooperation told the Rajya Sabha that 1,097 multi-state cooperative societies have not filed annual returns for FY 2025-26, and that deposits in credit societies are not insured by DICGC.",
+    "source": "Oquilia",
+    "published": "2026-12-23T13:51:32.813000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Regulatory update on cooperative societies filing.",
+    "url": "https://www.oquilia.com/news/multi-state-cooperative-societies-annual-returns-not-filed-rajya-sabha",
+    "chips": {
+      "Societies": "1,097"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "1,097 multi-state cooperative societies yet to file FY26 returns, govt tells Rajya Sabha",
+    "src_summary": "The Ministry of Cooperation told the Rajya Sabha that 1,097 multi-state cooperative societies have not filed annual returns for FY 2025-26, and that deposits in credit societies are not insured by DICGC.",
+    "title_hi": "1,097 multi-state cooperative societies ने FY26 returns दाखिल नहीं किए, सरकार ने Rajya Sabha को बताया",
+    "summary_hi": "Ministry of Cooperation ने Rajya Sabha को बताया कि 1,097 multi-state cooperative societies ने FY 2025-26 के annual returns दाखिल नहीं किए हैं, और credit societies में deposits DICGC द्वारा insured नहीं हैं।",
+    "why_hi": "कोऑपरेटिव सोसायटियों की फाइलिंग पर नियामक अपडेट।",
+    "chips_hi": {
+      "सोसाइटीज": "1,097"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Cooperation Ministry's new audit order covers 53 multi-state co-operative societies",
+    "summary": "The Ministry of Cooperation said in a Rajya Sabha reply that its 2026 auditor's report order will first apply to 53 multi-state co-operative societies in FY 2026-27, to protect members' deposits.",
+    "source": "Oquilia",
+    "published": "2026-12-23T13:51:09.488000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Audit order for co-operative societies.",
+    "url": "https://www.oquilia.com/news/cooperation-ministry-auditor-report-order-2026-multi-state-co-operative",
+    "chips": {
+      "Societies": "53",
+      "Fiscal Year": "2026-27"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Cooperation Ministry's new audit order covers 53 multi-state co-operative societies",
+    "src_summary": "The Ministry of Cooperation said in a Rajya Sabha reply that its 2026 auditor's report order will first apply to 53 multi-state co-operative societies in FY 2026-27, to protect members' deposits.",
+    "title_hi": "सहकारिता मंत्रालय के नए ऑडिट आदेश में 53 मल्टी-स्टेट सहकारी समितियां शामिल",
+    "summary_hi": "सहकारिता मंत्रालय ने राज्यसभा के एक उत्तर में कहा कि उसका 2026 का ऑडिटर रिपोर्ट आदेश वित्त वर्ष 2026-27 में पहले 53 मल्टी-स्टेट सहकारी समितियों पर लागू होगा, जिसका उद्देश्य सदस्यों की जमा राशि की रक्षा करना है।",
+    "why_hi": "सहकारी समितियों के लिए ऑडिट आदेश।",
+    "chips_hi": {
+      "समितियां": "53",
+      "वित्त वर्ष": "2026-27"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "CEDENT",
+    "title": "NCLT admits Cedent into insolvency after gaming ban",
+    "summary": "The NCLT's New Delhi bench admitted Cedent, formerly Hike Private Limited, into insolvency on its own plea on 14 December 2026; the company told the tribunal a gaming law ended its business.",
+    "source": "Oquilia",
+    "published": "2026-12-23T13:36:58.597000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Insolvency admission due to business closure.",
+    "url": "https://www.oquilia.com/news/nclt-admits-cedent-formerly-hike-insolvency-online-money-gaming-ban",
+    "chips": {
+      "Date": "14 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Cedent, formerly Hike, into insolvency after online money gaming ban",
+    "src_summary": "The NCLT's New Delhi bench admitted Cedent, formerly Hike Private Limited, into insolvency on its own plea on 14 December 2026; the company told the tribunal a gaming law ended its business.",
+    "title_hi": "NCLT ने गेमिंग प्रतिबंध के बाद Cedent को दिवालियापन में स्वीकार किया",
+    "summary_hi": "NCLT की नई दिल्ली बेंच ने 14 दिसंबर 2026 को Cedent (पूर्व में Hike Private Limited) को उसकी अपनी याचिका पर दिवालियापन में स्वीकार कर लिया; कंपनी ने ट्रिब्यूनल को बताया कि एक गेमिंग कानून ने उसका व्यवसाय समाप्त कर दिया।",
+    "why_hi": "व्यवसाय बंद होने के कारण दिवालियापन स्वीकार।",
+    "chips_hi": {
+      "तारीख": "14 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "ARADHYA BUILDCON",
+    "title": "NCLT Kolkata admits Aradhya Buildcon into insolvency over Rs 5.02 crore loan default",
+    "summary": "The NCLT's Kolkata bench admitted Aradhya Buildcon into insolvency on 17 December 2026, holding that a Rs 2 crore advance from an NBFC was a financial debt despite no written loan agreement.",
+    "source": "Oquilia",
+    "published": "2026-12-23T13:36:20.594000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Insolvency admission severely impacts company fundamentals.",
+    "url": "https://www.oquilia.com/news/nclt-kolkata-admits-aradhya-buildcon-insolvency-loan-default",
+    "chips": {
+      "Default": "Rs 5.02 crore",
+      "Date": "17 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT Kolkata admits Aradhya Buildcon into insolvency over Rs 5.02 crore loan default",
+    "src_summary": "The NCLT's Kolkata bench admitted Aradhya Buildcon into insolvency on 17 December 2026, holding that a Rs 2 crore advance from an NBFC was a financial debt despite no written loan agreement.",
+    "title_hi": "NCLT Kolkata ने 5.02 करोड़ रुपये के लोन डिफॉल्ट पर Aradhya Buildcon को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की कोलकाता बेंच ने 17 दिसंबर 2026 को Aradhya Buildcon को दिवालिया प्रक्रिया में स्वीकार कर लिया, यह मानते हुए कि NBFC से मिला 2 करोड़ रुपये का अग्रिम, लिखित लोन समझौता न होने के बावजूद वित्तीय कर्ज था।",
+    "why_hi": "दिवालिया प्रक्रिया से फंडामेंटल्स पर बुरा असर।",
+    "chips_hi": {
+      "डिफॉल्ट": "Rs 5.02 crore",
+      "तारीख": "17 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "WISDOM REALTORS",
+    "title": "NCLT admits Wisdom Realtors into insolvency over guarantee for group company loans",
+    "summary": "The NCLT's New Delhi bench admitted Wisdom Realtors into insolvency on 18 December 2026, holding that a debt of at least Rs 122.28 crore under its guarantee stood established.",
+    "source": "Oquilia",
+    "published": "2026-12-23T13:35:36.729000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Company admitted into insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/nclt-admits-wisdom-realtors-insolvency-guarantee-bank-loans",
+    "chips": {
+      "Debt": "Rs 122.28 crore",
+      "Date": "18 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Wisdom Realtors into insolvency over guarantee for group company's bank loans",
+    "src_summary": "The NCLT's New Delhi bench admitted Wisdom Realtors into insolvency on 18 December 2026, holding that a debt of at least Rs 122.28 crore under its guarantee stood established.",
+    "title_hi": "NCLT ने ग्रुप कंपनी के बैंक लोन की गारंटी पर Wisdom Realtors को दिवालिया घोषित किया",
+    "summary_hi": "NCLT की नई दिल्ली बेंच ने 18 दिसंबर 2026 को Wisdom Realtors को दिवालिया प्रक्रिया में स्वीकार कर लिया, यह मानते हुए कि इसकी गारंटी के तहत कम से कम 122.28 करोड़ रुपये का कर्ज स्थापित हो चुका है।",
+    "why_hi": "कंपनी को दिवालिया प्रक्रिया में स्वीकार किया गया।",
+    "chips_hi": {
+      "कर्ज": "122.28 करोड़ रुपये",
+      "तारीख": "18 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.24% higher at 25,526.00 as smallcaps gain 1.22% and IT slips",
+    "summary": "The Nifty 50 closed 60.80 points, or 0.24%, higher at 25,526.00 on 23 December 2026, its day's high. 1,507 NSE stocks rose, 1,260 fell and 50 were unchanged.",
+    "source": "Oquilia",
+    "published": "2026-12-23T13:33:40.410000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Indices closed higher with broader market gains.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-23-december-2026",
+    "chips": {
+      "Nifty 50": "25,526.00",
+      "Change": "+0.24%",
+      "Smallcaps": "+1.22%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.24% higher at 25,526.00 as smallcaps gain 1.22% and IT slips",
+    "src_summary": "The Nifty 50 closed 60.80 points, or 0.24%, higher at 25,526.00 on 23 December 2026, its day's high. 1,507 NSE stocks rose, 1,260 fell and 50 were unchanged.",
+    "title_hi": "Nifty 50 0.24% बढ़कर 25,526.00 पर बंद हुआ, smallcaps में 1.22% की तेजी और IT में गिरावट",
+    "summary_hi": "Nifty 50 23 दिसंबर 2026 को 60.80 अंक या 0.24% बढ़कर 25,526.00 पर बंद हुआ, जो इसका दिन का उच्च स्तर था। 1,507 NSE शेयर चढ़े, 1,260 गिरे और 50 अपरिवर्तित रहे।",
+    "why_hi": "व्यापक बाजार लाभ के साथ सूचकांक ऊपर बंद हुए।",
+    "chips_hi": {
+      "Nifty 50": "25,526.00",
+      "बदलाव": "+0.24%",
+      "Smallcaps": "+1.22%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "DRI finds 11 near-empty export containers at Mundra in suspected IGST refund fraud",
+    "summary": "The DRI says 11 containers declared as carbonated drinks and noodles at Mundra Port held almost nothing, in what it suspects is a Rs 65 crore IGST refund fraud by an exporter.",
+    "source": "Oquilia",
+    "published": "2026-12-23T12:35:52.337000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Suspected fraud case at Mundra Port",
+    "url": "https://www.oquilia.com/news/dri-finds-near-empty-export-containers-mundra-igst-refund-fraud",
+    "chips": {
+      "Containers": "11",
+      "Fraud Amount": "Rs 65 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "DRI finds 11 near-empty export containers at Mundra in suspected IGST refund fraud",
+    "src_summary": "The DRI says 11 containers declared as carbonated drinks and noodles at Mundra Port held almost nothing, in what it suspects is a Rs 65 crore IGST refund fraud by an exporter.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "SEBI cancels registrations of Anoop Sharma, Abhijeet Kumar and six others over unpaid fees",
+    "summary": "SEBI cancelled the registrations of eight investment advisers and research analysts, including Anoop Sharma and Abhijeet Kumar, after it found they had not paid the renewal fee.",
+    "source": "Oquilia",
+    "published": "2026-12-23T12:35:18.373000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Regulatory action for unpaid fees.",
+    "url": "https://www.oquilia.com/news/sebi-cancels-registrations-anoop-sharma-abhijeet-kumar-advisers-analysts-unpaid",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI cancels registrations of Anoop Sharma, Abhijeet Kumar and six others over unpaid fees",
+    "src_summary": "SEBI cancelled the registrations of eight investment advisers and research analysts, including Anoop Sharma and Abhijeet Kumar, after it found they had not paid the renewal fee.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "CAG finds Rs 6.93 crore GST short levy on mining royalty in Assam",
+    "summary": "Mining lessees in Assam paid GST on royalty at 5 per cent instead of 18 per cent, or not at all, leaving a short levy of Rs 6.93 crore, the CAG found in its state revenues report.",
+    "source": "Oquilia",
+    "published": "2026-12-23T10:36:26.088000+00:00",
+    "ago": "6h",
+    "impact": "Negative",
+    "why": "Tax shortfall identified by CAG report.",
+    "url": "https://www.oquilia.com/news/cag-assam-gst-short-levy-mining-royalty",
+    "chips": {
+      "Short levy": "Rs 6.93 crore",
+      "GST rate": "5%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "CAG finds Rs 6.93 crore GST short levy on mining royalty in Assam",
+    "src_summary": "Mining lessees in Assam paid GST on royalty at 5 per cent instead of 18 per cent, or not at all, leaving a short levy of Rs 6.93 crore, the CAG found in its state revenues report.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Bank says it overpaid your government pension? RBI's 2026 rules on prior notice, recovery limits, the cut-off period and 8% for late credits",
+    "summary": "RBI's 30 April 2026 pension Directions bar recovery of excess pension without prior notice, set three recovery methods and a cut-off period, and require 8% a year for late credits.",
+    "source": "Oquilia",
+    "published": "2026-12-23T10:33:10.386000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "New regulatory guidelines for pension processing.",
+    "url": "https://www.oquilia.com/news/oquilia-research-excess-government-pension-recovery-rbi-2026-notice-cut-off-8-percent",
+    "chips": {
+      "Interest rate": "8%",
+      "Effective date": "30 April 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Bank says it overpaid your government pension? RBI's 2026 rules on prior notice, recovery limits, the cut-off period and 8% for late credits",
+    "src_summary": "RBI's 30 April 2026 pension Directions bar recovery of excess pension without prior notice, set three recovery methods and a cut-off period, and require 8% a year for late credits.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
     "cat": "IPO",
     "tk": "OSWAL CABLES",
     "title": "Oswal Cables files RHP for IPO with Rs 300 crore fresh issue, opens 28 Dec",
@@ -35,7 +386,9 @@
     "chips_hi": {
       "फ्रेश इश्यू": "300 करोड़ रुपये",
       "तारीख": "28 दिसंबर"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -67,7 +420,8 @@
     "verbatim": false,
     "src_title": "EPFO rules explained: Rs 25,000 wage ceiling, 75% PF withdrawal and amnesty deadline",
     "src_summary": "The government has approved raising EPFO's mandatory wage ceiling to Rs 25,000 a month, and a one-time amnesty for PF trusts is open until 28 December 2026, according to PIB.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -107,7 +461,9 @@
       "Nifty 50": "25,465.20",
       "गिरावट": "-0.38%",
       "Smallcap 100": "-1.15%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -143,7 +499,9 @@
     "why_hi": "फंडामेंटल प्रभाव के बिना टैक्स नियम में बदलाव।",
     "chips_hi": {
       "सीमा": "Rs 2 lakh"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -174,7 +532,7 @@
     "verbatim": false,
     "src_title": "SEBI halves minimum SME IPO application to Rs 1 lakh, allows one-share trading lots",
     "src_summary": "SEBI's board on 22 December 2026 cut the minimum SME IPO application from Rs 2 lakh to Rs 1 lakh, set one-share trading lots and made monitoring agencies compulsory for all issues.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -525,8 +883,15 @@
     "verbatim": false,
     "src_title": "CAG finds Rs 33,463.77 crore revenue arrears in Uttar Pradesh, flags GST lapses",
     "src_summary": "The CAG found Uttar Pradesh's revenue arrears stood at Rs 33,463.77 crore on 31 March 2024 and put the financial impact of its revenue audit findings at Rs 4,062.80 crore.",
-    "hi_tries": 1,
-    "hi_ver": 2
+    "hi_tries": 2,
+    "hi_ver": 2,
+    "title_hi": "CAG को उत्तर प्रदेश में Rs 33,463.77 करोड़ के राजस्व बकाए मिले, GST चूकों को किया उजागर",
+    "summary_hi": "CAG ने पाया कि 31 मार्च 2024 को उत्तर प्रदेश का राजस्व बकाया Rs 33,4,63.77 करोड़ था और उसके राजस्व लेखा परीक्षा निष्कर्षों का वित्तीय प्रभाव Rs 4,062.80 करोड़ आंका गया।",
+    "why_hi": "ऑडिट के निष्कर्ष राज्य के राजस्व बकाए और चूकों को उजागर करते हैं।",
+    "chips_hi": {
+      "राजस्व बकाया": "Rs 33,463.77 cr",
+      "ऑडिट प्रभाव": "Rs 4,062.80 cr"
+    }
   },
   {
     "v": 3,
@@ -557,7 +922,8 @@
     "verbatim": false,
     "src_title": "RBI sets new risk, compliance and audit rules for urban co-operative banks from April 2027",
     "src_summary": "RBI has issued amendment directions requiring urban co-operative banks to run independent compliance and audit functions, and larger ones a chief risk officer, from 1 April 2027.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -593,7 +959,9 @@
     "why_hi": "NBFC क्षेत्र के लिए विनियामक अनुपालन बदलाव",
     "chips_hi": {
       "समय सीमा": "1 अप्रैल 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -625,7 +993,8 @@
     "verbatim": false,
     "src_title": "After a government pensioner dies: why the bank cannot force a new account for family pension, and the PPO, slip and life-certificate rules that help",
     "src_summary": "RBI's 2026 pension Directions bar agency banks from forcing a new account for family pension when the spouse opts for an existing joint account, and set PPO, slip and 8% delay rules.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -656,7 +1025,8 @@
     "verbatim": false,
     "src_title": "Bank asking an NRI to re-do KYC? RBI's periodic-updation rules, the self-declaration route and who abroad can certify your documents",
     "src_summary": "RBI's 2025 KYC Directions let NRIs re-do KYC from abroad by self-declaration, set 2, 8 and 10-year updation cycles, and list six certifiers abroad for documents.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -685,11 +1055,12 @@
     "verbatim": false,
     "src_title": "Crisil upgrades Privi Speciality Chemicals long-term rating to AA with stable outlook",
     "src_summary": "Privi Speciality Chemicals said in a filing that Crisil Ratings upgraded its long-term bank loan rating to Crisil AA/Stable from AA-/Stable and reaffirmed its A1+ short-term rating.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Crisil ने Privi Speciality Chemicals की लॉन्ग-टर्म रेटिंग को स्टेबल आउटलुक के साथ AA किया अपग्रेड",
     "summary_hi": "Privi Speciality Chemicals ने एक फाइलिंग में कहा कि Crisil Ratings ने इसकी लॉन्ग-टर्म बैंक लोन रेटिंग को Crisil AA/Stable से AA-/Stable कर दिया है और इसकी A1+ शॉर्ट-टर्म रेटिंग को फिर से कन्फर्म किया है।",
     "why_hi": "लॉन्ग-टर्म लोन के लिए क्रेडिट रेटिंग अपग्रेड।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1119,383 +1490,6 @@
     "why_hi": "दिवालिया प्रक्रिया से कंपनी पर नकारात्मक असर",
     "chips_hi": {
       "तारीख": "18 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.65% lower at 25,562.55 as PSU banks slide 4.3%",
-    "summary": "The Nifty 50 closed at 25,562.55 on 21 December 2026, down 166.00 points or 0.65%, as 2,028 NSE stocks fell and 769 rose. Nifty PSU Bank lost 4.30%.",
-    "source": "Oquilia",
-    "published": "2026-12-21T13:33:28.184000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Broader market and PSU banks declined.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-21-december-2026",
-    "chips": {
-      "Nifty 50": "25,562.55",
-      "Decline": "0.65%",
-      "PSU Bank": "-4.30%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.65% lower at 25,562.55 as PSU banks slide 4.3%",
-    "src_summary": "The Nifty 50 closed at 25,562.55 on 21 December 2026, down 166.00 points or 0.65%, as 2,028 NSE stocks fell and 769 rose. Nifty PSU Bank lost 4.30%.",
-    "title_hi": "Nifty 50 0.65% की गिरावट के साथ 25,562.55 पर बंद, PSU बैंक 4.3% फिसले",
-    "summary_hi": "Nifty 50 21 दिसंबर 2026 को 166.00 अंक या 0.65% की गिरावट के साथ 25,562.55 पर बंद हुआ, क्योंकि NSE के 2,028 शेयर गिरे और 769 चढ़े। Nifty PSU बैंक में 4.30% की गिरावट आई।",
-    "why_hi": "व्यापक बाजार और PSU बैंकों में गिरावट।",
-    "chips_hi": {
-      "Nifty 50": "25,562.55",
-      "गिरावट": "0.65%",
-      "PSU बैंक": "-4.30%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "SEBI cautions investors against unregulated fractional real estate platforms",
-    "summary": "SEBI said on 21 December 2026 that platforms selling fractional ownership in real estate through shares, units or digital tokens are not regulated by it, and investors have no SEBI recourse.",
-    "source": "Oquilia",
-    "published": "2026-12-21T12:34:24.820000+00:00",
-    "ago": "6h",
-    "impact": "Negative",
-    "why": "Regulatory warning increases risk for fractional platforms.",
-    "url": "https://www.oquilia.com/news/sebi-cautions-investors-unregulated-fractional-real-estate-platforms",
-    "chips": {
-      "Date": "21 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI cautions investors against unregulated fractional real estate platforms",
-    "src_summary": "SEBI said on 21 December 2026 that platforms selling fractional ownership in real estate through shares, units or digital tokens are not regulated by it, and investors have no SEBI recourse.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "MSME ministry sets out new delayed-payment rules as 84,277 cases stay pending",
-    "summary": "The MSME ministry told the Rajya Sabha that the MSMED (Amendment) Act, 2026 sets timelines for payment disputes and penalties for buyers, while 84,277 delayed-payment cases remain pending.",
-    "source": "Oquilia",
-    "published": "2026-12-21T11:35:16.236000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Regulatory update on payment rules for MSMEs.",
-    "url": "https://www.oquilia.com/news/msmed-amendment-act-2026-delayed-payment-rules-pending-cases",
-    "chips": {
-      "Pending cases": "84,277"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "MSME ministry sets out new delayed-payment rules as 84,277 cases stay pending",
-    "src_summary": "The MSME ministry told the Rajya Sabha that the MSMED (Amendment) Act, 2026 sets timelines for payment disputes and penalties for buyers, while 84,277 delayed-payment cases remain pending.",
-    "hi_tries": 1,
-    "hi_ver": 2,
-    "title_hi": "MSME मंत्रालय ने नए delayed-payment नियम तय किए क्योंकि 84,277 मामले लंबित हैं",
-    "summary_hi": "MSME मंत्रालय ने राज्यसभा को बताया कि MSMED (Amendment) Act, 2026 भुगतान विवादों के लिए समय-सीमा और खरीदारों के लिए जुर्माने तय करता है, जबकि 84,277 delayed-payment मामले लंबित हैं।",
-    "why_hi": "MSMEs के लिए भुगतान नियमों पर नियामक अपडेट।",
-    "chips_hi": {
-      "लंबित मामले": "84,277"
-    }
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "What your NPS record-keeper charges: PFRDA's April 2026 rules on per-scheme AMC, the 10% rate for dormant accounts and no fee for a new Tier",
-    "summary": "PFRDA's 29 April 2026 circular: each NPS scheme in a PRAN pays its own CRA maintenance charge, dormant accounts pay 10% of it, and a new Tier inside a PRAN costs nothing to open.",
-    "source": "Oquilia",
-    "published": "2026-12-21T10:33:01.808000+00:00",
-    "ago": "21h",
-    "impact": "Neutral",
-    "why": "New operational rules for NPS record-keeping fees.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nps-cra-annual-maintenance-charge-dormant-account-10-percent-per-scheme",
-    "chips": {
-      "Effective date": "29 April 2026",
-      "Dormant fee": "10%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "What your NPS record-keeper charges: PFRDA's April 2026 rules on per-scheme AMC, the 10% rate for dormant accounts and no fee for a new Tier",
-    "src_summary": "PFRDA's 29 April 2026 circular: each NPS scheme in a PRAN pays its own CRA maintenance charge, dormant accounts pay 10% of it, and a new Tier inside a PRAN costs nothing to open.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "NRE fixed deposits: why NRIs get no senior citizen rate and rules on withdrawal",
-    "summary": "RBI's 2025 deposit Directions bar the senior-citizen rate on NRE deposits, set a one-year minimum, and require early withdrawal on individual deposits up to Rs 1 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-21T09:04:11.962000+00:00",
-    "ago": "22h",
-    "impact": "Neutral",
-    "why": "Regulatory guidelines update for NRE deposits.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nre-term-deposit-no-senior-citizen-rate-premature-withdrawal-rules",
-    "chips": {
-      "Deposit limit": "Rs 1 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NRE fixed deposits: why NRIs get no senior-citizen rate, the one-year minimum, and when banks cannot penalise early withdrawal",
-    "src_summary": "RBI's 2025 deposit Directions bar the senior-citizen rate on NRE deposits, set a one-year minimum, and require early withdrawal on individual deposits up to Rs 1 crore.",
-    "title_hi": "NRE fixed deposits: NRI को सीनियर सिटीजन रेट क्यों नहीं और निकासी के नियम",
-    "summary_hi": "RBI के 2025 के डिपॉजिट निर्देशों के तहत NRE डिपॉजिट पर सीनियर सिटीजन रेट नहीं मिलेगा, एक साल की न्यूनतम अवधि तय की गई है और 1 करोड़ रुपये तक के व्यक्तिगत डिपॉजिट पर समयपूर्व निकासी की अनुमति है।",
-    "why_hi": "NRE डिपॉजिट के लिए विनियामक दिशानिर्देश अपडेट।",
-    "chips_hi": {
-      "डिपॉजिट सीमा": "Rs 1 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "ENDURANCE",
-    "title": "Endurance Technologies CFO R. S. Raja Gopal Sastry resigns",
-    "summary": "Endurance Technologies said in a filing with the National Stock Exchange that R. S. Raja Gopal Sastry, its Group Chief Financial Officer, has resigned and will leave on 28 February 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-21T07:46:22.926000+00:00",
-    "ago": "1d",
-    "impact": "Neutral",
-    "why": "CFO resignation due to personal reasons.",
-    "url": "https://www.oquilia.com/news/endurance-technologies-cfo-r-s-raja-gopal-sastry-resigns",
-    "chips": {
-      "Leaving Date": "28 February 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Endurance Technologies CFO R. S. Raja Gopal Sastry resigns, citing family reasons",
-    "src_summary": "Endurance Technologies said in a filing with the National Stock Exchange that R. S. Raja Gopal Sastry, its Group Chief Financial Officer, has resigned and will leave on 28 February 2027.",
-    "title_hi": "Endurance Technologies के CFO R. S. Raja Gopal Sastry का इस्तीफा",
-    "summary_hi": "Endurance Technologies ने नेशनल स्टॉक एक्सचेंज को दी गई जानकारी में बताया कि इसके ग्रुप चीफ फाइनेंशियल ऑफिसर R. S. Raja Gopal Sastry ने इस्तीफा दे दिया है और वह 28 फरवरी 2027 को पद छोड़ेंगे।",
-    "why_hi": "व्यक्तिगत कारणों से CFO का इस्तीफा।",
-    "chips_hi": {
-      "छोड़ने की तिथि": "28 फरवरी 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "ORIENTAL",
-    "title": "Oriental Insurance was in 5 of 30 consumer commission insurance orders and won none",
-    "summary": "Oriental Insurance was the insurer in 5 of 30 consumer commission orders counted over a month; policyholders won 3 and 2 were partly allowed. Stated sums total Rs 21.97 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-21T06:52:38.814000+00:00",
-    "ago": "38m",
-    "impact": "Negative",
-    "why": "Lost multiple consumer commission insurance cases.",
-    "url": "https://www.oquilia.com/news/oriental-insurance-in-5-of-30-consumer-commission-orders-21-december-2026",
-    "chips": {
-      "Orders": "5",
-      "Total Orders": "30",
-      "Stated Sums": "Rs 21.97 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Oriental Insurance was in 5 of 30 consumer commission insurance orders and won none",
-    "src_summary": "Oriental Insurance was the insurer in 5 of 30 consumer commission orders counted over a month; policyholders won 3 and 2 were partly allowed. Stated sums total Rs 21.97 crore.",
-    "title_hi": "Oriental Insurance 30 में से 5 उपभोक्ता आयोग बीमा आदेशों में शामिल थी और एक भी नहीं जीता",
-    "summary_hi": "Oriental Insurance एक महीने में गिने गए 30 उपभोक्ता आयोग के आदेशों में से 5 में बीमाकर्ता थी; पॉलिसीधारकों ने 3 जीते और 2 आंशिक रूप से स्वीकार किए गए। बताई गई कुल राशि 21.97 करोड़ रुपये है।",
-    "why_hi": "कई उपभोक्ता आयोग बीमा मामले हारे।",
-    "chips_hi": {
-      "आदेश": "5",
-      "कुल आदेश": "30",
-      "राशि": "Rs 21.97 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI's new Kisan Credit Card rules apply to loans from 1 January 2027",
-    "summary": "The RBI has issued new Kisan Credit Card directions for commercial and small finance banks, covering KCC loans sanctioned from 1 January 2027 through a six-year composite facility.",
-    "source": "Oquilia",
-    "published": "2026-12-21T04:16:47.189000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Regulatory update with future implementation date.",
-    "url": "https://www.oquilia.com/news/rbi-new-kisan-credit-card-directions-collateral-free-flexi-kcc",
-    "chips": {
-      "Effective date": "1 January 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI's new Kisan Credit Card rules apply to loans from 1 January 2027",
-    "src_summary": "The RBI has issued new Kisan Credit Card directions for commercial and small finance banks, covering KCC loans sanctioned from 1 January 2027 through a six-year composite facility.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "AZAD ENGINEERING",
-    "title": "Azad Engineering extends GE Vernova airfoil supply deal to 2032",
-    "summary": "Azad Engineering said in a filing with the National Stock Exchange that it has amended its supply agreement with GE Steam Power Switzerland, extending it to 2032 with an incremental value of about Rs 1,481 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-21T03:45:52.017000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Deal extension adds Rs 1,481 crore revenue.",
-    "url": "https://www.oquilia.com/news/azad-engineering-extends-ge-vernova-airfoil-supply-deal-to-2032",
-    "chips": {
-      "Deal Value": "Rs 1,481 crore",
-      "Extended To": "2032"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Azad Engineering extends GE Vernova airfoil supply deal to 2032, adds Rs 1,481 crore",
-    "src_summary": "Azad Engineering said in a filing with the National Stock Exchange that it has amended its supply agreement with GE Steam Power Switzerland, extending it to 2032 with an incremental value of about Rs 1,481 crore.",
-    "title_hi": "Azad Engineering ने GE Vernova एयरफाइल आपूर्ति समझौता 2032 तक बढ़ाया",
-    "summary_hi": "Azad Engineering ने National Stock Exchange में दी गई जानकारी में बताया कि उसने GE Steam Power Switzerland के साथ अपने आपूर्ति समझौते में संशोधन किया है, जिसे लगभग 1,481 करोड़ रुपये के अतिरिक्त मूल्य के साथ 2032 तक बढ़ा दिया गया है।",
-    "why_hi": "समझौते से राजस्व बढ़ा।",
-    "chips_hi": {
-      "डील मूल्य": "Rs 1,481 crore",
-      "तक बढ़ाया": "2032"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 starts the week at 25,728.55 after Friday gain",
-    "summary": "The Nifty 50 closed at 25,728.55 on Friday, 18 December, up 0.27%, while NSE decliners outnumbered advancers 1,407 to 1,358 and India VIX fell 5.44% to 13.39.",
-    "source": "Oquilia",
-    "published": "2026-12-21T02:33:25.782000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Routine market opening update.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-21-december-2026",
-    "chips": {
-      "Nifty 50": "25,728.55",
-      "Change": "+0.27%",
-      "India VIX": "13.39"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 starts the week at 25,728.55 after a narrow Friday gain",
-    "src_summary": "The Nifty 50 closed at 25,728.55 on Friday, 18 December, up 0.27%, while NSE decliners outnumbered advancers 1,407 to 1,358 and India VIX fell 5.44% to 13.39.",
-    "title_hi": "शुक्रवार की तेजी के बाद Nifty 50 ने 25,728.55 पर की हफ्ते की शुरुआत",
-    "summary_hi": "Nifty 50 शुक्रवार, 18 दिसंबर को 0.27% की बढ़त के साथ 25,728.55 पर बंद हुआ, जबकि NSE पर गिरने वाले शेयरों की संख्या 1,407 और बढ़ने वालों की 1,358 रही तथा India VIX 5.44% गिरकर 13.39 पर आ गया।",
-    "why_hi": "नियमित बाजार अपडेट।",
-    "chips_hi": {
-      "Nifty 50": "25,728.55",
-      "बदलाव": "+0.27%",
-      "India VIX": "13.39"
     },
     "hi_tries": 0,
     "hi_ver": 2
