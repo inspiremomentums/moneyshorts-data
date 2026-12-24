@@ -3,6 +3,197 @@
     "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
+    "title": "Labour Ministry extends Amnesty Scheme for provident fund trusts to 28 June 2027",
+    "summary": "The Ministry of Labour and Employment has extended the Amnesty Scheme, 2026 for provident fund trusts by six months, to 28 June 2027, giving more establishments time to regularise their trusts.",
+    "source": "Oquilia",
+    "published": "2026-12-24T06:34:27.085000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Administrative extension provides regularisation time.",
+    "url": "https://www.oquilia.com/news/labour-ministry-extends-amnesty-scheme-provident-fund-trusts",
+    "chips": {
+      "Extended to": "28 June 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Labour Ministry extends Amnesty Scheme for provident fund trusts to 28 June 2027",
+    "src_summary": "The Ministry of Labour and Employment has extended the Amnesty Scheme, 2026 for provident fund trusts by six months, to 28 June 2027, giving more establishments time to regularise their trusts.",
+    "title_hi": "श्रम मंत्रालय ने प्रॉविडेंट फंड ट्रस्टों के लिए माफी योजना 28 जून 2027 तक बढ़ाई",
+    "summary_hi": "श्रम और रोजगार मंत्रालय ने प्रॉविडेंट फंड ट्रस्टों के लिए एमनेस्टी स्कीम, 2026 को छह महीने बढ़ाकर 28 जून 2027 कर दिया है, जिससे अधिक प्रतिष्ठानों को अपने ट्रस्टों को नियमित करने का समय मिल सके।",
+    "why_hi": "प्रशासनिक विस्तार से नियमितीकरण का समय मिला।",
+    "chips_hi": {
+      "तक बढ़ाया": "28 जून 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "MARKETS",
+    "title": "Sagar Defence Rs 3,409.5 crore IPO bidding closes today, per RHP",
+    "summary": "Bidding in Sagar Defence Engineering's Rs 3,409.5 crore IPO closes on 24 December, per its RHP on SEBI's website, with allotment due on or about 28 December and listing on 30 December.",
+    "source": "Oquilia",
+    "published": "2026-12-24T04:24:02.168000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Normal IPO bidding process closing.",
+    "url": "https://www.oquilia.com/news/sagar-defence-engineering-ipo-bidding-closes-rhp",
+    "chips": {
+      "IPO Size": "Rs 3,409.5 crore",
+      "Listing Date": "30 December"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sagar Defence Rs 3,409.5 crore IPO bidding closes today, per RHP",
+    "src_summary": "Bidding in Sagar Defence Engineering's Rs 3,409.5 crore IPO closes on 24 December, per its RHP on SEBI's website, with allotment due on or about 28 December and listing on 30 December.",
+    "title_hi": "RHP के अनुसार Sagar Defence के Rs 3,409.5 करोड़ के IPO की बिडिंग आज बंद हो रही है",
+    "summary_hi": "SEBI की वेबसाइट पर उपलब्ध RHP के अनुसार Sagar Defence Engineering के Rs 3,409.5 करोड़ के IPO की बिडिंग 24 दिसंबर को बंद हो रही है, जिसका आवंटन 28 दिसंबर के आसपास और लिस्टिंग 30 दिसंबर को होनी है।",
+    "why_hi": "सामान्य IPO बिडिंग प्रक्रिया समाप्त होना।",
+    "chips_hi": {
+      "IPO आकार": "Rs 3,409.5 crore",
+      "लिस्टिंग तिथि": "30 December"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "GST annual return for 2025-26 due 31 December 2026",
+    "summary": "Rule 80 of the CGST Rules sets 31 December 2026 as the last date for the GSTR-9 annual return for 2025-26. A 2023 notification caps the late fee for smaller businesses.",
+    "source": "Oquilia",
+    "published": "2026-12-24T04:16:28.236000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Compliance deadline announcement for all taxpayers.",
+    "url": "https://www.oquilia.com/news/gst-annual-return-gstr-9-due-31-december-who-must-file-late-fee",
+    "chips": {
+      "Due Date": "31 December 2026",
+      "Return": "GSTR-9"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "GST annual return for 2025-26 due 31 December 2026: who must file and the late fee",
+    "src_summary": "Rule 80 of the CGST Rules sets 31 December 2026 as the last date for the GSTR-9 annual return for 2025-26. A 2023 notification caps the late fee for smaller businesses.",
+    "hi_tries": 1,
+    "title_hi": "2025-26 के लिए GST वार्षिक रिटर्न की नियa तारीख 31 December 2026 है",
+    "summary_hi": "CGST नियमों का नियम 80, 2025-26 के GSTR-9 वार्षिक रिटर्न के लिए 31 December 2026 को अंतिम तिथि तय करता है। 2023 की एक अधिसूचना छोटे व्यवसायों के लिए देर से दाखिल करने के शुल्क की सीमा तय करती है।",
+    "why_hi": "सभी करदाताओं के लिए अनुपालन समय सीमा की घोषणा।",
+    "chips_hi": {
+      "नियत तारीख": "31 December 2026",
+      "रिटर्न": "GSTR-9"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Pre-market: Nifty 50 at 25,526 after closing at Wednesday's high",
+    "summary": "The Nifty 50 closed at 25,526 on Wednesday, 23 December, up 60.8 points or 0.24%, at the day's high, as smallcaps rose 1.22% and India VIX fell 2.28% to 13.07.",
+    "source": "Oquilia",
+    "published": "2026-12-24T02:33:25.850000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Market update on Nifty 50 level",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-24-december-2026",
+    "chips": {
+      "Nifty 50": "25,526",
+      "Change": "+0.24%",
+      "India VIX": "13.07"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,526 after closing at Wednesday's high",
+    "src_summary": "The Nifty 50 closed at 25,526 on Wednesday, 23 December, up 60.8 points or 0.24%, at the day's high, as smallcaps rose 1.22% and India VIX fell 2.28% to 13.07.",
+    "title_hi": "प्री-मार्केट: बुधवार के उच्च स्तर पर बंद होने के बाद निफ्टी 50, 25,526 पर",
+    "summary_hi": "निफ्टी 50 बुधवार, 23 दिसंबर को 60.8 अंक या 0.24% की बढ़त के साथ 25,526 पर दिन के उच्च स्तर पर बंद हुआ, क्योंकि स्मॉलकैप में 1.22% की तेजी आई और इंडिया VIX 2.28% गिरकर 13.07 पर आ गया।",
+    "why_hi": "निफ्टी 50 स्तर पर बाजार अपडेट",
+    "chips_hi": {
+      "निफ्टी 50": "25,526",
+      "बदलाव": "+0.24%",
+      "इंडिया VIX": "13.07"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Income tax refund interest under Section 437 of Income-tax Act 2025",
+    "summary": "Section 437 of the Income-tax Act 2025 pays 0.5% a month on income tax refunds, from 1 April for on-time filers. Below 10% of tax determined, the interest is nil.",
+    "source": "Oquilia",
+    "published": "2026-12-24T00:34:53.232000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Standard tax refund interest rules.",
+    "url": "https://www.oquilia.com/news/oquilia-research-interest-on-income-tax-refund-0-5-percent-section-437-act-2025",
+    "chips": {
+      "Interest": "0.5% a month",
+      "Threshold": "10%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Waiting on your income tax refund? Section 437 of the Income-tax Act 2025 pays 0.5% a month - and when you get nothing extra",
+    "src_summary": "Section 437 of the Income-tax Act 2025 pays 0.5% a month on income tax refunds, from 1 April for on-time filers. Below 10% of tax determined, the interest is nil.",
+    "title_hi": "Income-tax Act 2025 के Section 437 के तहत इनकम टैक्स रिफंड पर ब्याज",
+    "summary_hi": "Income-tax Act 2025 का Section 437 समय पर फाइल करने वालों के लिए 1 अप्रैल से इनकम टैक्स रिफंड पर प्रति माह 0.5% ब्याज देता है। निर्धारित टैक्स के 10% से कम होने पर ब्याज शून्य है।",
+    "why_hi": "मानक कर रिफंड नियम।",
+    "chips_hi": {
+      "ब्याज": "0.5% प्रति माह",
+      "सीमा": "10%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
     "title": "1,097 multi-state cooperative societies yet to file FY26 returns, govt tells Rajya Sabha",
     "summary": "The Ministry of Cooperation told the Rajya Sabha that 1,097 multi-state cooperative societies have not filed annual returns for FY 2025-26, and that deposits in credit societies are not insured by DICGC.",
     "source": "Oquilia",
@@ -33,7 +224,9 @@
     "why_hi": "कोऑपरेटिव सोसायटियों की फाइलिंग पर नियामक अपडेट।",
     "chips_hi": {
       "सोसाइटीज": "1,097"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -71,7 +264,9 @@
     "chips_hi": {
       "समितियां": "53",
       "वित्त वर्ष": "2026-27"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -107,7 +302,9 @@
     "why_hi": "व्यवसाय बंद होने के कारण दिवालियापन स्वीकार।",
     "chips_hi": {
       "तारीख": "14 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -145,7 +342,9 @@
     "chips_hi": {
       "डिफॉल्ट": "Rs 5.02 crore",
       "तारीख": "17 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -183,7 +382,9 @@
     "chips_hi": {
       "कर्ज": "122.28 करोड़ रुपये",
       "तारीख": "18 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -223,7 +424,9 @@
       "Nifty 50": "25,526.00",
       "बदलाव": "+0.24%",
       "Smallcaps": "+1.22%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -255,7 +458,8 @@
     "verbatim": false,
     "src_title": "DRI finds 11 near-empty export containers at Mundra in suspected IGST refund fraud",
     "src_summary": "The DRI says 11 containers declared as carbonated drinks and noodles at Mundra Port held almost nothing, in what it suspects is a Rs 65 crore IGST refund fraud by an exporter.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -284,7 +488,8 @@
     "verbatim": false,
     "src_title": "SEBI cancels registrations of Anoop Sharma, Abhijeet Kumar and six others over unpaid fees",
     "src_summary": "SEBI cancelled the registrations of eight investment advisers and research analysts, including Anoop Sharma and Abhijeet Kumar, after it found they had not paid the renewal fee.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -316,7 +521,8 @@
     "verbatim": false,
     "src_title": "CAG finds Rs 6.93 crore GST short levy on mining royalty in Assam",
     "src_summary": "Mining lessees in Assam paid GST on royalty at 5 per cent instead of 18 per cent, or not at all, leaving a short levy of Rs 6.93 crore, the CAG found in its state revenues report.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -348,7 +554,116 @@
     "verbatim": false,
     "src_title": "Bank says it overpaid your government pension? RBI's 2026 rules on prior notice, recovery limits, the cut-off period and 8% for late credits",
     "src_summary": "RBI's 30 April 2026 pension Directions bar recovery of excess pension without prior notice, set three recovery methods and a cut-off period, and require 8% a year for late credits.",
+    "hi_tries": 1,
+    "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "OCI card rules for new passport, lost card and spouse's death",
+    "summary": "MHA's OCI brochure requires one re-issue (US $25) when a new passport is issued after age 20, US $100 for a lost card, and free uploads for other renewals. Here is what applies when.",
+    "source": "Oquilia",
+    "published": "2026-12-23T09:04:27.403000+00:00",
+    "ago": "22h",
+    "impact": "Neutral",
+    "why": "Informational guide on OCI rules.",
+    "url": "https://www.oquilia.com/news/oquilia-research-oci-card-reissue-new-passport-after-20-lost-card-misc-services",
+    "chips": {
+      "New passport fee": "US $25",
+      "Lost card fee": "US $100"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "OCI card after a new passport, a lost card or an Indian spouse's death: what MHA's OCI brochure requires and when re-issue is needed",
+    "src_summary": "MHA's OCI brochure requires one re-issue (US $25) when a new passport is issued after age 20, US $100 for a lost card, and free uploads for other renewals. Here is what applies when.",
     "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "L&T to buy remaining 49% of turbine JV LMTG for Rs 99.95 crore",
+    "summary": "Larsen & Toubro said in a filing it will buy the 49% of L&T - MHI Power Turbine Generators it does not own for Rs 99.95 crore in cash, making it a wholly owned subsidiary.",
+    "source": "Oquilia",
+    "published": "2026-12-23T07:47:48.740000+00:00",
+    "ago": "23h",
+    "impact": "Neutral",
+    "why": "Fully acquiring joint venture for cash.",
+    "url": "https://www.oquilia.com/news/lt-to-buy-remaining-49-percent-turbine-joint-venture-lmtg",
+    "chips": {
+      "Stake": "49%",
+      "Amount": "Rs 99.95 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "L&T to buy remaining 49% of turbine joint venture LMTG for Rs 99.95 crore",
+    "src_summary": "Larsen & Toubro said in a filing it will buy the 49% of L&T - MHI Power Turbine Generators it does not own for Rs 99.95 crore in cash, making it a wholly owned subsidiary.",
+    "title_hi": "L&T turbine JV LMTG के बाकी 49% शेयर Rs 99.95 करोड़ में खरीदेगी",
+    "summary_hi": "Larsen & Toubro ने फाइलिंग में कहा है कि वह L&T - MHI Power Turbine Generators के उन 49% शेयरों को खरीदेगी जो उसके पास नहीं हैं। यह सौदा Rs 99.95 करोड़ नकद में होगा, जिससे यह पूरी तरह स्वामित्व वाली सहायक कंपनी बन जाएगी।",
+    "why_hi": "नकद में जॉइंट वेंचर का पूरा अधिग्रहण।",
+    "chips_hi": {
+      "हिस्सेदारी": "49%",
+      "राशि": "Rs 99.95 करोड़"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "NBCC",
+    "title": "NBCC to manage Rs 1,867.69 crore of Great Nicobar township infrastructure works",
+    "summary": "NBCC (India) said in a filing that it will be project management consultant for five Great Nicobar Island township projects estimated at Rs 1,867.69 crore, for a 5% fee.",
+    "source": "Oquilia",
+    "published": "2026-12-23T07:47:35.793000+00:00",
+    "ago": "23h",
+    "impact": "Positive",
+    "why": "Secures major project management order.",
+    "url": "https://www.oquilia.com/news/nbcc-great-nicobar-township-infrastructure-project-consultancy",
+    "chips": {
+      "Project Value": "Rs 1,867.69 crore",
+      "Fee": "5%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NBCC to manage Rs 1,867.69 crore of Great Nicobar township infrastructure works",
+    "src_summary": "NBCC (India) said in a filing that it will be project management consultant for five Great Nicobar Island township projects estimated at Rs 1,867.69 crore, for a 5% fee.",
+    "title_hi": "NBCC Great Nicobar टाउनशिप बुनियादी ढांचे के 1867.69 करोड़ रुपये के काम का प्रबंधन करेगी",
+    "summary_hi": "NBCC (India) ने एक फाइलिंग में कहा कि वह 5% शुल्क पर अनुमानित 1867.69 करोड़ रुपये की पांच Great Nicobar Island टाउनशिप परियोजनाओं के लिए प्रोजेक्ट मैनेजमेंट कंसल्टेंट होगी।",
+    "why_hi": "बड़ा प्रोजेक्ट मैनेजमेंट ऑर्डर मिला",
+    "chips_hi": {
+      "प्रोजेक्ट मूल्य": "Rs 1867.69 crore",
+      "शुल्क": "5%"
+    }
   },
   {
     "v": 3,
@@ -420,7 +735,7 @@
     "verbatim": false,
     "src_title": "EPFO rules explained: Rs 25,000 wage ceiling, 75% PF withdrawal and amnesty deadline",
     "src_summary": "The government has approved raising EPFO's mandatory wage ceiling to Rs 25,000 a month, and a one-time amnesty for PF trusts is open until 28 December 2026, according to PIB.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -922,7 +1237,7 @@
     "verbatim": false,
     "src_title": "RBI sets new risk, compliance and audit rules for urban co-operative banks from April 2027",
     "src_summary": "RBI has issued amendment directions requiring urban co-operative banks to run independent compliance and audit functions, and larger ones a chief risk officer, from 1 April 2027.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -993,7 +1308,7 @@
     "verbatim": false,
     "src_title": "After a government pensioner dies: why the bank cannot force a new account for family pension, and the PPO, slip and life-certificate rules that help",
     "src_summary": "RBI's 2026 pension Directions bar agency banks from forcing a new account for family pension when the spouse opts for an existing joint account, and set PPO, slip and 8% delay rules.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1025,7 +1340,7 @@
     "verbatim": false,
     "src_title": "Bank asking an NRI to re-do KYC? RBI's periodic-updation rules, the self-declaration route and who abroad can certify your documents",
     "src_summary": "RBI's 2025 KYC Directions let NRIs re-do KYC from abroad by self-declaration, set 2, 8 and 10-year updation cycles, and list six certifiers abroad for documents.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1178,318 +1493,6 @@
     "chips_hi": {
       "Nifty 50": "25,562.55",
       "गिरावट": "0.65%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Commuting your pension: tax rules under section 19 of the Income-tax Act 2025",
-    "summary": "Section 19 of the Income-tax Act 2025 exempts the full commuted pension for government staff, but caps private-sector retirees at the value of one-third or one-half of the pension.",
-    "source": "Oquilia",
-    "published": "2026-12-22T00:35:08.123000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Tax rule clarification without fundamental business impact.",
-    "url": "https://www.oquilia.com/news/oquilia-research-commuted-pension-tax-one-third-one-half-section-19-act-2025",
-    "chips": {
-      "Section": "19"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Commuting your pension: when the lump sum is fully tax-free and when only one-third or one-half is, under section 19 of the Income-tax Act 2025",
-    "src_summary": "Section 19 of the Income-tax Act 2025 exempts the full commuted pension for government staff, but caps private-sector retirees at the value of one-third or one-half of the pension.",
-    "title_hi": "पेंशन का कम्युटेशन: Income-tax Act 2025 की धारा 19 के तहत टैक्स नियम",
-    "summary_hi": "Income-tax Act 2025 की धारा 19 सरकारी कर्मचारियों के लिए पूरी कम्युटेड पेंशन को छूट देती है, लेकिन प्राइवेट सेक्टर के रिटायर होने वाले कर्मचारियों के लिए पेंशन के एक-तिहाई या आधे हिस्से की सीमा तय करती है।",
-    "why_hi": "बुनियादी असर के बिना टैक्स नियम स्पष्टीकरण।",
-    "chips_hi": {
-      "धारा": "19"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "ZYDUS",
-    "title": "Zydus Lifesciences to buy Hospira stake in oncology JV for USD 1",
-    "summary": "Zydus Lifesciences said in a filing with the National Stock Exchange that it will buy Hospira's 50% stake in Zydus Hospira Oncology for USD 1, making the joint venture a wholly owned subsidiary.",
-    "source": "Oquilia",
-    "published": "2026-12-21T13:46:32.948000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Nominal acquisition value of USD 1.",
-    "url": "https://www.oquilia.com/news/zydus-lifesciences-buys-hospira-stake-oncology-jv-usd-1",
-    "chips": {
-      "Stake": "50%",
-      "Price": "USD 1"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Zydus Lifesciences to buy Hospira's 50% stake in flood-hit oncology JV for USD 1",
-    "src_summary": "Zydus Lifesciences said in a filing with the National Stock Exchange that it will buy Hospira's 50% stake in Zydus Hospira Oncology for USD 1, making the joint venture a wholly owned subsidiary.",
-    "title_hi": "Zydus Lifesciences oncology JV में Hospira की हिस्सेदारी USD 1 में खरीदेगी",
-    "summary_hi": "Zydus Lifesciences ने National Stock Exchange को दी गई जानकारी में कहा कि वह Zydus Hospira Oncology में Hospira की 50% हिस्सेदारी USD 1 में खरीदेगी, जिससे यह संयुक्त उद्यम पूरी तरह स्वामित्व वाली सहायक कंपनी बन जाएगी।",
-    "why_hi": "नाममात्र अधिग्रहण मूल्य",
-    "chips_hi": {
-      "हिस्सेदारी": "50%",
-      "कीमत": "USD 1"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SILVER MINE SILK",
-    "title": "NCLT Chennai admits Silver Mine Silk Processors into insolvency",
-    "summary": "The NCLT Chennai bench admitted Silver Mine Silk Processors into insolvency on 15 December 2026 on the company's own application, finding it in default on debts of more than Rs 1 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-21T13:37:47.207000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency over debt default.",
-    "url": "https://www.oquilia.com/news/nclt-chennai-admits-silver-mine-silk-processors-insolvency-own-plea",
-    "chips": {
-      "Default Debt": "Rs 1 crore",
-      "Date": "15 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Chennai admits Udumalpet's Silver Mine Silk Processors into insolvency on own plea",
-    "src_summary": "The NCLT Chennai bench admitted Silver Mine Silk Processors into insolvency on 15 December 2026 on the company's own application, finding it in default on debts of more than Rs 1 crore.",
-    "title_hi": "NCLT चेन्नई ने Silver Mine Silk Processors को दिवालियापन में स्वीकार किया",
-    "summary_hi": "NCLT चेन्नई बेंच ने 15 December 2026 को Silver Mine Silk Processors के अपने आवेदन पर उसे दिवालियापन में स्वीकार कर लिया, क्योंकि कंपनी 1 करोड़ रुपये से अधिक के कर्ज के डिफ़ॉल्ट में पाई गई।",
-    "why_hi": "कर्ज डिफ़ॉल्ट पर कंपनी दिवालिया घोषित।",
-    "chips_hi": {
-      "डिफ़ॉल्ट कर्ज": "Rs 1 crore",
-      "तारीख": "15 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "JSB CEMENT LLP",
-    "title": "NCLT Guwahati admits JSB Cement LLP into insolvency over guarantee claim",
-    "summary": "The NCLT Guwahati bench admitted JSB Cement LLP into insolvency on 15 December 2026, holding that it defaulted as guarantor for J.U.D. Cements' Rs 155 crore debentures.",
-    "source": "Oquilia",
-    "published": "2026-12-21T13:37:10.294000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Insolvency admission pressures company fundamentals.",
-    "url": "https://www.oquilia.com/news/nclt-guwahati-admits-jsb-cement-llp-insolvency-guarantee",
-    "chips": {
-      "Claim": "Rs 196.69 crore",
-      "Debentures": "Rs 155 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Guwahati admits JSB Cement LLP into insolvency over Rs 196.69 crore guarantee claim",
-    "src_summary": "The NCLT Guwahati bench admitted JSB Cement LLP into insolvency on 15 December 2026, holding that it defaulted as guarantor for J.U.D. Cements' Rs 155 crore debentures.",
-    "title_hi": "NCLT गुवाहाटी ने गारंटी दावे पर JSB Cement LLP को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT गुवाहाटी बेंच ने 15 दिसंबर 2026 को JSB Cement LLP को दिवालिया प्रक्रिया में स्वीकार कर लिया, यह मानते हुए कि इसने J.U.D. Cements के 155 करोड़ रुपये के डिबेंचर्स के गारंटर के रूप में चूक की थी।",
-    "why_hi": "दिवालिया प्रक्रिया से कंपनी के फंडामेंटल्स पर दबाव।",
-    "chips_hi": {
-      "दावा": "Rs 196.69 करोड़",
-      "डिबेंचर्स": "Rs 155 करोड़"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SHREE SWAMI",
-    "title": "Ahmedabad's Shree Swami Enterprise enters insolvency; creditors must claim by 30 December",
-    "summary": "The NCLT Ahmedabad bench has admitted Shree Swami Enterprise Private Limited into insolvency from 16 December 2026, and creditors must file claims by 30 December 2026, per an IBBI notice.",
-    "source": "Oquilia",
-    "published": "2026-12-21T13:36:32.807000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings",
-    "url": "https://www.oquilia.com/news/shree-swami-enterprise-ahmedabad-insolvency-claims-deadline",
-    "chips": {
-      "Claim deadline": "30 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Ahmedabad's Shree Swami Enterprise enters insolvency; creditors must claim by 30 December",
-    "src_summary": "The NCLT Ahmedabad bench has admitted Shree Swami Enterprise Private Limited into insolvency from 16 December 2026, and creditors must file claims by 30 December 2026, per an IBBI notice.",
-    "title_hi": "Ahmedabad की Shree Swami Enterprise दिवालिया प्रक्रिया में दाखिल, लेनदार 30 December तक करें दावा",
-    "summary_hi": "NCLT Ahmedabad बेंच ने IBBI नोटिस के अनुसार, Shree Swami Enterprise Private Limited को 16 December 2026 से दिवालिया प्रक्रिया में स्वीकार कर लिया है, और लेनदारों को 30 December 2026 तक दावे दाखिल करने होंगे।",
-    "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल",
-    "chips_hi": {
-      "दावे की अंतिम तिथि": "30 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Bharat Benefication & Power enters insolvency; claims due by 24 December",
-    "summary": "The NCLT Cuttack bench has admitted Bharat Benefication & Power Private Limited into insolvency from 10 December 2026, and creditors must file claims by 24 December 2026, per an IBBI notice.",
-    "source": "Oquilia",
-    "published": "2026-12-21T13:36:03.874000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/bharat-benefication-power-raigarh-insolvency-claims-deadline",
-    "chips": {
-      "Claim Deadline": "24 December 2026",
-      "Insolvency Date": "10 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Raigarh's Bharat Benefication & Power enters insolvency; claims due by 24 December",
-    "src_summary": "The NCLT Cuttack bench has admitted Bharat Benefication & Power Private Limited into insolvency from 10 December 2026, and creditors must file claims by 24 December 2026, per an IBBI notice.",
-    "title_hi": "Bharat Benefication & Power दिवालिया प्रक्रिया में दाखिल; 24 दिसंबर तक दावे प्रस्तुत करने होंगे",
-    "summary_hi": "NCLT की कटक बेंच ने IBBI के नोटिस के अनुसार, Bharat Benefication & Power Private Limited को 10 दिसंबर 2026 से दिवालिया प्रक्रिया में स्वीकार कर लिया है, और लेनदारों को 24 दिसंबर 2026 तक अपने दावे प्रस्तुत करने होंगे।",
-    "why_hi": "कंपनी दिवालिया प्रक्रिया में शामिल।",
-    "chips_hi": {
-      "दावे की अंतिम तिथि": "24 December 2026",
-      "दिवालिया तिथि": "10 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Pune's Niramaya Hospitals enters insolvency; creditors must file claims by 29 December",
-    "summary": "The NCLT Mumbai bench has admitted Niramaya Hospitals Private Limited into insolvency from 15 December 2026, and its creditors must file claims by 29 December 2026, per an IBBI public notice.",
-    "source": "Oquilia",
-    "published": "2026-12-21T13:35:35.206000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/niramaya-hospitals-pune-insolvency-creditors-claims-deadline",
-    "chips": {
-      "Claim deadline": "29 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pune's Niramaya Hospitals enters insolvency; creditors must file claims by 29 December",
-    "src_summary": "The NCLT Mumbai bench has admitted Niramaya Hospitals Private Limited into insolvency from 15 December 2026, and its creditors must file claims by 29 December 2026, per an IBBI public notice.",
-    "title_hi": "Pune के Niramaya Hospitals ने दिवालियापन में प्रवेश किया; लेनदारों को 29 December तक दावे दर्ज करने होंगे",
-    "summary_hi": "NCLT Mumbai बेंच ने IBBI के एक सार्वजनिक नोटिस के अनुसार, Niramaya Hospitals Private Limited को 15 December 2026 से दिवालिया घोषित कर दिया है, और इसके लेनदारों को 29 December 2026 तक अपने दावे दर्ज करने होंगे।",
-    "why_hi": "कंपनी दिवालियापन की कार्यवाही में दाखिल।",
-    "chips_hi": {
-      "दावा समय सीमा": "29 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "FORTUNE'S SPARSH",
-    "title": "NCLT admits Pune's Fortune's Sparsh Healthcare into insolvency on Canara Bank plea",
-    "summary": "The NCLT Mumbai bench admitted Fortune's Sparsh Healthcare into insolvency on 18 December 2026 after it held that the company did not honour a settlement with Canara Bank.",
-    "source": "Oquilia",
-    "published": "2026-12-21T13:35:02.384000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Insolvency admission negatively impacts the company.",
-    "url": "https://www.oquilia.com/news/nclt-admits-fortunes-sparsh-healthcare-insolvency-canara-bank",
-    "chips": {
-      "Date": "18 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Pune's Fortune's Sparsh Healthcare into insolvency on Canara Bank plea",
-    "src_summary": "The NCLT Mumbai bench admitted Fortune's Sparsh Healthcare into insolvency on 18 December 2026 after it held that the company did not honour a settlement with Canara Bank.",
-    "title_hi": "NCLT ने Canara Bank की याचिका पर Pune की Fortune's Sparsh Healthcare को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT मुंबई बेंच ने 18 December 2026 को Fortune's Sparsh Healthcare को दिवालिया प्रक्रिया में स्वीकार किया, क्योंकि यह माना गया कि कंपनी ने Canara Bank के साथ समझौते का सम्मान नहीं किया।",
-    "why_hi": "दिवालिया प्रक्रिया से कंपनी पर नकारात्मक असर",
-    "chips_hi": {
-      "तारीख": "18 December 2026"
     },
     "hi_tries": 0,
     "hi_ver": 2
