@@ -1,6 +1,324 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.96% lower at 25,280.40 as IT and FMCG shares slide",
+    "summary": "The Nifty 50 closed at 25,280.40 on 24 December 2026, down 245.60 points or 0.96%, as 1,751 NSE stocks fell and 1,025 rose; Nifty IT lost 2.38%.",
+    "source": "Oquilia",
+    "published": "2026-12-24T13:33:35.088000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Indices closed lower due to sectoral declines.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026",
+    "chips": {
+      "Nifty 50": "25,280.40",
+      "Decline": "0.96%",
+      "Nifty IT": "-2.38%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.96% lower at 25,280.40 as IT and FMCG shares slide",
+    "src_summary": "The Nifty 50 closed at 25,280.40 on 24 December 2026, down 245.60 points or 0.96%, as 1,751 NSE stocks fell and 1,025 rose; Nifty IT lost 2.38%.",
+    "title_hi": "Nifty 50 0.96% की गिरावट के साथ 25,280.40 पर बंद हुआ",
+    "summary_hi": "Nifty 50 24 दिसंबर 2026 को 245.60 अंक या 0.96% की गिरावट के साथ 25,280.40 पर बंद हुआ, क्योंकि 1,751 NSE शेयर गिरे और 1,025 चढ़े; Nifty IT में 2.38% की गिरावट आई।",
+    "why_hi": "सेक्टर में गिरावट से इंडेक्स नीचे बंद हुए।",
+    "chips_hi": {
+      "Nifty 50": "25,280.40",
+      "गिरावट": "0.96%",
+      "Nifty IT": "-2.38%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "PM-RAHAT: 67,042 road accident victims eligible for cashless care, 9,118 claims unpaid",
+    "summary": "The road transport ministry told the Lok Sabha that 67,042 accident victims were found eligible for cashless treatment under PM-RAHAT by 21 December 2026, with 9,118 processed claims awaiting payment.",
+    "source": "Oquilia",
+    "published": "2026-12-24T12:36:19.122000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Data update on accident treatment scheme.",
+    "url": "https://www.oquilia.com/news/pm-rahat-road-accident-victims-cashless-treatment-claims-pending",
+    "chips": {
+      "Eligible victims": "67,042",
+      "Unpaid claims": "9,118",
+      "Date": "21 Dec 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "PM-RAHAT: 67,042 road accident victims eligible for cashless care, 9,118 claims unpaid",
+    "src_summary": "The road transport ministry told the Lok Sabha that 67,042 accident victims were found eligible for cashless treatment under PM-RAHAT by 21 December 2026, with 9,118 processed claims awaiting payment.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "WISDOM REALTORS",
+    "title": "NCLT admits New Delhi firm Wisdom Realtors into insolvency; claims due 4 January",
+    "summary": "The National Company Law Tribunal admitted Wisdom Realtors Private Limited into insolvency on 18 December 2026, an IBBI announcement says; creditors must file claims by 4 January 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-24T12:34:54.241000+00:00",
+    "ago": "4h",
+    "impact": "Negative",
+    "why": "Insolvency admission indicates financial distress.",
+    "url": "https://www.oquilia.com/news/nclt-admits-wisdom-realtors-insolvency-claims-deadline",
+    "chips": {
+      "Claims due": "4 January 2027"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits New Delhi firm Wisdom Realtors into insolvency; claims due 4 January",
+    "src_summary": "The National Company Law Tribunal admitted Wisdom Realtors Private Limited into insolvency on 18 December 2026, an IBBI announcement says; creditors must file claims by 4 January 2027.",
+    "title_hi": "NCLT ने Wisdom Realtors को दीवालियापन में स्वीकार किया",
+    "summary_hi": "IBBI की घोषणा के अनुसार, नेशनल कंपनी लॉ ट्रिब्यूनल ने 18 दिसंबर 2026 को Wisdom Realtors Private Limited को दीवालियापन में स्वीकार किया; लेनदारों को 4 जनवरी 2027 तक दावे दाखिल करने होंगे।",
+    "why_hi": "दीवालियापन स्वीकार करने से वित्तीय संकट का संकेत मिलता है।",
+    "chips_hi": {
+      "दावे की अंतिम तिथि": "4 जनवरी 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "GOLFGREEN",
+    "title": "NCLT admits Noida builder Golfgreen Residency into insolvency; homebuyers to file claims",
+    "summary": "The NCLT Allahabad Bench admitted Golfgreen Residency, developer of Noida's Sunshine Solaris, into insolvency on 18 December 2026; creditors must file claims by 5 January 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-24T12:34:22.337000+00:00",
+    "ago": "4h",
+    "impact": "Negative",
+    "why": "Insolvency admission threatens project completion and recove",
+    "url": "https://www.oquilia.com/news/nclt-admits-golfgreen-residency-insolvency-sunshine-solaris-homebuyers-claims",
+    "chips": {
+      "Date": "18 December 2026",
+      "Deadline": "5 January 2027"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Noida builder Golfgreen Residency into insolvency; homebuyers to file claims",
+    "src_summary": "The NCLT Allahabad Bench admitted Golfgreen Residency, developer of Noida's Sunshine Solaris, into insolvency on 18 December 2026; creditors must file claims by 5 January 2027.",
+    "title_hi": "NCLT ने नोएडा के बिल्डर Golfgreen Residency को दिवालिया घोषित किया",
+    "summary_hi": "NCLT इलाहाबाद बेंच ने 18 दिसंबर 2026 को नोएडा के Sunshine Solaris के डेवलपर Golfgreen Residency को दिवालिया प्रक्रिया में स्वीकार कर लिया; लेनदारों को 5 जनवरी 2027 तक दावे दाखिल करने होंगे।",
+    "why_hi": "दिवालिया प्रक्रिया से प्रोजेक्ट पूरा होने पर संकट।",
+    "chips_hi": {
+      "तारीख": "18 दिसंबर 2026",
+      "अंतिम तिथि": "5 जनवरी 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Vishal Nirmiti independent director Rasik Singhania resigns from board",
+    "summary": "Vishal Nirmiti Limited said in a filing with the National Stock Exchange that Rasik Singhania resigned as a non-executive independent director from the close of business on 23 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-24T11:46:15.674000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Director resignation is routine corporate change.",
+    "url": "https://www.oquilia.com/news/vishal-nirmiti-independent-director-rasik-singhania-resigns",
+    "chips": {
+      "Date": "23 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Vishal Nirmiti independent director Rasik Singhania resigns from board",
+    "src_summary": "Vishal Nirmiti Limited said in a filing with the National Stock Exchange that Rasik Singhania resigned as a non-executive independent director from the close of business on 23 December 2026.",
+    "title_hi": "Vishal Nirmiti के स्वतंत्र निदेशक Rasik Singhania ने बोर्ड से इस्तीफा दिया",
+    "summary_hi": "Vishal Nirmiti Limited ने National Stock Exchange को दी गई जानकारी में बताया कि Rasik Singhania ने 23 दिसंबर 2026 को कारोबार बंद होने के बाद गैर-कार्यकारी स्वतंत्र निदेशक पद से इस्तीफा दे दिया है।",
+    "why_hi": "निदेशक का इस्तीफा एक सामान्य कॉर्पोरेट बदलाव है।",
+    "chips_hi": {
+      "तारीख": "23 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Aged 75 or more with only pension and bank interest? How the specified-senior-citizen route lets your bank deduct tax and spares you an ITR",
+    "summary": "Residents aged 75 or more with only pension and interest from the same bank can skip the ITR: section 402(39) of the Income-tax Act, 2025 lets the bank compute and deduct the tax.",
+    "source": "Oquilia",
+    "published": "2026-12-24T10:32:31.856000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Tax compliance process simplification for seniors.",
+    "url": "https://www.oquilia.com/news/oquilia-research-specified-senior-citizen-75-plus-no-itr-pension-interest-same-bank",
+    "chips": {
+      "Age limit": "75"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Aged 75 or more with only pension and bank interest? How the specified-senior-citizen route lets your bank deduct the tax and spares you an ITR",
+    "src_summary": "Residents aged 75 or more with only pension and interest from the same bank can skip the ITR: section 402(39) of the Income-tax Act, 2025 lets the bank compute and deduct the tax.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "MSME ministry: 19,754 credit cards issued to micro enterprises under new scheme",
+    "summary": "Banks issued 19,754 cards with a sanctioned limit of Rs 216.02 crore under the micro-enterprise credit card scheme up to 30 November 2026, the MSME ministry told the Lok Sabha.",
+    "source": "Oquilia",
+    "published": "2026-12-24T09:34:47.960000+00:00",
+    "ago": "7h",
+    "impact": "Positive",
+    "why": "Credit growth supports micro enterprise sector.",
+    "url": "https://www.oquilia.com/news/msme-ministry-credit-cards-micro-enterprises-scheme-issued",
+    "chips": {
+      "Credit cards": "19,754",
+      "Sanctioned limit": "Rs 216.02 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "MSME ministry: 19,754 credit cards issued to micro enterprises under new scheme",
+    "src_summary": "Banks issued 19,754 cards with a sanctioned limit of Rs 216.02 crore under the micro-enterprise credit card scheme up to 30 November 2026, the MSME ministry told the Lok Sabha.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "NRI income tax refund stuck because the PAN shows inoperative",
+    "summary": "CPC is holding refunds where the PAN is inoperative for want of an Aadhaar link. Non-residents are exempt under CBDT Notification 37/2017; an email to the JAO gets the PAN marked exempt.",
+    "source": "Oquilia",
+    "published": "2026-12-24T09:04:38.329000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Procedural tax issue for non-residents.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nri-refund-on-hold-pan-inoperative-aadhaar-exemption-jao",
+    "chips": {
+      "Notification": "37/2017"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NRI income tax refund stuck because the PAN shows inoperative? Non-residents are exempt from Aadhaar linking - how to get the JAO to mark you exempt",
+    "src_summary": "CPC is holding refunds where the PAN is inoperative for want of an Aadhaar link. Non-residents are exempt under CBDT Notification 37/2017; an email to the JAO gets the PAN marked exempt.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "PRIME FOCUS",
+    "title": "Prime Focus says Brahma AI gets first $65 million of $150 million Multiples-led round",
+    "summary": "Prime Focus said in a filing that Multiples Private Equity funds put USD 65 million into its associate Brahma AI on 23 December 2026, the first of two tranches of a USD 150 million round.",
+    "source": "Oquilia",
+    "published": "2026-12-24T07:46:51.578000+00:00",
+    "ago": "8h",
+    "impact": "Positive",
+    "why": "Funding boost supports Brahma AI growth plans.",
+    "url": "https://www.oquilia.com/news/prime-focus-brahma-ai-first-65-million-multiples-investment-round",
+    "chips": {
+      "Investment": "$65 million",
+      "Total Round": "$150 million",
+      "Date": "23 December 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Prime Focus says Brahma AI gets first $65 million of $150 million Multiples-led round",
+    "src_summary": "Prime Focus said in a filing that Multiples Private Equity funds put USD 65 million into its associate Brahma AI on 23 December 2026, the first of two tranches of a USD 150 million round.",
+    "hi_tries": 1,
+    "title_hi": "Prime Focus का कहना है कि Brahma AI को Multiples के नेतृत्व वाले 150 मिलियन डॉलर के राउंड का पहला 65 मिलियन डॉलर मिला",
+    "summary_hi": "Prime Focus ने एक फाइलिंग में कहा कि Multiples Private Equity फंड्स ने 23 दिसंबर 2026 को अपनी सहयोगी कंपनी Brahma AI में 65 मिलियन USD का निवेश किया, जो 150 मिलियन USD के राउंड की दो किश्तों में से पहली है।",
+    "why_hi": "फंडिंग से Brahma AI की विकास योजनाओं को बढ़ावा मिलता है।",
+    "chips_hi": {
+      "निवेश": "$65 million",
+      "कुल राउंड": "$150 million",
+      "दिनांक": "23 December 2026"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
     "title": "Labour Ministry extends Amnesty Scheme for provident fund trusts to 28 June 2027",
@@ -33,7 +351,9 @@
     "why_hi": "प्रशासनिक विस्तार से नियमितीकरण का समय मिला।",
     "chips_hi": {
       "तक बढ़ाया": "28 जून 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -71,7 +391,9 @@
     "chips_hi": {
       "IPO आकार": "Rs 3,409.5 crore",
       "लिस्टिंग तिथि": "30 December"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -103,14 +425,15 @@
     "verbatim": false,
     "src_title": "GST annual return for 2025-26 due 31 December 2026: who must file and the late fee",
     "src_summary": "Rule 80 of the CGST Rules sets 31 December 2026 as the last date for the GSTR-9 annual return for 2025-26. A 2023 notification caps the late fee for smaller businesses.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "2025-26 के लिए GST वार्षिक रिटर्न की नियa तारीख 31 December 2026 है",
     "summary_hi": "CGST नियमों का नियम 80, 2025-26 के GSTR-9 वार्षिक रिटर्न के लिए 31 December 2026 को अंतिम तिथि तय करता है। 2023 की एक अधिसूचना छोटे व्यवसायों के लिए देर से दाखिल करने के शुल्क की सीमा तय करती है।",
     "why_hi": "सभी करदाताओं के लिए अनुपालन समय सीमा की घोषणा।",
     "chips_hi": {
       "नियत तारीख": "31 December 2026",
       "रिटर्न": "GSTR-9"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -150,7 +473,9 @@
       "निफ्टी 50": "25,526",
       "बदलाव": "+0.24%",
       "इंडिया VIX": "13.07"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -188,7 +513,9 @@
     "chips_hi": {
       "ब्याज": "0.5% प्रति माह",
       "सीमा": "10%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -458,8 +785,15 @@
     "verbatim": false,
     "src_title": "DRI finds 11 near-empty export containers at Mundra in suspected IGST refund fraud",
     "src_summary": "The DRI says 11 containers declared as carbonated drinks and noodles at Mundra Port held almost nothing, in what it suspects is a Rs 65 crore IGST refund fraud by an exporter.",
-    "hi_tries": 1,
-    "hi_ver": 2
+    "hi_tries": 2,
+    "hi_ver": 2,
+    "title_hi": "DRI को IGST रिफंड धोखाधड़ी के संदेह में Mundra में 11 लगभग खाली निर्यात कंटेनर मिले",
+    "summary_hi": "DRI का कहना है कि Mundra Port पर कार्बोनेटेड ड्रिंक्स और नूडल्स के रूप में घोषित 11 कंटेनर में लगभग कुछ भी नहीं था, जिसे वह एक निर्यातक द्वारा 65 करोड़ रुपये की IGST रिफंड धोखाधड़ी मान रही है।",
+    "why_hi": "Mundra Port पर धोखाधड़ी का संदिग्ध मामला",
+    "chips_hi": {
+      "कंटेनर": "11",
+      "धोखाधड़ी की राशि": "Rs 65 crore"
+    }
   },
   {
     "v": 3,
@@ -488,7 +822,7 @@
     "verbatim": false,
     "src_title": "SEBI cancels registrations of Anoop Sharma, Abhijeet Kumar and six others over unpaid fees",
     "src_summary": "SEBI cancelled the registrations of eight investment advisers and research analysts, including Anoop Sharma and Abhijeet Kumar, after it found they had not paid the renewal fee.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -521,7 +855,7 @@
     "verbatim": false,
     "src_title": "CAG finds Rs 6.93 crore GST short levy on mining royalty in Assam",
     "src_summary": "Mining lessees in Assam paid GST on royalty at 5 per cent instead of 18 per cent, or not at all, leaving a short levy of Rs 6.93 crore, the CAG found in its state revenues report.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -554,7 +888,7 @@
     "verbatim": false,
     "src_title": "Bank says it overpaid your government pension? RBI's 2026 rules on prior notice, recovery limits, the cut-off period and 8% for late credits",
     "src_summary": "RBI's 30 April 2026 pension Directions bar recovery of excess pension without prior notice, set three recovery methods and a cut-off period, and require 8% a year for late credits.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -587,7 +921,8 @@
     "verbatim": false,
     "src_title": "OCI card after a new passport, a lost card or an Indian spouse's death: what MHA's OCI brochure requires and when re-issue is needed",
     "src_summary": "MHA's OCI brochure requires one re-issue (US $25) when a new passport is issued after age 20, US $100 for a lost card, and free uploads for other renewals. Here is what applies when.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -625,7 +960,9 @@
     "chips_hi": {
       "हिस्सेदारी": "49%",
       "राशि": "Rs 99.95 करोड़"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -663,7 +1000,9 @@
     "chips_hi": {
       "प्रोजेक्ट मूल्य": "Rs 1867.69 crore",
       "शुल्क": "5%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1164,335 +1503,6 @@
     "chips_hi": {
       "बायबैक साइज़": "Rs 3,400 करोड़",
       "कीमत": "Rs 425"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "CAG finds Rs 33,463.77 crore revenue arrears in Uttar Pradesh, flags GST lapses",
-    "summary": "The CAG found Uttar Pradesh's revenue arrears stood at Rs 33,463.77 crore on 31 March 2024 and put the financial impact of its revenue audit findings at Rs 4,062.80 crore.",
-    "source": "Oquilia",
-    "published": "2026-12-22T11:36:32.313000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Audit findings highlight state revenue arrears and lapses.",
-    "url": "https://www.oquilia.com/news/cag-uttar-pradesh-revenue-arrears-gst-audit-report",
-    "chips": {
-      "Revenue arrears": "Rs 33,463.77 cr",
-      "Audit impact": "Rs 4,062.80 cr"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "CAG finds Rs 33,463.77 crore revenue arrears in Uttar Pradesh, flags GST lapses",
-    "src_summary": "The CAG found Uttar Pradesh's revenue arrears stood at Rs 33,463.77 crore on 31 March 2024 and put the financial impact of its revenue audit findings at Rs 4,062.80 crore.",
-    "hi_tries": 2,
-    "hi_ver": 2,
-    "title_hi": "CAG को उत्तर प्रदेश में Rs 33,463.77 करोड़ के राजस्व बकाए मिले, GST चूकों को किया उजागर",
-    "summary_hi": "CAG ने पाया कि 31 मार्च 2024 को उत्तर प्रदेश का राजस्व बकाया Rs 33,4,63.77 करोड़ था और उसके राजस्व लेखा परीक्षा निष्कर्षों का वित्तीय प्रभाव Rs 4,062.80 करोड़ आंका गया।",
-    "why_hi": "ऑडिट के निष्कर्ष राज्य के राजस्व बकाए और चूकों को उजागर करते हैं।",
-    "chips_hi": {
-      "राजस्व बकाया": "Rs 33,463.77 cr",
-      "ऑडिट प्रभाव": "Rs 4,062.80 cr"
-    }
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI sets new risk, compliance and audit rules for urban co-operative banks from April 2027",
-    "summary": "RBI has issued amendment directions requiring urban co-operative banks to run independent compliance and audit functions, and larger ones a chief risk officer, from 1 April 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-22T10:35:17.387000+00:00",
-    "ago": "20h",
-    "impact": "Neutral",
-    "why": "New regulatory compliance norms introduced for UCBs.",
-    "url": "https://www.oquilia.com/news/rbi-urban-cooperative-banks-risk-compliance-audit-rules-april-2027",
-    "chips": {
-      "Date": "1 April 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI sets new risk, compliance and audit rules for urban co-operative banks from April 2027",
-    "src_summary": "RBI has issued amendment directions requiring urban co-operative banks to run independent compliance and audit functions, and larger ones a chief risk officer, from 1 April 2027.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI tells NBFCs to set up independent risk, compliance and audit heads from April 2027",
-    "summary": "RBI has issued amendment directions requiring NBFCs to run independent compliance and internal audit functions, and larger ones a chief risk officer, from 1 April 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-22T10:34:47.412000+00:00",
-    "ago": "20h",
-    "impact": "Neutral",
-    "why": "Regulatory compliance change for NBFC sector",
-    "url": "https://www.oquilia.com/news/rbi-nbfc-independent-risk-compliance-audit-heads-april-2027",
-    "chips": {
-      "Deadline": "1 April 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI tells NBFCs to set up independent risk, compliance and audit heads from April 2027",
-    "src_summary": "RBI has issued amendment directions requiring NBFCs to run independent compliance and internal audit functions, and larger ones a chief risk officer, from 1 April 2027.",
-    "title_hi": "RBI ने NBFCs को अप्रैल 2027 से स्वतंत्र जोखिम, अनुपालन और ऑडिट प्रमुख नियुक्त करने को कहा",
-    "summary_hi": "RBI ने संशोधन निर्देश जारी किए हैं जिनके तहत NBFCs को 1 अप्रैल 2027 से स्वतंत्र अनुपालन और आंतरिक ऑडिट कार्य, तथा बड़ी कंपनियों को मुख्य जोखिम अधिकारी चलाने की आवश्यकता है।",
-    "why_hi": "NBFC क्षेत्र के लिए विनियामक अनुपालन बदलाव",
-    "chips_hi": {
-      "समय सीमा": "1 अप्रैल 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI rules bar banks from forcing new account for family pension",
-    "summary": "RBI's 2026 pension Directions bar agency banks from forcing a new account for family pension when the spouse opts for an existing joint account, and set PPO, slip and 8% delay rules.",
-    "source": "Oquilia",
-    "published": "2026-12-22T10:32:44.509000+00:00",
-    "ago": "20h",
-    "impact": "Neutral",
-    "why": "Regulatory guidelines for banks regarding family pensions.",
-    "url": "https://www.oquilia.com/news/oquilia-research-family-pension-after-pensioner-death-existing-joint-account-ppo-passbook-rbi",
-    "chips": {
-      "Delay interest": "8%",
-      "Directions year": "2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "After a government pensioner dies: why the bank cannot force a new account for family pension, and the PPO, slip and life-certificate rules that help",
-    "src_summary": "RBI's 2026 pension Directions bar agency banks from forcing a new account for family pension when the spouse opts for an existing joint account, and set PPO, slip and 8% delay rules.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Bank asking an NRI to re-do KYC? RBI's periodic-updation rules, the self-declaration route and who abroad can certify your documents",
-    "summary": "RBI's 2025 KYC Directions let NRIs re-do KYC from abroad by self-declaration, set 2, 8 and 10-year updation cycles, and list six certifiers abroad for documents.",
-    "source": "Oquilia",
-    "published": "2026-12-22T09:05:22.492000+00:00",
-    "ago": "22h",
-    "impact": "Neutral",
-    "why": "Regulatory guidelines for NRI KYC updation.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nri-re-kyc-indian-bank-account-from-abroad-self-declaration",
-    "chips": {
-      "KYC cycles": "2, 8 and 10-year"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Bank asking an NRI to re-do KYC? RBI's periodic-updation rules, the self-declaration route and who abroad can certify your documents",
-    "src_summary": "RBI's 2025 KYC Directions let NRIs re-do KYC from abroad by self-declaration, set 2, 8 and 10-year updation cycles, and list six certifiers abroad for documents.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "PRIVI SPECIALITY",
-    "title": "Crisil upgrades Privi Speciality Chemicals long-term rating to AA with stable outlook",
-    "summary": "Privi Speciality Chemicals said in a filing that Crisil Ratings upgraded its long-term bank loan rating to Crisil AA/Stable from AA-/Stable and reaffirmed its A1+ short-term rating.",
-    "source": "Oquilia",
-    "published": "2026-12-22T07:46:19.261000+00:00",
-    "ago": "23h",
-    "impact": "Positive",
-    "why": "Credit rating upgrade for long-term loan.",
-    "url": "https://www.oquilia.com/news/crisil-upgrades-privi-speciality-chemicals-long-term-rating-aa",
-    "chips": {},
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Crisil upgrades Privi Speciality Chemicals long-term rating to AA with stable outlook",
-    "src_summary": "Privi Speciality Chemicals said in a filing that Crisil Ratings upgraded its long-term bank loan rating to Crisil AA/Stable from AA-/Stable and reaffirmed its A1+ short-term rating.",
-    "hi_tries": 0,
-    "title_hi": "Crisil ने Privi Speciality Chemicals की लॉन्ग-टर्म रेटिंग को स्टेबल आउटलुक के साथ AA किया अपग्रेड",
-    "summary_hi": "Privi Speciality Chemicals ने एक फाइलिंग में कहा कि Crisil Ratings ने इसकी लॉन्ग-टर्म बैंक लोन रेटिंग को Crisil AA/Stable से AA-/Stable कर दिया है और इसकी A1+ शॉर्ट-टर्म रेटिंग को फिर से कन्फर्म किया है।",
-    "why_hi": "लॉन्ग-टर्म लोन के लिए क्रेडिट रेटिंग अपग्रेड।",
-    "chips_hi": {},
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Real estate firms were 10 of 47 insolvency admissions in a month; median claim Rs 8.89 crore",
-    "summary": "Real estate companies were 10 of the 47 companies admitted to insolvency in a month of NCLT orders and IBBI notices, with no other identified sector above 2.",
-    "source": "Oquilia",
-    "published": "2026-12-22T06:53:22.234000+00:00",
-    "ago": "48m",
-    "impact": "Negative",
-    "why": "High insolvency admissions in real estate.",
-    "url": "https://www.oquilia.com/news/real-estate-firms-10-of-47-insolvency-admissions-22-december-2026",
-    "chips": {
-      "Insolvency admission": "10 of 47",
-      "Median claim": "Rs 8.89 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Real estate firms were 10 of 47 insolvency admissions in a month; median claim Rs 8.89 crore",
-    "src_summary": "Real estate companies were 10 of the 47 companies admitted to insolvency in a month of NCLT orders and IBBI notices, with no other identified sector above 2.",
-    "title_hi": "एक महीने में 47 में से 10 दिवाला प्रवेश रियल एस्टेट फर्मों के थे",
-    "summary_hi": "NCLT के आदेशों और IBBI के नोटिस के एक महीने में दिवाला के लिए स्वीकार की गई 47 कंपनियों में से 10 रियल एस्टेट कंपनियां थीं, जिसमें 2 से ऊपर कोई अन्य पहचाना गया क्षेत्र नहीं था।",
-    "why_hi": "रियल एस्टेट में अधिक दिवाला प्रवेश।",
-    "chips_hi": {
-      "दिवाला प्रवेश": "10 of 47",
-      "औसत दावा": "Rs 8.89 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "SUPREET",
-    "title": "Supreet Chemicals opens Rs 400 crore IPO, bids till Dec 24",
-    "summary": "Vapi-based Supreet Chemicals opened its Rs 400 crore IPO on December 22, a pure fresh issue per its RHP, with Rs 272.5 crore earmarked for a new plant. Bidding closes December 24.",
-    "source": "Oquilia",
-    "published": "2026-12-22T04:23:19.357000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Capital raise for growth through new plant.",
-    "url": "https://www.oquilia.com/news/supreet-chemicals-ipo-opens-rs-400-crore-fresh-issue",
-    "chips": {
-      "IPO Size": "Rs 400 crore",
-      "Plant Fund": "Rs 272.5 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Supreet Chemicals opens Rs 400 crore IPO, all fresh issue, bids till Dec 24",
-    "src_summary": "Vapi-based Supreet Chemicals opened its Rs 400 crore IPO on December 22, a pure fresh issue per its RHP, with Rs 272.5 crore earmarked for a new plant. Bidding closes December 24.",
-    "hi_tries": 0,
-    "title_hi": "Supreet Chemicals ने 400 करोड़ रुपये का IPO खोला, 24 दिसंबर तक करें आवेदन",
-    "summary_hi": "वापी स्थित Supreet Chemicals ने 22 दिसंबर को अपना 400 करोड़ रुपये का IPO खोला, जो RHP के अनुसार पूरी तरह से फ्रेश इश्यू है, जिसमें 272.5 करोड़ रुपये नए प्लांट के लिए निर्धारित हैं। बोलियाँ 24 दिसंबर को बंद होंगी।",
-    "why_hi": "नए प्लांट के जरिए विकास के लिए पूंजी जुटाना।",
-    "chips_hi": {
-      "IPO साइज़": "400 करोड़ रुपये",
-      "प्लांट फंड": "272.5 करोड़ रुपये"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 at 25,562.55 after PSU banks lead a broad Monday sell-off",
-    "summary": "The Nifty 50 fell 166 points, or 0.65%, to 25,562.55 on Monday, 21 December, as 2,028 NSE stocks declined against 769 advances and Nifty PSU Bank lost 4.30%.",
-    "source": "Oquilia",
-    "published": "2026-12-22T02:33:14.797000+00:00",
-    "ago": "5h",
-    "impact": "Negative",
-    "why": "Market indices fell amid broad sell-off.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-22-december-2026",
-    "chips": {
-      "Nifty 50": "25,562.55",
-      "Decline": "0.65%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,562.55 after PSU banks lead a broad Monday sell-off",
-    "src_summary": "The Nifty 50 fell 166 points, or 0.65%, to 25,562.55 on Monday, 21 December, as 2,028 NSE stocks declined against 769 advances and Nifty PSU Bank lost 4.30%.",
-    "title_hi": "प्री-मार्केट: PSU बैंकों की अगुवाई में सोमवार की बिकवाली के बाद Nifty 50, 25,562.55 पर",
-    "summary_hi": "सोमवार, 21 दिसंबर को Nifty 50, 166 अंक या 0.65% गिरकर 25,562.55 पर बंद हुआ, क्योंकि 2,028 NSE शेयर चढ़ने वाले 769 शेयरों के मुकाबले गिर गए और Nifty PSU Bank में 4.30% की गिरावट आई।",
-    "why_hi": "व्यापक बिकवाली के बीच बाजार सूचकांक गिरे।",
-    "chips_hi": {
-      "Nifty 50": "25,562.55",
-      "गिरावट": "0.65%"
     },
     "hi_tries": 0,
     "hi_ver": 2
