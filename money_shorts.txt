@@ -1,6 +1,227 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Dr. Reddy's CEO Erez Israeli resigns, to leave on 31 March 2027",
+    "summary": "Erez Israeli, chief executive officer of Dr. Reddy's Laboratories, has resigned to pursue opportunities outside the company, the drugmaker said in a filing with the National Stock Exchange.",
+    "source": "Oquilia",
+    "published": "2026-12-25T07:46:22.241000+00:00",
+    "ago": "3m",
+    "impact": "Negative",
+    "why": "CEO resignation creates leadership uncertainty.",
+    "url": "https://www.oquilia.com/news/dr-reddys-ceo-erez-israeli-resigns",
+    "chips": {
+      "Exit Date": "31 March 2027"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Dr. Reddy's CEO Erez Israeli resigns, to leave the company on 31 March 2027",
+    "src_summary": "Erez Israeli, chief executive officer of Dr. Reddy's Laboratories, has resigned to pursue opportunities outside the company, the drugmaker said in a filing with the National Stock Exchange.",
+    "title_hi": "Dr. Reddy's के CEO Erez Israeli ने दिया इस्तीफा, 31 March 2027 को छोड़ेंगे कंपनी",
+    "summary_hi": "Dr. Reddy's Laboratories के मुख्य कार्यकारी अधिकारी Erez Israeli ने कंपनी के बाहर अवसरों को तलाशने के लिए इस्तीफा दे दिया है, ऐसा दवा निर्माता ने नेशनल स्टॉक एक्सचेंज में एक फाइलिंग में कहा।",
+    "why_hi": "CEO का इस्तीफा नेतृत्व अनिश्चितता पैदा करता है।",
+    "chips_hi": {
+      "तारीख": "31 March 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "SAGAR DEFENCE",
+    "title": "Sagar Defence Engineering IPO closes subscribed 1.74 times",
+    "summary": "Sagar Defence Engineering's Rs 3,409.5 crore IPO closed on 24 December subscribed 1.74 times, per consolidated NSE data, with retail bids at 2.81 times their portion.",
+    "source": "Oquilia",
+    "published": "2026-12-25T04:24:01.182000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "IPO subscribed 1.74 times with strong retail demand.",
+    "url": "https://www.oquilia.com/news/sagar-defence-engineering-ipo-subscribed-1-74-times-final-day",
+    "chips": {
+      "IPO Size": "Rs 3,409.5 crore",
+      "Subscription": "1.74 times",
+      "Retail Bids": "2.81 times"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sagar Defence Engineering IPO closes subscribed 1.74 times, per NSE data",
+    "src_summary": "Sagar Defence Engineering's Rs 3,409.5 crore IPO closed on 24 December subscribed 1.74 times, per consolidated NSE data, with retail bids at 2.81 times their portion.",
+    "title_hi": "Sagar Defence Engineering IPO 1.74 गुना सब्सक्राइब होकर बंद हुआ",
+    "summary_hi": "NSE के समेकित डेटा के अनुसार Sagar Defence Engineering का 3,409.5 करोड़ रुपये का IPO 24 दिसंबर को 1.74 गुना सब्सक्राइब होकर बंद हुआ, जिसमें खुदरा बोलियां उनके हिस्से का 2.81 गुना थीं।",
+    "why_hi": "IPO को 1.74 गुना सब्सक्रिप्शन मिला।",
+    "chips_hi": {
+      "IPO आकार": "Rs 3,409.5 crore",
+      "सब्सक्रिप्शन": "1.74 times",
+      "खुदरा बोलियां": "2.81 times"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "NSE notifies 2027 trading holidays: markets shut on 10 weekdays",
+    "summary": "The National Stock Exchange has notified 10 weekday trading holidays for 2027, from Republic Day on 26 January 2027 to Diwali Laxmi Pujan on 29 October 2027, when Muhurat Trading will be held.",
+    "source": "Oquilia",
+    "published": "2026-12-25T04:17:07.369000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Routine exchange holiday announcement.",
+    "url": "https://www.oquilia.com/news/nse-trading-holidays-2027-list-muhurat-trading",
+    "chips": {
+      "Holidays": "10"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NSE notifies 2027 trading holidays: markets shut on 10 weekdays, Muhurat Trading on 29 October 2027",
+    "src_summary": "The National Stock Exchange has notified 10 weekday trading holidays for 2027, from Republic Day on 26 January 2027 to Diwali Laxmi Pujan on 29 October 2027, when Muhurat Trading will be held.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "FUSION CX",
+    "title": "Fusion CX independent director Michael Daniel Lamm resigns, a second director exits",
+    "summary": "Fusion CX said in a filing with the National Stock Exchange that independent director Michael Daniel Lamm and non-executive director Bradley Tyler Call resigned from its board on 24 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-25T03:46:12.602000+00:00",
+    "ago": "4h",
+    "impact": "Negative",
+    "why": "Board departures raise corporate governance concerns.",
+    "url": "https://www.oquilia.com/news/fusion-cx-independent-director-michael-daniel-lamm-resigns",
+    "chips": {
+      "Resignation Date": "24 December 2026"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Fusion CX independent director Michael Daniel Lamm resigns, a second director exits",
+    "src_summary": "Fusion CX said in a filing with the National Stock Exchange that independent director Michael Daniel Lamm and non-executive director Bradley Tyler Call resigned from its board on 24 December 2026.",
+    "title_hi": "Fusion CX के स्वतंत्र निदेशक Michael Daniel Lamm ने इस्तीफा दिया, दूसरे निदेशक भी बाहर",
+    "summary_hi": "Fusion CX ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में बताया कि स्वतंत्र निदेशक Michael Daniel Lamm और गैर-कार्यकारी निदेशक Bradley Tyler Call ने 24 दिसंबर 2026 को अपने बोर्ड से इस्तीफा दे दिया।",
+    "why_hi": "बोर्ड से इस्तीफे से कॉर्पोरेट गवर्नेंस की चिंता।",
+    "chips_hi": {
+      "इस्तीफे की तारीख": "24 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 at 25,280 after Thursday fall led by IT stocks",
+    "summary": "The Nifty 50 closed at 25,280.40 on Thursday, 24 December, down 0.96%, as 1,751 NSE stocks fell against 1,025 that rose and Nifty IT dropped 2.38%.",
+    "source": "Oquilia",
+    "published": "2026-12-25T02:33:25.874000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Broad market movement with no specific fundamental change.",
+    "url": "https://www.oquilia.com/news/nifty-50-pre-market-25-december-2026",
+    "chips": {
+      "Nifty 50": "25,280.40",
+      "Decline": "0.96%",
+      "Nifty IT drop": "2.38%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Pre-market: Nifty 50 at 25,280 after a broad Thursday fall led by IT stocks",
+    "src_summary": "The Nifty 50 closed at 25,280.40 on Thursday, 24 December, down 0.96%, as 1,751 NSE stocks fell against 1,025 that rose and Nifty IT dropped 2.38%.",
+    "title_hi": "IT शेयरों की अगुवाई में गुरुवार की गिरावट के बाद Nifty 50 25,280 पर",
+    "summary_hi": "Nifty 50 24 दिसंबर, गुरुवार को 0.96% गिरकर 25,280.40 पर बंद हुआ, क्योंकि NSE के 1,751 शेयर गिरे जबकि 1,025 चढ़े और Nifty IT में 2.38% की गिरावट आई।",
+    "why_hi": "व्यापक बाजार हलचल, कोई बुनियादी बदलाव नहीं।",
+    "chips_hi": {
+      "Nifty 50": "25,280.40",
+      "गिरावट": "0.96%",
+      "Nifty IT गिरावट": "2.38%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Income-tax Act 2025 proposes flat 30% tax on lottery, quiz and game prizes without deductions",
+    "summary": "Section 194 of the Income-tax Act 2025 taxes lottery, quiz-show, card-game, race and betting winnings at a flat 30% from tax year 2026-27, with no basic exemption and no deductions.",
+    "source": "Oquilia",
+    "published": "2026-12-25T00:35:37.627000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Tax rule change applies broadly to winnings.",
+    "url": "https://www.oquilia.com/news/oquilia-research-lottery-game-show-betting-winnings-flat-30-percent-section-194-act-2025",
+    "chips": {
+      "Tax Rate": "30%",
+      "Tax Year": "2026-27"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Won a lottery, quiz show or card-game prize? Section 194 of the Income-tax Act 2025 taxes it at a flat 30% with no deductions",
+    "src_summary": "Section 194 of the Income-tax Act 2025 taxes lottery, quiz-show, card-game, race and betting winnings at a flat 30% from tax year 2026-27, with no basic exemption and no deductions.",
+    "title_hi": "Income-tax Act 2025 में लॉटरी और गेम पुरस्कारों पर बिना कटौती के 30% टैक्स का प्रस्ताव",
+    "summary_hi": "Income-tax Act 2025 की धारा 194 के तहत कर वर्ष 2026-27 से लॉटरी, क्विज़-शो, ताश के खेल, रेस और सट्टेबाजी की जीत पर बिना किसी बुनियादी छूट और कटौती के 30% की फ्लैट दर से टैक्स लगेगा।",
+    "why_hi": "जीत पर नया कर नियम लागू।",
+    "chips_hi": {
+      "टैक्स दर": "30%",
+      "कर वर्ष": "2026-27"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
     "title": "Nifty 50 ends 0.96% lower at 25,280.40 as IT and FMCG shares slide",
@@ -37,7 +258,9 @@
       "Nifty 50": "25,280.40",
       "गिरावट": "0.96%",
       "Nifty IT": "-2.38%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -70,7 +293,8 @@
     "verbatim": false,
     "src_title": "PM-RAHAT: 67,042 road accident victims eligible for cashless care, 9,118 claims unpaid",
     "src_summary": "The road transport ministry told the Lok Sabha that 67,042 accident victims were found eligible for cashless treatment under PM-RAHAT by 21 December 2026, with 9,118 processed claims awaiting payment.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -106,7 +330,9 @@
     "why_hi": "दीवालियापन स्वीकार करने से वित्तीय संकट का संकेत मिलता है।",
     "chips_hi": {
       "दावे की अंतिम तिथि": "4 जनवरी 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -144,7 +370,9 @@
     "chips_hi": {
       "तारीख": "18 दिसंबर 2026",
       "अंतिम तिथि": "5 जनवरी 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -180,7 +408,9 @@
     "why_hi": "निदेशक का इस्तीफा एक सामान्य कॉर्पोरेट बदलाव है।",
     "chips_hi": {
       "तारीख": "23 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -211,7 +441,8 @@
     "verbatim": false,
     "src_title": "Aged 75 or more with only pension and bank interest? How the specified-senior-citizen route lets your bank deduct the tax and spares you an ITR",
     "src_summary": "Residents aged 75 or more with only pension and interest from the same bank can skip the ITR: section 402(39) of the Income-tax Act, 2025 lets the bank compute and deduct the tax.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -243,7 +474,8 @@
     "verbatim": false,
     "src_title": "MSME ministry: 19,754 credit cards issued to micro enterprises under new scheme",
     "src_summary": "Banks issued 19,754 cards with a sanctioned limit of Rs 216.02 crore under the micro-enterprise credit card scheme up to 30 November 2026, the MSME ministry told the Lok Sabha.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -274,7 +506,14 @@
     "verbatim": false,
     "src_title": "NRI income tax refund stuck because the PAN shows inoperative? Non-residents are exempt from Aadhaar linking - how to get the JAO to mark you exempt",
     "src_summary": "CPC is holding refunds where the PAN is inoperative for want of an Aadhaar link. Non-residents are exempt under CBDT Notification 37/2017; an email to the JAO gets the PAN marked exempt.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2,
+    "title_hi": "NRI income tax refund फंसा हुआ है क्योंकि PAN inoperative दिखा रहा है",
+    "summary_hi": "CPC उन refunds को रोक रहा है जहाँ Aadhaar link न होने के कारण PAN inoperative है। CBDT Notification 37/2017 के तहत गैर-निवासी (non-residents) छूट प्राप्त हैं; JAO को एक email भेजने से PAN exempt चिह्नित हो जाता है।",
+    "why_hi": "गैर-निवासियों के लिए प्रक्रियात्मक कर संबंधी मुद्दा।",
+    "chips_hi": {
+      "Notification": "37/2017"
+    }
   },
   {
     "v": 3,
@@ -307,7 +546,7 @@
     "verbatim": false,
     "src_title": "Prime Focus says Brahma AI gets first $65 million of $150 million Multiples-led round",
     "src_summary": "Prime Focus said in a filing that Multiples Private Equity funds put USD 65 million into its associate Brahma AI on 23 December 2026, the first of two tranches of a USD 150 million round.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Prime Focus का कहना है कि Brahma AI को Multiples के नेतृत्व वाले 150 मिलियन डॉलर के राउंड का पहला 65 मिलियन डॉलर मिला",
     "summary_hi": "Prime Focus ने एक फाइलिंग में कहा कि Multiples Private Equity फंड्स ने 23 दिसंबर 2026 को अपनी सहयोगी कंपनी Brahma AI में 65 मिलियन USD का निवेश किया, जो 150 मिलियन USD के राउंड की दो किश्तों में से पहली है।",
     "why_hi": "फंडिंग से Brahma AI की विकास योजनाओं को बढ़ावा मिलता है।",
@@ -315,7 +554,8 @@
       "निवेश": "$65 million",
       "कुल राउंड": "$150 million",
       "दिनांक": "23 December 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -921,7 +1161,7 @@
     "verbatim": false,
     "src_title": "OCI card after a new passport, a lost card or an Indian spouse's death: what MHA's OCI brochure requires and when re-issue is needed",
     "src_summary": "MHA's OCI brochure requires one re-issue (US $25) when a new passport is issued after age 20, US $100 for a lost card, and free uploads for other renewals. Here is what applies when.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1265,244 +1505,6 @@
     "chips_hi": {
       "डिफॉल्ट": "Rs 5.09 करोड़",
       "दिनांक": "17 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "ADHIRAJ",
-    "title": "NCLT admits Adhiraj Constructions into insolvency over Rs 12.79 crore unpaid dues",
-    "summary": "The NCLT Mumbai bench on 18 December 2026 admitted Adhiraj Constructions Pvt Ltd into insolvency on a contractor's petition over Rs 12.79 crore of dues that, the tribunal held, the company had acknowledged.",
-    "source": "Oquilia",
-    "published": "2026-12-22T13:39:24.234000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Insolvency admission indicates severe financial distress.",
-    "url": "https://www.oquilia.com/news/nclt-admits-adhiraj-constructions-insolvency",
-    "chips": {
-      "Unpaid Dues": "Rs 12.79 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Adhiraj Constructions into insolvency over Rs 12.79 crore unpaid dues",
-    "src_summary": "The NCLT Mumbai bench on 18 December 2026 admitted Adhiraj Constructions Pvt Ltd into insolvency on a contractor's petition over Rs 12.79 crore of dues that, the tribunal held, the company had acknowledged.",
-    "hi_tries": 0,
-    "title_hi": "NCLT ने 12.79 करोड़ रुपये के बकाया भुगतान न होने पर Adhiraj Constructions को दिवालिया प्रक्रिया में शामिल किया",
-    "summary_hi": "NCLT की मुंबई बेंच ने 18 December 2026 को एक ठेकेदार की याचिका पर Adhiraj Constructions Pvt Ltd को 12.79 करोड़ रुपये के बकाया के मामले में दिवालिया प्रक्रिया में शामिल किया, जिसे ट्रिब्यूनल के अनुसार कंपनी ने स्वीकार किया था।",
-    "why_hi": "दिवालिया प्रक्रिया में शामिल होना गंभीर वित्तीय संकट को दर्शाता है।",
-    "chips_hi": {
-      "बकाया राशि": "12.79 करोड़ रुपये"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.38% lower at 25,465.20 as smallcaps slide 1.15%",
-    "summary": "The Nifty 50 closed at 25,465.20 on 22 December 2026, down 97.35 points or 0.38%, while 2,108 NSE stocks declined against 683 that advanced and 28 unchanged.",
-    "source": "Oquilia",
-    "published": "2026-12-22T13:33:21.847000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Market indices close lower amid broad decline.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-22-december-2026",
-    "chips": {
-      "Nifty 50": "25,465.20",
-      "Decline": "0.38%",
-      "Smallcaps slide": "1.15%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": true,
-    "src_title": "Nifty 50 ends 0.38% lower at 25,465.20 as smallcaps slide 1.15%",
-    "src_summary": "The Nifty 50 closed at 25,465.20 on 22 December 2026, down 97.35 points or 0.38%, while 2,108 NSE stocks declined against 683 that advanced and 28 unchanged.",
-    "title_hi": "Nifty 50 सूचकांक 0.38% गिरकर 25,465.20 पर बंद हुआ क्योंकि स्मॉलकैप में 1.15% की गिरावट आई",
-    "summary_hi": "Nifty 50, 22 दिसंबर 2026 को 25,465.20 पर बंद हुआ, जो 97.35 अंक या 0.38% नीचे था, जबकि NSE के 2,108 शेयर गिरे और 683 चढ़े तथा 28 अपरिवर्तित रहे।",
-    "why_hi": "बाजार सूचकांक में व्यापक गिरावट के साथ बंद।",
-    "chips_hi": {
-      "Nifty 50": "25,465.20",
-      "गिरावट": "0.38%",
-      "स्मॉलकैप गिरावट": "1.15%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Green Ocean Shipping enters insolvency, NCLT Chennai sets 26 December claims deadline",
-    "summary": "The NCLT Chennai Bench admitted Green Ocean Shipping Private Limited into insolvency on 11 December 2026, according to an IBBI public announcement. Creditors must file claims by 26 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-22T12:37:19.664000+00:00",
-    "ago": "4h",
-    "impact": "Negative",
-    "why": "Company faces insolvency proceedings and creditor claims.",
-    "url": "https://www.oquilia.com/news/green-ocean-shipping-insolvency-nclt-chennai-claims-deadline",
-    "chips": {
-      "Deadline": "26 December 2026",
-      "Admission Date": "11 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Green Ocean Shipping enters insolvency, NCLT Chennai sets 26 December claims deadline",
-    "src_summary": "The NCLT Chennai Bench admitted Green Ocean Shipping Private Limited into insolvency on 11 December 2026, according to an IBBI public announcement. Creditors must file claims by 26 December 2026.",
-    "title_hi": "Green Ocean Shipping दिवालिया प्रक्रिया में दाखिल, NCLT चेन्नई ने तय की समय सीमा",
-    "summary_hi": "IBBI की सार्वजनिक घोषणा के अनुसार, NCLT चेन्नई बेंच ने 11 December 2026 को Green Ocean Shipping Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया। लेनदारों को 26 December 2026 तक दावे दाखिल करने होंगे।",
-    "why_hi": "कंपनी दिवालिया प्रक्रिया और लेनदारों के दावों का सामना कर रही है।",
-    "chips_hi": {
-      "अंतिम तिथि": "26 December 2026",
-      "स्वीकृति तिथि": "11 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "SMC GLOBAL",
-    "title": "SEBI fines broker SMC Global Securities Rs 3 lakh over sub-broker oversight lapses",
-    "summary": "SEBI imposed a Rs 3 lakh penalty on SMC Global Securities on 22 December 2026, finding it did not inspect authorised persons as required and that its client records did not match exchange data.",
-    "source": "Oquilia",
-    "published": "2026-12-22T12:36:39.606000+00:00",
-    "ago": "4h",
-    "impact": "Negative",
-    "why": "Penalty imposed for regulatory lapses.",
-    "url": "https://www.oquilia.com/news/sebi-fines-smc-global-securities-rs-3-lakh-authorised-person-oversight",
-    "chips": {
-      "Fine": "Rs 3 lakh",
-      "Date": "22 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI fines broker SMC Global Securities Rs 3 lakh over sub-broker oversight lapses",
-    "src_summary": "SEBI imposed a Rs 3 lakh penalty on SMC Global Securities on 22 December 2026, finding it did not inspect authorised persons as required and that its client records did not match exchange data.",
-    "title_hi": "SEBI ने सब-ब्रोकर देखरेख में चूक पर ब्रोकर SMC Global Securities पर 3 लाख रुपये का जुर्माना लगाया",
-    "summary_hi": "SEBI ने 22 December 2026 को SMC Global Securities पर 3 लाख रुपये का जुर्माना लगाया, यह पाते हुए कि उसने आवश्यकतानुसार अधिकृत व्यक्तियों का निरीक्षण नहीं किया और उसके ग्राहक रिकॉर्ड एक्सचेंज डेटा से मेल नहीं खाते थे।",
-    "why_hi": "नियामक चूकों के लिए जुर्माना लगाया गया।",
-    "chips_hi": {
-      "जुर्माना": "Rs 3 lakh",
-      "तारीख": "22 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "WILLIAMSON MAGOR",
-    "title": "Williamson Magor independent director Lyla Cherian and director Lakshman Singh resign",
-    "summary": "Williamson Magor & Co. said in a filing that Lyla Cherian, an independent director, and Lakshman Singh, a non-independent director, resigned with effect from 22 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-22T11:46:57.751000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Routine board changes do not impact fundamentals.",
-    "url": "https://www.oquilia.com/news/williamson-magor-independent-director-lyla-cherian-lakshman-singh-resign",
-    "chips": {
-      "Resignation Date": "22 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Williamson Magor independent director Lyla Cherian and director Lakshman Singh resign",
-    "src_summary": "Williamson Magor & Co. said in a filing that Lyla Cherian, an independent director, and Lakshman Singh, a non-independent director, resigned with effect from 22 December 2026.",
-    "hi_tries": 0,
-    "title_hi": "Williamson Magor की स्वतंत्र निदेशक Lyla Cherian और निदेशक Lakshman Singh ने इस्तीफा दिया",
-    "summary_hi": "Williamson Magor & Co. ने एक फाइलिंग में कहा कि स्वतंत्र निदेशक Lyla Cherian और गैर-स्वतंत्र निदेशक Lakshman Singh ने 22 दिसंबर 2026 से प्रभावी इस्तीफा दे दिया है।",
-    "why_hi": "नियमित बोर्ड बदलाव बुनियादी बातों को प्रभावित नहीं करते हैं।",
-    "chips_hi": {
-      "इस्तीफे की तारीख": "22 दिसंबर 2026"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "VEDANTA",
-    "title": "Vedanta Aluminium Metal board approves Rs 3,400 crore buyback at Rs 425 a share",
-    "summary": "Vedanta Aluminium Metal's board on 22 December 2026 approved buying back up to 8 crore shares at Rs 425 each through a tender offer, with 29 December 2026 as the record date.",
-    "source": "Oquilia",
-    "published": "2026-12-22T11:46:17.389000+00:00",
-    "ago": "5h",
-    "impact": "Positive",
-    "why": "Share buyback at premium price enhances value.",
-    "url": "https://www.oquilia.com/news/vedanta-aluminium-metal-board-approves-rs-3400-crore-buyback",
-    "chips": {
-      "Buyback Size": "Rs 3,400 crore",
-      "Price": "Rs 425"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Vedanta Aluminium Metal board approves Rs 3,400 crore buyback at Rs 425 a share",
-    "src_summary": "Vedanta Aluminium Metal's board on 22 December 2026 approved buying back up to 8 crore shares at Rs 425 each through a tender offer, with 29 December 2026 as the record date.",
-    "title_hi": "Vedanta Aluminium Metal board ने Rs 425 प्रति शेयर पर Rs 3,400 करोड़ के बायबैक को दी मंजूरी",
-    "summary_hi": "Vedanta Aluminium Metal के बोर्ड ने 22 December 2026 को tender offer के जरिए 29 December 2026 की record date के साथ, Rs 425 प्रति मूल्य पर 8 करोड़ शेयर तक खरीदने को मंजूरी दी।",
-    "why_hi": "शेयर बायबैक से वैल्यू बढ़ेगी।",
-    "chips_hi": {
-      "बायबैक साइज़": "Rs 3,400 करोड़",
-      "कीमत": "Rs 425"
     },
     "hi_tries": 0,
     "hi_ver": 2
