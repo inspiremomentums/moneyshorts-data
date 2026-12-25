@@ -1,6 +1,69 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Reverse mortgage payouts are not income and mortgage is not a transfer under Income-tax Act 2025",
+    "summary": "Under the Income-tax Act 2025, reverse mortgage payouts are excluded from income by Schedule III Sl. 35 and the mortgage is not a transfer under section 70(1)(zh). Capital gains wait for the sale.",
+    "source": "Oquilia",
+    "published": "2026-12-25T10:33:20.144000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Tax clarification on reverse mortgages.",
+    "url": "https://www.oquilia.com/news/oquilia-research-reverse-mortgage-loan-tax-free-schedule-iii-section-70-income-tax-act-2025",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Reverse mortgage on your home: why the monthly payouts are not income and the mortgage is not a 'transfer' under the Income-tax Act 2025",
+    "src_summary": "Under the Income-tax Act 2025, reverse mortgage payouts are excluded from income by Schedule III Sl. 35 and the mortgage is not a transfer under section 70(1)(zh). Capital gains wait for the sale.",
+    "title_hi": "Income-tax Act 2025 के तहत रिवर्स मॉर्गेज पेआउट आय नहीं हैं और मॉर्गेज ट्रांसफर नहीं है",
+    "summary_hi": "Income-tax Act 2025 के तहत, रिवर्स मॉर्गेज पेआउट को Schedule III Sl. 35 द्वारा आय से बाहर रखा गया है और मॉर्गेज section 70(1)(zh) के तहत ट्रांसफर नहीं है। कैपिटल गेन की बिक्री का इंतजार है।",
+    "why_hi": "रिवर्स मॉर्गेज पर कर स्पष्टीकरण।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Which NRI Account Repatriates Freely? RBI FAQ on NRE, NRO and FCNR(B) Compared",
+    "summary": "RBI's FAQ of 16 January 2025 says NRE and FCNR(B) money is freely repatriable and tax-exempt, while NRO balances leave India only up to USD 1 million a financial year. The rules compared.",
+    "source": "Oquilia",
+    "published": "2026-12-25T09:05:01.673000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "General regulatory comparison for NRIs.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nre-nro-fcnr-repatriability-comparison-rbi-faq",
+    "chips": {
+      "Limit": "USD 1 million"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Which NRI Account Repatriates Freely? RBI FAQ on NRE, NRO and FCNR(B) Compared",
+    "src_summary": "RBI's FAQ of 16 January 2025 says NRE and FCNR(B) money is freely repatriable and tax-exempt, while NRO balances leave India only up to USD 1 million a financial year. The rules compared.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
     "cat": "Companies",
     "tk": "COMPANIES",
     "title": "Dr. Reddy's CEO Erez Israeli resigns, to leave on 31 March 2027",
@@ -33,7 +96,9 @@
     "why_hi": "CEO का इस्तीफा नेतृत्व अनिश्चितता पैदा करता है।",
     "chips_hi": {
       "तारीख": "31 March 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -73,7 +138,9 @@
       "IPO आकार": "Rs 3,409.5 crore",
       "सब्सक्रिप्शन": "1.74 times",
       "खुदरा बोलियां": "2.81 times"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -104,7 +171,8 @@
     "verbatim": false,
     "src_title": "NSE notifies 2027 trading holidays: markets shut on 10 weekdays, Muhurat Trading on 29 October 2027",
     "src_summary": "The National Stock Exchange has notified 10 weekday trading holidays for 2027, from Republic Day on 26 January 2027 to Diwali Laxmi Pujan on 29 October 2027, when Muhurat Trading will be held.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -140,7 +208,9 @@
     "why_hi": "बोर्ड से इस्तीफे से कॉर्पोरेट गवर्नेंस की चिंता।",
     "chips_hi": {
       "इस्तीफे की तारीख": "24 दिसंबर 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -180,7 +250,9 @@
       "Nifty 50": "25,280.40",
       "गिरावट": "0.96%",
       "Nifty IT गिरावट": "2.38%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -218,7 +290,9 @@
     "chips_hi": {
       "टैक्स दर": "30%",
       "कर वर्ष": "2026-27"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -293,7 +367,7 @@
     "verbatim": false,
     "src_title": "PM-RAHAT: 67,042 road accident victims eligible for cashless care, 9,118 claims unpaid",
     "src_summary": "The road transport ministry told the Lok Sabha that 67,042 accident victims were found eligible for cashless treatment under PM-RAHAT by 21 December 2026, with 9,118 processed claims awaiting payment.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -441,7 +515,7 @@
     "verbatim": false,
     "src_title": "Aged 75 or more with only pension and bank interest? How the specified-senior-citizen route lets your bank deduct the tax and spares you an ITR",
     "src_summary": "Residents aged 75 or more with only pension and interest from the same bank can skip the ITR: section 402(39) of the Income-tax Act, 2025 lets the bank compute and deduct the tax.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -474,7 +548,7 @@
     "verbatim": false,
     "src_title": "MSME ministry: 19,754 credit cards issued to micro enterprises under new scheme",
     "src_summary": "Banks issued 19,754 cards with a sanctioned limit of Rs 216.02 crore under the micro-enterprise credit card scheme up to 30 November 2026, the MSME ministry told the Lok Sabha.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1427,86 +1501,6 @@
     "src_title": "SEBI halves minimum SME IPO application to Rs 1 lakh, allows one-share trading lots",
     "src_summary": "SEBI's board on 22 December 2026 cut the minimum SME IPO application from Rs 2 lakh to Rs 1 lakh, set one-share trading lots and made monitoring agencies compulsory for all issues.",
     "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "SAHARA",
-    "title": "Sahara refund portal has paid Rs 10,658.98 crore to 49,38,795 depositors: ministry",
-    "summary": "The Ministry of Cooperation told the Lok Sabha that Rs 10,658.98 crore had been paid to 49,38,795 depositors of four Sahara cooperative societies as on 16 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-22T15:35:19.883000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Routine government data release on refunds.",
-    "url": "https://www.oquilia.com/news/sahara-refund-portal-pays-rs-10658-crore-to-depositors",
-    "chips": {
-      "Refund Amount": "Rs 10,658.98 crore",
-      "Depositors": "49,38,795"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Sahara refund portal has paid Rs 10,658.98 crore to 49,38,795 depositors: ministry",
-    "src_summary": "The Ministry of Cooperation told the Lok Sabha that Rs 10,658.98 crore had been paid to 49,38,795 depositors of four Sahara cooperative societies as on 16 December 2026.",
-    "hi_tries": 0,
-    "title_hi": "सहारा रिफंड पोर्टल ने 49,38,795 जमाकर्ताओं को 10,658.98 करोड़ रुपये का भुगतान किया है: मंत्रालय",
-    "summary_hi": "सहकारिता मंत्रालय ने लोकसभा को बताया कि 16 दिसंबर 2026 तक चार सहारा सहकारी समितियों के 49,38,795 जमाकर्ताओं को 10,658.98 करोड़ रुपये का भुगतान किया जा चुका है।",
-    "why_hi": "रिफंड पर नियमित सरकारी डेटा जारी करना।",
-    "chips_hi": {
-      "रिफंड राशि": "10,658.98 करोड़ रुपय",
-      "जमाकर्ता": "49,38,795"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "NCLT admits News Line Publications into insolvency over Rs 5.09 crore loan default",
-    "summary": "The NCLT New Delhi bench on 17 December 2026 admitted News Line Publications Private Limited into insolvency on a lender's petition alleging a default of Rs 5.09 crore on inter-corporate loans.",
-    "source": "Oquilia",
-    "published": "2026-12-22T13:39:32.982000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Insolvency admission indicates severe financial distress.",
-    "url": "https://www.oquilia.com/news/nclt-admits-news-line-publications-insolvency",
-    "chips": {
-      "Default": "Rs 5.09 crore",
-      "Date": "17 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits News Line Publications into insolvency over Rs 5.09 crore loan default",
-    "src_summary": "The NCLT New Delhi bench on 17 December 2026 admitted News Line Publications Private Limited into insolvency on a lender's petition alleging a default of Rs 5.09 crore on inter-corporate loans.",
-    "title_hi": "NCLT ने 5.09 करोड़ रुपये के लोन डिफॉल्ट पर News Line Publications को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की नई दिल्ली बेंच ने 17 December 2026 को इंटर-कॉर्पोरेट लोन पर 5.09 करोड़ रुपये के डिफॉल्ट के आरोप वाली एक ऋणदाता की याचिका पर News Line Publications Private Limited को दिवालिया प्रक्रिया में स्वीकार कर लिया।",
-    "why_hi": "दिवालिया प्रक्रिया गंभीर वित्तीय संकट दर्शाती है।",
-    "chips_hi": {
-      "डिफॉल्ट": "Rs 5.09 करोड़",
-      "दिनांक": "17 December 2026"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
