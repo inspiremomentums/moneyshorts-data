@@ -2,6 +2,42 @@
   {
     "v": 3,
     "cat": "Markets",
+    "tk": "RAILTEL",
+    "title": "RailTel bags Rs 40.5 crore order to digitise court records in Punjab, Haryana",
+    "summary": "RailTel Corporation of India said it received a Rs 40.5 crore work order from the Punjab and Haryana High Court's Registrar General to digitise judicial records.",
+    "source": "Oquilia",
+    "published": "2026-12-26T08:45:57.906000+00:00",
+    "ago": "7h",
+    "impact": "Positive",
+    "why": "New order boosts revenue visibility.",
+    "url": "https://www.oquilia.com/news/railtel-bags-rs-40-5-crore-order-digitise-court-records-punjab-haryana",
+    "chips": {
+      "Order Value": "Rs 40.5 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RailTel bags Rs 40.5 crore order to digitise court records in Punjab, Haryana",
+    "src_summary": "RailTel Corporation of India said it received a Rs 40.5 crore work order from the Punjab and Haryana High Court's Registrar General to digitise judicial records.",
+    "title_hi": "RailTel को पंजाब और हरियाणा में कोर्ट रिकॉर्ड डिजिटाइज करने का 40.5 करोड़ रुपये का ऑर्डर मिला",
+    "summary_hi": "RailTel Corporation of India ने कहा कि उसे न्यायिक रिकॉर्ड को डिजिटाइज करने के लिए पंजाब और हरियाणा हाईकोर्ट के रजिस्ट्रार जनरल से 40.5 करोड़ रुपये का वर्क ऑर्डर मिला है।",
+    "why_hi": "नया ऑर्डर मिलने से आय बढ़ेगी।",
+    "chips_hi": {
+      "ऑर्डर मूल्य": "40.5 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
     "tk": "MARKETS",
     "title": "Nifty 50 falls 1.74%; PSU banks and IT lead declines",
     "summary": "The Nifty 50 fell 1.74% to 25,280.40 over four sessions to 24 December as 1,960 stocks declined against 693 gainers; the Midcap 100 lost 2.55% and Belrise rose 21.64%.",
@@ -37,7 +73,9 @@
       "Nifty 50": "-1.74%",
       "Midcap 100": "-2.55%",
       "Belrise": "+21.64%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -75,7 +113,9 @@
     "chips_hi": {
       "IPO तिथि": "28 दिसंबर",
       "शेयर": "1.62 करोड़"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -113,7 +153,9 @@
     "chips_hi": {
       "सेक्शन": "19",
       "एक्ट": "Income-tax Act 2025"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -178,7 +220,7 @@
     "verbatim": false,
     "src_title": "Which NRI Account Repatriates Freely? RBI FAQ on NRE, NRO and FCNR(B) Compared",
     "src_summary": "RBI's FAQ of 16 January 2025 says NRE and FCNR(B) money is freely repatriable and tax-exempt, while NRO balances leave India only up to USD 1 million a financial year. The rules compared.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1475,39 +1517,6 @@
       "तारीख": "28 दिसंबर"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "EPFO rules explained: Rs 25,000 wage ceiling, 75% PF withdrawal and amnesty deadline",
-    "summary": "The government has approved raising EPFO's mandatory wage ceiling to Rs 25,000 a month, and a one-time amnesty for PF trusts is open until 28 December 2026, according to PIB.",
-    "source": "Oquilia",
-    "published": "2026-12-23T04:18:04.337000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Policy update without direct corporate impact.",
-    "url": "https://www.oquilia.com/news/epfo-rules-explained-25000-wage-ceiling-pf-withdrawal-amnesty",
-    "chips": {
-      "Wage ceiling": "Rs 25,000",
-      "Deadline": "28 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "EPFO rules explained: Rs 25,000 wage ceiling, 75% PF withdrawal and amnesty deadline",
-    "src_summary": "The government has approved raising EPFO's mandatory wage ceiling to Rs 25,000 a month, and a one-time amnesty for PF trusts is open until 28 December 2026, according to PIB.",
-    "hi_tries": 2,
     "hi_ver": 2
   }
 ]
