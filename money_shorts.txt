@@ -1,6 +1,122 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 falls 1.74%; PSU banks and IT lead declines",
+    "summary": "The Nifty 50 fell 1.74% to 25,280.40 over four sessions to 24 December as 1,960 stocks declined against 693 gainers; the Midcap 100 lost 2.55% and Belrise rose 21.64%.",
+    "source": "Oquilia",
+    "published": "2026-12-26T04:35:01.162000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Broad market index fell significantly this week.",
+    "url": "https://www.oquilia.com/news/stock-market-this-week-24-december-2026",
+    "chips": {
+      "Nifty 50": "-1.74%",
+      "Midcap 100": "-2.55%",
+      "Belrise": "+21.64%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Stock market this week: Nifty 50 falls 1.74%; PSU banks and IT lead the declines",
+    "src_summary": "The Nifty 50 fell 1.74% to 25,280.40 over four sessions to 24 December as 1,960 stocks declined against 693 gainers; the Midcap 100 lost 2.55% and Belrise rose 21.64%.",
+    "title_hi": "Nifty 50 1.74% गिरा; PSU बैंक और IT शेयरों में बड़ी गिरावट",
+    "summary_hi": "24 दिसंबर को समाप्त चार सत्रों में Nifty 50 1.74% गिरकर 25,280.40 पर आ गया, क्योंकि 1,960 शेयरों में गिरावट आई जबकि 693 में तेजी रही; Midcap 100 2.55% लुढ़क गया और Belrise 21.64% चढ़ गया।",
+    "why_hi": "इस हफ्ते व्यापक बाजार सूचकांक में भारी गिरावट आई।",
+    "chips_hi": {
+      "Nifty 50": "-1.74%",
+      "Midcap 100": "-2.55%",
+      "Belrise": "+21.64%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "TRANSLINE",
+    "title": "Transline Technologies IPO opens Dec 28 as 1.62 crore-share offer for sale",
+    "summary": "Transline Technologies' IPO, an offer for sale of up to 16,191,500 shares with no fresh issue, opens on December 28 and closes December 30, per its RHP hosted on BSE.",
+    "source": "Oquilia",
+    "published": "2026-12-26T04:25:45.244000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "IPO opening with no fresh issue.",
+    "url": "https://www.oquilia.com/news/transline-technologies-ipo-rhp-opens-december-28",
+    "chips": {
+      "IPO Date": "Dec 28",
+      "Shares Offered": "1.62 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Transline Technologies IPO opens Dec 28 as 1.62 crore-share offer for sale",
+    "src_summary": "Transline Technologies' IPO, an offer for sale of up to 16,191,500 shares with no fresh issue, opens on December 28 and closes December 30, per its RHP hosted on BSE.",
+    "title_hi": "Transline Technologies IPO 28 दिसंबर को 1.62 करोड़ शेयरों की बिक्री के लिए खुलेगा",
+    "summary_hi": "Transline Technologies का IPO, जिसमें 16,191,500 तक शेयरों की बिक्री का ऑफर शामिल है और कोई नया इश्यू नहीं है, BSE पर होस्ट किए गए अपने RHP के अनुसार 28 दिसंबर को खुलेगा और 30 दिसंबर को बंद होगा।",
+    "why_hi": "IPO बिना किसी नए इश्यू के खुल रहा है।",
+    "chips_hi": {
+      "IPO तिथि": "28 दिसंबर",
+      "शेयर": "1.62 करोड़"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Laid off with retrenchment compensation? Tax exemption rules under Income-tax Act 2025",
+    "summary": "Section 19 of the Income-tax Act 2025 lets a retrenched workman deduct the lowest of three amounts, or the whole payout under an approved scheme. Worked example with tax for 2026-27.",
+    "source": "Oquilia",
+    "published": "2026-12-26T00:36:26.456000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Explains tax rules for retrenchment compensation.",
+    "url": "https://www.oquilia.com/news/oquilia-research-retrenchment-compensation-tax-deduction-section-19-table-10-11",
+    "chips": {
+      "Section": "19",
+      "Act": "Income-tax Act 2025"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Laid off with retrenchment compensation? How much is tax-free under section 19 of the Income-tax Act 2025, including on closure or transfer of the unit",
+    "src_summary": "Section 19 of the Income-tax Act 2025 lets a retrenched workman deduct the lowest of three amounts, or the whole payout under an approved scheme. Worked example with tax for 2026-27.",
+    "title_hi": "नौकरी से निकाले जाने पर मुआवजा? Income-tax Act 2025 के सेक्शन 19 के तहत टैक्स छूट के नियम",
+    "summary_hi": "Income-tax Act 2025 का सेक्शन 19 निकाले गए कामगार को तीन राशियों में से सबसे कम या स्वीकृत योजना के तहत पूरे भुगतान की कटौती करने देता है। 2026-27 के लिए टैक्स के साथ काम किया गया उदाहरण।",
+    "why_hi": "छंटनी मुआवजे के लिए टैक्स नियम बताता है।",
+    "chips_hi": {
+      "सेक्शन": "19",
+      "एक्ट": "Income-tax Act 2025"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
     "title": "Reverse mortgage payouts are not income and mortgage is not a transfer under Income-tax Act 2025",
@@ -29,7 +145,9 @@
     "title_hi": "Income-tax Act 2025 के तहत रिवर्स मॉर्गेज पेआउट आय नहीं हैं और मॉर्गेज ट्रांसफर नहीं है",
     "summary_hi": "Income-tax Act 2025 के तहत, रिवर्स मॉर्गेज पेआउट को Schedule III Sl. 35 द्वारा आय से बाहर रखा गया है और मॉर्गेज section 70(1)(zh) के तहत ट्रांसफर नहीं है। कैपिटल गेन की बिक्री का इंतजार है।",
     "why_hi": "रिवर्स मॉर्गेज पर कर स्पष्टीकरण।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -60,7 +178,8 @@
     "verbatim": false,
     "src_title": "Which NRI Account Repatriates Freely? RBI FAQ on NRE, NRO and FCNR(B) Compared",
     "src_summary": "RBI's FAQ of 16 January 2025 says NRE and FCNR(B) money is freely repatriable and tax-exempt, while NRO balances leave India only up to USD 1 million a financial year. The rules compared.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -171,7 +290,7 @@
     "verbatim": false,
     "src_title": "NSE notifies 2027 trading holidays: markets shut on 10 weekdays, Muhurat Trading on 29 October 2027",
     "src_summary": "The National Stock Exchange has notified 10 weekday trading holidays for 2027, from Republic Day on 26 January 2027 to Diwali Laxmi Pujan on 29 October 2027, when Muhurat Trading will be held.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1388,118 +1507,6 @@
     "verbatim": false,
     "src_title": "EPFO rules explained: Rs 25,000 wage ceiling, 75% PF withdrawal and amnesty deadline",
     "src_summary": "The government has approved raising EPFO's mandatory wage ceiling to Rs 25,000 a month, and a one-time amnesty for PF trusts is open until 28 December 2026, according to PIB.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 at 25,465 after Tuesday fall led by smallcaps",
-    "summary": "The Nifty 50 closed at 25,465.20 on Tuesday, down 0.38%, while the NIFTY Smallcap 100 fell 1.15% and 2,108 NSE stocks declined against 683 that advanced.",
-    "source": "Oquilia",
-    "published": "2026-12-23T02:33:22.012000+00:00",
-    "ago": "4h",
-    "impact": "Negative",
-    "why": "Broad market decline led by smallcaps.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-23-december-2026",
-    "chips": {
-      "Nifty 50": "25,465.20",
-      "Decline": "-0.38%",
-      "Smallcap 100": "-1.15%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,465 after Tuesday's broad fall led by smallcaps",
-    "src_summary": "The Nifty 50 closed at 25,465.20 on Tuesday, down 0.38%, while the NIFTY Smallcap 100 fell 1.15% and 2,108 NSE stocks declined against 683 that advanced.",
-    "title_hi": "मंगलवार की गिरावट के बाद Nifty 50 25,465 पर",
-    "summary_hi": "मंगलवार को Nifty 50 0.38% गिरकर 25,465.20 पर बंद हुआ, जबकि NIFTY Smallcap 100 में 1.15% की गिरावट आई और NSE के 2,108 शेयर गिरे जबकि 683 चढ़े।",
-    "why_hi": "स्मॉलकैप के नेतृत्व में व्यापक बाजार गिरावट।",
-    "chips_hi": {
-      "Nifty 50": "25,465.20",
-      "गिरावट": "-0.38%",
-      "Smallcap 100": "-1.15%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Income-tax Act 2025 caps house-property loss set-off at Rs 2 lakh",
-    "summary": "A house-property loss can cut salary income by only Rs 2 lakh a year under section 109 of the Income-tax Act 2025. Section 110 carries the rest for eight tax years, against house property only.",
-    "source": "Oquilia",
-    "published": "2026-12-23T00:37:19.806000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Tax rule change with no fundamental impact.",
-    "url": "https://www.oquilia.com/news/oquilia-research-house-property-loss-rs-2-lakh-set-off-eight-year-carry-forward-section-110",
-    "chips": {
-      "Cap": "Rs 2 lakh"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Home-loan interest bigger than your rent? Sections 109 and 110 of the Income-tax Act 2025 cap the set-off at Rs 2 lakh and carry the rest for eight years",
-    "src_summary": "A house-property loss can cut salary income by only Rs 2 lakh a year under section 109 of the Income-tax Act 2025. Section 110 carries the rest for eight tax years, against house property only.",
-    "title_hi": "Income-tax Act 2025 के तहत हाउस-प्रॉपर्टी लॉस सेट-ऑफ की सीमा 2 लाख रुपये तय",
-    "summary_hi": "Income-tax Act 2025 के सेक्शन 109 के तहत हाउस-प्रॉपर्टी लॉस साल में केवल 2 लाख रुपये तक सैलरी इनकम को कम कर सकता है। सेक्शन 110 बाकी नुकसान को केवल हाउस-प्रॉपर्टी के खिलाफ आठ टैक्स वर्षों तक आगे ले जाता है।",
-    "why_hi": "फंडामेंटल प्रभाव के बिना टैक्स नियम में बदलाव।",
-    "chips_hi": {
-      "सीमा": "Rs 2 lakh"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "MARKETS",
-    "title": "SEBI halves minimum SME IPO application to Rs 1 lakh, allows one-share trading lots",
-    "summary": "SEBI's board on 22 December 2026 cut the minimum SME IPO application from Rs 2 lakh to Rs 1 lakh, set one-share trading lots and made monitoring agencies compulsory for all issues.",
-    "source": "Oquilia",
-    "published": "2026-12-22T15:35:57.782000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Regulatory changes for SME IPOs.",
-    "url": "https://www.oquilia.com/news/sebi-halves-minimum-sme-ipo-application-one-share-trading-lot",
-    "chips": {
-      "New Application": "Rs 1 lakh"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI halves minimum SME IPO application to Rs 1 lakh, allows one-share trading lots",
-    "src_summary": "SEBI's board on 22 December 2026 cut the minimum SME IPO application from Rs 2 lakh to Rs 1 lakh, set one-share trading lots and made monitoring agencies compulsory for all issues.",
     "hi_tries": 2,
     "hi_ver": 2
   }
