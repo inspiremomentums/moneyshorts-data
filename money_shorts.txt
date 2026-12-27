@@ -1,6 +1,44 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Centre to put pension services on one site by 2031",
+    "summary": "The Centre announced a Rs 83 crore scheme on 25 December 2026 to give central government pensioners one login for records, grievances, life certificates and bank transactions.",
+    "source": "Oquilia",
+    "published": "2026-12-27T14:16:56.889000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Administrative upgrade with no direct financial impact.",
+    "url": "https://www.oquilia.com/news/one-pensioner-one-portal-pension-services-single-platform",
+    "chips": {
+      "Scheme Outlay": "Rs 83 crore",
+      "Target Year": "2031"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "One Pensioner, One Portal: Centre to put pension services on one site by 2031",
+    "src_summary": "The Centre announced a Rs 83 crore scheme on 25 December 2026 to give central government pensioners one login for records, grievances, life certificates and bank transactions.",
+    "title_hi": "केंद्र सरकार 2031 तक सभी पेंशन सेवाओं को एक पोर्टल पर लाएगी",
+    "summary_hi": "केंद्र सरकार ने 25 दिसंबर 2026 को 83 करोड़ रुपये की योजना की घोषणा की, जिससे केंद्र सरकार के पेंशनभोगियों को रिकॉर्ड, शिकायतों, जीवन प्रमाण पत्र और बैंक लेनदेन के लिए एक लॉगिन मिलेगा।",
+    "why_hi": "प्रशासनिक सुधार जिसका कोई सीधा वित्तीय प्रभाव नहीं है।",
+    "chips_hi": {
+      "योजना राशि": "83 crore",
+      "लक्ष्य वर्ष": "2031"
+    }
+  },
+  {
+    "v": 3,
     "cat": "IPO",
     "tk": "SHRIRAM FOOD",
     "title": "Shriram Food Industry sets Rs 52-57 band for Rs 150 crore IPO",
@@ -35,7 +73,9 @@
     "chips_hi": {
       "IPO आकार": "150 करोड़ रुपये",
       "मूल्य दायरा": "52-57 रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -67,7 +107,15 @@
     "verbatim": false,
     "src_title": "PM-KISAN 25th instalment: the e-KYC, Aadhaar and land-record checks farmers must clear",
     "src_summary": "PM-KISAN pays eligible farmer families Rs 6,000 a year in three Rs 2,000 instalments, according to PIB, only after land records, Aadhaar-seeded bank accounts and e-KYC are verified.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2,
+    "title_hi": "PM-KISAN 25वीं किस्त: किसानों को e-KYC, आधार और भूमि-रिकॉर्ड की जांच क्यों पूरी करनी होगी",
+    "summary_hi": "PIB के अनुसार, PM-KISAN पात्र किसान परिवारों को प्रति वर्ष 6,000 रुपये की राशि 2,000 रुपये की तीन किस्तों में देती है, जो केवल भूमि रिकॉर्ड, आधार-सीडेड बैंक खातों और e-KYC के सत्यापन के बाद ही दी जाती है।",
+    "why_hi": "Routine government scheme disbursement rules",
+    "chips_hi": {
+      "वार्षिक भुगतान": "Rs 6,000",
+      "किस्त": "Rs 2,000"
+    }
   },
   {
     "v": 3,
@@ -99,7 +147,8 @@
     "verbatim": false,
     "src_title": "PM-KISAN next instalment: what the official record shows after the 24th payout",
     "src_summary": "The government paid the 24th PM-KISAN instalment of about Rs 18,690 crore to 9.34 crore farmers on 30 October 2026, PIB said. Here is what a farmer must complete to be paid.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1467,39 +1516,6 @@
     "verbatim": false,
     "src_title": "Bank says it overpaid your government pension? RBI's 2026 rules on prior notice, recovery limits, the cut-off period and 8% for late credits",
     "src_summary": "RBI's 30 April 2026 pension Directions bar recovery of excess pension without prior notice, set three recovery methods and a cut-off period, and require 8% a year for late credits.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "OCI card rules for new passport, lost card and spouse's death",
-    "summary": "MHA's OCI brochure requires one re-issue (US $25) when a new passport is issued after age 20, US $100 for a lost card, and free uploads for other renewals. Here is what applies when.",
-    "source": "Oquilia",
-    "published": "2026-12-23T09:04:27.403000+00:00",
-    "ago": "22h",
-    "impact": "Neutral",
-    "why": "Informational guide on OCI rules.",
-    "url": "https://www.oquilia.com/news/oquilia-research-oci-card-reissue-new-passport-after-20-lost-card-misc-services",
-    "chips": {
-      "New passport fee": "US $25",
-      "Lost card fee": "US $100"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "OCI card after a new passport, a lost card or an Indian spouse's death: what MHA's OCI brochure requires and when re-issue is needed",
-    "src_summary": "MHA's OCI brochure requires one re-issue (US $25) when a new passport is issued after age 20, US $100 for a lost card, and free uploads for other renewals. Here is what applies when.",
     "hi_tries": 2,
     "hi_ver": 2
   }
