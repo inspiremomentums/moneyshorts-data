@@ -1,6 +1,108 @@
 [
   {
     "v": 3,
+    "cat": "IPO",
+    "tk": "SHRIRAM FOOD",
+    "title": "Shriram Food Industry sets Rs 52-57 band for Rs 150 crore IPO",
+    "summary": "Nagpur rice exporter Shriram Food Industry's IPO opens on December 28 at a price band of Rs 52-57 per share, with no anchor book and at least 70% of the net offer reserved for retail bidders.",
+    "source": "Oquilia",
+    "published": "2026-12-27T04:25:09.783000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Normal fund raising via IPO.",
+    "url": "https://www.oquilia.com/news/shriram-food-industry-ipo-price-band-rs-52-57-opens-december-28",
+    "chips": {
+      "IPO Size": "Rs 150 crore",
+      "Price Band": "Rs 52-57"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Shriram Food Industry sets Rs 52-57 band for Rs 150 crore IPO",
+    "src_summary": "Nagpur rice exporter Shriram Food Industry's IPO opens on December 28 at a price band of Rs 52-57 per share, with no anchor book and at least 70% of the net offer reserved for retail bidders.",
+    "title_hi": "Shriram Food Industry ने 150 करोड़ रुपये के IPO के लिए 52-57 रुपये का दायरा तय किया",
+    "summary_hi": "नागपुर के चावल निर्यातक Shriram Food Industry का IPO 28 दिसंबर को प्रति शेयर 52-57 रुपये के मूल्य दायरे में खुलेगा, जिसमें कोई एंकर बुक नहीं है और शुद्ध पेशकश का कम से कम 70% हिस्सा खुदरा खरीਦारों के लिए आरक्षित है।",
+    "why_hi": "IPO के जरिए सामान्य पूंजी जुटाना।",
+    "chips_hi": {
+      "IPO आकार": "150 करोड़ रुपये",
+      "मूल्य दायरा": "52-57 रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "PM-KISAN 25th instalment: the e-KYC, Aadhaar and land-record checks farmers must clear",
+    "summary": "PM-KISAN pays eligible farmer families Rs 6,000 a year in three Rs 2,000 instalments, according to PIB, only after land records, Aadhaar-seeded bank accounts and e-KYC are verified.",
+    "source": "Oquilia",
+    "published": "2026-12-27T04:16:33.912000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Routine government scheme disbursement rules",
+    "url": "https://www.oquilia.com/news/pm-kisan-25th-instalment-ekyc-aadhaar-land-record-checks",
+    "chips": {
+      "Annual payout": "Rs 6,000",
+      "Instalment": "Rs 2,000"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "PM-KISAN 25th instalment: the e-KYC, Aadhaar and land-record checks farmers must clear",
+    "src_summary": "PM-KISAN pays eligible farmer families Rs 6,000 a year in three Rs 2,000 instalments, according to PIB, only after land records, Aadhaar-seeded bank accounts and e-KYC are verified.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "PM-KISAN next instalment: official record after 24th payout",
+    "summary": "The government paid the 24th PM-KISAN instalment of about Rs 18,690 crore to 9.34 crore farmers on 30 October 2026, PIB said. Here is what a farmer must complete to be paid.",
+    "source": "Oquilia",
+    "published": "2026-12-27T02:16:40.405000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Regular government scheme payout update.",
+    "url": "https://www.oquilia.com/news/pm-kisan-next-instalment-official-record-after-24th-payout",
+    "chips": {
+      "Amount": "Rs 18,690 crore",
+      "Farmers": "9.34 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "PM-KISAN next instalment: what the official record shows after the 24th payout",
+    "src_summary": "The government paid the 24th PM-KISAN instalment of about Rs 18,690 crore to 9.34 crore farmers on 30 October 2026, PIB said. Here is what a farmer must complete to be paid.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "RAILTEL",
     "title": "RailTel bags Rs 40.5 crore order to digitise court records in Punjab, Haryana",
@@ -33,7 +135,9 @@
     "why_hi": "नया ऑर्डर मिलने से आय बढ़ेगी।",
     "chips_hi": {
       "ऑर्डर मूल्य": "40.5 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1397,126 +1501,6 @@
     "src_title": "OCI card after a new passport, a lost card or an Indian spouse's death: what MHA's OCI brochure requires and when re-issue is needed",
     "src_summary": "MHA's OCI brochure requires one re-issue (US $25) when a new passport is issued after age 20, US $100 for a lost card, and free uploads for other renewals. Here is what applies when.",
     "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "L&T to buy remaining 49% of turbine JV LMTG for Rs 99.95 crore",
-    "summary": "Larsen & Toubro said in a filing it will buy the 49% of L&T - MHI Power Turbine Generators it does not own for Rs 99.95 crore in cash, making it a wholly owned subsidiary.",
-    "source": "Oquilia",
-    "published": "2026-12-23T07:47:48.740000+00:00",
-    "ago": "23h",
-    "impact": "Neutral",
-    "why": "Fully acquiring joint venture for cash.",
-    "url": "https://www.oquilia.com/news/lt-to-buy-remaining-49-percent-turbine-joint-venture-lmtg",
-    "chips": {
-      "Stake": "49%",
-      "Amount": "Rs 99.95 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "L&T to buy remaining 49% of turbine joint venture LMTG for Rs 99.95 crore",
-    "src_summary": "Larsen & Toubro said in a filing it will buy the 49% of L&T - MHI Power Turbine Generators it does not own for Rs 99.95 crore in cash, making it a wholly owned subsidiary.",
-    "title_hi": "L&T turbine JV LMTG के बाकी 49% शेयर Rs 99.95 करोड़ में खरीदेगी",
-    "summary_hi": "Larsen & Toubro ने फाइलिंग में कहा है कि वह L&T - MHI Power Turbine Generators के उन 49% शेयरों को खरीदेगी जो उसके पास नहीं हैं। यह सौदा Rs 99.95 करोड़ नकद में होगा, जिससे यह पूरी तरह स्वामित्व वाली सहायक कंपनी बन जाएगी।",
-    "why_hi": "नकद में जॉइंट वेंचर का पूरा अधिग्रहण।",
-    "chips_hi": {
-      "हिस्सेदारी": "49%",
-      "राशि": "Rs 99.95 करोड़"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "NBCC",
-    "title": "NBCC to manage Rs 1,867.69 crore of Great Nicobar township infrastructure works",
-    "summary": "NBCC (India) said in a filing that it will be project management consultant for five Great Nicobar Island township projects estimated at Rs 1,867.69 crore, for a 5% fee.",
-    "source": "Oquilia",
-    "published": "2026-12-23T07:47:35.793000+00:00",
-    "ago": "23h",
-    "impact": "Positive",
-    "why": "Secures major project management order.",
-    "url": "https://www.oquilia.com/news/nbcc-great-nicobar-township-infrastructure-project-consultancy",
-    "chips": {
-      "Project Value": "Rs 1,867.69 crore",
-      "Fee": "5%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NBCC to manage Rs 1,867.69 crore of Great Nicobar township infrastructure works",
-    "src_summary": "NBCC (India) said in a filing that it will be project management consultant for five Great Nicobar Island township projects estimated at Rs 1,867.69 crore, for a 5% fee.",
-    "title_hi": "NBCC Great Nicobar टाउनशिप बुनियादी ढांचे के 1867.69 करोड़ रुपये के काम का प्रबंधन करेगी",
-    "summary_hi": "NBCC (India) ने एक फाइलिंग में कहा कि वह 5% शुल्क पर अनुमानित 1867.69 करोड़ रुपये की पांच Great Nicobar Island टाउनशिप परियोजनाओं के लिए प्रोजेक्ट मैनेजमेंट कंसल्टेंट होगी।",
-    "why_hi": "बड़ा प्रोजेक्ट मैनेजमेंट ऑर्डर मिला",
-    "chips_hi": {
-      "प्रोजेक्ट मूल्य": "Rs 1867.69 crore",
-      "शुल्क": "5%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "OSWAL CABLES",
-    "title": "Oswal Cables files RHP for IPO with Rs 300 crore fresh issue, opens 28 Dec",
-    "summary": "Oswal Cables' RHP dated 21 December sets a 28-30 December bid window for an IPO combining a Rs 3,000 million fresh issue with a promoter group offer for sale.",
-    "source": "Oquilia",
-    "published": "2026-12-23T04:24:10.407000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Fundraising through IPO has neutral fundamental impact.",
-    "url": "https://www.oquilia.com/news/oswal-cables-ipo-rhp-filed-issue-opens-28-december",
-    "chips": {
-      "Fresh Issue": "Rs 300 crore",
-      "Opens On": "28 Dec"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Oswal Cables files RHP for IPO with Rs 300 crore fresh issue, opens 28 Dec",
-    "src_summary": "Oswal Cables' RHP dated 21 December sets a 28-30 December bid window for an IPO combining a Rs 3,000 million fresh issue with a promoter group offer for sale.",
-    "title_hi": "Oswal Cables ने 300 करोड़ रुपये के फ्रेश इश्यू के साथ IPO के लिए RHP दाखिल किया, 28 दिसंबर को खुलेगा",
-    "summary_hi": "Oswal Cables का 21 दिसंबर का RHP 28-30 दिसंबर का बिड विंडो तय करता है, जिसमें 3,000 मिलियन रुपये का फ्रेश इश्यू और प्रमोटर ग्रुप का ऑफर फॉर सेल शामिल है।",
-    "why_hi": "फंड जुटाने का तटस्थ प्रभाव होता है।",
-    "chips_hi": {
-      "फ्रेश इश्यू": "300 करोड़ रुपये",
-      "तारीख": "28 दिसंबर"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
