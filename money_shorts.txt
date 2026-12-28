@@ -1,6 +1,83 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "CYIENT DLM",
+    "title": "Cyient DLM lowers FY27 outlook to 20-25% revenue growth, citing raw material shortage",
+    "summary": "Cyient DLM said in a stock exchange filing that it now expects full-year revenue growth of 20-25% and an EBITDA margin of 7.5% to 8.0%, both lower than it indicated in October.",
+    "source": "Oquilia",
+    "published": "2026-12-28T08:16:40.048000+00:00",
+    "ago": "10m",
+    "impact": "Negative",
+    "why": "Lowered financial outlook due to shortages.",
+    "url": "https://www.oquilia.com/news/cyient-dlm-lowers-fy27-outlook-revenue-growth-raw-material-shortage",
+    "chips": {
+      "Revenue growth": "20-25%",
+      "EBITDA margin": "7.5% to 8.0%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Cyient DLM lowers FY27 outlook to 20-25% revenue growth, citing raw material shortage",
+    "src_summary": "Cyient DLM said in a stock exchange filing that it now expects full-year revenue growth of 20-25% and an EBITDA margin of 7.5% to 8.0%, both lower than it indicated in October.",
+    "hi_tries": 1,
+    "title_hi": "Cyient DLM ने कच्चे माल की कमी का हवाला देते हुए FY27 के आउटलुक को घटाकर 20-25% राजस्व वृद्धि किया",
+    "summary_hi": "Cyient DLM ने स्टॉक एक्सचेंज को दी गई जानकारी में कहा कि अब उसे पूरे साल के लिए 20-25% राजस्व वृद्धि और 7.5% से 8.0% के EBITDA मार्जिन की उम्मीद है, जो दोनों अक्टूबर में बताए गए अनुमान से कम हैं।",
+    "why_hi": "कमी के कारण वित्तीय आउटलुक घटाया गया।",
+    "chips_hi": {
+      "राजस्व वृद्धि": "20-25%",
+      "EBITDA मार्जिन": "7.5% से 8.0%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Policyholders won 17 of 23 decided claim disputes at consumer commissions",
+    "summary": "Policyholders won 17 of the 23 decided claim disputes with insurers at consumer commissions in a month; insurers won 3, and 3 more were partly allowed.",
+    "source": "Oquilia",
+    "published": "2026-12-28T06:52:11.475000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Mixed dispute outcomes for insurers.",
+    "url": "https://www.oquilia.com/news/policyholders-won-17-of-23-decided-insurer-disputes-28-december-2026",
+    "chips": {
+      "Won disputes": "17",
+      "Total decided": "23"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Policyholders won 17 of 23 decided claim disputes with insurers at consumer commissions",
+    "src_summary": "Policyholders won 17 of the 23 decided claim disputes with insurers at consumer commissions in a month; insurers won 3, and 3 more were partly allowed.",
+    "title_hi": "उपभोक्ता आयोगों में 23 में से 17 दावा विवाद पॉलिसीधारकों ने जीते",
+    "summary_hi": "एक महीने में उपभोक्ता आयोगों में बीमाकर्ताओं के साथ 23 में से 17 दावा विवाद पॉलिसीधारकों ने जीते; बीमाकर्ता 3 जीते, और 3 अन्य को आंशिक रूप से अनुमति दी गई।",
+    "why_hi": "बीमाकर्ताओं के लिए मिश्रित विवाद परिणाम।",
+    "chips_hi": {
+      "जीते गए विवाद": "17",
+      "कुल तय": "23"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
     "title": "Centre to put pension services on one site by 2031",
@@ -35,7 +112,9 @@
     "chips_hi": {
       "योजना राशि": "83 crore",
       "लक्ष्य वर्ष": "2031"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -147,7 +226,7 @@
     "verbatim": false,
     "src_title": "PM-KISAN next instalment: what the official record shows after the 24th payout",
     "src_summary": "The government paid the 24th PM-KISAN instalment of about Rs 18,690 crore to 9.34 crore farmers on 30 October 2026, PIB said. Here is what a farmer must complete to be paid.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1450,72 +1529,6 @@
     "verbatim": false,
     "src_title": "SEBI cancels registrations of Anoop Sharma, Abhijeet Kumar and six others over unpaid fees",
     "src_summary": "SEBI cancelled the registrations of eight investment advisers and research analysts, including Anoop Sharma and Abhijeet Kumar, after it found they had not paid the renewal fee.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "CAG finds Rs 6.93 crore GST short levy on mining royalty in Assam",
-    "summary": "Mining lessees in Assam paid GST on royalty at 5 per cent instead of 18 per cent, or not at all, leaving a short levy of Rs 6.93 crore, the CAG found in its state revenues report.",
-    "source": "Oquilia",
-    "published": "2026-12-23T10:36:26.088000+00:00",
-    "ago": "6h",
-    "impact": "Negative",
-    "why": "Tax shortfall identified by CAG report.",
-    "url": "https://www.oquilia.com/news/cag-assam-gst-short-levy-mining-royalty",
-    "chips": {
-      "Short levy": "Rs 6.93 crore",
-      "GST rate": "5%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "CAG finds Rs 6.93 crore GST short levy on mining royalty in Assam",
-    "src_summary": "Mining lessees in Assam paid GST on royalty at 5 per cent instead of 18 per cent, or not at all, leaving a short levy of Rs 6.93 crore, the CAG found in its state revenues report.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Bank says it overpaid your government pension? RBI's 2026 rules on prior notice, recovery limits, the cut-off period and 8% for late credits",
-    "summary": "RBI's 30 April 2026 pension Directions bar recovery of excess pension without prior notice, set three recovery methods and a cut-off period, and require 8% a year for late credits.",
-    "source": "Oquilia",
-    "published": "2026-12-23T10:33:10.386000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "New regulatory guidelines for pension processing.",
-    "url": "https://www.oquilia.com/news/oquilia-research-excess-government-pension-recovery-rbi-2026-notice-cut-off-8-percent",
-    "chips": {
-      "Interest rate": "8%",
-      "Effective date": "30 April 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Bank says it overpaid your government pension? RBI's 2026 rules on prior notice, recovery limits, the cut-off period and 8% for late credits",
-    "src_summary": "RBI's 30 April 2026 pension Directions bar recovery of excess pension without prior notice, set three recovery methods and a cut-off period, and require 8% a year for late credits.",
     "hi_tries": 2,
     "hi_ver": 2
   }
