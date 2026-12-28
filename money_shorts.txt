@@ -1,6 +1,219 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "674 fraudulent loan apps blocked, RBI cancels eight NBFC licences, government says",
+    "summary": "The Finance Ministry said 674 fraudulent loan apps were blocked till 30 November 2026 and that RBI's public directory of verified lending apps had 3,207 entries.",
+    "source": "Oquilia",
+    "published": "2026-12-28T14:34:38.147000+00:00",
+    "ago": "5h",
+    "impact": "Neutral",
+    "why": "Regulatory update on loan apps and NBFC licences.",
+    "url": "https://www.oquilia.com/news/674-fraudulent-loan-apps-blocked-rbi-cancels-eight-nbfc-licences",
+    "chips": {
+      "Apps blocked": "674",
+      "Verified apps": "3,207"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "674 fraudulent loan apps blocked, RBI cancels eight NBFC licences, government says",
+    "src_summary": "The Finance Ministry said 674 fraudulent loan apps were blocked till 30 November 2026 and that RBI's public directory of verified lending apps had 3,207 entries.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.44% higher at 25,390.65 as smallcaps slip",
+    "summary": "The Nifty 50 closed 0.44% higher at 25,390.65 on 28 December 2026, at the day's high, but 1,762 NSE stocks fell against 1,030 that rose as the Smallcap 100 slipped 0.38%.",
+    "source": "Oquilia",
+    "published": "2026-12-28T13:35:44.008000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Mixed market breadth despite index rise.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026",
+    "chips": {
+      "Nifty 50": "25,390.65",
+      "Change": "+0.44%",
+      "Smallcap 100": "-0.38%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.44% higher at 25,390.65 as smallcaps slip and breadth weakens",
+    "src_summary": "The Nifty 50 closed 0.44% higher at 25,390.65 on 28 December 2026, at the day's high, but 1,762 NSE stocks fell against 1,030 that rose as the Smallcap 100 slipped 0.38%.",
+    "title_hi": "Nifty 50 0.44% बढ़कर 25,390.65 पर बंद हुआ, स्मॉलकैप गिरे",
+    "summary_hi": "Nifty 50 28 December 2026 को दिन के उच्च स्तर पर 0.44% बढ़कर 25,390.65 पर बंद हुआ, लेकिन 1,030 शेयरों के बढ़ने के मुकाबले 1,762 NSE शेयर गिरे और Smallcap 100 में 0.38% की गिरावट आई।",
+    "why_hi": "इंडेक्स बढ़ने के बावजूद मिलाजुला बाजार।",
+    "chips_hi": {
+      "Nifty 50": "25,390.65",
+      "बदलाव": "+0.44%",
+      "Smallcap 100": "-0.38%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Government reports Rs 48,412.89 crore of MSME dues for November",
+    "summary": "The MSME ministry told the Rajya Sabha that central ministries and public-sector firms reported Rs 48,412.89 crore of dues to small businesses for November 2026, of which Rs 41,597.05 crore was paid.",
+    "source": "Oquilia",
+    "published": "2026-12-28T12:37:23.801000+00:00",
+    "ago": "7h",
+    "impact": "Positive",
+    "why": "High MSME dues are being cleared.",
+    "url": "https://www.oquilia.com/news/msme-dues-november-2026-delayed-payments-rajya-sabha",
+    "chips": {
+      "Total dues": "Rs 48,412.89 crore",
+      "Paid amount": "Rs 41,597.05 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Government reports Rs 48,412.89 crore of MSME dues for November, Rs 41,597.05 crore paid",
+    "src_summary": "The MSME ministry told the Rajya Sabha that central ministries and public-sector firms reported Rs 48,412.89 crore of dues to small businesses for November 2026, of which Rs 41,597.05 crore was paid.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI banking trend report: bad loans of commercial banks fall to 1.5% in September 2026",
+    "summary": "RBI's Report on Trend and Progress of Banking in India 2025-26 says the gross bad-loan ratio of scheduled commercial banks fell to 1.5% at end-September 2026, with capital adequacy at 17.6%.",
+    "source": "Oquilia",
+    "published": "2026-12-28T12:37:19.720000+00:00",
+    "ago": "7h",
+    "impact": "Positive",
+    "why": "Lower bad loans improve banking sector health.",
+    "url": "https://www.oquilia.com/news/rbi-trend-progress-banking-report-bad-loans-fall",
+    "chips": {
+      "Bad loans": "1.5%",
+      "Capital adequacy": "17.6%"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI banking trend report: bad loans of commercial banks fall to 1.5% in September 2026",
+    "src_summary": "RBI's Report on Trend and Progress of Banking in India 2025-26 says the gross bad-loan ratio of scheduled commercial banks fell to 1.5% at end-September 2026, with capital adequacy at 17.6%.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Industrial output growth slows to 2.8% in November 2026, MoSPI data show",
+    "summary": "India's Index of Industrial Production grew 2.8% in November 2026 from a year earlier, the statistics ministry said, down from 14.2% in October, with mining output falling 4.7%.",
+    "source": "Oquilia",
+    "published": "2026-12-28T11:33:57.387000+00:00",
+    "ago": "8h",
+    "impact": "Negative",
+    "why": "Industrial production growth slowed down significantly.",
+    "url": "https://www.oquilia.com/news/industrial-output-iip-growth-slows-to-2-8-percent-in-november",
+    "chips": {
+      "IIP Growth": "2.8%",
+      "Mining Output": "-4.7%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Industrial output growth slows to 2.8% in November 2026, MoSPI data show",
+    "src_summary": "India's Index of Industrial Production grew 2.8% in November 2026 from a year earlier, the statistics ministry said, down from 14.2% in October, with mining output falling 4.7%.",
+    "title_hi": "MoSPI डेटा के अनुसार नवंबर 2026 में औद्योगिक उत्पादन वृद्धि धीमी होकर 2.8% हुई",
+    "summary_hi": "सांख्यिकी मंत्रालय ने कहा कि भारत का औद्योगिक उत्पादन सूचकांक पिछले वर्ष के नवंबर 2026 की तुलना में 2.8% बढ़ा, जो अक्टूबर में 14.2% से कम है, और खनन उत्पादन में 4.7% की गिरावट आई।",
+    "why_hi": "औद्योगिक उत्पादन वृद्धि में भारी सुस्ती आई।",
+    "chips_hi": {
+      "IIP वृद्धि": "2.8%",
+      "खनन उत्पादन": "-4.7%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Income-tax Act 2025 lets non-resident compute gains in original foreign currency",
+    "summary": "Section 72(6) of the Income-tax Act, 2025 makes a non-resident compute gains on Indian shares and debentures in the original foreign currency, then reconvert to rupees, from tax year 2026-27.",
+    "source": "Oquilia",
+    "published": "2026-12-28T09:04:28.044000+00:00",
+    "ago": "11h",
+    "impact": "Positive",
+    "why": "Tax relief for foreign investors on shares.",
+    "url": "https://www.oquilia.com/news/oquilia-research-nri-capital-gains-foreign-currency-method-section-72-6-income-tax-act-2025",
+    "chips": {
+      "Act Section": "72(6)",
+      "Tax Year": "2026-27"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Rupee fell while you held Indian shares? Section 72(6) of the Income-tax Act 2025 lets a non-resident compute gains in the original foreign currency",
+    "src_summary": "Section 72(6) of the Income-tax Act, 2025 makes a non-resident compute gains on Indian shares and debentures in the original foreign currency, then reconvert to rupees, from tax year 2026-27.",
+    "hi_tries": 1,
+    "title_hi": "Income-tax Act 2025 गैर-निवासी को मूल विदेशी मुद्रा में लाभ की गणना करने की अनुमति देता है",
+    "summary_hi": "Income-tax Act, 2025 की धारा 72(6) एक गैर-निवासी को कर वर्ष 2026-27 से भारतीय शेयरों और डिबेंचर पर लाभ की गणना मूल विदेशी मुद्रा में करने, फिर उसे रुपये में वापस बदलने की अनुमति देती है।",
+    "why_hi": "शेयरों पर विदेशी निवेशकों के लिए कर राहत।",
+    "chips_hi": {
+      "एक्ट धारा": "72(6)",
+      "कर वर्ष": "2026-27"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "CYIENT DLM",
     "title": "Cyient DLM lowers FY27 outlook to 20-25% revenue growth, citing raw material shortage",
@@ -29,14 +242,15 @@
     "verbatim": false,
     "src_title": "Cyient DLM lowers FY27 outlook to 20-25% revenue growth, citing raw material shortage",
     "src_summary": "Cyient DLM said in a stock exchange filing that it now expects full-year revenue growth of 20-25% and an EBITDA margin of 7.5% to 8.0%, both lower than it indicated in October.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Cyient DLM ने कच्चे माल की कमी का हवाला देते हुए FY27 के आउटलुक को घटाकर 20-25% राजस्व वृद्धि किया",
     "summary_hi": "Cyient DLM ने स्टॉक एक्सचेंज को दी गई जानकारी में कहा कि अब उसे पूरे साल के लिए 20-25% राजस्व वृद्धि और 7.5% से 8.0% के EBITDA मार्जिन की उम्मीद है, जो दोनों अक्टूबर में बताए गए अनुमान से कम हैं।",
     "why_hi": "कमी के कारण वित्तीय आउटलुक घटाया गया।",
     "chips_hi": {
       "राजस्व वृद्धि": "20-25%",
       "EBITDA मार्जिन": "7.5% से 8.0%"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -74,7 +288,9 @@
     "chips_hi": {
       "जीते गए विवाद": "17",
       "कुल तय": "23"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1300,236 +1516,6 @@
       "वित्त वर्ष": "2026-27"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "CEDENT",
-    "title": "NCLT admits Cedent into insolvency after gaming ban",
-    "summary": "The NCLT's New Delhi bench admitted Cedent, formerly Hike Private Limited, into insolvency on its own plea on 14 December 2026; the company told the tribunal a gaming law ended its business.",
-    "source": "Oquilia",
-    "published": "2026-12-23T13:36:58.597000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Insolvency admission due to business closure.",
-    "url": "https://www.oquilia.com/news/nclt-admits-cedent-formerly-hike-insolvency-online-money-gaming-ban",
-    "chips": {
-      "Date": "14 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Cedent, formerly Hike, into insolvency after online money gaming ban",
-    "src_summary": "The NCLT's New Delhi bench admitted Cedent, formerly Hike Private Limited, into insolvency on its own plea on 14 December 2026; the company told the tribunal a gaming law ended its business.",
-    "title_hi": "NCLT ने गेमिंग प्रतिबंध के बाद Cedent को दिवालियापन में स्वीकार किया",
-    "summary_hi": "NCLT की नई दिल्ली बेंच ने 14 दिसंबर 2026 को Cedent (पूर्व में Hike Private Limited) को उसकी अपनी याचिका पर दिवालियापन में स्वीकार कर लिया; कंपनी ने ट्रिब्यूनल को बताया कि एक गेमिंग कानून ने उसका व्यवसाय समाप्त कर दिया।",
-    "why_hi": "व्यवसाय बंद होने के कारण दिवालियापन स्वीकार।",
-    "chips_hi": {
-      "तारीख": "14 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "ARADHYA BUILDCON",
-    "title": "NCLT Kolkata admits Aradhya Buildcon into insolvency over Rs 5.02 crore loan default",
-    "summary": "The NCLT's Kolkata bench admitted Aradhya Buildcon into insolvency on 17 December 2026, holding that a Rs 2 crore advance from an NBFC was a financial debt despite no written loan agreement.",
-    "source": "Oquilia",
-    "published": "2026-12-23T13:36:20.594000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Insolvency admission severely impacts company fundamentals.",
-    "url": "https://www.oquilia.com/news/nclt-kolkata-admits-aradhya-buildcon-insolvency-loan-default",
-    "chips": {
-      "Default": "Rs 5.02 crore",
-      "Date": "17 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Kolkata admits Aradhya Buildcon into insolvency over Rs 5.02 crore loan default",
-    "src_summary": "The NCLT's Kolkata bench admitted Aradhya Buildcon into insolvency on 17 December 2026, holding that a Rs 2 crore advance from an NBFC was a financial debt despite no written loan agreement.",
-    "title_hi": "NCLT Kolkata ने 5.02 करोड़ रुपये के लोन डिफॉल्ट पर Aradhya Buildcon को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "NCLT की कोलकाता बेंच ने 17 दिसंबर 2026 को Aradhya Buildcon को दिवालिया प्रक्रिया में स्वीकार कर लिया, यह मानते हुए कि NBFC से मिला 2 करोड़ रुपये का अग्रिम, लिखित लोन समझौता न होने के बावजूद वित्तीय कर्ज था।",
-    "why_hi": "दिवालिया प्रक्रिया से फंडामेंटल्स पर बुरा असर।",
-    "chips_hi": {
-      "डिफॉल्ट": "Rs 5.02 crore",
-      "तारीख": "17 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "WISDOM REALTORS",
-    "title": "NCLT admits Wisdom Realtors into insolvency over guarantee for group company loans",
-    "summary": "The NCLT's New Delhi bench admitted Wisdom Realtors into insolvency on 18 December 2026, holding that a debt of at least Rs 122.28 crore under its guarantee stood established.",
-    "source": "Oquilia",
-    "published": "2026-12-23T13:35:36.729000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Company admitted into insolvency proceedings.",
-    "url": "https://www.oquilia.com/news/nclt-admits-wisdom-realtors-insolvency-guarantee-bank-loans",
-    "chips": {
-      "Debt": "Rs 122.28 crore",
-      "Date": "18 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits Wisdom Realtors into insolvency over guarantee for group company's bank loans",
-    "src_summary": "The NCLT's New Delhi bench admitted Wisdom Realtors into insolvency on 18 December 2026, holding that a debt of at least Rs 122.28 crore under its guarantee stood established.",
-    "title_hi": "NCLT ने ग्रुप कंपनी के बैंक लोन की गारंटी पर Wisdom Realtors को दिवालिया घोषित किया",
-    "summary_hi": "NCLT की नई दिल्ली बेंच ने 18 दिसंबर 2026 को Wisdom Realtors को दिवालिया प्रक्रिया में स्वीकार कर लिया, यह मानते हुए कि इसकी गारंटी के तहत कम से कम 122.28 करोड़ रुपये का कर्ज स्थापित हो चुका है।",
-    "why_hi": "कंपनी को दिवालिया प्रक्रिया में स्वीकार किया गया।",
-    "chips_hi": {
-      "कर्ज": "122.28 करोड़ रुपये",
-      "तारीख": "18 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.24% higher at 25,526.00 as smallcaps gain 1.22% and IT slips",
-    "summary": "The Nifty 50 closed 60.80 points, or 0.24%, higher at 25,526.00 on 23 December 2026, its day's high. 1,507 NSE stocks rose, 1,260 fell and 50 were unchanged.",
-    "source": "Oquilia",
-    "published": "2026-12-23T13:33:40.410000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Indices closed higher with broader market gains.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-23-december-2026",
-    "chips": {
-      "Nifty 50": "25,526.00",
-      "Change": "+0.24%",
-      "Smallcaps": "+1.22%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.24% higher at 25,526.00 as smallcaps gain 1.22% and IT slips",
-    "src_summary": "The Nifty 50 closed 60.80 points, or 0.24%, higher at 25,526.00 on 23 December 2026, its day's high. 1,507 NSE stocks rose, 1,260 fell and 50 were unchanged.",
-    "title_hi": "Nifty 50 0.24% बढ़कर 25,526.00 पर बंद हुआ, smallcaps में 1.22% की तेजी और IT में गिरावट",
-    "summary_hi": "Nifty 50 23 दिसंबर 2026 को 60.80 अंक या 0.24% बढ़कर 25,526.00 पर बंद हुआ, जो इसका दिन का उच्च स्तर था। 1,507 NSE शेयर चढ़े, 1,260 गिरे और 50 अपरिवर्तित रहे।",
-    "why_hi": "व्यापक बाजार लाभ के साथ सूचकांक ऊपर बंद हुए।",
-    "chips_hi": {
-      "Nifty 50": "25,526.00",
-      "बदलाव": "+0.24%",
-      "Smallcaps": "+1.22%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "DRI finds 11 near-empty export containers at Mundra in suspected IGST refund fraud",
-    "summary": "The DRI says 11 containers declared as carbonated drinks and noodles at Mundra Port held almost nothing, in what it suspects is a Rs 65 crore IGST refund fraud by an exporter.",
-    "source": "Oquilia",
-    "published": "2026-12-23T12:35:52.337000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Suspected fraud case at Mundra Port",
-    "url": "https://www.oquilia.com/news/dri-finds-near-empty-export-containers-mundra-igst-refund-fraud",
-    "chips": {
-      "Containers": "11",
-      "Fraud Amount": "Rs 65 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "DRI finds 11 near-empty export containers at Mundra in suspected IGST refund fraud",
-    "src_summary": "The DRI says 11 containers declared as carbonated drinks and noodles at Mundra Port held almost nothing, in what it suspects is a Rs 65 crore IGST refund fraud by an exporter.",
-    "hi_tries": 2,
-    "hi_ver": 2,
-    "title_hi": "DRI को IGST रिफंड धोखाधड़ी के संदेह में Mundra में 11 लगभग खाली निर्यात कंटेनर मिले",
-    "summary_hi": "DRI का कहना है कि Mundra Port पर कार्बोनेटेड ड्रिंक्स और नूडल्स के रूप में घोषित 11 कंटेनर में लगभग कुछ भी नहीं था, जिसे वह एक निर्यातक द्वारा 65 करोड़ रुपये की IGST रिफंड धोखाधड़ी मान रही है।",
-    "why_hi": "Mundra Port पर धोखाधड़ी का संदिग्ध मामला",
-    "chips_hi": {
-      "कंटेनर": "11",
-      "धोखाधड़ी की राशि": "Rs 65 crore"
-    }
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SEBI cancels registrations of Anoop Sharma, Abhijeet Kumar and six others over unpaid fees",
-    "summary": "SEBI cancelled the registrations of eight investment advisers and research analysts, including Anoop Sharma and Abhijeet Kumar, after it found they had not paid the renewal fee.",
-    "source": "Oquilia",
-    "published": "2026-12-23T12:35:18.373000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Regulatory action for unpaid fees.",
-    "url": "https://www.oquilia.com/news/sebi-cancels-registrations-anoop-sharma-abhijeet-kumar-advisers-analysts-unpaid",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI cancels registrations of Anoop Sharma, Abhijeet Kumar and six others over unpaid fees",
-    "src_summary": "SEBI cancelled the registrations of eight investment advisers and research analysts, including Anoop Sharma and Abhijeet Kumar, after it found they had not paid the renewal fee.",
-    "hi_tries": 2,
     "hi_ver": 2
   }
 ]
