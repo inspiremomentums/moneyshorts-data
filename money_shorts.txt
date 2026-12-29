@@ -1,6 +1,150 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Financial creditors claimed Rs 9,630.37 crore in 47 insolvency admissions",
+    "summary": "Financial creditors brought 20 of 47 insolvency admissions in a month and claimed Rs 9,630.37 crore; 11 operational creditors claimed Rs 58.63 crore between them.",
+    "source": "Oquilia",
+    "published": "2026-12-29T06:53:32.234000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Insolvency data update for financial sector",
+    "url": "https://www.oquilia.com/news/financial-creditors-claimed-rs-9630-crore-insolvency-admissions-29-december-2026",
+    "chips": {
+      "Admissions": "47",
+      "Claim": "Rs 9,630.37 cr"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Financial creditors claimed Rs 9,630.37 crore of Rs 9,711.29 crore in 47 insolvency admissions",
+    "src_summary": "Financial creditors brought 20 of 47 insolvency admissions in a month and claimed Rs 9,630.37 crore; 11 operational creditors claimed Rs 58.63 crore between them.",
+    "title_hi": "Financial creditors ने 47 insolvency admissions में Rs 9,630.37 करोड़ का दावा किया",
+    "summary_hi": "Financial creditors ने एक महीने में 47 में से 20 insolvency admissions किए और Rs 9,630.37 करोड़ का दावा किया; 11 operational creditors ने आपस में Rs 58.63 करोड़ का दावा किया।",
+    "why_hi": "वित्तीय क्षेत्र के लिए दिवाला डेटा अपडेट",
+    "chips_hi": {
+      "Admissions": "47",
+      "दावा": "Rs 9,630.37 cr"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "VEDANTA",
+    "title": "Vedanta Aluminium Metal CFO Anup Agarwal resigns",
+    "summary": "Anup Agarwal has resigned as chief financial officer of Vedanta Aluminium Metal Limited from 28 December 2026, and Rahul Arora takes over as interim CFO, the company told the National Stock Exchange.",
+    "source": "Oquilia",
+    "published": "2026-12-29T03:47:40.606000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Routine management change with interim replacement.",
+    "url": "https://www.oquilia.com/news/vedanta-aluminium-metal-cfo-anup-agarwal-resigns-rahul-arora-interim-cfo",
+    "chips": {
+      "Resignation Date": "28 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Vedanta Aluminium Metal CFO Anup Agarwal resigns; Rahul Arora named interim CFO",
+    "src_summary": "Anup Agarwal has resigned as chief financial officer of Vedanta Aluminium Metal Limited from 28 December 2026, and Rahul Arora takes over as interim CFO, the company told the National Stock Exchange.",
+    "hi_tries": 1,
+    "title_hi": "Vedanta Aluminium Metal के CFO अनूप अग्रवाल ने दिया इस्तीफा",
+    "summary_hi": "कंपनी ने National Stock Exchange को बताया कि अनूप अग्रवाल ने 28 दिसंबर 2026 से Vedanta Aluminium Metal Limited के मुख्य वित्तीय अधिकारी (CFO) के पद से इस्तीफा दे दिया है और राहुल अरोड़ा अंतरिम CFO के रूप में कार्यभार संभालेंगे।",
+    "why_hi": "अंतरिम प्रतिस्थापन के साथ एक नियमित प्रबंधन परिवर्तन।",
+    "chips_hi": {
+      "इस्तीफे की तारीख": "28 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "VEDANTA",
+    "title": "Vedanta Oil and Gas CFO Arpit Mundra resigns",
+    "summary": "Arpit Mundra has resigned as chief financial officer of Vedanta Oil and Gas Limited with effect from 28 December 2026, the company said in a filing with the National Stock Exchange.",
+    "source": "Oquilia",
+    "published": "2026-12-29T03:46:21.162000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "CFO resignation is routine corporate movement.",
+    "url": "https://www.oquilia.com/news/vedanta-oil-and-gas-cfo-arpit-mundra-resigns",
+    "chips": {
+      "Effective Date": "28 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Vedanta Oil and Gas CFO Arpit Mundra resigns to pursue roles outside the Vedanta Group",
+    "src_summary": "Arpit Mundra has resigned as chief financial officer of Vedanta Oil and Gas Limited with effect from 28 December 2026, the company said in a filing with the National Stock Exchange.",
+    "title_hi": "Vedanta Oil and Gas के CFO अर्पित मुंद्रा का इस्तीफा",
+    "summary_hi": "वेदांता ऑयल एंड गैस लिमिटेड के मुख्य वित्तीय अधिकारी अर्पित मुंद्रा ने 28 दिसंबर 2026 से प्रभावी अपना इस्तीफा दे दिया है, कंपनी ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में यह जानकारी दी।",
+    "why_hi": "CFO का इस्तीफा एक नियमित कॉर्पोरेट बदलाव है।",
+    "chips_hi": {
+      "प्रभावी तिथि": "28 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "EPFO",
+    "title": "EPF withdrawal rules: EPFO board cuts minimum PF balance to 10%, approves SWP",
+    "summary": "EPFO's Central Board of Trustees approved cutting the minimum PF balance from 25% to 10% and the final withdrawal waiting period to 2 months, a PIB release said.",
+    "source": "Oquilia",
+    "published": "2026-12-29T02:17:06.967000+00:00",
+    "ago": "6h",
+    "impact": "Neutral",
+    "why": "Policy change without direct company impact",
+    "url": "https://www.oquilia.com/news/epf-withdrawal-rules-epfo-board-minimum-balance-10-percent-swp",
+    "chips": {
+      "Minimum PF balance": "10%",
+      "Previous balance": "25%",
+      "Waiting period": "2 months"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "EPF withdrawal rules: EPFO board cuts minimum PF balance to 10%, approves SWP",
+    "src_summary": "EPFO's Central Board of Trustees approved cutting the minimum PF balance from 25% to 10% and the final withdrawal waiting period to 2 months, a PIB release said.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
     "title": "674 fraudulent loan apps blocked, RBI cancels eight NBFC licences, government says",
@@ -29,7 +173,8 @@
     "verbatim": false,
     "src_title": "674 fraudulent loan apps blocked, RBI cancels eight NBFC licences, government says",
     "src_summary": "The Finance Ministry said 674 fraudulent loan apps were blocked till 30 November 2026 and that RBI's public directory of verified lending apps had 3,207 entries.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -69,7 +214,9 @@
       "Nifty 50": "25,390.65",
       "बदलाव": "+0.44%",
       "Smallcap 100": "-0.38%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -101,7 +248,8 @@
     "verbatim": false,
     "src_title": "Government reports Rs 48,412.89 crore of MSME dues for November, Rs 41,597.05 crore paid",
     "src_summary": "The MSME ministry told the Rajya Sabha that central ministries and public-sector firms reported Rs 48,412.89 crore of dues to small businesses for November 2026, of which Rs 41,597.05 crore was paid.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -133,7 +281,8 @@
     "verbatim": false,
     "src_title": "RBI banking trend report: bad loans of commercial banks fall to 1.5% in September 2026",
     "src_summary": "RBI's Report on Trend and Progress of Banking in India 2025-26 says the gross bad-loan ratio of scheduled commercial banks fell to 1.5% at end-September 2026, with capital adequacy at 17.6%.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -171,7 +320,9 @@
     "chips_hi": {
       "IIP वृद्धि": "2.8%",
       "खनन उत्पादन": "-4.7%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -203,14 +354,15 @@
     "verbatim": false,
     "src_title": "Rupee fell while you held Indian shares? Section 72(6) of the Income-tax Act 2025 lets a non-resident compute gains in the original foreign currency",
     "src_summary": "Section 72(6) of the Income-tax Act, 2025 makes a non-resident compute gains on Indian shares and debentures in the original foreign currency, then reconvert to rupees, from tax year 2026-27.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "Income-tax Act 2025 गैर-निवासी को मूल विदेशी मुद्रा में लाभ की गणना करने की अनुमति देता है",
     "summary_hi": "Income-tax Act, 2025 की धारा 72(6) एक गैर-निवासी को कर वर्ष 2026-27 से भारतीय शेयरों और डिबेंचर पर लाभ की गणना मूल विदेशी मुद्रा में करने, फिर उसे रुपये में वापस बदलने की अनुमति देती है।",
     "why_hi": "शेयरों पर विदेशी निवेशकों के लिए कर राहत।",
     "chips_hi": {
       "एक्ट धारा": "72(6)",
       "कर वर्ष": "2026-27"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1356,166 +1508,6 @@
       "नियत तारीख": "31 December 2026",
       "रिटर्न": "GSTR-9"
     },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Pre-market: Nifty 50 at 25,526 after closing at Wednesday's high",
-    "summary": "The Nifty 50 closed at 25,526 on Wednesday, 23 December, up 60.8 points or 0.24%, at the day's high, as smallcaps rose 1.22% and India VIX fell 2.28% to 13.07.",
-    "source": "Oquilia",
-    "published": "2026-12-24T02:33:25.850000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Market update on Nifty 50 level",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-24-december-2026",
-    "chips": {
-      "Nifty 50": "25,526",
-      "Change": "+0.24%",
-      "India VIX": "13.07"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,526 after closing at Wednesday's high",
-    "src_summary": "The Nifty 50 closed at 25,526 on Wednesday, 23 December, up 60.8 points or 0.24%, at the day's high, as smallcaps rose 1.22% and India VIX fell 2.28% to 13.07.",
-    "title_hi": "प्री-मार्केट: बुधवार के उच्च स्तर पर बंद होने के बाद निफ्टी 50, 25,526 पर",
-    "summary_hi": "निफ्टी 50 बुधवार, 23 दिसंबर को 60.8 अंक या 0.24% की बढ़त के साथ 25,526 पर दिन के उच्च स्तर पर बंद हुआ, क्योंकि स्मॉलकैप में 1.22% की तेजी आई और इंडिया VIX 2.28% गिरकर 13.07 पर आ गया।",
-    "why_hi": "निफ्टी 50 स्तर पर बाजार अपडेट",
-    "chips_hi": {
-      "निफ्टी 50": "25,526",
-      "बदलाव": "+0.24%",
-      "इंडिया VIX": "13.07"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Income tax refund interest under Section 437 of Income-tax Act 2025",
-    "summary": "Section 437 of the Income-tax Act 2025 pays 0.5% a month on income tax refunds, from 1 April for on-time filers. Below 10% of tax determined, the interest is nil.",
-    "source": "Oquilia",
-    "published": "2026-12-24T00:34:53.232000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Standard tax refund interest rules.",
-    "url": "https://www.oquilia.com/news/oquilia-research-interest-on-income-tax-refund-0-5-percent-section-437-act-2025",
-    "chips": {
-      "Interest": "0.5% a month",
-      "Threshold": "10%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Waiting on your income tax refund? Section 437 of the Income-tax Act 2025 pays 0.5% a month - and when you get nothing extra",
-    "src_summary": "Section 437 of the Income-tax Act 2025 pays 0.5% a month on income tax refunds, from 1 April for on-time filers. Below 10% of tax determined, the interest is nil.",
-    "title_hi": "Income-tax Act 2025 के Section 437 के तहत इनकम टैक्स रिफंड पर ब्याज",
-    "summary_hi": "Income-tax Act 2025 का Section 437 समय पर फाइल करने वालों के लिए 1 अप्रैल से इनकम टैक्स रिफंड पर प्रति माह 0.5% ब्याज देता है। निर्धारित टैक्स के 10% से कम होने पर ब्याज शून्य है।",
-    "why_hi": "मानक कर रिफंड नियम।",
-    "chips_hi": {
-      "ब्याज": "0.5% प्रति माह",
-      "सीमा": "10%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "1,097 multi-state cooperative societies yet to file FY26 returns, govt tells Rajya Sabha",
-    "summary": "The Ministry of Cooperation told the Rajya Sabha that 1,097 multi-state cooperative societies have not filed annual returns for FY 2025-26, and that deposits in credit societies are not insured by DICGC.",
-    "source": "Oquilia",
-    "published": "2026-12-23T13:51:32.813000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Regulatory update on cooperative societies filing.",
-    "url": "https://www.oquilia.com/news/multi-state-cooperative-societies-annual-returns-not-filed-rajya-sabha",
-    "chips": {
-      "Societies": "1,097"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "1,097 multi-state cooperative societies yet to file FY26 returns, govt tells Rajya Sabha",
-    "src_summary": "The Ministry of Cooperation told the Rajya Sabha that 1,097 multi-state cooperative societies have not filed annual returns for FY 2025-26, and that deposits in credit societies are not insured by DICGC.",
-    "title_hi": "1,097 multi-state cooperative societies ने FY26 returns दाखिल नहीं किए, सरकार ने Rajya Sabha को बताया",
-    "summary_hi": "Ministry of Cooperation ने Rajya Sabha को बताया कि 1,097 multi-state cooperative societies ने FY 2025-26 के annual returns दाखिल नहीं किए हैं, और credit societies में deposits DICGC द्वारा insured नहीं हैं।",
-    "why_hi": "कोऑपरेटिव सोसायटियों की फाइलिंग पर नियामक अपडेट।",
-    "chips_hi": {
-      "सोसाइटीज": "1,097"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Cooperation Ministry's new audit order covers 53 multi-state co-operative societies",
-    "summary": "The Ministry of Cooperation said in a Rajya Sabha reply that its 2026 auditor's report order will first apply to 53 multi-state co-operative societies in FY 2026-27, to protect members' deposits.",
-    "source": "Oquilia",
-    "published": "2026-12-23T13:51:09.488000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Audit order for co-operative societies.",
-    "url": "https://www.oquilia.com/news/cooperation-ministry-auditor-report-order-2026-multi-state-co-operative",
-    "chips": {
-      "Societies": "53",
-      "Fiscal Year": "2026-27"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Cooperation Ministry's new audit order covers 53 multi-state co-operative societies",
-    "src_summary": "The Ministry of Cooperation said in a Rajya Sabha reply that its 2026 auditor's report order will first apply to 53 multi-state co-operative societies in FY 2026-27, to protect members' deposits.",
-    "title_hi": "सहकारिता मंत्रालय के नए ऑडिट आदेश में 53 मल्टी-स्टेट सहकारी समितियां शामिल",
-    "summary_hi": "सहकारिता मंत्रालय ने राज्यसभा के एक उत्तर में कहा कि उसका 2026 का ऑडिटर रिपोर्ट आदेश वित्त वर्ष 2026-27 में पहले 53 मल्टी-स्टेट सहकारी समितियों पर लागू होगा, जिसका उद्देश्य सदस्यों की जमा राशि की रक्षा करना है।",
-    "why_hi": "सहकारी समितियों के लिए ऑडिट आदेश।",
-    "chips_hi": {
-      "समितियां": "53",
-      "वित्त वर्ष": "2026-27"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
