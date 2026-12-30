@@ -1,6 +1,236 @@
 [
   {
     "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Power Grid acquires Humnabad Power Transmission",
+    "summary": "Power Grid Corporation of India said in an NSE filing it acquired Humnabad Power Transmission Limited for about Rs 6.26 crore after winning a Karnataka transmission project bid.",
+    "source": "Oquilia",
+    "published": "2026-12-30T13:47:11.536000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Acquired transmission firm for new project.",
+    "url": "https://www.oquilia.com/news/power-grid-acquires-humnabad-power-transmission-karnataka-substation",
+    "chips": {
+      "Acquisition Cost": "Rs 6.26 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Power Grid acquires Humnabad Power Transmission for Karnataka substation project",
+    "src_summary": "Power Grid Corporation of India said in an NSE filing it acquired Humnabad Power Transmission Limited for about Rs 6.26 crore after winning a Karnataka transmission project bid.",
+    "title_hi": "Power Grid ने Humnabad Power Transmission का अधिग्रहण किया",
+    "summary_hi": "Power Grid Corporation of India ने NSE फाइलिंग में कहा कि उसने कर्नाटक ट्रांसमिशन प्रोजेक्ट की बोली जीतने के बाद Humnabad Power Transmission Limited का लगभग 6.26 करोड़ रुपये में अधिग्रहण कर लिया है।",
+    "why_hi": "नए प्रोजेक्ट के लिए ट्रांसमिशन कंपनी का अधिग्रहण।",
+    "chips_hi": {
+      "अधिग्रहण लागत": "Rs 6.26 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Sahara refund: Rs 10,658.98 crore paid to 49.4 lakh depositors, government says",
+    "summary": "The Ministry of Cooperation told the Rajya Sabha that Rs 10,658.98 crore had been paid to 49,38,795 depositors of four Sahara Group cooperative societies through the CRCS refund portal by 16 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-30T13:35:48.993000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Routine government data update on deposit refunds.",
+    "url": "https://www.oquilia.com/news/sahara-refund-rs-10658-crore-paid-to-depositors-crcs-portal",
+    "chips": {
+      "Refunded amount": "Rs 10,658.98 cr",
+      "Depositors": "49,38,795"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Sahara refund: Rs 10,658.98 crore paid to 49.4 lakh depositors so far, government says",
+    "src_summary": "The Ministry of Cooperation told the Rajya Sabha that Rs 10,658.98 crore had been paid to 49,38,795 depositors of four Sahara Group cooperative societies through the CRCS refund portal by 16 December 2026.",
+    "title_hi": "Sahara refund: सरकार ने कहा, अब तक 49.4 लाख जमाकर्ताओं को 10,658.98 करोड़ रुपये मिले",
+    "summary_hi": "सहकारिता मंत्रालय ने राज्य सभा को बताया कि 16 दिसंबर 2026 तक CRCS रिफंड पोर्टल के माध्यम से चार Sahara Group सहकारी समितियों के 49,38,795 जमाकर्ताओं को 10,658.98 करोड़ रुपये का भुगतान किया गया था।",
+    "why_hi": "जमा रिफंड पर नियमित सरकारी डेटा अपडेट।",
+    "chips_hi": {
+      "रिफंड राशि": "Rs 10,658.98 cr",
+      "जमाकर्ता": "49,38,795"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.78% lower at 25,078.65 as smallcaps drop 1.94%",
+    "summary": "The Nifty 50 closed at 25,078.65 on 30 December 2026, down 196.20 points or 0.78%, while 2,278 NSE stocks fell and only 520 rose; the Smallcap 100 lost 1.94%.",
+    "source": "Oquilia",
+    "published": "2026-12-30T13:33:13.410000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Broader market decline with falling stocks.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-30-december-2026",
+    "chips": {
+      "Nifty 50": "25,078.65",
+      "Decline": "0.78%",
+      "Smallcap drop": "1.94%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.78% lower at 25,078.65 as smallcaps drop 1.94%",
+    "src_summary": "The Nifty 50 closed at 25,078.65 on 30 December 2026, down 196.20 points or 0.78%, while 2,278 NSE stocks fell and only 520 rose; the Smallcap 100 lost 1.94%.",
+    "title_hi": "Nifty 50 0.78% गिरकर 25,078.65 पर बंद, smallcaps में 1.94% की गिरावट",
+    "summary_hi": "Nifty 50 30 दिसंबर 2026 को 196.20 अंक या 0.78% की गिरावट के साथ 25,078.65 पर बंद हुआ, जबकि 2,278 NSE शेयर गिरे और केवल 520 चढ़े; Smallcap 100 को 1.94% का नुकसान हुआ।",
+    "why_hi": "व्यापक बाजार में गिरावट और शेयर टूटे।",
+    "chips_hi": {
+      "Nifty 50": "25,078.65",
+      "गिरावट": "0.78%",
+      "Smallcap गिरावट": "1.94%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "BROOKFIELD",
+    "title": "Brookfield Infrastructure's 5.125% Preferred Trades 41% Below Par",
+    "summary": "Brookfield Infrastructure Partners L.P.'s 5.125% Series A preferred stock, traded as BIPF'A, closed at $14.76 on Dec. 29, 2026, a discount of 41.0% to its par value. Among a set of preferred issues that carry a current yield, the average discount to par stood at 6.9% as of Dec. 29, 2026. Of Brookfield Infrastructure's four listed preferreds and baby bonds, BIPF'B traded at the widest discount, 43.5% below par. Here is how a security like this works. Preferred stock, in general, is a class of shares that pays dividends at a set rate and ranks ahead of common stock, but behind debt, for dividends and in a liquidation. Par value is the face amount on which those fixed payments are calculated and, for most preferreds, the amount paid if the issuer redeems the shares. BIPF'A carries a 5.125% coupon, which is to say a fixed annual dividend rate stated as a percentage of its $25.00 par value, working out to $1.2812 a share a year, paid quarterly. The shares have been callable, meaning Brookfield Infrastructure has had the right to redeem them at par, since Oct. 15, 2025, a call date spelled out in the SEC filing that governs the issue. Put another way, the issuer could buy the stock back at $25.00 a share whenever it chooses, even with the market price sitting well below that level. Brookfield Infrastructure Partners offered 8,000,000 of these shares when it issued them on Sept. 21, 2020. The security sits alongside three other Brookfield Infrastructure preferreds and baby bonds, BIP'A, BIP'B and BIPF'B. Brookfield Infrastructure Partners L.P. is a publicly traded limited partnership headquartered in Toronto, Canada, that acquires and manages infrastructure assets globally. Its operations span energy transmission and natural gas distribution, freight and toll-road transport, midstream and storage services, and data transmission infrastructure, across the United States, Canada, India, the United Kingdom, Brazil, Japan, Colombia, France, Australia, Germany and other markets. According to Tiingo data, BIPF'A closed at $14.76 on Dec. 29, 2026, up 2.86% from a previous close of $14.35 on Dec. 28, 2026. According to Tiingo data, BIPF'A closed at $25.17 on Dec. 29, 2021, compared with $14.76 on Dec. 29, 2026, a change of -41.36%. The most recent ex-dividend date for BIPF'A's quarterly payout was Nov. 30, 2026, for a payout of $0.32031 a share. No further call, maturity or filing date for the issue appears beyond the Oct. 15, 2025, date from which it has already become callable at par. This story was written by AI and published automatically after automated accuracy, compliance and risk checks; it was not reviewed by a human editor before publication. Figures come from public data as of the dates shown and may contain errors. It is general financial information, not investment advice: verify figures against primary sources before relying on them. Originally reported by Capital Data Wire: https://capitaldatawire.com/stories/brookfield-infrastructure-s-5-125-preferred-trades-41-below-par",
+    "source": "Capital Data Wire",
+    "published": "2026-12-30T12:17:36+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Preferred stock trades at a discount to par.",
+    "url": "https://capitaldatawire.com/stories/brookfield-infrastructure-s-5-125-preferred-trades-41-below-par",
+    "chips": {
+      "Price": "$14.76",
+      "Discount": "41.0%",
+      "Coupon": "5.125%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": true,
+    "src_title": "Brookfield Infrastructure's 5.125% Preferred Trades 41% Below Par",
+    "src_summary": "Brookfield Infrastructure Partners L.P.'s 5.125% Series A preferred stock, traded as BIPF'A, closed at $14.76 on Dec. 29, 2026, a discount of 41.0% to its par value. Among a set of preferred issues that carry a current yield, the average discount to par stood at 6.9% as of Dec. 29, 2026. Of Brookfield Infrastructure's four listed preferreds and baby bonds, BIPF'B traded at the widest discount, 43.5% below par. Here is how a security like this works. Preferred stock, in general, is a class of shares that pays dividends at a set rate and ranks ahead of common stock, but behind debt, for dividend",
+    "title_hi": "Brookfield Infrastructure का 5.125% Preferred Par से 41% नीचे ट्रेड कर रहा है",
+    "summary_hi": "Brookfield Infrastructure Partners L.P. का 5.125% Series A preferred stock, जिसे BIPF'A के रूप में ट्रेड किया जाता है, 29 दिसंबर, 2026 को $14.76 पर बंद हुआ, जो इसके par value से 41.0% की छूट है।",
+    "why_hi": "Preferred stock par से नीचे ट्रेड कर रहा है।",
+    "chips_hi": {
+      "कीमत": "$14.76",
+      "छूट": "41.0%",
+      "कूपन": "5.125%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "HONASA CONSUMER",
+    "title": "Honasa Consumer to buy another 26% of Fang Oral owner Couch Commerce for Rs 85 crore",
+    "summary": "Honasa Consumer's board approved buying an additional 26% stake in Couch Commerce, which owns the Fang Oral brand, for Rs 85 crore in cash, taking its holding to 51% and making Couch a subsidiary.",
+    "source": "Oquilia",
+    "published": "2026-12-30T08:46:55.542000+00:00",
+    "ago": "8h",
+    "impact": "Neutral",
+    "why": "Acquiring a majority stake for cash expansion.",
+    "url": "https://www.oquilia.com/news/honasa-consumer-buys-additional-26-percent-couch-commerce-fang-oral-rs-85-crore",
+    "chips": {
+      "Stake": "26%",
+      "Amount": "Rs 85 crore",
+      "Total Stake": "51%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Honasa Consumer to buy another 26% of Fang Oral owner Couch Commerce for Rs 85 crore",
+    "src_summary": "Honasa Consumer's board approved buying an additional 26% stake in Couch Commerce, which owns the Fang Oral brand, for Rs 85 crore in cash, taking its holding to 51% and making Couch a subsidiary.",
+    "title_hi": "Honasa Consumer Fang Oral की मालिक Couch Commerce में Rs 85 करोड़ में 26% और हिस्सेदारी खरीदेगी",
+    "summary_hi": "Honasa Consumer के बोर्ड ने Fang Oral ब्रांड की मालिक Couch Commerce में Rs 85 करोड़ नकद में अतिरिक्त 26% हिस्सेदारी खरीदने की मंजूरी दी, जिससे उसकी कुल हिस्सेदारी 51% हो जाएगी और Couch एक सहायक कंपनी बन जाएगी।",
+    "why_hi": "नकद में बहुमत हिस्सेदारी का अधिग्रहण।",
+    "chips_hi": {
+      "हिस्सेदारी": "26%",
+      "राशि": "Rs 85 करोड़",
+      "कुल हिस्सेदारी": "51%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "IL&FS",
+    "title": "IL&FS Transportation Networks discloses default on Rs 140 crore NCD series",
+    "summary": "IL&FS Transportation Networks said in a filing with the National Stock Exchange that it could not pay interest and part principal due on 30 December 2026 on a Rs 140 crore debenture series.",
+    "source": "Oquilia",
+    "published": "2026-12-30T08:46:34.868000+00:00",
+    "ago": "8h",
+    "impact": "Negative",
+    "why": "Company defaulted on debt interest and principal payment.",
+    "url": "https://www.oquilia.com/news/ilfs-transportation-networks-default-rs-140-crore-ncd-series",
+    "chips": {
+      "Default Amount": "Rs 140 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IL&FS Transportation Networks discloses default on Rs 140 crore NCD series",
+    "src_summary": "IL&FS Transportation Networks said in a filing with the National Stock Exchange that it could not pay interest and part principal due on 30 December 2026 on a Rs 140 crore debenture series.",
+    "title_hi": "IL&FS Transportation Networks ने 140 करोड़ रुपये के NCD सीरीज़ पर डिफ़ॉल्ट का खुलासा किया",
+    "summary_hi": "IL&FS Transportation Networks ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा कि वह 30 दिसंबर 2026 को देय 140 करोड़ रुपये की डिबेंचर सीरीज़ पर ब्याज और आंशिक मूलधन का भुगतान करने में असमर्थ रही।",
+    "why_hi": "कंपनी ने ऋण ब्याज और मूलधन भुगतान पर डिफ़ॉल्ट किया।",
+    "chips_hi": {
+      "डिफ़ॉल्ट राशि": "Rs 140 crore"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Finance",
     "tk": "JIO ALLIANZ",
     "title": "IRDAI grants registration to Jio Allianz General Insurance",
@@ -33,7 +263,9 @@
     "why_hi": "बीमा क्षेत्र में नई संयुक्त उद्यम प्रविष्टि।",
     "chips_hi": {
       "इंश्योरर्स": "30"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -64,13 +296,14 @@
     "verbatim": false,
     "src_title": "NSE starts futures and options trading in Cupid and six other stocks from 30 December",
     "src_summary": "The National Stock Exchange said in a circular that futures and options contracts on Cupid, Billionbrains Garage Ventures (GROWW), Lenskart and four other stocks become available for trading from 30 December 2026.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NSE ने 30 December से Cupid और छह अन्य शेयरों में फ्यूचर्स और ऑप्शंस ट्रेडिंग शुरू की",
     "summary_hi": "National Stock Exchange ने एक सर्कुलर में कहा कि Cupid, Billionbrains Garage Ventures (GROWW), Lenskart और चार अन्य शेयरों पर फ्यूचर्स और ऑप्शंस कॉन्ट्रैक्ट 30 December 2026 से ट्रेडिंग के लिए उपलब्ध होंगे।",
     "why_hi": "शेयरों के लिए डेरिवेटिव्स ट्रेडिंग के विकल्पों का विस्तार करता है।",
     "chips_hi": {
       "तारीख": "30 December 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -110,7 +343,9 @@
       "IPO का आकार": "Rs 435 करोड़",
       "प्राइस बैंड": "Rs 100-106",
       "बंद होने की तारीख": "30 दिसंबर"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -141,13 +376,14 @@
     "verbatim": false,
     "src_title": "NDL Ventures independent director Debabrata Sarkar resigns as board is recast",
     "src_summary": "Debabrata Sarkar resigned as an independent director of NDL Ventures on 29 December 2026, the company said, as it named five new directors and set a merger record date.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NDL Ventures के स्वतंत्र निदेशक Debabrata Sarkar का इस्तीफा",
     "summary_hi": "NDL Ventures ने बताया कि Debabrata Sarkar ने 29 December 2026 को कंपनी के स्वतंत्र निदेशक पद से इस्तीफा दे दिया है, क्योंकि कंपनी ने पांच नए निदेशकों की नियुक्ति की है और एक मर्जर रिकॉर्ड डेट तय की है।",
     "why_hi": "बोर्ड में बदलाव का असर स्पष्ट नहीं है।",
     "chips_hi": {
       "इस्तीफे की तारीख": "29 December 2026"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -178,7 +414,7 @@
     "verbatim": false,
     "src_title": "SEBI orders online bond platforms to carry risk warning in ads from April 2027",
     "src_summary": "SEBI has issued a new advertisement code for online bond platforms: from 8 April 2027, ads must warn that fixed returns are not guaranteed and give each bond's rating and yield.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -404,8 +640,14 @@
     "verbatim": false,
     "src_title": "Parliament panel asks PSUs to report land value yearly; flags NHPC, CONCOR costs",
     "src_summary": "Parliament's Committee on Public Undertakings recommended that every public-sector company report its land and market value each year, after examining six companies holding about 39,000 hectares.",
-    "hi_tries": 1,
-    "hi_ver": 2
+    "hi_tries": 2,
+    "hi_ver": 2,
+    "title_hi": "संसद की समिति ने PSUs से हर साल भूमि का मूल्य रिपोर्ट करने को कहा",
+    "summary_hi": "लगभग 39,000 हेक्टेयर भूमि रखने वाली छह कंपनियों की जांच के बाद, संसद की लोक उपक्रम समिति ने सिफारिश की कि प्रत्येक सार्वजनिक क्षेत्र की कंपनी को हर साल अपनी भूमि और बाजार मूल्य की रिपोर्ट देनी चाहिए।",
+    "why_hi": "सार्वजनिक क्षेत्र के उपक्रमों के लिए प्रक्रियात्मक सिफारिश।",
+    "chips_hi": {
+      "भूमि क्षेत्र": "39,000 हेक्टेयर"
+    }
   },
   {
     "v": 3,
@@ -476,7 +718,7 @@
     "verbatim": false,
     "src_title": "RBI tells forex dealers to publish remittance charges and timelines by 15 January",
     "src_summary": "RBI has directed all Authorised Persons to show charges, documents, timelines and grievance contacts for cross-border transactions on their websites by 15 January 2027.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1274,230 +1516,6 @@
     "summary_hi": "Income-tax Act 2025 के तहत, रिवर्स मॉर्गेज पेआउट को Schedule III Sl. 35 द्वारा आय से बाहर रखा गया है और मॉर्गेज section 70(1)(zh) के तहत ट्रांसफर नहीं है। कैपिटल गेन की बिक्री का इंतजार है।",
     "why_hi": "रिवर्स मॉर्गेज पर कर स्पष्टीकरण।",
     "chips_hi": {},
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Which NRI Account Repatriates Freely? RBI FAQ on NRE, NRO and FCNR(B) Compared",
-    "summary": "RBI's FAQ of 16 January 2025 says NRE and FCNR(B) money is freely repatriable and tax-exempt, while NRO balances leave India only up to USD 1 million a financial year. The rules compared.",
-    "source": "Oquilia",
-    "published": "2026-12-25T09:05:01.673000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "General regulatory comparison for NRIs.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nre-nro-fcnr-repatriability-comparison-rbi-faq",
-    "chips": {
-      "Limit": "USD 1 million"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Which NRI Account Repatriates Freely? RBI FAQ on NRE, NRO and FCNR(B) Compared",
-    "src_summary": "RBI's FAQ of 16 January 2025 says NRE and FCNR(B) money is freely repatriable and tax-exempt, while NRO balances leave India only up to USD 1 million a financial year. The rules compared.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Dr. Reddy's CEO Erez Israeli resigns, to leave on 31 March 2027",
-    "summary": "Erez Israeli, chief executive officer of Dr. Reddy's Laboratories, has resigned to pursue opportunities outside the company, the drugmaker said in a filing with the National Stock Exchange.",
-    "source": "Oquilia",
-    "published": "2026-12-25T07:46:22.241000+00:00",
-    "ago": "3m",
-    "impact": "Negative",
-    "why": "CEO resignation creates leadership uncertainty.",
-    "url": "https://www.oquilia.com/news/dr-reddys-ceo-erez-israeli-resigns",
-    "chips": {
-      "Exit Date": "31 March 2027"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Dr. Reddy's CEO Erez Israeli resigns, to leave the company on 31 March 2027",
-    "src_summary": "Erez Israeli, chief executive officer of Dr. Reddy's Laboratories, has resigned to pursue opportunities outside the company, the drugmaker said in a filing with the National Stock Exchange.",
-    "title_hi": "Dr. Reddy's के CEO Erez Israeli ने दिया इस्तीफा, 31 March 2027 को छोड़ेंगे कंपनी",
-    "summary_hi": "Dr. Reddy's Laboratories के मुख्य कार्यकारी अधिकारी Erez Israeli ने कंपनी के बाहर अवसरों को तलाशने के लिए इस्तीफा दे दिया है, ऐसा दवा निर्माता ने नेशनल स्टॉक एक्सचेंज में एक फाइलिंग में कहा।",
-    "why_hi": "CEO का इस्तीफा नेतृत्व अनिश्चितता पैदा करता है।",
-    "chips_hi": {
-      "तारीख": "31 March 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "SAGAR DEFENCE",
-    "title": "Sagar Defence Engineering IPO closes subscribed 1.74 times",
-    "summary": "Sagar Defence Engineering's Rs 3,409.5 crore IPO closed on 24 December subscribed 1.74 times, per consolidated NSE data, with retail bids at 2.81 times their portion.",
-    "source": "Oquilia",
-    "published": "2026-12-25T04:24:01.182000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "IPO subscribed 1.74 times with strong retail demand.",
-    "url": "https://www.oquilia.com/news/sagar-defence-engineering-ipo-subscribed-1-74-times-final-day",
-    "chips": {
-      "IPO Size": "Rs 3,409.5 crore",
-      "Subscription": "1.74 times",
-      "Retail Bids": "2.81 times"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Sagar Defence Engineering IPO closes subscribed 1.74 times, per NSE data",
-    "src_summary": "Sagar Defence Engineering's Rs 3,409.5 crore IPO closed on 24 December subscribed 1.74 times, per consolidated NSE data, with retail bids at 2.81 times their portion.",
-    "title_hi": "Sagar Defence Engineering IPO 1.74 गुना सब्सक्राइब होकर बंद हुआ",
-    "summary_hi": "NSE के समेकित डेटा के अनुसार Sagar Defence Engineering का 3,409.5 करोड़ रुपये का IPO 24 दिसंबर को 1.74 गुना सब्सक्राइब होकर बंद हुआ, जिसमें खुदरा बोलियां उनके हिस्से का 2.81 गुना थीं।",
-    "why_hi": "IPO को 1.74 गुना सब्सक्रिप्शन मिला।",
-    "chips_hi": {
-      "IPO आकार": "Rs 3,409.5 crore",
-      "सब्सक्रिप्शन": "1.74 times",
-      "खुदरा बोलियां": "2.81 times"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "NSE notifies 2027 trading holidays: markets shut on 10 weekdays",
-    "summary": "The National Stock Exchange has notified 10 weekday trading holidays for 2027, from Republic Day on 26 January 2027 to Diwali Laxmi Pujan on 29 October 2027, when Muhurat Trading will be held.",
-    "source": "Oquilia",
-    "published": "2026-12-25T04:17:07.369000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Routine exchange holiday announcement.",
-    "url": "https://www.oquilia.com/news/nse-trading-holidays-2027-list-muhurat-trading",
-    "chips": {
-      "Holidays": "10"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NSE notifies 2027 trading holidays: markets shut on 10 weekdays, Muhurat Trading on 29 October 2027",
-    "src_summary": "The National Stock Exchange has notified 10 weekday trading holidays for 2027, from Republic Day on 26 January 2027 to Diwali Laxmi Pujan on 29 October 2027, when Muhurat Trading will be held.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "FUSION CX",
-    "title": "Fusion CX independent director Michael Daniel Lamm resigns, a second director exits",
-    "summary": "Fusion CX said in a filing with the National Stock Exchange that independent director Michael Daniel Lamm and non-executive director Bradley Tyler Call resigned from its board on 24 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-25T03:46:12.602000+00:00",
-    "ago": "4h",
-    "impact": "Negative",
-    "why": "Board departures raise corporate governance concerns.",
-    "url": "https://www.oquilia.com/news/fusion-cx-independent-director-michael-daniel-lamm-resigns",
-    "chips": {
-      "Resignation Date": "24 December 2026"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Fusion CX independent director Michael Daniel Lamm resigns, a second director exits",
-    "src_summary": "Fusion CX said in a filing with the National Stock Exchange that independent director Michael Daniel Lamm and non-executive director Bradley Tyler Call resigned from its board on 24 December 2026.",
-    "title_hi": "Fusion CX के स्वतंत्र निदेशक Michael Daniel Lamm ने इस्तीफा दिया, दूसरे निदेशक भी बाहर",
-    "summary_hi": "Fusion CX ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में बताया कि स्वतंत्र निदेशक Michael Daniel Lamm और गैर-कार्यकारी निदेशक Bradley Tyler Call ने 24 दिसंबर 2026 को अपने बोर्ड से इस्तीफा दे दिया।",
-    "why_hi": "बोर्ड से इस्तीफे से कॉर्पोरेट गवर्नेंस की चिंता।",
-    "chips_hi": {
-      "इस्तीफे की तारीख": "24 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 at 25,280 after Thursday fall led by IT stocks",
-    "summary": "The Nifty 50 closed at 25,280.40 on Thursday, 24 December, down 0.96%, as 1,751 NSE stocks fell against 1,025 that rose and Nifty IT dropped 2.38%.",
-    "source": "Oquilia",
-    "published": "2026-12-25T02:33:25.874000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Broad market movement with no specific fundamental change.",
-    "url": "https://www.oquilia.com/news/nifty-50-pre-market-25-december-2026",
-    "chips": {
-      "Nifty 50": "25,280.40",
-      "Decline": "0.96%",
-      "Nifty IT drop": "2.38%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pre-market: Nifty 50 at 25,280 after a broad Thursday fall led by IT stocks",
-    "src_summary": "The Nifty 50 closed at 25,280.40 on Thursday, 24 December, down 0.96%, as 1,751 NSE stocks fell against 1,025 that rose and Nifty IT dropped 2.38%.",
-    "title_hi": "IT शेयरों की अगुवाई में गुरुवार की गिरावट के बाद Nifty 50 25,280 पर",
-    "summary_hi": "Nifty 50 24 दिसंबर, गुरुवार को 0.96% गिरकर 25,280.40 पर बंद हुआ, क्योंकि NSE के 1,751 शेयर गिरे जबकि 1,025 चढ़े और Nifty IT में 2.38% की गिरावट आई।",
-    "why_hi": "व्यापक बाजार हलचल, कोई बुनियादी बदलाव नहीं।",
-    "chips_hi": {
-      "Nifty 50": "25,280.40",
-      "गिरावट": "0.96%",
-      "Nifty IT गिरावट": "2.38%"
-    },
     "hi_tries": 0,
     "hi_ver": 2
   }
