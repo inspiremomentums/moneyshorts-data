@@ -1,6 +1,156 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "JIO ALLIANZ",
+    "title": "IRDAI grants registration to Jio Allianz General Insurance",
+    "summary": "IRDAI granted a certificate of registration to Jio Allianz General Insurance Limited on 29 December 2026, raising the number of general insurers operating in India to thirty.",
+    "source": "Oquilia",
+    "published": "2026-12-30T06:34:12.961000+00:00",
+    "ago": "1h",
+    "impact": "Positive",
+    "why": "New joint venture entry in insurance sector.",
+    "url": "https://www.oquilia.com/news/irdai-grants-registration-jio-allianz-general-insurance",
+    "chips": {
+      "Insurers": "30"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI grants registration to Jio Allianz General Insurance, India's 30th general insurer",
+    "src_summary": "IRDAI granted a certificate of registration to Jio Allianz General Insurance Limited on 29 December 2026, raising the number of general insurers operating in India to thirty.",
+    "title_hi": "IRDAI ने Jio Allianz General Insurance को दी रजिस्ट्रेशन",
+    "summary_hi": "IRDAI ने 29 December 2026 को Jio Allianz General Insurance Limited को रजिस्ट्रेशन का सर्टिफिकेट दिया, जिससे भारत में काम करने वाले जनरल इंश्योरर्स की संख्या तीस हो गई।",
+    "why_hi": "बीमा क्षेत्र में नई संयुक्त उद्यम प्रविष्टि।",
+    "chips_hi": {
+      "इंश्योरर्स": "30"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "CUPID",
+    "title": "NSE starts futures and options trading in Cupid and six other stocks from 30 December",
+    "summary": "The National Stock Exchange said in a circular that futures and options contracts on Cupid, Billionbrains Garage Ventures (GROWW), Lenskart and four other stocks become available for trading from 30 December 2026.",
+    "source": "Oquilia",
+    "published": "2026-12-30T06:16:44.408000+00:00",
+    "ago": "1h",
+    "impact": "Positive",
+    "why": "Expands derivatives trading options for stocks.",
+    "url": "https://www.oquilia.com/news/nse-futures-options-trading-cupid-groww-lenskart-six-other-stocks",
+    "chips": {
+      "Date": "30 December 2026"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NSE starts futures and options trading in Cupid and six other stocks from 30 December",
+    "src_summary": "The National Stock Exchange said in a circular that futures and options contracts on Cupid, Billionbrains Garage Ventures (GROWW), Lenskart and four other stocks become available for trading from 30 December 2026.",
+    "hi_tries": 1,
+    "title_hi": "NSE ने 30 December से Cupid और छह अन्य शेयरों में फ्यूचर्स और ऑप्शंस ट्रेडिंग शुरू की",
+    "summary_hi": "National Stock Exchange ने एक सर्कुलर में कहा कि Cupid, Billionbrains Garage Ventures (GROWW), Lenskart और चार अन्य शेयरों पर फ्यूचर्स और ऑप्शंस कॉन्ट्रैक्ट 30 December 2026 से ट्रेडिंग के लिए उपलब्ध होंगे।",
+    "why_hi": "शेयरों के लिए डेरिवेटिव्स ट्रेडिंग के विकल्पों का विस्तार करता है।",
+    "chips_hi": {
+      "तारीख": "30 December 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "OSWAL CABLES",
+    "title": "Oswal Cables sets Rs 100-106 band for Rs 435 crore IPO, closing Dec 30",
+    "summary": "Oswal Cables' Rs 435 crore IPO, a Rs 300 crore fresh issue plus a promoter group sale, carries a Rs 100-106 band and 141-share lot and closes on December 30, per SEBI filings.",
+    "source": "Oquilia",
+    "published": "2026-12-30T04:22:46.371000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Company is launching its initial public offering.",
+    "url": "https://www.oquilia.com/news/oswal-cables-ipo-price-band-rs-100-106-rs-435-crore-issue",
+    "chips": {
+      "IPO Size": "Rs 435 crore",
+      "Price Band": "Rs 100-106",
+      "Closing Date": "December 30"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Oswal Cables sets Rs 100-106 band for Rs 435 crore IPO, closing Dec 30",
+    "src_summary": "Oswal Cables' Rs 435 crore IPO, a Rs 300 crore fresh issue plus a promoter group sale, carries a Rs 100-106 band and 141-share lot and closes on December 30, per SEBI filings.",
+    "title_hi": "Oswal Cables ने Rs 435 करोड़ के IPO के लिए Rs 100-106 का दायरा तय किया, जो 30 दिसंबर को बंद होगा",
+    "summary_hi": "Oswal Cables का Rs 435 करोड़ का IPO, जिसमें Rs 300 करोड़ का नया इश्यू और प्रमोटर ग्रुप की बिक्री शामिल है, SEBI फाइलिंग के अनुसार Rs 100-106 के प्राइस बैंड और 141 शेयरों के लॉट के साथ 30 दिसंबर को बंद होगा।",
+    "why_hi": "कंपनी अपना शुरुआती सार्वजनिक निर्गम ला रही है।",
+    "chips_hi": {
+      "IPO का आकार": "Rs 435 करोड़",
+      "प्राइस बैंड": "Rs 100-106",
+      "बंद होने की तारीख": "30 दिसंबर"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "NDL VENTURES",
+    "title": "NDL Ventures independent director Debabrata Sarkar resigns",
+    "summary": "Debabrata Sarkar resigned as an independent director of NDL Ventures on 29 December 2026, the company said, as it named five new directors and set a merger record date.",
+    "source": "Oquilia",
+    "published": "2026-12-30T03:46:00.963000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Board changes have an unclear impact.",
+    "url": "https://www.oquilia.com/news/ndl-ventures-independent-director-debabrata-sarkar-resigns-board-recast",
+    "chips": {
+      "Resignation Date": "29 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NDL Ventures independent director Debabrata Sarkar resigns as board is recast",
+    "src_summary": "Debabrata Sarkar resigned as an independent director of NDL Ventures on 29 December 2026, the company said, as it named five new directors and set a merger record date.",
+    "hi_tries": 1,
+    "title_hi": "NDL Ventures के स्वतंत्र निदेशक Debabrata Sarkar का इस्तीफा",
+    "summary_hi": "NDL Ventures ने बताया कि Debabrata Sarkar ने 29 December 2026 को कंपनी के स्वतंत्र निदेशक पद से इस्तीफा दे दिया है, क्योंकि कंपनी ने पांच नए निदेशकों की नियुक्ति की है और एक मर्जर रिकॉर्ड डेट तय की है।",
+    "why_hi": "बोर्ड में बदलाव का असर स्पष्ट नहीं है।",
+    "chips_hi": {
+      "इस्तीफे की तारीख": "29 December 2026"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
     "title": "SEBI orders online bond platforms to carry risk warning in ads from April 2027",
@@ -28,7 +178,8 @@
     "verbatim": false,
     "src_title": "SEBI orders online bond platforms to carry risk warning in ads from April 2027",
     "src_summary": "SEBI has issued a new advertisement code for online bond platforms: from 8 April 2027, ads must warn that fixed returns are not guaranteed and give each bond's rating and yield.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -64,7 +215,9 @@
     "why_hi": "सामान्य बोर्ड इस्तीफे का कोई असर नहीं।",
     "chips_hi": {
       "तारीख": "29 December 2026"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -100,7 +253,9 @@
     "why_hi": "बड़ा निर्यात ऑर्डर राजस्व दृश्यता बढ़ाता है।",
     "chips_hi": {
       "निर्यात ऑर्डर": "Rs 3,400 करोड़"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -138,7 +293,9 @@
     "chips_hi": {
       "तारीख": "29 December 2026",
       "बीमाकर्ता": "30"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -176,7 +333,9 @@
     "chips_hi": {
       "Nifty 50": "25,274.85",
       "गिरावट": "0.46%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -212,7 +371,9 @@
     "why_hi": "दिवालिया प्रक्रिया फंडामेंटल्स को नुकसान पहुंचाती है",
     "chips_hi": {
       "दावा तिथि": "8 जनवरी 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -243,7 +404,8 @@
     "verbatim": false,
     "src_title": "Parliament panel asks PSUs to report land value yearly; flags NHPC, CONCOR costs",
     "src_summary": "Parliament's Committee on Public Undertakings recommended that every public-sector company report its land and market value each year, after examining six companies holding about 39,000 hectares.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -281,7 +443,9 @@
     "chips_hi": {
       "क्रिप्टो उपयोगकर्ता": "4.42 करोड़",
       "होल्डिंग मूल्य": "24,661 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -312,7 +476,8 @@
     "verbatim": false,
     "src_title": "RBI tells forex dealers to publish remittance charges and timelines by 15 January",
     "src_summary": "RBI has directed all Authorised Persons to show charges, documents, timelines and grievance contacts for cross-border transactions on their websites by 15 January 2027.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -461,7 +626,7 @@
     "verbatim": false,
     "src_title": "EPF withdrawal rules: EPFO board cuts minimum PF balance to 10%, approves SWP",
     "src_summary": "EPFO's Central Board of Trustees approved cutting the minimum PF balance from 25% to 10% and the final withdrawal waiting period to 2 months, a PIB release said.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1332,160 +1497,6 @@
       "Nifty 50": "25,280.40",
       "गिरावट": "0.96%",
       "Nifty IT गिरावट": "2.38%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Income-tax Act 2025 proposes flat 30% tax on lottery, quiz and game prizes without deductions",
-    "summary": "Section 194 of the Income-tax Act 2025 taxes lottery, quiz-show, card-game, race and betting winnings at a flat 30% from tax year 2026-27, with no basic exemption and no deductions.",
-    "source": "Oquilia",
-    "published": "2026-12-25T00:35:37.627000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Tax rule change applies broadly to winnings.",
-    "url": "https://www.oquilia.com/news/oquilia-research-lottery-game-show-betting-winnings-flat-30-percent-section-194-act-2025",
-    "chips": {
-      "Tax Rate": "30%",
-      "Tax Year": "2026-27"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Won a lottery, quiz show or card-game prize? Section 194 of the Income-tax Act 2025 taxes it at a flat 30% with no deductions",
-    "src_summary": "Section 194 of the Income-tax Act 2025 taxes lottery, quiz-show, card-game, race and betting winnings at a flat 30% from tax year 2026-27, with no basic exemption and no deductions.",
-    "title_hi": "Income-tax Act 2025 में लॉटरी और गेम पुरस्कारों पर बिना कटौती के 30% टैक्स का प्रस्ताव",
-    "summary_hi": "Income-tax Act 2025 की धारा 194 के तहत कर वर्ष 2026-27 से लॉटरी, क्विज़-शो, ताश के खेल, रेस और सट्टेबाजी की जीत पर बिना किसी बुनियादी छूट और कटौती के 30% की फ्लैट दर से टैक्स लगेगा।",
-    "why_hi": "जीत पर नया कर नियम लागू।",
-    "chips_hi": {
-      "टैक्स दर": "30%",
-      "कर वर्ष": "2026-27"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.96% lower at 25,280.40 as IT and FMCG shares slide",
-    "summary": "The Nifty 50 closed at 25,280.40 on 24 December 2026, down 245.60 points or 0.96%, as 1,751 NSE stocks fell and 1,025 rose; Nifty IT lost 2.38%.",
-    "source": "Oquilia",
-    "published": "2026-12-24T13:33:35.088000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Indices closed lower due to sectoral declines.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026",
-    "chips": {
-      "Nifty 50": "25,280.40",
-      "Decline": "0.96%",
-      "Nifty IT": "-2.38%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.96% lower at 25,280.40 as IT and FMCG shares slide",
-    "src_summary": "The Nifty 50 closed at 25,280.40 on 24 December 2026, down 245.60 points or 0.96%, as 1,751 NSE stocks fell and 1,025 rose; Nifty IT lost 2.38%.",
-    "title_hi": "Nifty 50 0.96% की गिरावट के साथ 25,280.40 पर बंद हुआ",
-    "summary_hi": "Nifty 50 24 दिसंबर 2026 को 245.60 अंक या 0.96% की गिरावट के साथ 25,280.40 पर बंद हुआ, क्योंकि 1,751 NSE शेयर गिरे और 1,025 चढ़े; Nifty IT में 2.38% की गिरावट आई।",
-    "why_hi": "सेक्टर में गिरावट से इंडेक्स नीचे बंद हुए।",
-    "chips_hi": {
-      "Nifty 50": "25,280.40",
-      "गिरावट": "0.96%",
-      "Nifty IT": "-2.38%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "PM-RAHAT: 67,042 road accident victims eligible for cashless care, 9,118 claims unpaid",
-    "summary": "The road transport ministry told the Lok Sabha that 67,042 accident victims were found eligible for cashless treatment under PM-RAHAT by 21 December 2026, with 9,118 processed claims awaiting payment.",
-    "source": "Oquilia",
-    "published": "2026-12-24T12:36:19.122000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Data update on accident treatment scheme.",
-    "url": "https://www.oquilia.com/news/pm-rahat-road-accident-victims-cashless-treatment-claims-pending",
-    "chips": {
-      "Eligible victims": "67,042",
-      "Unpaid claims": "9,118",
-      "Date": "21 Dec 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "PM-RAHAT: 67,042 road accident victims eligible for cashless care, 9,118 claims unpaid",
-    "src_summary": "The road transport ministry told the Lok Sabha that 67,042 accident victims were found eligible for cashless treatment under PM-RAHAT by 21 December 2026, with 9,118 processed claims awaiting payment.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "WISDOM REALTORS",
-    "title": "NCLT admits New Delhi firm Wisdom Realtors into insolvency; claims due 4 January",
-    "summary": "The National Company Law Tribunal admitted Wisdom Realtors Private Limited into insolvency on 18 December 2026, an IBBI announcement says; creditors must file claims by 4 January 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-24T12:34:54.241000+00:00",
-    "ago": "4h",
-    "impact": "Negative",
-    "why": "Insolvency admission indicates financial distress.",
-    "url": "https://www.oquilia.com/news/nclt-admits-wisdom-realtors-insolvency-claims-deadline",
-    "chips": {
-      "Claims due": "4 January 2027"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT admits New Delhi firm Wisdom Realtors into insolvency; claims due 4 January",
-    "src_summary": "The National Company Law Tribunal admitted Wisdom Realtors Private Limited into insolvency on 18 December 2026, an IBBI announcement says; creditors must file claims by 4 January 2027.",
-    "title_hi": "NCLT ने Wisdom Realtors को दीवालियापन में स्वीकार किया",
-    "summary_hi": "IBBI की घोषणा के अनुसार, नेशनल कंपनी लॉ ट्रिब्यूनल ने 18 दिसंबर 2026 को Wisdom Realtors Private Limited को दीवालियापन में स्वीकार किया; लेनदारों को 4 जनवरी 2027 तक दावे दाखिल करने होंगे।",
-    "why_hi": "दीवालियापन स्वीकार करने से वित्तीय संकट का संकेत मिलता है।",
-    "chips_hi": {
-      "दावे की अंतिम तिथि": "4 जनवरी 2027"
     },
     "hi_tries": 0,
     "hi_ver": 2
