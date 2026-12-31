@@ -1,6 +1,372 @@
 [
   {
     "v": 3,
+    "cat": "Companies",
+    "tk": "KUMAR AUDYOGIK",
+    "title": "NCLT admits Varanasi spices firm Kumar Audyogik Vikas into insolvency",
+    "summary": "The NCLT's Allahabad bench admitted Kumar Audyogik Vikas into insolvency on 24 December 2026, holding that a supplier had proved a debt and default above Rs 1 crore.",
+    "source": "Oquilia",
+    "published": "2026-12-31T14:41:35.627000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Insolvency admission indicates severe financial distress.",
+    "url": "https://www.oquilia.com/news/nclt-admits-kumar-audyogik-vikas-into-insolvency",
+    "chips": {
+      "Date": "24 December 2026",
+      "Default": "Rs 1 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "NCLT admits Varanasi spices firm Kumar Audyogik Vikas into insolvency",
+    "src_summary": "The NCLT's Allahabad bench admitted Kumar Audyogik Vikas into insolvency on 24 December 2026, holding that a supplier had proved a debt and default above Rs 1 crore.",
+    "hi_tries": 1,
+    "title_hi": "NCLT ने वाराणसी की मसाला फर्म Kumar Audyogik Vikas को दिवालिया प्रक्रिया में स्वीकार किया",
+    "summary_hi": "NCLT की इलाहाबाद बेंच ने 24 दिसंबर 2026 को Kumar Audyogik Vikas को दिवालिया प्रक्रिया में स्वीकार किया, यह मानते हुए कि एक सप्लायर ने 1 करोड़ रुपये से अधिक के कर्ज और डिफ़ॉल्ट को साबित कर दिया है।",
+    "why_hi": "दिवालियापन स्वीकार किया जाना गंभीर वित्तीय संकट को दर्शाता है।",
+    "chips_hi": {
+      "तारीख": "24 दिसंबर 2026",
+      "डिफ़ॉल्ट": "1 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "IRDAI fines Canara HSBC Life Rs 1 crore over unreported outsourcing payments",
+    "summary": "IRDAI fined Canara HSBC Life Insurance Rs 1 crore, finding it paid a web aggregator for policy servicing without reporting it as outsourcing, and warned it over expense allocation.",
+    "source": "Oquilia",
+    "published": "2026-12-31T14:40:24.612000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Penalty imposed for regulatory non-compliance.",
+    "url": "https://www.oquilia.com/news/irdai-fines-canara-hsbc-life-rs-1-crore-outsourcing-payments",
+    "chips": {
+      "Fine": "Rs 1 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI fines Canara HSBC Life Rs 1 crore over unreported outsourcing payments",
+    "src_summary": "IRDAI fined Canara HSBC Life Insurance Rs 1 crore, finding it paid a web aggregator for policy servicing without reporting it as outsourcing, and warned it over expense allocation.",
+    "title_hi": "IRDAI ने Canara HSBC Life पर unreported outsourcing payments को लेकर 1 करोड़ रुपये का जुर्माना लगाया",
+    "summary_hi": "IRDAI ने Canara HSBC Life Insurance पर 1 करोड़ रुपये का जुर्माना लगाया है, यह पाते हुए कि उसने पॉलिसी सर्विसिंग के लिए एक वेब एग्रीगेटर को भुगतान किया था और इसे आउटसोर्सिंग के रूप में रिपोर्ट नहीं किया था, और खर्च आवंटन को लेकर चेतावनी दी।",
+    "why_hi": "नियामक अनुपालन न करने पर जुर्माना।",
+    "chips_hi": {
+      "जुर्माना": "1 करोड़ रुपये"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "BAJAJ GENERAL",
+    "title": "IRDAI fines Bajaj General Insurance Rs 4 crore over premium refunds and deposits",
+    "summary": "IRDAI imposed Rs 4 crore in penalties on Bajaj General Insurance, finding it refunded motor premiums to dealers instead of policyholders and held old proposal deposits.",
+    "source": "Oquilia",
+    "published": "2026-12-31T14:39:24.246000+00:00",
+    "ago": "2h",
+    "impact": "Negative",
+    "why": "Regulatory penalty impacts financial fundamentals negatively",
+    "url": "https://www.oquilia.com/news/irdai-fines-bajaj-general-insurance-rs-4-crore-premium-refunds",
+    "chips": {
+      "Penalty": "Rs 4 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI fines Bajaj General Insurance Rs 4 crore over premium refunds and deposits",
+    "src_summary": "IRDAI imposed Rs 4 crore in penalties on Bajaj General Insurance, finding it refunded motor premiums to dealers instead of policyholders and held old proposal deposits.",
+    "title_hi": "IRDAI ने प्रीमियम रिफंड और डिपॉजिट मामले में Bajaj General Insurance पर 4 करोड़ रुपये का जुर्माना लगाया",
+    "summary_hi": "IRDAI ने Bajaj General Insurance पर 4 करोड़ रुपये का जुर्माना लगाया, क्योंकि उसने पॉलिसीधारकों के बजाय डीलरों को मोटर प्रीमियम रिफंड किया था और पुराने प्रस्ताव डिपॉजिट रखे थे।",
+    "why_hi": "नियामक जुर्माने से वित्तीय स्थिति प्रभावित होती है।",
+    "chips_hi": {
+      "जुर्माना": "Rs 4 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "GARUDA FINANCE",
+    "title": "SEBI fines adviser Sumit Kumar Waghmare, Garuda Finance for unregistered advice",
+    "summary": "SEBI found that Sumit Kumar Waghmare gave investment advice through F3 Financials and Garuda Finance without the firms being registered, and fined each of four noticees Rs 1 lakh.",
+    "source": "Oquilia",
+    "published": "2026-12-31T14:37:24.784000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Small regulatory fine for unregistered advisory services.",
+    "url": "https://www.oquilia.com/news/sebi-fines-sumit-kumar-waghmare-garuda-finance-unregistered-advice",
+    "chips": {
+      "Penalty": "Rs 1 lakh"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI fines adviser Sumit Kumar Waghmare, Garuda Finance for unregistered advice",
+    "src_summary": "SEBI found that Sumit Kumar Waghmare gave investment advice through F3 Financials and Garuda Finance without the firms being registered, and fined each of four noticees Rs 1 lakh.",
+    "title_hi": "SEBI ने सलाहकार Sumit Kumar Waghmare और Garuda Finance पर बिना पंजीकरण सलाह के लिए जुर्माना लगाया",
+    "summary_hi": "SEBI ने पाया कि Sumit Kumar Waghmare ने F3 Financials और Garuda Finance के माध्यम से बिना पंजीकृत फर्मों के निवेश सलाह दी, और चार नोटिस पाने वालों में से प्रत्येक पर 1 लाख रुपये का जुर्माना लगाया।",
+    "why_hi": "बिना पंजीकरण सलाह के लिए छोटा जुर्माना।",
+    "chips_hi": {
+      "जुर्माना": "Rs 1 lakh"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "UIDAI extends waiver of Rs 75 email update fee on Aadhaar app to 2027",
+    "summary": "UIDAI said it has extended the waiver of the Rs 75 fee for updating an email address through the Aadhaar mobile app for one more year, from 1 January 2027 to 31 December 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-31T13:50:28.680000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Regulatory update with no direct financial impact.",
+    "url": "https://www.oquilia.com/news/uidai-extends-waiver-email-update-fee-aadhaar-mobile-app-2027",
+    "chips": {
+      "Fee waiver": "Rs 75",
+      "Extended until": "31 December 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "UIDAI extends waiver of Rs 75 email update fee on Aadhaar app to 2027",
+    "src_summary": "UIDAI said it has extended the waiver of the Rs 75 fee for updating an email address through the Aadhaar mobile app for one more year, from 1 January 2027 to 31 December 2027.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "IL&FS",
+    "title": "IL&FS Transportation Networks defaults on Rs 37.5 crore NCD principal and interest",
+    "summary": "IL&FS Transportation Networks said in a filing with the National Stock Exchange that it could not pay Rs 37.5 crore of principal and interest due on 31 December 2026 on its Rs 450 crore debentures.",
+    "source": "Oquilia",
+    "published": "2026-12-31T13:46:23.301000+00:00",
+    "ago": "3h",
+    "impact": "Negative",
+    "why": "Company defaulted on debt payment.",
+    "url": "https://www.oquilia.com/news/ilfs-transportation-networks-defaults-ncd-principal-interest",
+    "chips": {
+      "Default Amount": "Rs 37.5 crore",
+      "Total Debentures": "Rs 450 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IL&FS Transportation Networks defaults on Rs 37.5 crore NCD principal and interest",
+    "src_summary": "IL&FS Transportation Networks said in a filing with the National Stock Exchange that it could not pay Rs 37.5 crore of principal and interest due on 31 December 2026 on its Rs 450 crore debentures.",
+    "title_hi": "IL&FS Transportation Networks ने Rs 37.5 करोड़ NCD मूलधन और ब्याज पर डिफॉल्ट किया",
+    "summary_hi": "IL&FS Transportation Networks ने National Stock Exchange को दी गई फाइलिंग में कहा कि वह अपने Rs 450 करोड़ के डिबेंचर पर 31 December 2026 को देय Rs 37.5 करोड़ का मूलधन और ब्याज भुगतान करने में असमर्थ रही।",
+    "why_hi": "कंपनी ने कर्ज चुकाने में डिफॉल्ट किया।",
+    "chips_hi": {
+      "डिफॉल्ट राशि": "Rs 37.5 करोड़",
+      "कुल डिबेंचर": "Rs 450 करोड़"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "IRDAI defers rule to tag policies with salesperson details to 1 April 2027",
+    "summary": "IRDAI said on 31 December 2026 that the requirement for insurance intermediaries to tag each policy with the authorised salesperson who sold it will apply from 1 April 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-31T13:35:51.684000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Regulatory compliance deadline extended.",
+    "url": "https://www.oquilia.com/news/irdai-defers-policy-salesperson-tagging-rule-april-2027",
+    "chips": {
+      "Deadline": "1 April 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI defers rule to tag policies with salesperson details to 1 April 2027",
+    "src_summary": "IRDAI said on 31 December 2026 that the requirement for insurance intermediaries to tag each policy with the authorised salesperson who sold it will apply from 1 April 2027.",
+    "hi_tries": 1,
+    "title_hi": "IRDAI ने पॉलिसी को सेल्सपर्सन के विवरण के साथ टैग करने के नियम को 1 April 2027 तक टाला",
+    "summary_hi": "IRDAI ने 31 December 2026 को कहा कि बीमा मध्यस्थों के लिए प्रत्येक पॉलिसी को उसे बेचने वाले अधिकृत सेल्सपर्सन के साथ टैग करने की अनिवार्यता 1 April 2027 से लागू होगी।",
+    "why_hi": "नियामक अनुपालन की समय सीमा बढ़ाई गई।",
+    "chips_hi": {
+      "समय सीमा": "1 April 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 rises 0.92% to close at day's high of 25,309.90 as metals lead",
+    "summary": "The Nifty 50 closed 231.25 points or 0.92% higher at 25,309.90 on 31 December 2026, its high of the day, as 1,892 NSE stocks advanced and 917 declined.",
+    "source": "Oquilia",
+    "published": "2026-12-31T13:33:16.779000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Index gains led by market advances",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-31-december-2026",
+    "chips": {
+      "Nifty 50": "25,309.90",
+      "Gain": "0.92%",
+      "Advances": "1,892"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 rises 0.92% to close at day's high of 25,309.90 as metals lead",
+    "src_summary": "The Nifty 50 closed 231.25 points or 0.92% higher at 25,309.90 on 31 December 2026, its high of the day, as 1,892 NSE stocks advanced and 917 declined.",
+    "title_hi": "Nifty 50 0.92% बढ़कर 25,309.90 के दिन के उच्चतम स्तर पर बंद हुआ",
+    "summary_hi": "Nifty 50 31 दिसंबर 2026 को 231.25 अंक या 0.92% बढ़कर 25,309.90 पर बंद हुआ, जो दिन का इसका उच्चतम स्तर था, क्योंकि 1,892 NSE शेयर चढ़े और 917 गिरे।",
+    "why_hi": "बाजार में तेजी से सूचकांक बढ़ा",
+    "chips_hi": {
+      "Nifty 50": "25,309.90",
+      "बढ़त": "0.92%",
+      "बढ़ने वाले शेयर": "1,892"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "RBI puts FDI filing records from 2000 to 2018 online",
+    "summary": "RBI said legacy FC-GPR foreign investment records from June 2000 to August 2018 have been digitised, and investors can request copies through any AD bank from 1 January 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-31T09:33:59.011000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Administrative update on historical foreign investment recor",
+    "url": "https://www.oquilia.com/news/rbi-digitises-legacy-fdi-fc-gpr-records-firms-portal",
+    "chips": {
+      "Period": "2000 to 2018",
+      "Date": "1 January 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI puts FDI filing records from 2000 to 2018 online; copies through banks from 1 January",
+    "src_summary": "RBI said legacy FC-GPR foreign investment records from June 2000 to August 2018 have been digitised, and investors can request copies through any AD bank from 1 January 2027.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "VEDANTA",
+    "title": "Vedanta Aluminium Metal Rs 3,400 crore buyback at Rs 425 a share opens 1 January",
+    "summary": "Vedanta Aluminium Metal Limited has filed its letter of offer for a buyback of up to 8 crore shares at Rs 425 each, worth up to Rs 3,400 crore, open from 1 to 7 January 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-31T08:47:12.605000+00:00",
+    "ago": "8h",
+    "impact": "Positive",
+    "why": "Share buyback at premium price offers liquidity.",
+    "url": "https://www.oquilia.com/news/vedanta-aluminium-metal-rs-3400-crore-buyback-rs-425-share-opens",
+    "chips": {
+      "Buyback size": "Rs 3,400 crore",
+      "Price": "Rs 425",
+      "Shares": "8 crore"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Vedanta Aluminium Metal Rs 3,400 crore buyback at Rs 425 a share opens 1 January",
+    "src_summary": "Vedanta Aluminium Metal Limited has filed its letter of offer for a buyback of up to 8 crore shares at Rs 425 each, worth up to Rs 3,400 crore, open from 1 to 7 January 2027.",
+    "title_hi": "Vedanta Aluminium Metal का 3,400 करोड़ रुपये का बायबैक 425 रुपये प्रति शेयर पर 1 जनवरी को खुलेगा",
+    "summary_hi": "Vedanta Aluminium Metal Limited ने 425 रुपये प्रति शेयर की दर से 8 करोड़ शेयरों तक के बायबैक के लिए अपना ऑफर पत्र दाखिल किया है, जिसकी कुल राशि 3,400 करोड़ रुपये तक है और यह 1 से 7 जनवरी 2027 तक खुला रहेगा।",
+    "why_hi": "शेयर बायबैक से निवेशकों को तरलता मिलती है।",
+    "chips_hi": {
+      "बायबैक आकार": "3,400 करोड़ रुपये",
+      "कीमत": "425 रुपये",
+      "शेयर": "8 करोड़"
+    }
+  },
+  {
+    "v": 3,
     "cat": "IPO",
     "tk": "FAREYE",
     "title": "FarEye Technologies files DRHP with SEBI for IPO",
@@ -29,7 +395,9 @@
     "title_hi": "FarEye Technologies ने IPO के लिए SEBI के पास DRHP दाखिल किया",
     "summary_hi": "डिलीवरी-सॉफ्टवेयर फर्म FarEye Technologies ने मौजूदा धारकों द्वारा 4,81,79,907 तक के शेयरों की पूरी तरह से ऑफर फॉर सेल वाले IPO के लिए SEBI के पास ड्राफ्ट प्रॉस्पेक्टस दाखिल किया है।",
     "why_hi": "IPO पूरी तरह से ऑफर फॉर सेल है।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1134,399 +1502,6 @@
       "एक्ट धारा": "72(6)",
       "कर वर्ष": "2026-27"
     },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "CYIENT DLM",
-    "title": "Cyient DLM lowers FY27 outlook to 20-25% revenue growth, citing raw material shortage",
-    "summary": "Cyient DLM said in a stock exchange filing that it now expects full-year revenue growth of 20-25% and an EBITDA margin of 7.5% to 8.0%, both lower than it indicated in October.",
-    "source": "Oquilia",
-    "published": "2026-12-28T08:16:40.048000+00:00",
-    "ago": "10m",
-    "impact": "Negative",
-    "why": "Lowered financial outlook due to shortages.",
-    "url": "https://www.oquilia.com/news/cyient-dlm-lowers-fy27-outlook-revenue-growth-raw-material-shortage",
-    "chips": {
-      "Revenue growth": "20-25%",
-      "EBITDA margin": "7.5% to 8.0%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Cyient DLM lowers FY27 outlook to 20-25% revenue growth, citing raw material shortage",
-    "src_summary": "Cyient DLM said in a stock exchange filing that it now expects full-year revenue growth of 20-25% and an EBITDA margin of 7.5% to 8.0%, both lower than it indicated in October.",
-    "hi_tries": 0,
-    "title_hi": "Cyient DLM ने कच्चे माल की कमी का हवाला देते हुए FY27 के आउटलुक को घटाकर 20-25% राजस्व वृद्धि किया",
-    "summary_hi": "Cyient DLM ने स्टॉक एक्सचेंज को दी गई जानकारी में कहा कि अब उसे पूरे साल के लिए 20-25% राजस्व वृद्धि और 7.5% से 8.0% के EBITDA मार्जिन की उम्मीद है, जो दोनों अक्टूबर में बताए गए अनुमान से कम हैं।",
-    "why_hi": "कमी के कारण वित्तीय आउटलुक घटाया गया।",
-    "chips_hi": {
-      "राजस्व वृद्धि": "20-25%",
-      "EBITDA मार्जिन": "7.5% से 8.0%"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Policyholders won 17 of 23 decided claim disputes at consumer commissions",
-    "summary": "Policyholders won 17 of the 23 decided claim disputes with insurers at consumer commissions in a month; insurers won 3, and 3 more were partly allowed.",
-    "source": "Oquilia",
-    "published": "2026-12-28T06:52:11.475000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Mixed dispute outcomes for insurers.",
-    "url": "https://www.oquilia.com/news/policyholders-won-17-of-23-decided-insurer-disputes-28-december-2026",
-    "chips": {
-      "Won disputes": "17",
-      "Total decided": "23"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Policyholders won 17 of 23 decided claim disputes with insurers at consumer commissions",
-    "src_summary": "Policyholders won 17 of the 23 decided claim disputes with insurers at consumer commissions in a month; insurers won 3, and 3 more were partly allowed.",
-    "title_hi": "उपभोक्ता आयोगों में 23 में से 17 दावा विवाद पॉलिसीधारकों ने जीते",
-    "summary_hi": "एक महीने में उपभोक्ता आयोगों में बीमाकर्ताओं के साथ 23 में से 17 दावा विवाद पॉलिसीधारकों ने जीते; बीमाकर्ता 3 जीते, और 3 अन्य को आंशिक रूप से अनुमति दी गई।",
-    "why_hi": "बीमाकर्ताओं के लिए मिश्रित विवाद परिणाम।",
-    "chips_hi": {
-      "जीते गए विवाद": "17",
-      "कुल तय": "23"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Centre to put pension services on one site by 2031",
-    "summary": "The Centre announced a Rs 83 crore scheme on 25 December 2026 to give central government pensioners one login for records, grievances, life certificates and bank transactions.",
-    "source": "Oquilia",
-    "published": "2026-12-27T14:16:56.889000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "Administrative upgrade with no direct financial impact.",
-    "url": "https://www.oquilia.com/news/one-pensioner-one-portal-pension-services-single-platform",
-    "chips": {
-      "Scheme Outlay": "Rs 83 crore",
-      "Target Year": "2031"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "One Pensioner, One Portal: Centre to put pension services on one site by 2031",
-    "src_summary": "The Centre announced a Rs 83 crore scheme on 25 December 2026 to give central government pensioners one login for records, grievances, life certificates and bank transactions.",
-    "title_hi": "केंद्र सरकार 2031 तक सभी पेंशन सेवाओं को एक पोर्टल पर लाएगी",
-    "summary_hi": "केंद्र सरकार ने 25 दिसंबर 2026 को 83 करोड़ रुपये की योजना की घोषणा की, जिससे केंद्र सरकार के पेंशनभोगियों को रिकॉर्ड, शिकायतों, जीवन प्रमाण पत्र और बैंक लेनदेन के लिए एक लॉगिन मिलेगा।",
-    "why_hi": "प्रशासनिक सुधार जिसका कोई सीधा वित्तीय प्रभाव नहीं है।",
-    "chips_hi": {
-      "योजना राशि": "83 crore",
-      "लक्ष्य वर्ष": "2031"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "SHRIRAM FOOD",
-    "title": "Shriram Food Industry sets Rs 52-57 band for Rs 150 crore IPO",
-    "summary": "Nagpur rice exporter Shriram Food Industry's IPO opens on December 28 at a price band of Rs 52-57 per share, with no anchor book and at least 70% of the net offer reserved for retail bidders.",
-    "source": "Oquilia",
-    "published": "2026-12-27T04:25:09.783000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Normal fund raising via IPO.",
-    "url": "https://www.oquilia.com/news/shriram-food-industry-ipo-price-band-rs-52-57-opens-december-28",
-    "chips": {
-      "IPO Size": "Rs 150 crore",
-      "Price Band": "Rs 52-57"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Shriram Food Industry sets Rs 52-57 band for Rs 150 crore IPO",
-    "src_summary": "Nagpur rice exporter Shriram Food Industry's IPO opens on December 28 at a price band of Rs 52-57 per share, with no anchor book and at least 70% of the net offer reserved for retail bidders.",
-    "title_hi": "Shriram Food Industry ने 150 करोड़ रुपये के IPO के लिए 52-57 रुपये का दायरा तय किया",
-    "summary_hi": "नागपुर के चावल निर्यातक Shriram Food Industry का IPO 28 दिसंबर को प्रति शेयर 52-57 रुपये के मूल्य दायरे में खुलेगा, जिसमें कोई एंकर बुक नहीं है और शुद्ध पेशकश का कम से कम 70% हिस्सा खुदरा खरीਦारों के लिए आरक्षित है।",
-    "why_hi": "IPO के जरिए सामान्य पूंजी जुटाना।",
-    "chips_hi": {
-      "IPO आकार": "150 करोड़ रुपये",
-      "मूल्य दायरा": "52-57 रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "PM-KISAN 25th instalment: the e-KYC, Aadhaar and land-record checks farmers must clear",
-    "summary": "PM-KISAN pays eligible farmer families Rs 6,000 a year in three Rs 2,000 instalments, according to PIB, only after land records, Aadhaar-seeded bank accounts and e-KYC are verified.",
-    "source": "Oquilia",
-    "published": "2026-12-27T04:16:33.912000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Routine government scheme disbursement rules",
-    "url": "https://www.oquilia.com/news/pm-kisan-25th-instalment-ekyc-aadhaar-land-record-checks",
-    "chips": {
-      "Annual payout": "Rs 6,000",
-      "Instalment": "Rs 2,000"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "PM-KISAN 25th instalment: the e-KYC, Aadhaar and land-record checks farmers must clear",
-    "src_summary": "PM-KISAN pays eligible farmer families Rs 6,000 a year in three Rs 2,000 instalments, according to PIB, only after land records, Aadhaar-seeded bank accounts and e-KYC are verified.",
-    "hi_tries": 1,
-    "hi_ver": 2,
-    "title_hi": "PM-KISAN 25वीं किस्त: किसानों को e-KYC, आधार और भूमि-रिकॉर्ड की जांच क्यों पूरी करनी होगी",
-    "summary_hi": "PIB के अनुसार, PM-KISAN पात्र किसान परिवारों को प्रति वर्ष 6,000 रुपये की राशि 2,000 रुपये की तीन किस्तों में देती है, जो केवल भूमि रिकॉर्ड, आधार-सीडेड बैंक खातों और e-KYC के सत्यापन के बाद ही दी जाती है।",
-    "why_hi": "Routine government scheme disbursement rules",
-    "chips_hi": {
-      "वार्षिक भुगतान": "Rs 6,000",
-      "किस्त": "Rs 2,000"
-    }
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "PM-KISAN next instalment: official record after 24th payout",
-    "summary": "The government paid the 24th PM-KISAN instalment of about Rs 18,690 crore to 9.34 crore farmers on 30 October 2026, PIB said. Here is what a farmer must complete to be paid.",
-    "source": "Oquilia",
-    "published": "2026-12-27T02:16:40.405000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Regular government scheme payout update.",
-    "url": "https://www.oquilia.com/news/pm-kisan-next-instalment-official-record-after-24th-payout",
-    "chips": {
-      "Amount": "Rs 18,690 crore",
-      "Farmers": "9.34 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "PM-KISAN next instalment: what the official record shows after the 24th payout",
-    "src_summary": "The government paid the 24th PM-KISAN instalment of about Rs 18,690 crore to 9.34 crore farmers on 30 October 2026, PIB said. Here is what a farmer must complete to be paid.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "RAILTEL",
-    "title": "RailTel bags Rs 40.5 crore order to digitise court records in Punjab, Haryana",
-    "summary": "RailTel Corporation of India said it received a Rs 40.5 crore work order from the Punjab and Haryana High Court's Registrar General to digitise judicial records.",
-    "source": "Oquilia",
-    "published": "2026-12-26T08:45:57.906000+00:00",
-    "ago": "7h",
-    "impact": "Positive",
-    "why": "New order boosts revenue visibility.",
-    "url": "https://www.oquilia.com/news/railtel-bags-rs-40-5-crore-order-digitise-court-records-punjab-haryana",
-    "chips": {
-      "Order Value": "Rs 40.5 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RailTel bags Rs 40.5 crore order to digitise court records in Punjab, Haryana",
-    "src_summary": "RailTel Corporation of India said it received a Rs 40.5 crore work order from the Punjab and Haryana High Court's Registrar General to digitise judicial records.",
-    "title_hi": "RailTel को पंजाब और हरियाणा में कोर्ट रिकॉर्ड डिजिटाइज करने का 40.5 करोड़ रुपये का ऑर्डर मिला",
-    "summary_hi": "RailTel Corporation of India ने कहा कि उसे न्यायिक रिकॉर्ड को डिजिटाइज करने के लिए पंजाब और हरियाणा हाईकोर्ट के रजिस्ट्रार जनरल से 40.5 करोड़ रुपये का वर्क ऑर्डर मिला है।",
-    "why_hi": "नया ऑर्डर मिलने से आय बढ़ेगी।",
-    "chips_hi": {
-      "ऑर्डर मूल्य": "40.5 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 falls 1.74%; PSU banks and IT lead declines",
-    "summary": "The Nifty 50 fell 1.74% to 25,280.40 over four sessions to 24 December as 1,960 stocks declined against 693 gainers; the Midcap 100 lost 2.55% and Belrise rose 21.64%.",
-    "source": "Oquilia",
-    "published": "2026-12-26T04:35:01.162000+00:00",
-    "ago": "2h",
-    "impact": "Negative",
-    "why": "Broad market index fell significantly this week.",
-    "url": "https://www.oquilia.com/news/stock-market-this-week-24-december-2026",
-    "chips": {
-      "Nifty 50": "-1.74%",
-      "Midcap 100": "-2.55%",
-      "Belrise": "+21.64%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Stock market this week: Nifty 50 falls 1.74%; PSU banks and IT lead the declines",
-    "src_summary": "The Nifty 50 fell 1.74% to 25,280.40 over four sessions to 24 December as 1,960 stocks declined against 693 gainers; the Midcap 100 lost 2.55% and Belrise rose 21.64%.",
-    "title_hi": "Nifty 50 1.74% गिरा; PSU बैंक और IT शेयरों में बड़ी गिरावट",
-    "summary_hi": "24 दिसंबर को समाप्त चार सत्रों में Nifty 50 1.74% गिरकर 25,280.40 पर आ गया, क्योंकि 1,960 शेयरों में गिरावट आई जबकि 693 में तेजी रही; Midcap 100 2.55% लुढ़क गया और Belrise 21.64% चढ़ गया।",
-    "why_hi": "इस हफ्ते व्यापक बाजार सूचकांक में भारी गिरावट आई।",
-    "chips_hi": {
-      "Nifty 50": "-1.74%",
-      "Midcap 100": "-2.55%",
-      "Belrise": "+21.64%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "TRANSLINE",
-    "title": "Transline Technologies IPO opens Dec 28 as 1.62 crore-share offer for sale",
-    "summary": "Transline Technologies' IPO, an offer for sale of up to 16,191,500 shares with no fresh issue, opens on December 28 and closes December 30, per its RHP hosted on BSE.",
-    "source": "Oquilia",
-    "published": "2026-12-26T04:25:45.244000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "IPO opening with no fresh issue.",
-    "url": "https://www.oquilia.com/news/transline-technologies-ipo-rhp-opens-december-28",
-    "chips": {
-      "IPO Date": "Dec 28",
-      "Shares Offered": "1.62 crore"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Transline Technologies IPO opens Dec 28 as 1.62 crore-share offer for sale",
-    "src_summary": "Transline Technologies' IPO, an offer for sale of up to 16,191,500 shares with no fresh issue, opens on December 28 and closes December 30, per its RHP hosted on BSE.",
-    "title_hi": "Transline Technologies IPO 28 दिसंबर को 1.62 करोड़ शेयरों की बिक्री के लिए खुलेगा",
-    "summary_hi": "Transline Technologies का IPO, जिसमें 16,191,500 तक शेयरों की बिक्री का ऑफर शामिल है और कोई नया इश्यू नहीं है, BSE पर होस्ट किए गए अपने RHP के अनुसार 28 दिसंबर को खुलेगा और 30 दिसंबर को बंद होगा।",
-    "why_hi": "IPO बिना किसी नए इश्यू के खुल रहा है।",
-    "chips_hi": {
-      "IPO तिथि": "28 दिसंबर",
-      "शेयर": "1.62 करोड़"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Laid off with retrenchment compensation? Tax exemption rules under Income-tax Act 2025",
-    "summary": "Section 19 of the Income-tax Act 2025 lets a retrenched workman deduct the lowest of three amounts, or the whole payout under an approved scheme. Worked example with tax for 2026-27.",
-    "source": "Oquilia",
-    "published": "2026-12-26T00:36:26.456000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Explains tax rules for retrenchment compensation.",
-    "url": "https://www.oquilia.com/news/oquilia-research-retrenchment-compensation-tax-deduction-section-19-table-10-11",
-    "chips": {
-      "Section": "19",
-      "Act": "Income-tax Act 2025"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Laid off with retrenchment compensation? How much is tax-free under section 19 of the Income-tax Act 2025, including on closure or transfer of the unit",
-    "src_summary": "Section 19 of the Income-tax Act 2025 lets a retrenched workman deduct the lowest of three amounts, or the whole payout under an approved scheme. Worked example with tax for 2026-27.",
-    "title_hi": "नौकरी से निकाले जाने पर मुआवजा? Income-tax Act 2025 के सेक्शन 19 के तहत टैक्स छूट के नियम",
-    "summary_hi": "Income-tax Act 2025 का सेक्शन 19 निकाले गए कामगार को तीन राशियों में से सबसे कम या स्वीकृत योजना के तहत पूरे भुगतान की कटौती करने देता है। 2026-27 के लिए टैक्स के साथ काम किया गया उदाहरण।",
-    "why_hi": "छंटनी मुआवजे के लिए टैक्स नियम बताता है।",
-    "chips_hi": {
-      "सेक्शन": "19",
-      "एक्ट": "Income-tax Act 2025"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
