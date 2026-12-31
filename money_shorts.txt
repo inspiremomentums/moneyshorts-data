@@ -1,6 +1,38 @@
 [
   {
     "v": 3,
+    "cat": "IPO",
+    "tk": "FAREYE",
+    "title": "FarEye Technologies files DRHP with SEBI for IPO",
+    "summary": "Delivery-software firm FarEye Technologies has filed a draft prospectus with SEBI for an IPO that is entirely an offer for sale of up to 48,179,907 shares by existing holders.",
+    "source": "Oquilia",
+    "published": "2026-12-31T04:22:05.989000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "IPO is entirely offer for sale.",
+    "url": "https://www.oquilia.com/news/fareye-technologies-drhp-sebi-ipo-offer-for-sale",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "FarEye Technologies files DRHP with SEBI for 4.82 crore share sale IPO",
+    "src_summary": "Delivery-software firm FarEye Technologies has filed a draft prospectus with SEBI for an IPO that is entirely an offer for sale of up to 48,179,907 shares by existing holders.",
+    "title_hi": "FarEye Technologies ने IPO के लिए SEBI के पास DRHP दाखिल किया",
+    "summary_hi": "डिलीवरी-सॉफ्टवेयर फर्म FarEye Technologies ने मौजूदा धारकों द्वारा 4,81,79,907 तक के शेयरों की पूरी तरह से ऑफर फॉर सेल वाले IPO के लिए SEBI के पास ड्राफ्ट प्रॉस्पेक्टस दाखिल किया है।",
+    "why_hi": "IPO पूरी तरह से ऑफर फॉर सेल है।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
     "cat": "Markets",
     "tk": "MARKETS",
     "title": "Power Grid acquires Humnabad Power Transmission",
@@ -33,7 +65,9 @@
     "why_hi": "नए प्रोजेक्ट के लिए ट्रांसमिशन कंपनी का अधिग्रहण।",
     "chips_hi": {
       "अधिग्रहण लागत": "Rs 6.26 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -71,7 +105,9 @@
     "chips_hi": {
       "रिफंड राशि": "Rs 10,658.98 cr",
       "जमाकर्ता": "49,38,795"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -111,7 +147,9 @@
       "Nifty 50": "25,078.65",
       "गिरावट": "0.78%",
       "Smallcap गिरावट": "1.94%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -151,7 +189,9 @@
       "कीमत": "$14.76",
       "छूट": "41.0%",
       "कूपन": "5.125%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -191,7 +231,9 @@
       "हिस्सेदारी": "26%",
       "राशि": "Rs 85 करोड़",
       "कुल हिस्सेदारी": "51%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -227,7 +269,9 @@
     "why_hi": "कंपनी ने ऋण ब्याज और मूलधन भुगतान पर डिफ़ॉल्ट किया।",
     "chips_hi": {
       "डिफ़ॉल्ट राशि": "Rs 140 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1482,40 +1526,6 @@
       "सेक्शन": "19",
       "एक्ट": "Income-tax Act 2025"
     },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Reverse mortgage payouts are not income and mortgage is not a transfer under Income-tax Act 2025",
-    "summary": "Under the Income-tax Act 2025, reverse mortgage payouts are excluded from income by Schedule III Sl. 35 and the mortgage is not a transfer under section 70(1)(zh). Capital gains wait for the sale.",
-    "source": "Oquilia",
-    "published": "2026-12-25T10:33:20.144000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Tax clarification on reverse mortgages.",
-    "url": "https://www.oquilia.com/news/oquilia-research-reverse-mortgage-loan-tax-free-schedule-iii-section-70-income-tax-act-2025",
-    "chips": {},
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Reverse mortgage on your home: why the monthly payouts are not income and the mortgage is not a 'transfer' under the Income-tax Act 2025",
-    "src_summary": "Under the Income-tax Act 2025, reverse mortgage payouts are excluded from income by Schedule III Sl. 35 and the mortgage is not a transfer under section 70(1)(zh). Capital gains wait for the sale.",
-    "title_hi": "Income-tax Act 2025 के तहत रिवर्स मॉर्गेज पेआउट आय नहीं हैं और मॉर्गेज ट्रांसफर नहीं है",
-    "summary_hi": "Income-tax Act 2025 के तहत, रिवर्स मॉर्गेज पेआउट को Schedule III Sl. 35 द्वारा आय से बाहर रखा गया है और मॉर्गेज section 70(1)(zh) के तहत ट्रांसफर नहीं है। कैपिटल गेन की बिक्री का इंतजार है।",
-    "why_hi": "रिवर्स मॉर्गेज पर कर स्पष्टीकरण।",
-    "chips_hi": {},
     "hi_tries": 0,
     "hi_ver": 2
   }
