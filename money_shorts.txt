@@ -3,6 +3,346 @@
     "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
+    "title": "RBI launches UDGAM 2.0 to search unclaimed deposits of 40 banks",
+    "summary": "RBI launched four digital initiatives on 1 January 2027, including UDGAM 2.0, which RBI said gives one central search for unclaimed deposits held by 40 banks.",
+    "source": "Oquilia",
+    "published": "2027-01-01T14:36:34.477000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Regulatory digital initiative with no direct financial impac",
+    "url": "https://www.oquilia.com/news/rbi-launches-udgam-2-unclaimed-deposits-search-40-banks",
+    "chips": {
+      "Banks": "40",
+      "Date": "1 January 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI launches UDGAM 2.0 to search unclaimed deposits of 40 banks in one place",
+    "src_summary": "RBI launched four digital initiatives on 1 January 2027, including UDGAM 2.0, which RBI said gives one central search for unclaimed deposits held by 40 banks.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI to issue Rs 100 notes with glossy over-print varnish, all old notes valid",
+    "summary": "RBI said it will issue Rs 100 banknotes in the existing design with an over-print varnish, a clear coating meant to make notes last longer. Earlier Rs 100 notes remain legal tender.",
+    "source": "Oquilia",
+    "published": "2027-01-01T14:35:59.421000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Routine currency update with no financial impact",
+    "url": "https://www.oquilia.com/news/rbi-to-issue-rs-100-notes-over-print-varnish",
+    "chips": {
+      "Denomination": "Rs 100"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI to issue Rs 100 notes with glossy over-print varnish, all old Rs 100 notes stay valid",
+    "src_summary": "RBI said it will issue Rs 100 banknotes in the existing design with an over-print varnish, a clear coating meant to make notes last longer. Earlier Rs 100 notes remain legal tender.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI to issue Rs 10 and Rs 20 notes with enhanced security features, old notes stay valid",
+    "summary": "RBI said it will issue Rs 10 and Rs 20 banknotes in the existing design with a clearer watermark, three-coloured UV fibres and thicker paper. Earlier notes remain legal tender.",
+    "source": "Oquilia",
+    "published": "2027-01-01T14:35:29.656000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Routine currency update with no financial impact",
+    "url": "https://www.oquilia.com/news/rbi-to-issue-rs-10-rs-20-notes-enhanced-security-features",
+    "chips": {
+      "Denominations": "Rs 10 and Rs 20"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI to issue Rs 10 and Rs 20 notes with enhanced security features, old notes stay valid",
+    "src_summary": "RBI said it will issue Rs 10 and Rs 20 banknotes in the existing design with a clearer watermark, three-coloured UV fibres and thicker paper. Earlier notes remain legal tender.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "RBI keeps Floating Rate Savings Bond 2020 rate at 8.05% for January-June 2027",
+    "summary": "The interest rate on Floating Rate Savings Bonds, 2020 (Taxable) stays at 8.05% for 1 January to 30 June 2027, unchanged from the previous half-year, RBI said.",
+    "source": "Oquilia",
+    "published": "2027-01-01T14:34:58.683000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Interest rate remains unchanged.",
+    "url": "https://www.oquilia.com/news/rbi-floating-rate-savings-bond-2020-rate-8-05-january-june",
+    "chips": {
+      "Interest rate": "8.05%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI keeps Floating Rate Savings Bond 2020 rate at 8.05% for January-June 2027",
+    "src_summary": "The interest rate on Floating Rate Savings Bonds, 2020 (Taxable) stays at 8.05% for 1 January to 30 June 2027, unchanged from the previous half-year, RBI said.",
+    "title_hi": "RBI ने January-June 2027 के लिए Floating Rate Savings Bond 2020 की दर 8.05% पर रखी",
+    "summary_hi": "RBI ने कहा कि Floating Rate Savings Bonds, 2020 (Taxable) पर ब्याज दर 1 January से 30 June 2027 तक 8.05% पर बनी हुई है, जो पिछले अर्धवर्ष से अपरिवर्तित है।",
+    "why_hi": "ब्याज दर अपरिवर्तित रही।",
+    "chips_hi": {
+      "ब्याज दर": "8.05%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Adani Green signs term sheets with TotalEnergies for renewable energy",
+    "summary": "Adani Green Energy said in a filing with the National Stock Exchange that it signed two binding term sheets with TotalEnergies on 31 December 2026 to expand their renewable energy joint ventures.",
+    "source": "Oquilia",
+    "published": "2027-01-01T13:46:32.838000+00:00",
+    "ago": "3h",
+    "impact": "Positive",
+    "why": "Expands renewable energy joint ventures.",
+    "url": "https://www.oquilia.com/news/adani-green-totalenergies-term-sheets-1250-mwac-7-gwac",
+    "chips": {
+      "Capacity": "7 GWac"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Adani Green signs term sheets with TotalEnergies for 1,250 MWac and around 7 GWac",
+    "src_summary": "Adani Green Energy said in a filing with the National Stock Exchange that it signed two binding term sheets with TotalEnergies on 31 December 2026 to expand their renewable energy joint ventures.",
+    "title_hi": "Adani Green ने TotalEnergies के साथ renewable energy के लिए term sheets पर हस्ताक्षर किए",
+    "summary_hi": "Adani Green Energy ने National Stock Exchange को दी गई जानकारी में बताया कि उसने 31 December 2026 को TotalEnergies के साथ अपने renewable energy joint ventures का विस्तार करने के लिए दो binding term sheets पर हस्ताक्षर किए।",
+    "why_hi": "Renewable energy joint ventures का विस्तार।",
+    "chips_hi": {
+      "क्षमता": "7 GWac"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Road ministry proposes lower third-party motor insurance premium for clean driving record",
+    "summary": "The Ministry of Road Transport and Highways has proposed a premium discount for vehicle owners with no recorded traffic offences and an extra premium for those with violations.",
+    "source": "Oquilia",
+    "published": "2027-01-01T13:33:54.776000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Policy proposal lacks direct fundamental impact yet.",
+    "url": "https://www.oquilia.com/news/road-ministry-proposes-third-party-motor-insurance-discount-clean-driving-record",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Road ministry proposes lower third-party motor insurance premium for clean driving record",
+    "src_summary": "The Ministry of Road Transport and Highways has proposed a premium discount for vehicle owners with no recorded traffic offences and an extra premium for those with violations.",
+    "title_hi": "रोड मंत्रालय ने साफ ड्राइविंग रिकॉर्ड वाले वाहनों के लिए कम थर्ड-पार्टी मोटर इंश्योरेंस प्रीमियम का प्रस्ताव रखा",
+    "summary_hi": "सड़क परिवहन और राजमार्ग मंत्रालय ने बिना किसी दर्ज ट्रैफिक उल्लंघन वाले वाहन मालिकों के लिए प्रीमियम छूट और उल्लंघन करने वालों के लिए अतिरिक्त प्रीमियम का प्रस्ताव दिया है।",
+    "why_hi": "नीति प्रस्ताव का अभी कोई सीधा फंडामेंटल प्रभाव नहीं।",
+    "chips_hi": {}
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Nifty 50 ends 0.14% lower at 25,275.50 as Eicher Motors jumps 4.25%",
+    "summary": "The Nifty 50 closed at 25,275.50 on 1 January 2027, down 34.40 points or 0.14%, while breadth was positive: 1,810 NSE stocks rose, 995 fell and 29 were unchanged.",
+    "source": "Oquilia",
+    "published": "2027-01-01T13:33:40.382000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Market closed slightly lower with positive breadth.",
+    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-01-january-2027",
+    "chips": {
+      "Nifty 50": "25,275.50",
+      "Decline": "0.14%",
+      "Eicher Motors": "+4.25%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Nifty 50 ends 0.14% lower at 25,275.50 as Eicher Motors jumps 4.25%",
+    "src_summary": "The Nifty 50 closed at 25,275.50 on 1 January 2027, down 34.40 points or 0.14%, while breadth was positive: 1,810 NSE stocks rose, 995 fell and 29 were unchanged.",
+    "title_hi": "Nifty 50 0.14% की गिरावट के साथ 25,275.50 पर बंद, Eicher Motors में 4.25% की तेजी",
+    "summary_hi": "1 जनवरी 2027 को Nifty 50 25,275.50 पर बंद हुआ, जो 34.40 अंक या 0.14% नीचे था, जबकि मार्केट ब्रेड्थ सकारात्मक रही: 1,810 NSE शेयर चढ़ੇ, 995 गिरे और 29 अपरिवर्तित रहे।",
+    "why_hi": "मामूली गिरावट और सकारात्मक मार्केट ब्रेड्थ",
+    "chips_hi": {
+      "Nifty 50": "25,275.50",
+      "गिरावट": "0.14%",
+      "Eicher Motors": "+4.25%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "SEBI scraps Additional Disclosure Framework for foreign portfolio investors",
+    "summary": "SEBI has removed the Additional Disclosure Framework that required granular disclosures from some foreign portfolio investors and ODI subscribers, with immediate effect from 1 January 2027.",
+    "source": "Oquilia",
+    "published": "2027-01-01T12:34:30.429000+00:00",
+    "ago": "5h",
+    "impact": "Positive",
+    "why": "Eases compliance norms for foreign investors.",
+    "url": "https://www.oquilia.com/news/sebi-scraps-additional-disclosure-framework-foreign-portfolio-investors",
+    "chips": {
+      "Effective Date": "1 January 2027"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SEBI scraps Additional Disclosure Framework for foreign portfolio investors",
+    "src_summary": "SEBI has removed the Additional Disclosure Framework that required granular disclosures from some foreign portfolio investors and ODI subscribers, with immediate effect from 1 January 2027.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Supreme Court rules ex-serviceman disability pension arrears run from 1996 or 2006",
+    "summary": "Supreme Court, 12 Feb 2026: broad-banded disability pension arrears for ex-servicemen run from 1 Jan 1996 or 2006 with 6% interest, not just 3 years back. Slabs, timeline, worked example.",
+    "source": "Oquilia",
+    "published": "2027-01-01T10:32:46.601000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Judicial ruling on pension arrears for ex-servicemen.",
+    "url": "https://www.oquilia.com/news/oquilia-research-girish-kumar-disability-pension-broad-banding-arrears-no-3-year-cap",
+    "chips": {
+      "Date": "12 Feb 2026",
+      "Interest": "6%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Ex-serviceman owed broad-banded disability pension? Supreme Court (February 2026) says arrears run from 1996 or 2006, not just three years back",
+    "src_summary": "Supreme Court, 12 Feb 2026: broad-banded disability pension arrears for ex-servicemen run from 1 Jan 1996 or 2006 with 6% interest, not just 3 years back. Slabs, timeline, worked example.",
+    "title_hi": "Supreme Court का फैसला, ex-serviceman disability pension के arrears 1996 या 2006 से मिलेंगे",
+    "summary_hi": "Supreme Court, 12 फरवरी 2026: ex-servicemen के लिए broad-banded disability pension arrears 1 जनवरी 1996 या 2006 से 6% ब्याज के साथ मिलेंगे, ना कि सिर्फ 3 साल पहले से।",
+    "why_hi": "भूतपूर्व सैनिकों के पेंशन बकाये पर न्यायिक फैसला।",
+    "chips_hi": {
+      "तारीख": "12 Feb 2026",
+      "ब्याज": "6%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "GST collections rise 24% to Rs 2,16,363 crore in December 2026, GST portal data show",
+    "summary": "Gross GST revenue for December 2026 was Rs 2,16,363 crore, up 24.0% from a year earlier, and net revenue after refunds was Rs 1,74,568 crore, according to provisional GST portal figures.",
+    "source": "Oquilia",
+    "published": "2027-01-01T09:34:55.647000+00:00",
+    "ago": "8h",
+    "impact": "Positive",
+    "why": "Higher tax collections indicate strong economic activity.",
+    "url": "https://www.oquilia.com/news/gst-collections-december-2026-rise-24-percent",
+    "chips": {
+      "Dec GST": "Rs 2,16,363 cr",
+      "Growth": "24%",
+      "Net revenue": "Rs 1,74,568 cr"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "GST collections rise 24% to Rs 2,16,363 crore in December 2026, GST portal data show",
+    "src_summary": "Gross GST revenue for December 2026 was Rs 2,16,363 crore, up 24.0% from a year earlier, and net revenue after refunds was Rs 1,74,568 crore, according to provisional GST portal figures.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
     "title": "IRDAI proposes simpler policy wordings and claim tracking",
     "summary": "IRDAI said on 1 January 2027 that it will consult on reforms to insurance products, claims and grievance redressal, including committee review of rejected claims and real-time claim tracking.",
     "source": "Oquilia",
@@ -26,7 +366,8 @@
     "verbatim": false,
     "src_title": "IRDAI proposes simpler policy wordings, claim tracking and review of rejected claims",
     "src_summary": "IRDAI said on 1 January 2027 that it will consult on reforms to insurance products, claims and grievance redressal, including committee review of rejected claims and real-time claim tracking.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -59,7 +400,8 @@
     "verbatim": false,
     "src_title": "Small savings rates unchanged for Jan-Mar 2027: PPF 7.1%, SCSS 8.2%",
     "src_summary": "The Finance Ministry kept all small savings rates unchanged for 1 January to 31 March 2027, leaving PPF at 7.1%, SCSS and Sukanya Samriddhi at 8.2% and NSC at 7.7%.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -99,7 +441,9 @@
       "Nifty 50": "-3.21%",
       "Hospitals": "+5.88%",
       "Cement": "-11.81%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -137,7 +481,9 @@
     "chips_hi": {
       "IPO आकार": "Rs 435 crore",
       "सब्सक्रिप्शन": "5.89 गुना"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -169,14 +515,15 @@
     "verbatim": false,
     "src_title": "ACC merger with Ambuja Cements takes effect, record date set for 13 January 2027",
     "src_summary": "ACC said in an NSE filing that its amalgamation with Ambuja Cements took effect on 1 January 2027; holders get 328 Ambuja shares for every 100 ACC shares held on 13 January.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "ACC और Ambuja Cements का विलय प्रभावी हुआ, रिकॉर्ड डेट 13 जनवरी 2027 तय",
     "summary_hi": "ACC ने NSE को दी गई जानकारी में बताया कि Ambuja Cements के साथ इसका विलय 1 जनवरी 2027 को प्रभावी हो गया; 13 जनवरी को ACC के हर 100 शेयरों पर धारकों को 328 Ambuja शेयर मिलेंगे।",
     "why_hi": "तत्काल बुनियादी बदलाव के बिना कॉर्पोरेट विलय का पूरा होना",
     "chips_hi": {
       "रिकॉर्ड डेट": "13 जन 2027",
       "शेयर स्वैप": "328:100"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -522,7 +869,7 @@
     "verbatim": false,
     "src_title": "RBI puts FDI filing records from 2000 to 2018 online; copies through banks from 1 January",
     "src_summary": "RBI said legacy FC-GPR foreign investment records from June 2000 to August 2018 have been digitised, and investors can request copies through any AD bank from 1 January 2027.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -596,7 +943,8 @@
     "verbatim": false,
     "src_title": "RBI opens foreign exchange help desks and email guidance from 1 January 2027",
     "src_summary": "RBI said its Foreign Exchange Department offices will run daily in-person help desks and dedicated email IDs for customers seeking guidance on cross-border and FX matters from 1 January 2027.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -1136,384 +1484,6 @@
       "निर्यात ऑर्डर": "Rs 3,400 करोड़"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "JIO ALLIANZ",
-    "title": "IRDAI grants licence to Jio Allianz General Insurance",
-    "summary": "IRDAI said it granted a certificate of registration to Jio Allianz General Insurance Limited on 29 December 2026, taking the number of general insurers in India to thirty.",
-    "source": "Oquilia",
-    "published": "2026-12-29T13:34:57.312000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "New insurer enters the market.",
-    "url": "https://www.oquilia.com/news/irdai-grants-licence-jio-allianz-general-insurance",
-    "chips": {
-      "Date": "29 December 2026",
-      "Insurers": "30"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRDAI grants licence to Jio Allianz General Insurance; general insurers rise to 30",
-    "src_summary": "IRDAI said it granted a certificate of registration to Jio Allianz General Insurance Limited on 29 December 2026, taking the number of general insurers in India to thirty.",
-    "title_hi": "IRDAI ने Jio Allianz General Insurance को दिया लाइसेंस",
-    "summary_hi": "IRDAI ने कहा कि उसने 29 December 2026 को Jio Allianz General Insurance Limited को पंजीकरण प्रमाणपत्र दे दिया है, जिससे भारत में सामान्य बीमाकर्ताओं की संख्या तीस हो गई है।",
-    "why_hi": "नया बीमाकर्ता बाजार में आया।",
-    "chips_hi": {
-      "तारीख": "29 December 2026",
-      "बीमाकर्ता": "30"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.46% lower at 25,274.85 as Nifty Bank and PSU banks slide",
-    "summary": "The Nifty 50 closed at 25,274.85 on 29 December 2026, down 115.80 points or 0.46%, as Nifty Bank fell 0.86%. On NSE, 1,791 stocks declined and 991 advanced.",
-    "source": "Oquilia",
-    "published": "2026-12-29T13:33:11.139000+00:00",
-    "ago": "3h",
-    "impact": "Negative",
-    "why": "Indices declined amid broad market weakness.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-29-december-2026",
-    "chips": {
-      "Nifty 50": "25,274.85",
-      "Decline": "0.46%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.46% lower at 25,274.85 as Nifty Bank and PSU banks slide",
-    "src_summary": "The Nifty 50 closed at 25,274.85 on 29 December 2026, down 115.80 points or 0.46%, as Nifty Bank fell 0.86%. On NSE, 1,791 stocks declined and 991 advanced.",
-    "title_hi": "Nifty 50 0.46% गिरकर 25,274.85 पर बंद हुआ क्योंकि Nifty Bank और PSU बैंक फिसले",
-    "summary_hi": "Nifty 50 29 December 2026 को 25,274.85 पर बंद हुआ, जो 115.80 अंक या 0.46% नीचे था, क्योंकि Nifty Bank 0.86% गिर गया। NSE पर 1,791 शेयर गिरे और 991 बढ़े।",
-    "why_hi": "व्यापक बाजार कमजोरी के बीच सूचकांक गिरे।",
-    "chips_hi": {
-      "Nifty 50": "25,274.85",
-      "गिरावट": "0.46%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "SUUMAYA",
-    "title": "NCLT Mumbai admits Suumaya Industries into insolvency; claims due 8 January 2027",
-    "summary": "The NCLT Mumbai Bench, Court-II has admitted SUUMAYA INDUSTRIES LIMITED into the corporate insolvency resolution process, according to an IBBI announcement. Creditors must file claims by 8 January 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-29T12:35:03.190000+00:00",
-    "ago": "4h",
-    "impact": "Negative",
-    "why": "Insolvency admission severely harms company fundamentals.",
-    "url": "https://www.oquilia.com/news/nclt-mumbai-admits-suumaya-industries-insolvency-claims-deadline",
-    "chips": {
-      "Claim date": "8 January 2027"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NCLT Mumbai admits Suumaya Industries into insolvency; claims due 8 January 2027",
-    "src_summary": "The NCLT Mumbai Bench, Court-II has admitted SUUMAYA INDUSTRIES LIMITED into the corporate insolvency resolution process, according to an IBBI announcement. Creditors must file claims by 8 January 2027.",
-    "title_hi": "NCLT मुंबई ने Suumaya Industries को दिवालिया प्रक्रिया में स्वीकार किया",
-    "summary_hi": "IBBI की घोषणा के अनुसार, NCLT मुंबई बेंच, कोर्ट-II ने SUUMAYA INDUSTRIES LIMITED को कॉर्पोरेट दिवाला समाधान प्रक्रिया में स्वीकार कर लिया है। लेनदारों को 8 जनवरी 2027 तक दावे प्रस्तुत करने होंगे।",
-    "why_hi": "दिवालिया प्रक्रिया फंडामेंटल्स को नुकसान पहुंचाती है",
-    "chips_hi": {
-      "दावा तिथि": "8 जनवरी 2027"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Parliament panel asks PSUs to report land value yearly",
-    "summary": "Parliament's Committee on Public Undertakings recommended that every public-sector company report its land and market value each year, after examining six companies holding about 39,000 hectares.",
-    "source": "Oquilia",
-    "published": "2026-12-29T10:37:42.960000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Procedural recommendation for public sector undertakings.",
-    "url": "https://www.oquilia.com/news/parliament-committee-psu-land-reporting-nhpc-concor-krcl",
-    "chips": {
-      "Land area": "39,000 hectares"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Parliament panel asks PSUs to report land value yearly; flags NHPC, CONCOR costs",
-    "src_summary": "Parliament's Committee on Public Undertakings recommended that every public-sector company report its land and market value each year, after examining six companies holding about 39,000 hectares.",
-    "hi_tries": 2,
-    "hi_ver": 2,
-    "title_hi": "संसद की समिति ने PSUs से हर साल भूमि का मूल्य रिपोर्ट करने को कहा",
-    "summary_hi": "लगभग 39,000 हेक्टेयर भूमि रखने वाली छह कंपनियों की जांच के बाद, संसद की लोक उपक्रम समिति ने सिफारिश की कि प्रत्येक सार्वजनिक क्षेत्र की कंपनी को हर साल अपनी भूमि और बाजार मूल्य की रिपोर्ट देनी चाहिए।",
-    "why_hi": "सार्वजनिक क्षेत्र के उपक्रमों के लिए प्रक्रियात्मक सिफारिश।",
-    "chips_hi": {
-      "भूमि क्षेत्र": "39,000 हेक्टेयर"
-    }
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Parliament panel: Indians hold Rs 24,661 crore in crypto, safeguards needed",
-    "summary": "Parliament's Standing Committee on Finance said 4.42 crore KYC-verified crypto users hold about Rs 24,661 crore, and asked for rules on what happens to their assets if a platform fails.",
-    "source": "Oquilia",
-    "published": "2026-12-29T10:35:30.337000+00:00",
-    "ago": "6h",
-    "impact": "Negative",
-    "why": "Potential regulatory risks for crypto platforms.",
-    "url": "https://www.oquilia.com/news/parliament-finance-committee-crypto-holdings-investor-safeguards",
-    "chips": {
-      "Crypto users": "4.42 crore",
-      "Holding value": "Rs 24,661 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Parliament finance panel: Indians hold Rs 24,661 crore in crypto, safeguards needed",
-    "src_summary": "Parliament's Standing Committee on Finance said 4.42 crore KYC-verified crypto users hold about Rs 24,661 crore, and asked for rules on what happens to their assets if a platform fails.",
-    "title_hi": "संसदीय समिति: भारतीयों के पास क्रिप्टो में 24,661 करोड़ रुपये, सुरक्षा उपायों की जरूरत",
-    "summary_hi": "संसद की वित्त संबंधी स्थायी समिति ने कहा कि 4.42 करोड़ केवाईसी-सत्यापित क्रिप्टो उपयोगकर्ताओं के पास लगभग 24,661 करोड़ रुपये हैं, और प्लेटफॉर्म विफल होने पर उनकी संपत्तियों का क्या होगा, इस पर नियमों की मांग की।",
-    "why_hi": "क्रिप्टो प्लेटफॉर्म के लिए संभावित विनियामक जोखिम।",
-    "chips_hi": {
-      "क्रिप्टो उपयोगकर्ता": "4.42 करोड़",
-      "होल्डिंग मूल्य": "24,661 करोड़ रुपये"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI tells forex dealers to publish remittance charges and timelines by 15 January",
-    "summary": "RBI has directed all Authorised Persons to show charges, documents, timelines and grievance contacts for cross-border transactions on their websites by 15 January 2027.",
-    "source": "Oquilia",
-    "published": "2026-12-29T09:33:59.989000+00:00",
-    "ago": "7h",
-    "impact": "Neutral",
-    "why": "Operational update for forex dealers.",
-    "url": "https://www.oquilia.com/news/rbi-forex-dealers-publish-remittance-charges-timelines",
-    "chips": {
-      "Deadline": "15 January 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI tells forex dealers to publish remittance charges and timelines by 15 January",
-    "src_summary": "RBI has directed all Authorised Persons to show charges, documents, timelines and grievance contacts for cross-border transactions on their websites by 15 January 2027.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Financial creditors claimed Rs 9,630.37 crore in 47 insolvency admissions",
-    "summary": "Financial creditors brought 20 of 47 insolvency admissions in a month and claimed Rs 9,630.37 crore; 11 operational creditors claimed Rs 58.63 crore between them.",
-    "source": "Oquilia",
-    "published": "2026-12-29T06:53:32.234000+00:00",
-    "ago": "1h",
-    "impact": "Neutral",
-    "why": "Insolvency data update for financial sector",
-    "url": "https://www.oquilia.com/news/financial-creditors-claimed-rs-9630-crore-insolvency-admissions-29-december-2026",
-    "chips": {
-      "Admissions": "47",
-      "Claim": "Rs 9,630.37 cr"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Financial creditors claimed Rs 9,630.37 crore of Rs 9,711.29 crore in 47 insolvency admissions",
-    "src_summary": "Financial creditors brought 20 of 47 insolvency admissions in a month and claimed Rs 9,630.37 crore; 11 operational creditors claimed Rs 58.63 crore between them.",
-    "title_hi": "Financial creditors ने 47 insolvency admissions में Rs 9,630.37 करोड़ का दावा किया",
-    "summary_hi": "Financial creditors ने एक महीने में 47 में से 20 insolvency admissions किए और Rs 9,630.37 करोड़ का दावा किया; 11 operational creditors ने आपस में Rs 58.63 करोड़ का दावा किया।",
-    "why_hi": "वित्तीय क्षेत्र के लिए दिवाला डेटा अपडेट",
-    "chips_hi": {
-      "Admissions": "47",
-      "दावा": "Rs 9,630.37 cr"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "VEDANTA",
-    "title": "Vedanta Aluminium Metal CFO Anup Agarwal resigns",
-    "summary": "Anup Agarwal has resigned as chief financial officer of Vedanta Aluminium Metal Limited from 28 December 2026, and Rahul Arora takes over as interim CFO, the company told the National Stock Exchange.",
-    "source": "Oquilia",
-    "published": "2026-12-29T03:47:40.606000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Routine management change with interim replacement.",
-    "url": "https://www.oquilia.com/news/vedanta-aluminium-metal-cfo-anup-agarwal-resigns-rahul-arora-interim-cfo",
-    "chips": {
-      "Resignation Date": "28 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Vedanta Aluminium Metal CFO Anup Agarwal resigns; Rahul Arora named interim CFO",
-    "src_summary": "Anup Agarwal has resigned as chief financial officer of Vedanta Aluminium Metal Limited from 28 December 2026, and Rahul Arora takes over as interim CFO, the company told the National Stock Exchange.",
-    "hi_tries": 0,
-    "title_hi": "Vedanta Aluminium Metal के CFO अनूप अग्रवाल ने दिया इस्तीफा",
-    "summary_hi": "कंपनी ने National Stock Exchange को बताया कि अनूप अग्रवाल ने 28 दिसंबर 2026 से Vedanta Aluminium Metal Limited के मुख्य वित्तीय अधिकारी (CFO) के पद से इस्तीफा दे दिया है और राहुल अरोड़ा अंतरिम CFO के रूप में कार्यभार संभालेंगे।",
-    "why_hi": "अंतरिम प्रतिस्थापन के साथ एक नियमित प्रबंधन परिवर्तन।",
-    "chips_hi": {
-      "इस्तीफे की तारीख": "28 दिसंबर 2026"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "VEDANTA",
-    "title": "Vedanta Oil and Gas CFO Arpit Mundra resigns",
-    "summary": "Arpit Mundra has resigned as chief financial officer of Vedanta Oil and Gas Limited with effect from 28 December 2026, the company said in a filing with the National Stock Exchange.",
-    "source": "Oquilia",
-    "published": "2026-12-29T03:46:21.162000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "CFO resignation is routine corporate movement.",
-    "url": "https://www.oquilia.com/news/vedanta-oil-and-gas-cfo-arpit-mundra-resigns",
-    "chips": {
-      "Effective Date": "28 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Vedanta Oil and Gas CFO Arpit Mundra resigns to pursue roles outside the Vedanta Group",
-    "src_summary": "Arpit Mundra has resigned as chief financial officer of Vedanta Oil and Gas Limited with effect from 28 December 2026, the company said in a filing with the National Stock Exchange.",
-    "title_hi": "Vedanta Oil and Gas के CFO अर्पित मुंद्रा का इस्तीफा",
-    "summary_hi": "वेदांता ऑयल एंड गैस लिमिटेड के मुख्य वित्तीय अधिकारी अर्पित मुंद्रा ने 28 दिसंबर 2026 से प्रभावी अपना इस्तीफा दे दिया है, कंपनी ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में यह जानकारी दी।",
-    "why_hi": "CFO का इस्तीफा एक नियमित कॉर्पोरेट बदलाव है।",
-    "chips_hi": {
-      "प्रभावी तिथि": "28 दिसंबर 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "EPFO",
-    "title": "EPF withdrawal rules: EPFO board cuts minimum PF balance to 10%, approves SWP",
-    "summary": "EPFO's Central Board of Trustees approved cutting the minimum PF balance from 25% to 10% and the final withdrawal waiting period to 2 months, a PIB release said.",
-    "source": "Oquilia",
-    "published": "2026-12-29T02:17:06.967000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Policy change without direct company impact",
-    "url": "https://www.oquilia.com/news/epf-withdrawal-rules-epfo-board-minimum-balance-10-percent-swp",
-    "chips": {
-      "Minimum PF balance": "10%",
-      "Previous balance": "25%",
-      "Waiting period": "2 months"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "EPF withdrawal rules: EPFO board cuts minimum PF balance to 10%, approves SWP",
-    "src_summary": "EPFO's Central Board of Trustees approved cutting the minimum PF balance from 25% to 10% and the final withdrawal waiting period to 2 months, a PIB release said.",
-    "hi_tries": 2,
     "hi_ver": 2
   }
 ]
