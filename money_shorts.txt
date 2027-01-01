@@ -1,6 +1,185 @@
 [
   {
     "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "IRDAI proposes simpler policy wordings and claim tracking",
+    "summary": "IRDAI said on 1 January 2027 that it will consult on reforms to insurance products, claims and grievance redressal, including committee review of rejected claims and real-time claim tracking.",
+    "source": "Oquilia",
+    "published": "2027-01-01T06:35:34.790000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Regulatory proposals for insurance sector reforms.",
+    "url": "https://www.oquilia.com/news/irdai-proposes-policyholder-reforms-claims-products-grievance",
+    "chips": {},
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "IRDAI proposes simpler policy wordings, claim tracking and review of rejected claims",
+    "src_summary": "IRDAI said on 1 January 2027 that it will consult on reforms to insurance products, claims and grievance redressal, including committee review of rejected claims and real-time claim tracking.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Small savings rates unchanged for Jan-Mar 2027: PPF 7.1%, SCSS 8.2%",
+    "summary": "The Finance Ministry kept all small savings rates unchanged for 1 January to 31 March 2027, leaving PPF at 7.1%, SCSS and Sukanya Samriddhi at 8.2% and NSC at 7.7%.",
+    "source": "Oquilia",
+    "published": "2027-01-01T05:57:30.932000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Rates remain unchanged for small savings.",
+    "url": "https://www.oquilia.com/news/small-savings-rates-unchanged-january-march-2027-ppf-7-1-scss-8-2",
+    "chips": {
+      "PPF": "7.1%",
+      "SCSS": "8.2%",
+      "NSC": "7.7%"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Small savings rates unchanged for Jan-Mar 2027: PPF 7.1%, SCSS 8.2%",
+    "src_summary": "The Finance Ministry kept all small savings rates unchanged for 1 January to 31 March 2027, leaving PPF at 7.1%, SCSS and Sukanya Samriddhi at 8.2% and NSC at 7.7%.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Stock market in December 2026: Nifty 50 ends 3.21% lower; healthcare tops sectors",
+    "summary": "The Nifty 50 fell 3.21% to 25,309.90 in December 2026 as 2,007 NSE stocks declined and 669 rose; Nifty Hospitals led sectors with 5.88% while Nifty Cement fell 11.81%.",
+    "source": "Oquilia",
+    "published": "2027-01-01T04:37:31.568000+00:00",
+    "ago": "4h",
+    "impact": "Negative",
+    "why": "Nifty 50 index fell in December 2026.",
+    "url": "https://www.oquilia.com/news/stock-market-december-2026-monthly-review",
+    "chips": {
+      "Nifty 50": "-3.21%",
+      "Hospitals": "+5.88%",
+      "Cement": "-11.81%"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Stock market in December 2026: Nifty 50 ends 3.21% lower; healthcare tops sectors",
+    "src_summary": "The Nifty 50 fell 3.21% to 25,309.90 in December 2026 as 2,007 NSE stocks declined and 669 rose; Nifty Hospitals led sectors with 5.88% while Nifty Cement fell 11.81%.",
+    "title_hi": "दिसंबर 2026 में शेयर बाजार: Nifty 50 3.21% गिरकर बंद; हेल्थकेयर शीर्ष पर",
+    "summary_hi": "दिसंबर 2026 में Nifty 50 3.21% गिरकर 25,309.90 पर आ गया, क्योंकि 2,007 NSE शेयर गिरे और 669 चढ़े; Nifty Hospitals 5.88% के साथ आगे रहा जबकि Nifty Cement 11.81% गिर गया।",
+    "why_hi": "दिसंबर 2026 में Nifty 50 गिरा।",
+    "chips_hi": {
+      "Nifty 50": "-3.21%",
+      "Hospitals": "+5.88%",
+      "Cement": "-11.81%"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "OSWAL CABLES",
+    "title": "Oswal Cables Rs 435 crore IPO closes subscribed 5.89 times",
+    "summary": "Oswal Cables' IPO, a Rs 300 crore fresh issue plus a promoter group sale, drew bids for 5.89 times the shares on offer by the 30 December close, per exchange data.",
+    "source": "Oquilia",
+    "published": "2027-01-01T04:24:00.828000+00:00",
+    "ago": "4h",
+    "impact": "Positive",
+    "why": "Strong subscription shows robust investor demand.",
+    "url": "https://www.oquilia.com/news/oswal-cables-ipo-subscription-closes-5-89-times-nse-data",
+    "chips": {
+      "IPO size": "Rs 435 crore",
+      "Subscription": "5.89 times"
+    },
+    "trend": [
+      0.1,
+      0.25,
+      0.2,
+      0.5,
+      0.45,
+      0.8,
+      0.95
+    ],
+    "color": "0F766E",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Oswal Cables Rs 435 crore IPO closes subscribed 5.89 times, per NSE data",
+    "src_summary": "Oswal Cables' IPO, a Rs 300 crore fresh issue plus a promoter group sale, drew bids for 5.89 times the shares on offer by the 30 December close, per exchange data.",
+    "title_hi": "Oswal Cables का 435 करोड़ रुपये का IPO 5.89 गुना भरकर बंद हुआ",
+    "summary_hi": "Oswal Cables का IPO, जिसमें 300 करोड़ रुपये का नया इश्यू और प्रमोटर ग्रुप की बिक्री शामिल है, एक्सचेंज के डेटा के अनुसार 30 दिसंबर को बंद होने पर ऑफर किए गए शेयरों का 5.89 गुना बोलियां आकर्षित कर पाया।",
+    "why_hi": "मजबूत सब्सक्रिप्शन निवेशकों की भारी मांग दिखाता है।",
+    "chips_hi": {
+      "IPO आकार": "Rs 435 crore",
+      "सब्सक्रिप्शन": "5.89 गुना"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "ACC",
+    "title": "ACC merger with Ambuja Cements takes effect, record date set for 13 January 2027",
+    "summary": "ACC said in an NSE filing that its amalgamation with Ambuja Cements took effect on 1 January 2027; holders get 328 Ambuja shares for every 100 ACC shares held on 13 January.",
+    "source": "Oquilia",
+    "published": "2027-01-01T03:46:01.611000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Corporate merger completion without immediate fundamental ch",
+    "url": "https://www.oquilia.com/news/acc-merger-with-ambuja-cements-takes-effect-record-date",
+    "chips": {
+      "Record Date": "13 Jan 2027",
+      "Share Swap": "328:100"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "ACC merger with Ambuja Cements takes effect, record date set for 13 January 2027",
+    "src_summary": "ACC said in an NSE filing that its amalgamation with Ambuja Cements took effect on 1 January 2027; holders get 328 Ambuja shares for every 100 ACC shares held on 13 January.",
+    "hi_tries": 1,
+    "title_hi": "ACC और Ambuja Cements का विलय प्रभावी हुआ, रिकॉर्ड डेट 13 जनवरी 2027 तय",
+    "summary_hi": "ACC ने NSE को दी गई जानकारी में बताया कि Ambuja Cements के साथ इसका विलय 1 जनवरी 2027 को प्रभावी हो गया; 13 जनवरी को ACC के हर 100 शेयरों पर धारकों को 328 Ambuja शेयर मिलेंगे।",
+    "why_hi": "तत्काल बुनियादी बदलाव के बिना कॉर्पोरेट विलय का पूरा होना",
+    "chips_hi": {
+      "रिकॉर्ड डेट": "13 जन 2027",
+      "शेयर स्वैप": "328:100"
+    }
+  },
+  {
+    "v": 3,
     "cat": "Companies",
     "tk": "KUMAR AUDYOGIK",
     "title": "NCLT admits Varanasi spices firm Kumar Audyogik Vikas into insolvency",
@@ -29,14 +208,15 @@
     "verbatim": false,
     "src_title": "NCLT admits Varanasi spices firm Kumar Audyogik Vikas into insolvency",
     "src_summary": "The NCLT's Allahabad bench admitted Kumar Audyogik Vikas into insolvency on 24 December 2026, holding that a supplier had proved a debt and default above Rs 1 crore.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "NCLT ने वाराणसी की मसाला फर्म Kumar Audyogik Vikas को दिवालिया प्रक्रिया में स्वीकार किया",
     "summary_hi": "NCLT की इलाहाबाद बेंच ने 24 दिसंबर 2026 को Kumar Audyogik Vikas को दिवालिया प्रक्रिया में स्वीकार किया, यह मानते हुए कि एक सप्लायर ने 1 करोड़ रुपये से अधिक के कर्ज और डिफ़ॉल्ट को साबित कर दिया है।",
     "why_hi": "दिवालियापन स्वीकार किया जाना गंभीर वित्तीय संकट को दर्शाता है।",
     "chips_hi": {
       "तारीख": "24 दिसंबर 2026",
       "डिफ़ॉल्ट": "1 करोड़ रुपये"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -72,7 +252,9 @@
     "why_hi": "नियामक अनुपालन न करने पर जुर्माना।",
     "chips_hi": {
       "जुर्माना": "1 करोड़ रुपये"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -108,7 +290,9 @@
     "why_hi": "नियामक जुर्माने से वित्तीय स्थिति प्रभावित होती है।",
     "chips_hi": {
       "जुर्माना": "Rs 4 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -144,7 +328,9 @@
     "why_hi": "बिना पंजीकरण सलाह के लिए छोटा जुर्माना।",
     "chips_hi": {
       "जुर्माना": "Rs 1 lakh"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -176,7 +362,15 @@
     "verbatim": false,
     "src_title": "UIDAI extends waiver of Rs 75 email update fee on Aadhaar app to 2027",
     "src_summary": "UIDAI said it has extended the waiver of the Rs 75 fee for updating an email address through the Aadhaar mobile app for one more year, from 1 January 2027 to 31 December 2027.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2,
+    "title_hi": "UIDAI ने Aadhaar ऐप पर 75 रुपये के ईमेल अपडेट शुल्क की छूट को 2027 तक बढ़ाया",
+    "summary_hi": "UIDAI ने कहा है कि उसने Aadhaar मोबाइल ऐप के माध्यम से ईमेल पता अपडेट करने के लिए 75 रुपये के शुल्क की छूट को एक और साल के लिए 1 जनवरी 2027 से बढ़ाकर 31 दिसंबर 2027 तक कर दिया है।",
+    "why_hi": "नियामक अपडेट जिसका कोई सीधा वित्तीय प्रभाव नहीं है।",
+    "chips_hi": {
+      "शुल्क छूट": "Rs 75",
+      "तक बढ़ाया गया": "31 दिसंबर 2027"
+    }
   },
   {
     "v": 3,
@@ -214,7 +408,9 @@
     "chips_hi": {
       "डिफॉल्ट राशि": "Rs 37.5 करोड़",
       "कुल डिबेंचर": "Rs 450 करोड़"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -245,13 +441,14 @@
     "verbatim": false,
     "src_title": "IRDAI defers rule to tag policies with salesperson details to 1 April 2027",
     "src_summary": "IRDAI said on 31 December 2026 that the requirement for insurance intermediaries to tag each policy with the authorised salesperson who sold it will apply from 1 April 2027.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "IRDAI ने पॉलिसी को सेल्सपर्सन के विवरण के साथ टैग करने के नियम को 1 April 2027 तक टाला",
     "summary_hi": "IRDAI ने 31 December 2026 को कहा कि बीमा मध्यस्थों के लिए प्रत्येक पॉलिसी को उसे बेचने वाले अधिकृत सेल्सपर्सन के साथ टैग करने की अनिवार्यता 1 April 2027 से लागू होगी।",
     "why_hi": "नियामक अनुपालन की समय सीमा बढ़ाई गई।",
     "chips_hi": {
       "समय सीमा": "1 April 2027"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -291,7 +488,9 @@
       "Nifty 50": "25,309.90",
       "बढ़त": "0.92%",
       "बढ़ने वाले शेयर": "1,892"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -323,7 +522,8 @@
     "verbatim": false,
     "src_title": "RBI puts FDI filing records from 2000 to 2018 online; copies through banks from 1 January",
     "src_summary": "RBI said legacy FC-GPR foreign investment records from June 2000 to August 2018 have been digitised, and investors can request copies through any AD bank from 1 January 2027.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -363,7 +563,40 @@
       "बायबैक आकार": "3,400 करोड़ रुपये",
       "कीमत": "425 रुपये",
       "शेयर": "8 करोड़"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "RBI",
+    "title": "RBI opens foreign exchange help desks and email guidance from 1 January 2027",
+    "summary": "RBI said its Foreign Exchange Department offices will run daily in-person help desks and dedicated email IDs for customers seeking guidance on cross-border and FX matters from 1 January 2027.",
+    "source": "Oquilia",
+    "published": "2026-12-31T08:34:20.218000+00:00",
+    "ago": "1d",
+    "impact": "Neutral",
+    "why": "Administrative service update with no financial impact.",
+    "url": "https://www.oquilia.com/news/rbi-opens-foreign-exchange-help-desks-email-guidance",
+    "chips": {
+      "Date": "1 January 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI opens foreign exchange help desks and email guidance from 1 January 2027",
+    "src_summary": "RBI said its Foreign Exchange Department offices will run daily in-person help desks and dedicated email IDs for customers seeking guidance on cross-border and FX matters from 1 January 2027.",
+    "hi_tries": 1
   },
   {
     "v": 3,
@@ -1281,227 +1514,6 @@
     "src_title": "EPF withdrawal rules: EPFO board cuts minimum PF balance to 10%, approves SWP",
     "src_summary": "EPFO's Central Board of Trustees approved cutting the minimum PF balance from 25% to 10% and the final withdrawal waiting period to 2 months, a PIB release said.",
     "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "674 fraudulent loan apps blocked, RBI cancels eight NBFC licences, government says",
-    "summary": "The Finance Ministry said 674 fraudulent loan apps were blocked till 30 November 2026 and that RBI's public directory of verified lending apps had 3,207 entries.",
-    "source": "Oquilia",
-    "published": "2026-12-28T14:34:38.147000+00:00",
-    "ago": "5h",
-    "impact": "Neutral",
-    "why": "Regulatory update on loan apps and NBFC licences.",
-    "url": "https://www.oquilia.com/news/674-fraudulent-loan-apps-blocked-rbi-cancels-eight-nbfc-licences",
-    "chips": {
-      "Apps blocked": "674",
-      "Verified apps": "3,207"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "674 fraudulent loan apps blocked, RBI cancels eight NBFC licences, government says",
-    "src_summary": "The Finance Ministry said 674 fraudulent loan apps were blocked till 30 November 2026 and that RBI's public directory of verified lending apps had 3,207 entries.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Nifty 50 ends 0.44% higher at 25,390.65 as smallcaps slip",
-    "summary": "The Nifty 50 closed 0.44% higher at 25,390.65 on 28 December 2026, at the day's high, but 1,762 NSE stocks fell against 1,030 that rose as the Smallcap 100 slipped 0.38%.",
-    "source": "Oquilia",
-    "published": "2026-12-28T13:35:44.008000+00:00",
-    "ago": "6h",
-    "impact": "Neutral",
-    "why": "Mixed market breadth despite index rise.",
-    "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026",
-    "chips": {
-      "Nifty 50": "25,390.65",
-      "Change": "+0.44%",
-      "Smallcap 100": "-0.38%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Nifty 50 ends 0.44% higher at 25,390.65 as smallcaps slip and breadth weakens",
-    "src_summary": "The Nifty 50 closed 0.44% higher at 25,390.65 on 28 December 2026, at the day's high, but 1,762 NSE stocks fell against 1,030 that rose as the Smallcap 100 slipped 0.38%.",
-    "title_hi": "Nifty 50 0.44% बढ़कर 25,390.65 पर बंद हुआ, स्मॉलकैप गिरे",
-    "summary_hi": "Nifty 50 28 December 2026 को दिन के उच्च स्तर पर 0.44% बढ़कर 25,390.65 पर बंद हुआ, लेकिन 1,030 शेयरों के बढ़ने के मुकाबले 1,762 NSE शेयर गिरे और Smallcap 100 में 0.38% की गिरावट आई।",
-    "why_hi": "इंडेक्स बढ़ने के बावजूद मिलाजुला बाजार।",
-    "chips_hi": {
-      "Nifty 50": "25,390.65",
-      "बदलाव": "+0.44%",
-      "Smallcap 100": "-0.38%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Government reports Rs 48,412.89 crore of MSME dues for November",
-    "summary": "The MSME ministry told the Rajya Sabha that central ministries and public-sector firms reported Rs 48,412.89 crore of dues to small businesses for November 2026, of which Rs 41,597.05 crore was paid.",
-    "source": "Oquilia",
-    "published": "2026-12-28T12:37:23.801000+00:00",
-    "ago": "7h",
-    "impact": "Positive",
-    "why": "High MSME dues are being cleared.",
-    "url": "https://www.oquilia.com/news/msme-dues-november-2026-delayed-payments-rajya-sabha",
-    "chips": {
-      "Total dues": "Rs 48,412.89 crore",
-      "Paid amount": "Rs 41,597.05 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Government reports Rs 48,412.89 crore of MSME dues for November, Rs 41,597.05 crore paid",
-    "src_summary": "The MSME ministry told the Rajya Sabha that central ministries and public-sector firms reported Rs 48,412.89 crore of dues to small businesses for November 2026, of which Rs 41,597.05 crore was paid.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "RBI banking trend report: bad loans of commercial banks fall to 1.5% in September 2026",
-    "summary": "RBI's Report on Trend and Progress of Banking in India 2025-26 says the gross bad-loan ratio of scheduled commercial banks fell to 1.5% at end-September 2026, with capital adequacy at 17.6%.",
-    "source": "Oquilia",
-    "published": "2026-12-28T12:37:19.720000+00:00",
-    "ago": "7h",
-    "impact": "Positive",
-    "why": "Lower bad loans improve banking sector health.",
-    "url": "https://www.oquilia.com/news/rbi-trend-progress-banking-report-bad-loans-fall",
-    "chips": {
-      "Bad loans": "1.5%",
-      "Capital adequacy": "17.6%"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "RBI banking trend report: bad loans of commercial banks fall to 1.5% in September 2026",
-    "src_summary": "RBI's Report on Trend and Progress of Banking in India 2025-26 says the gross bad-loan ratio of scheduled commercial banks fell to 1.5% at end-September 2026, with capital adequacy at 17.6%.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Industrial output growth slows to 2.8% in November 2026, MoSPI data show",
-    "summary": "India's Index of Industrial Production grew 2.8% in November 2026 from a year earlier, the statistics ministry said, down from 14.2% in October, with mining output falling 4.7%.",
-    "source": "Oquilia",
-    "published": "2026-12-28T11:33:57.387000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Industrial production growth slowed down significantly.",
-    "url": "https://www.oquilia.com/news/industrial-output-iip-growth-slows-to-2-8-percent-in-november",
-    "chips": {
-      "IIP Growth": "2.8%",
-      "Mining Output": "-4.7%"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Industrial output growth slows to 2.8% in November 2026, MoSPI data show",
-    "src_summary": "India's Index of Industrial Production grew 2.8% in November 2026 from a year earlier, the statistics ministry said, down from 14.2% in October, with mining output falling 4.7%.",
-    "title_hi": "MoSPI डेटा के अनुसार नवंबर 2026 में औद्योगिक उत्पादन वृद्धि धीमी होकर 2.8% हुई",
-    "summary_hi": "सांख्यिकी मंत्रालय ने कहा कि भारत का औद्योगिक उत्पादन सूचकांक पिछले वर्ष के नवंबर 2026 की तुलना में 2.8% बढ़ा, जो अक्टूबर में 14.2% से कम है, और खनन उत्पादन में 4.7% की गिरावट आई।",
-    "why_hi": "औद्योगिक उत्पादन वृद्धि में भारी सुस्ती आई।",
-    "chips_hi": {
-      "IIP वृद्धि": "2.8%",
-      "खनन उत्पादन": "-4.7%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "FINANCE",
-    "title": "Income-tax Act 2025 lets non-resident compute gains in original foreign currency",
-    "summary": "Section 72(6) of the Income-tax Act, 2025 makes a non-resident compute gains on Indian shares and debentures in the original foreign currency, then reconvert to rupees, from tax year 2026-27.",
-    "source": "Oquilia",
-    "published": "2026-12-28T09:04:28.044000+00:00",
-    "ago": "11h",
-    "impact": "Positive",
-    "why": "Tax relief for foreign investors on shares.",
-    "url": "https://www.oquilia.com/news/oquilia-research-nri-capital-gains-foreign-currency-method-section-72-6-income-tax-act-2025",
-    "chips": {
-      "Act Section": "72(6)",
-      "Tax Year": "2026-27"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Rupee fell while you held Indian shares? Section 72(6) of the Income-tax Act 2025 lets a non-resident compute gains in the original foreign currency",
-    "src_summary": "Section 72(6) of the Income-tax Act, 2025 makes a non-resident compute gains on Indian shares and debentures in the original foreign currency, then reconvert to rupees, from tax year 2026-27.",
-    "hi_tries": 0,
-    "title_hi": "Income-tax Act 2025 गैर-निवासी को मूल विदेशी मुद्रा में लाभ की गणना करने की अनुमति देता है",
-    "summary_hi": "Income-tax Act, 2025 की धारा 72(6) एक गैर-निवासी को कर वर्ष 2026-27 से भारतीय शेयरों और डिबेंचर पर लाभ की गणना मूल विदेशी मुद्रा में करने, फिर उसे रुपये में वापस बदलने की अनुमति देती है।",
-    "why_hi": "शेयरों पर विदेशी निवेशकों के लिए कर राहत।",
-    "chips_hi": {
-      "एक्ट धारा": "72(6)",
-      "कर वर्ष": "2026-27"
-    },
     "hi_ver": 2
   }
 ]

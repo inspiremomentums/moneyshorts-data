@@ -2,8 +2,8 @@
   "source": "World Bank",
   "licence": "CC BY 4.0",
   "attribution": "The World Bank: World Development Indicators (CC BY 4.0). Not endorsed by The World Bank.",
-  "updated": "2026-12-31T17:27:56.248983+00:00",
-  "complete": false,
+  "updated": "2027-01-01T08:38:40.133262+00:00",
+  "complete": true,
   "items": [
     {
       "id": "NY.GDP.MKTP.KD.ZG",
@@ -40,30 +40,6 @@
       "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IN",
       "prev_display": "4.2%",
       "prev_year": 2024
-    },
-    {
-      "id": "FR.INR.LEND",
-      "name": "Lending interest rate",
-      "name_hi": "उधारी ब्याज दर",
-      "display": "8.6%",
-      "year": 2022,
-      "explain": "The rate banks typically charge their best customers on loans.",
-      "explain_hi": "बैंक अपने सबसे अच्छे ग्राहकों से कर्ज़ पर आम तौर पर जो दर लेते हैं।",
-      "url": "https://data.worldbank.org/indicator/FR.INR.LEND?locations=IN",
-      "prev_display": "8.7%",
-      "prev_year": 2021
-    },
-    {
-      "id": "FR.INR.RINR",
-      "name": "Real interest rate",
-      "name_hi": "वास्तविक ब्याज दर",
-      "display": "5.6%",
-      "year": 2022,
-      "explain": "The lending rate after taking out inflation. It shows the true cost of borrowing.",
-      "explain_hi": "महँगाई घटाने के बाद की कर्ज़ दर। यह उधार लेने की असली लागत दिखाती है।",
-      "url": "https://data.worldbank.org/indicator/FR.INR.RINR?locations=IN",
-      "prev_display": "0.3%",
-      "prev_year": 2021
     },
     {
       "id": "PA.NUS.FCRF",
