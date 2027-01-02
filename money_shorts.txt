@@ -3,6 +3,151 @@
     "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
+    "title": "RBI cancelled 772 NBFC registrations in 2026, up from 148",
+    "summary": "RBI cancelled the registration of 772 finance companies in 2026, against 148 in 2025. Two in three were in West Bengal. Check the full list of names, month by month.",
+    "source": "Oquilia",
+    "published": "2027-01-02T13:51:00.387000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Regulatory action on non-banking finance companies.",
+    "url": "https://www.oquilia.com/news/rbi-cancelled-772-nbfc-registrations-2026-full-list",
+    "chips": {
+      "2026 Cancellations": "772",
+      "2025 Cancellations": "148"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "RBI cancelled 772 NBFC registrations in 2026, up from 148: the full list",
+    "src_summary": "RBI cancelled the registration of 772 finance companies in 2026, against 148 in 2025. Two in three were in West Bengal. Check the full list of names, month by month.",
+    "hi_tries": 1
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
+    "title": "Every IRDAI penalty of 2026: 14 orders worth Rs 24.89 crore",
+    "summary": "IRDAI fined insurers, brokers and agents Rs 24.89 crore in 14 orders in 2026, and Rs 17.89 crore of it came in December. The full list, with every order linked.",
+    "source": "Oquilia",
+    "published": "2027-01-02T13:50:58.911000+00:00",
+    "ago": "2h",
+    "impact": "Neutral",
+    "why": "Regulatory penalties across the insurance sector.",
+    "url": "https://www.oquilia.com/news/irdai-penalties-2026-full-list-insurers-fined",
+    "chips": {
+      "Total Penalty": "Rs 24.89 crore",
+      "Total Orders": "14",
+      "December Penalty": "Rs 17.89 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Every IRDAI penalty of 2026: 14 orders worth Rs 24.89 crore",
+    "src_summary": "IRDAI fined insurers, brokers and agents Rs 24.89 crore in 14 orders in 2026, and Rs 17.89 crore of it came in December. The full list, with every order linked.",
+    "hi_tries": 1,
+    "title_hi": "2026 के सभी IRDAI जुर्माने: Rs 24.89 करोड़ के 14 आदेश",
+    "summary_hi": "IRDAI ने 2026 में 14 आदेशों में बीमाकर्ताओं, दलालों और एजेंटों पर Rs 24.89 करोड़ का जुर्माना लगाया, और इसमें से Rs 17.89 करोड़ दिसंबर में आया। हर आदेश से जुड़े लिंक के साथ पूरी सूची।",
+    "why_hi": "बीमा क्षेत्र में नियामक दंड।",
+    "chips_hi": {
+      "कुल जुर्माना": "Rs 24.89 करोड़",
+      "कुल आदेश": "14",
+      "दिसंबर का जुर्माना": "Rs 17.89 करोड़"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "COMPANIES",
+    "title": "Vinny Overseas independent director Rajnish Pathak resigns",
+    "summary": "Rajnish Pathak resigned as an independent director of Vinny Overseas Limited with effect from 31 December 2026 \"due to personal reasons\", the company said in a filing with the NSE.",
+    "source": "Oquilia",
+    "published": "2027-01-02T08:46:46.548000+00:00",
+    "ago": "7h",
+    "impact": "Neutral",
+    "why": "Director resignation for personal reasons.",
+    "url": "https://www.oquilia.com/news/vinny-overseas-independent-director-rajnish-pathak-resigns",
+    "chips": {
+      "Effective Date": "31 December 2026"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Vinny Overseas independent director Rajnish Pathak resigns, citing personal reasons",
+    "src_summary": "Rajnish Pathak resigned as an independent director of Vinny Overseas Limited with effect from 31 December 2026 \"due to personal reasons\", the company said in a filing with the NSE.",
+    "title_hi": "Vinny Overseas के स्वतंत्र निदेशक रजनीश पाठक ने दिया इस्तीफा",
+    "summary_hi": "कंपनी ने NSE को दी गई एक फाइलिंग में बताया कि रजनीश पाठक ने \"व्यक्तिगत कारणों\" से 31 दिसंबर 2026 से Vinny Overseas Limited के स्वतंत्र निदेशक पद से इस्तीफा दे दिया है।",
+    "why_hi": "व्यक्तिगत कारणों से निदेशक का इस्तीफा।",
+    "chips_hi": {
+      "प्रभावी तिथि": "31 दिसंबर 2026"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "GAYATRI HIGHWAYS",
+    "title": "Gayatri Highways discloses default on entire Rs 36.14 crore institutional loan debt",
+    "summary": "Gayatri Highways Limited said in a filing with the NSE that Rs 36.14 crore of loans from financial institutions, its entire financial debt, was in default as on 31 December 2026.",
+    "source": "Oquilia",
+    "published": "2027-01-02T08:46:42.978000+00:00",
+    "ago": "7h",
+    "impact": "Negative",
+    "why": "Default on entire institutional loan debt.",
+    "url": "https://www.oquilia.com/news/gayatri-highways-discloses-default-rs-36-crore-institutional-loans",
+    "chips": {
+      "Default Amount": "Rs 36.14 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Gayatri Highways discloses default on entire Rs 36.14 crore institutional loan debt",
+    "src_summary": "Gayatri Highways Limited said in a filing with the NSE that Rs 36.14 crore of loans from financial institutions, its entire financial debt, was in default as on 31 December 2026.",
+    "title_hi": "Gayatri Highways ने 36.14 करोड़ रुपये के पूरे संस्थागत ऋण पर चूक की जानकारी दी",
+    "summary_hi": "Gayatri Highways Limited ने NSE को दी गई फाइलिंग में कहा कि 31 दिसंबर 2026 तक वित्तीय संस्थानों से लिए गए 36.14 करोड़ रुपये के ऋण, जो उसका कुल वित्तीय ऋण है, पर चूक हुई है।",
+    "why_hi": "पूरे संस्थागत ऋण पर चूक।",
+    "chips_hi": {
+      "चूक राशि": "Rs 36.14 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
     "title": "RBI holiday list shuts banks in Aizawl, Kochi, Thiruvananthapuram on 2 January 2027",
     "summary": "RBI's holiday list shows 2 January 2027 is a bank holiday only in Aizawl, Kochi and Thiruvananthapuram. It is the month's first Saturday, not one of the second and fourth Saturdays when banks close.",
     "source": "Oquilia",
@@ -33,7 +178,9 @@
     "why_hi": "नियमित क्षेत्रीय बैंक छुट्टी सूची।",
     "chips_hi": {
       "तारीख": "2 January 2027"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -66,7 +213,7 @@
     "verbatim": false,
     "src_title": "Stock market this week: Nifty 50 ends flat at 25,275.50; smallcaps fall 2.06%",
     "src_summary": "The Nifty 50 ended the week of 28 December 2026 flat at 25,275.50, down 0.02%, as the NIFTY Smallcap 100 fell 2.06% and 1,765 stocks declined against 902 that advanced.",
-    "hi_tries": 1,
+    "hi_tries": 0,
     "title_hi": "इस सप्ताह शेयर बाजार: Nifty 50 सपाट 25,275.50 पर बंद हुआ; स्मॉलकैप में 2.06% की गिरावट",
     "summary_hi": "28 दिसंबर 2026 को समाप्त सप्ताह में Nifty 50 सपाट 0.02% की गिरावट के साथ 25,275.50 पर बंद हुआ, क्योंकि NIFTY Smallcap 100 में 2.06% की गिरावट आई और 902 शेयरों में तेजी के मुकाबले 1,765 शेयरों में गिरावट दर्ज की गई।",
     "why_hi": "स्मॉलकैप में गिरावट के साथ बाजार का प्रदर्शन मिलाजुला रहा।",
@@ -74,7 +221,8 @@
       "Nifty 50": "25,275.50",
       "स्मॉलकैप गिरावट": "2.06%",
       "गिरावट की संख्या": "1,765"
-    }
+    },
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -114,7 +262,9 @@
       "IPO आकार": "Rs 1,000 crore",
       "फ्रेश इश्यू": "Rs 850 crore",
       "OFS": "Rs 150 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -150,7 +300,9 @@
     "why_hi": "नियमित कर विवाद अपील लंबित।",
     "chips_hi": {
       "सबसे बड़ी मांग": "Rs 116.40 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -186,7 +338,9 @@
     "why_hi": "ऋण डिफ़ॉल्ट और चल रही दिवालिया प्रक्रिया।",
     "chips_hi": {
       "कुल उधार": "Rs 32.33 crore"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -218,7 +372,7 @@
     "verbatim": false,
     "src_title": "RBI launches UDGAM 2.0 to search unclaimed deposits of 40 banks in one place",
     "src_summary": "RBI launched four digital initiatives on 1 January 2027, including UDGAM 2.0, which RBI said gives one central search for unclaimed deposits held by 40 banks.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -250,7 +404,7 @@
     "verbatim": false,
     "src_title": "RBI to issue Rs 100 notes with glossy over-print varnish, all old Rs 100 notes stay valid",
     "src_summary": "RBI said it will issue Rs 100 banknotes in the existing design with an over-print varnish, a clear coating meant to make notes last longer. Earlier Rs 100 notes remain legal tender.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -472,7 +626,7 @@
     "verbatim": false,
     "src_title": "SEBI scraps Additional Disclosure Framework for foreign portfolio investors",
     "src_summary": "SEBI has removed the Additional Disclosure Framework that required granular disclosures from some foreign portfolio investors and ODI subscribers, with immediate effect from 1 January 2027.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -546,7 +700,7 @@
     "verbatim": false,
     "src_title": "GST collections rise 24% to Rs 2,16,363 crore in December 2026, GST portal data show",
     "src_summary": "Gross GST revenue for December 2026 was Rs 2,16,363 crore, up 24.0% from a year earlier, and net revenue after refunds was Rs 1,74,568 crore, according to provisional GST portal figures.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1350,162 +1504,6 @@
       "कूपन": "5.125%"
     },
     "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "HONASA CONSUMER",
-    "title": "Honasa Consumer to buy another 26% of Fang Oral owner Couch Commerce for Rs 85 crore",
-    "summary": "Honasa Consumer's board approved buying an additional 26% stake in Couch Commerce, which owns the Fang Oral brand, for Rs 85 crore in cash, taking its holding to 51% and making Couch a subsidiary.",
-    "source": "Oquilia",
-    "published": "2026-12-30T08:46:55.542000+00:00",
-    "ago": "8h",
-    "impact": "Neutral",
-    "why": "Acquiring a majority stake for cash expansion.",
-    "url": "https://www.oquilia.com/news/honasa-consumer-buys-additional-26-percent-couch-commerce-fang-oral-rs-85-crore",
-    "chips": {
-      "Stake": "26%",
-      "Amount": "Rs 85 crore",
-      "Total Stake": "51%"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Honasa Consumer to buy another 26% of Fang Oral owner Couch Commerce for Rs 85 crore",
-    "src_summary": "Honasa Consumer's board approved buying an additional 26% stake in Couch Commerce, which owns the Fang Oral brand, for Rs 85 crore in cash, taking its holding to 51% and making Couch a subsidiary.",
-    "title_hi": "Honasa Consumer Fang Oral की मालिक Couch Commerce में Rs 85 करोड़ में 26% और हिस्सेदारी खरीदेगी",
-    "summary_hi": "Honasa Consumer के बोर्ड ने Fang Oral ब्रांड की मालिक Couch Commerce में Rs 85 करोड़ नकद में अतिरिक्त 26% हिस्सेदारी खरीदने की मंजूरी दी, जिससे उसकी कुल हिस्सेदारी 51% हो जाएगी और Couch एक सहायक कंपनी बन जाएगी।",
-    "why_hi": "नकद में बहुमत हिस्सेदारी का अधिग्रहण।",
-    "chips_hi": {
-      "हिस्सेदारी": "26%",
-      "राशि": "Rs 85 करोड़",
-      "कुल हिस्सेदारी": "51%"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "IL&FS",
-    "title": "IL&FS Transportation Networks discloses default on Rs 140 crore NCD series",
-    "summary": "IL&FS Transportation Networks said in a filing with the National Stock Exchange that it could not pay interest and part principal due on 30 December 2026 on a Rs 140 crore debenture series.",
-    "source": "Oquilia",
-    "published": "2026-12-30T08:46:34.868000+00:00",
-    "ago": "8h",
-    "impact": "Negative",
-    "why": "Company defaulted on debt interest and principal payment.",
-    "url": "https://www.oquilia.com/news/ilfs-transportation-networks-default-rs-140-crore-ncd-series",
-    "chips": {
-      "Default Amount": "Rs 140 crore"
-    },
-    "trend": [
-      0.95,
-      0.85,
-      0.7,
-      0.6,
-      0.4,
-      0.3,
-      0.1
-    ],
-    "color": "9B2C2C",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IL&FS Transportation Networks discloses default on Rs 140 crore NCD series",
-    "src_summary": "IL&FS Transportation Networks said in a filing with the National Stock Exchange that it could not pay interest and part principal due on 30 December 2026 on a Rs 140 crore debenture series.",
-    "title_hi": "IL&FS Transportation Networks ने 140 करोड़ रुपये के NCD सीरीज़ पर डिफ़ॉल्ट का खुलासा किया",
-    "summary_hi": "IL&FS Transportation Networks ने नेशनल स्टॉक एक्सचेंज को दी गई एक फाइलिंग में कहा कि वह 30 दिसंबर 2026 को देय 140 करोड़ रुपये की डिबेंचर सीरीज़ पर ब्याज और आंशिक मूलधन का भुगतान करने में असमर्थ रही।",
-    "why_hi": "कंपनी ने ऋण ब्याज और मूलधन भुगतान पर डिफ़ॉल्ट किया।",
-    "chips_hi": {
-      "डिफ़ॉल्ट राशि": "Rs 140 crore"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Finance",
-    "tk": "JIO ALLIANZ",
-    "title": "IRDAI grants registration to Jio Allianz General Insurance",
-    "summary": "IRDAI granted a certificate of registration to Jio Allianz General Insurance Limited on 29 December 2026, raising the number of general insurers operating in India to thirty.",
-    "source": "Oquilia",
-    "published": "2026-12-30T06:34:12.961000+00:00",
-    "ago": "1h",
-    "impact": "Positive",
-    "why": "New joint venture entry in insurance sector.",
-    "url": "https://www.oquilia.com/news/irdai-grants-registration-jio-allianz-general-insurance",
-    "chips": {
-      "Insurers": "30"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "IRDAI grants registration to Jio Allianz General Insurance, India's 30th general insurer",
-    "src_summary": "IRDAI granted a certificate of registration to Jio Allianz General Insurance Limited on 29 December 2026, raising the number of general insurers operating in India to thirty.",
-    "title_hi": "IRDAI ने Jio Allianz General Insurance को दी रजिस्ट्रेशन",
-    "summary_hi": "IRDAI ने 29 December 2026 को Jio Allianz General Insurance Limited को रजिस्ट्रेशन का सर्टिफिकेट दिया, जिससे भारत में काम करने वाले जनरल इंश्योरर्स की संख्या तीस हो गई।",
-    "why_hi": "बीमा क्षेत्र में नई संयुक्त उद्यम प्रविष्टि।",
-    "chips_hi": {
-      "इंश्योरर्स": "30"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "CUPID",
-    "title": "NSE starts futures and options trading in Cupid and six other stocks from 30 December",
-    "summary": "The National Stock Exchange said in a circular that futures and options contracts on Cupid, Billionbrains Garage Ventures (GROWW), Lenskart and four other stocks become available for trading from 30 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-30T06:16:44.408000+00:00",
-    "ago": "1h",
-    "impact": "Positive",
-    "why": "Expands derivatives trading options for stocks.",
-    "url": "https://www.oquilia.com/news/nse-futures-options-trading-cupid-groww-lenskart-six-other-stocks",
-    "chips": {
-      "Date": "30 December 2026"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NSE starts futures and options trading in Cupid and six other stocks from 30 December",
-    "src_summary": "The National Stock Exchange said in a circular that futures and options contracts on Cupid, Billionbrains Garage Ventures (GROWW), Lenskart and four other stocks become available for trading from 30 December 2026.",
-    "hi_tries": 0,
-    "title_hi": "NSE ने 30 December से Cupid और छह अन्य शेयरों में फ्यूचर्स और ऑप्शंस ट्रेडिंग शुरू की",
-    "summary_hi": "National Stock Exchange ने एक सर्कुलर में कहा कि Cupid, Billionbrains Garage Ventures (GROWW), Lenskart और चार अन्य शेयरों पर फ्यूचर्स और ऑप्शंस कॉन्ट्रैक्ट 30 December 2026 से ट्रेडिंग के लिए उपलब्ध होंगे।",
-    "why_hi": "शेयरों के लिए डेरिवेटिव्स ट्रेडिंग के विकल्पों का विस्तार करता है।",
-    "chips_hi": {
-      "तारीख": "30 December 2026"
-    },
     "hi_ver": 2
   }
 ]
