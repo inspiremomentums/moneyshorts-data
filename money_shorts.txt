@@ -3,6 +3,195 @@
     "v": 3,
     "cat": "Finance",
     "tk": "FINANCE",
+    "title": "RBI holiday list shuts banks in Aizawl, Kochi, Thiruvananthapuram on 2 January 2027",
+    "summary": "RBI's holiday list shows 2 January 2027 is a bank holiday only in Aizawl, Kochi and Thiruvananthapuram. It is the month's first Saturday, not one of the second and fourth Saturdays when banks close.",
+    "source": "Oquilia",
+    "published": "2027-01-02T06:17:08.112000+00:00",
+    "ago": "1h",
+    "impact": "Neutral",
+    "why": "Routine regional bank holiday list.",
+    "url": "https://www.oquilia.com/news/are-banks-open-2-january-2027-rbi-holiday-list",
+    "chips": {
+      "Date": "2 January 2027"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Are banks open on 2 January 2027: RBI holiday list shuts only Aizawl, Kochi, Thiruvananthapuram",
+    "src_summary": "RBI's holiday list shows 2 January 2027 is a bank holiday only in Aizawl, Kochi and Thiruvananthapuram. It is the month's first Saturday, not one of the second and fourth Saturdays when banks close.",
+    "title_hi": "RBI holiday list के अनुसार 2 January 2027 को Aizawl, Kochi, Thiruvananthapuram में बैंक बंद",
+    "summary_hi": "RBI की holiday list दिखाती है कि 2 January 2027 को केवल Aizawl, Kochi और Thiruvananthapuram में बैंक की छुट्टी है। यह महीने का पहला शनिवार है, दूसरा या चौथा शनिवार नहीं जब बैंक बंद रहते हैं।",
+    "why_hi": "नियमित क्षेत्रीय बैंक छुट्टी सूची।",
+    "chips_hi": {
+      "तारीख": "2 January 2027"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "MARKETS",
+    "title": "Stock market this week: Nifty 50 ends flat at 25,275.50; smallcaps fall 2.06%",
+    "summary": "The Nifty 50 ended the week of 28 December 2026 flat at 25,275.50, down 0.02%, as the NIFTY Smallcap 100 fell 2.06% and 1,765 stocks declined against 902 that advanced.",
+    "source": "Oquilia",
+    "published": "2027-01-02T04:35:21.064000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "Market performance is mixed with smallcaps falling.",
+    "url": "https://www.oquilia.com/news/stock-market-this-week-1-january-2027",
+    "chips": {
+      "Nifty 50": "25,275.50",
+      "Smallcap fall": "2.06%",
+      "Decline count": "1,765"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Stock market this week: Nifty 50 ends flat at 25,275.50; smallcaps fall 2.06%",
+    "src_summary": "The Nifty 50 ended the week of 28 December 2026 flat at 25,275.50, down 0.02%, as the NIFTY Smallcap 100 fell 2.06% and 1,765 stocks declined against 902 that advanced.",
+    "hi_tries": 1,
+    "title_hi": "इस सप्ताह शेयर बाजार: Nifty 50 सपाट 25,275.50 पर बंद हुआ; स्मॉलकैप में 2.06% की गिरावट",
+    "summary_hi": "28 दिसंबर 2026 को समाप्त सप्ताह में Nifty 50 सपाट 0.02% की गिरावट के साथ 25,275.50 पर बंद हुआ, क्योंकि NIFTY Smallcap 100 में 2.06% की गिरावट आई और 902 शेयरों में तेजी के मुकाबले 1,765 शेयरों में गिरावट दर्ज की गई।",
+    "why_hi": "स्मॉलकैप में गिरावट के साथ बाजार का प्रदर्शन मिलाजुला रहा।",
+    "chips_hi": {
+      "Nifty 50": "25,275.50",
+      "स्मॉलकैप गिरावट": "2.06%",
+      "गिरावट की संख्या": "1,765"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "IPO",
+    "tk": "ROYAL CHAIN",
+    "title": "Royal Chain gets SEBI observations for Rs 1,000 crore IPO",
+    "summary": "SEBI issued observations on 1 January 2027 on Royal Chain's draft prospectus for an IPO of up to Rs 1,000 crore, comprising an Rs 850 crore fresh issue and Rs 150 crore OFS.",
+    "source": "Oquilia",
+    "published": "2027-01-02T04:27:52.534000+00:00",
+    "ago": "3h",
+    "impact": "Neutral",
+    "why": "IPO observations do not impact fundamentals.",
+    "url": "https://www.oquilia.com/news/royal-chain-ipo-sebi-observations-rs-1000-crore",
+    "chips": {
+      "IPO Size": "Rs 1,000 crore",
+      "Fresh Issue": "Rs 850 crore",
+      "OFS": "Rs 150 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "Royal Chain gets SEBI observations for Rs 1,000 crore IPO",
+    "src_summary": "SEBI issued observations on 1 January 2027 on Royal Chain's draft prospectus for an IPO of up to Rs 1,000 crore, comprising an Rs 850 crore fresh issue and Rs 150 crore OFS.",
+    "title_hi": "Royal Chain को Rs 1,000 crore IPO के लिए SEBI की टिप्पणियां मिलीं",
+    "summary_hi": "SEBI ने 1 जनवरी 2027 को Royal Chain के Rs 1,000 crore तक के IPO के लिए ड्राफ्ट प्रॉस्पेक्टस पर टिप्पणियां जारी कीं, जिसमें Rs 850 crore का फ्रेश इश्यू और Rs 150 crore का OFS शामिल है।",
+    "why_hi": "IPO टिप्पणियों से बुनियादी बातों पर असर नहीं पड़ता।",
+    "chips_hi": {
+      "IPO आकार": "Rs 1,000 crore",
+      "फ्रेश इश्यू": "Rs 850 crore",
+      "OFS": "Rs 150 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Markets",
+    "tk": "SBI",
+    "title": "SBI gets five state GST orders for 2022-23",
+    "summary": "State Bank of India said state tax authorities in five states have issued GST orders for 2022-23 alleging excess input tax credit; the bank will appeal.",
+    "source": "Oquilia",
+    "published": "2027-01-02T03:46:10.735000+00:00",
+    "ago": "4h",
+    "impact": "Neutral",
+    "why": "Routine tax dispute awaiting appeal.",
+    "url": "https://www.oquilia.com/news/sbi-five-state-gst-orders-2022-23-mumbai-demand",
+    "chips": {
+      "Largest demand": "Rs 116.40 crore"
+    },
+    "trend": [
+      0.5,
+      0.55,
+      0.45,
+      0.5,
+      0.47,
+      0.52,
+      0.5
+    ],
+    "color": "B7791F",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "SBI gets five state GST orders for 2022-23, largest Rs 116.40 crore demand in Mumbai",
+    "src_summary": "State Bank of India said state tax authorities in five states have issued GST orders for 2022-23 alleging excess input tax credit; the bank will appeal.",
+    "title_hi": "एसबीआई को 2022-23 के लिए पांच राज्यों के जीएसटी आदेश मिले",
+    "summary_hi": "State Bank of India ने कहा कि पांच राज्यों में राज्य कर अधिकारियों ने अतिरिक्त इनपुट टैक्स क्रेडिट का आरोप लगाते हुए 2022-23 के लिए GST आदेश जारी किए हैं; बैंक अपील करेगा।",
+    "why_hi": "नियमित कर विवाद अपील लंबित।",
+    "chips_hi": {
+      "सबसे बड़ी मांग": "Rs 116.40 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Companies",
+    "tk": "MT EDUCARE",
+    "title": "MT Educare discloses loan defaults to Axis Bank and Prudence ARC",
+    "summary": "MT Educare, already in insolvency, said in an NSE filing it has defaulted on principal and interest owed to Prudence ARC and Axis Bank, with total borrowings outstanding of Rs 32.33 crore.",
+    "source": "Oquilia",
+    "published": "2027-01-02T02:40:39.152000+00:00",
+    "ago": "5h",
+    "impact": "Negative",
+    "why": "Loan defaults and ongoing insolvency proceedings.",
+    "url": "https://www.oquilia.com/news/mt-educare-discloses-loan-defaults-axis-bank-prudence-arc",
+    "chips": {
+      "Total Borrowings": "Rs 32.33 crore"
+    },
+    "trend": [
+      0.95,
+      0.85,
+      0.7,
+      0.6,
+      0.4,
+      0.3,
+      0.1
+    ],
+    "color": "9B2C2C",
+    "premium": false,
+    "verbatim": false,
+    "src_title": "MT Educare discloses loan defaults to Axis Bank and Prudence ARC",
+    "src_summary": "MT Educare, already in insolvency, said in an NSE filing it has defaulted on principal and interest owed to Prudence ARC and Axis Bank, with total borrowings outstanding of Rs 32.33 crore.",
+    "title_hi": "MT Educare ने Axis Bank और Prudence ARC को ऋण डिफ़ॉल्ट की जानकारी दी",
+    "summary_hi": "पहले से दिवालियापन का सामना कर रही MT Educare ने एक NSE फाइलिंग में कहा कि उसने Prudence ARC और Axis Bank को देय मूलधन और ब्याज पर डिफ़ॉल्ट किया है, जिसमें कुल बकाया ऋण 32.33 करोड़ रुपये है।",
+    "why_hi": "ऋण डिफ़ॉल्ट और चल रही दिवालिया प्रक्रिया।",
+    "chips_hi": {
+      "कुल उधार": "Rs 32.33 crore"
+    }
+  },
+  {
+    "v": 3,
+    "cat": "Finance",
+    "tk": "FINANCE",
     "title": "RBI launches UDGAM 2.0 to search unclaimed deposits of 40 banks",
     "summary": "RBI launched four digital initiatives on 1 January 2027, including UDGAM 2.0, which RBI said gives one central search for unclaimed deposits held by 40 banks.",
     "source": "Oquilia",
@@ -29,7 +218,8 @@
     "verbatim": false,
     "src_title": "RBI launches UDGAM 2.0 to search unclaimed deposits of 40 banks in one place",
     "src_summary": "RBI launched four digital initiatives on 1 January 2027, including UDGAM 2.0, which RBI said gives one central search for unclaimed deposits held by 40 banks.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -60,7 +250,8 @@
     "verbatim": false,
     "src_title": "RBI to issue Rs 100 notes with glossy over-print varnish, all old Rs 100 notes stay valid",
     "src_summary": "RBI said it will issue Rs 100 banknotes in the existing design with an over-print varnish, a clear coating meant to make notes last longer. Earlier Rs 100 notes remain legal tender.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -91,7 +282,14 @@
     "verbatim": false,
     "src_title": "RBI to issue Rs 10 and Rs 20 notes with enhanced security features, old notes stay valid",
     "src_summary": "RBI said it will issue Rs 10 and Rs 20 banknotes in the existing design with a clearer watermark, three-coloured UV fibres and thicker paper. Earlier notes remain legal tender.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2,
+    "title_hi": "RBI बेहतर सुरक्षा फीचर्स के साथ Rs 10 और Rs 20 के नोट जारी करेगा, पुराने नोट वैध रहेंगे",
+    "summary_hi": "RBI ने कहा कि वह स्पष्ट वाटरमार्क, तीन-रंग के UV रेशों और मोटे कागज के साथ मौजूदा डिज़ाइन में Rs 10 और Rs 20 के बैंकनोट जारी करेगा। पहले के नोट वैध टेंडर बने रहेंगे।",
+    "why_hi": "बिना किसी वित्तीय प्रभाव के नियमित करेंसी अपडेट",
+    "chips_hi": {
+      "मूल्यवर्ग": "Rs 10 और Rs 20"
+    }
   },
   {
     "v": 3,
@@ -127,7 +325,9 @@
     "why_hi": "ब्याज दर अपरिवर्तित रही।",
     "chips_hi": {
       "ब्याज दर": "8.05%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -163,7 +363,9 @@
     "why_hi": "Renewable energy joint ventures का विस्तार।",
     "chips_hi": {
       "क्षमता": "7 GWac"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -195,7 +397,9 @@
     "title_hi": "रोड मंत्रालय ने साफ ड्राइविंग रिकॉर्ड वाले वाहनों के लिए कम थर्ड-पार्टी मोटर इंश्योरेंस प्रीमियम का प्रस्ताव रखा",
     "summary_hi": "सड़क परिवहन और राजमार्ग मंत्रालय ने बिना किसी दर्ज ट्रैफिक उल्लंघन वाले वाहन मालिकों के लिए प्रीमियम छूट और उल्लंघन करने वालों के लिए अतिरिक्त प्रीमियम का प्रस्ताव दिया है।",
     "why_hi": "नीति प्रस्ताव का अभी कोई सीधा फंडामेंटल प्रभाव नहीं।",
-    "chips_hi": {}
+    "chips_hi": {},
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -235,7 +439,9 @@
       "Nifty 50": "25,275.50",
       "गिरावट": "0.14%",
       "Eicher Motors": "+4.25%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -266,7 +472,8 @@
     "verbatim": false,
     "src_title": "SEBI scraps Additional Disclosure Framework for foreign portfolio investors",
     "src_summary": "SEBI has removed the Additional Disclosure Framework that required granular disclosures from some foreign portfolio investors and ODI subscribers, with immediate effect from 1 January 2027.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -304,7 +511,9 @@
     "chips_hi": {
       "तारीख": "12 Feb 2026",
       "ब्याज": "6%"
-    }
+    },
+    "hi_tries": 0,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -337,7 +546,8 @@
     "verbatim": false,
     "src_title": "GST collections rise 24% to Rs 2,16,363 crore in December 2026, GST portal data show",
     "src_summary": "Gross GST revenue for December 2026 was Rs 2,16,363 crore, up 24.0% from a year earlier, and net revenue after refunds was Rs 1,74,568 crore, according to provisional GST portal figures.",
-    "hi_tries": 1
+    "hi_tries": 1,
+    "hi_ver": 2
   },
   {
     "v": 3,
@@ -366,7 +576,7 @@
     "verbatim": false,
     "src_title": "IRDAI proposes simpler policy wordings, claim tracking and review of rejected claims",
     "src_summary": "IRDAI said on 1 January 2027 that it will consult on reforms to insurance products, claims and grievance redressal, including committee review of rejected claims and real-time claim tracking.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -400,7 +610,7 @@
     "verbatim": false,
     "src_title": "Small savings rates unchanged for Jan-Mar 2027: PPF 7.1%, SCSS 8.2%",
     "src_summary": "The Finance Ministry kept all small savings rates unchanged for 1 January to 31 March 2027, leaving PPF at 7.1%, SCSS and Sukanya Samriddhi at 8.2% and NSC at 7.7%.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -943,7 +1153,7 @@
     "verbatim": false,
     "src_title": "RBI opens foreign exchange help desks and email guidance from 1 January 2027",
     "src_summary": "RBI said its Foreign Exchange Department offices will run daily in-person help desks and dedicated email IDs for customers seeking guidance on cross-border and FX matters from 1 January 2027.",
-    "hi_tries": 1,
+    "hi_tries": 2,
     "hi_ver": 2
   },
   {
@@ -1296,194 +1506,6 @@
     "chips_hi": {
       "तारीख": "30 December 2026"
     },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "IPO",
-    "tk": "OSWAL CABLES",
-    "title": "Oswal Cables sets Rs 100-106 band for Rs 435 crore IPO, closing Dec 30",
-    "summary": "Oswal Cables' Rs 435 crore IPO, a Rs 300 crore fresh issue plus a promoter group sale, carries a Rs 100-106 band and 141-share lot and closes on December 30, per SEBI filings.",
-    "source": "Oquilia",
-    "published": "2026-12-30T04:22:46.371000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Company is launching its initial public offering.",
-    "url": "https://www.oquilia.com/news/oswal-cables-ipo-price-band-rs-100-106-rs-435-crore-issue",
-    "chips": {
-      "IPO Size": "Rs 435 crore",
-      "Price Band": "Rs 100-106",
-      "Closing Date": "December 30"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Oswal Cables sets Rs 100-106 band for Rs 435 crore IPO, closing Dec 30",
-    "src_summary": "Oswal Cables' Rs 435 crore IPO, a Rs 300 crore fresh issue plus a promoter group sale, carries a Rs 100-106 band and 141-share lot and closes on December 30, per SEBI filings.",
-    "title_hi": "Oswal Cables ने Rs 435 करोड़ के IPO के लिए Rs 100-106 का दायरा तय किया, जो 30 दिसंबर को बंद होगा",
-    "summary_hi": "Oswal Cables का Rs 435 करोड़ का IPO, जिसमें Rs 300 करोड़ का नया इश्यू और प्रमोटर ग्रुप की बिक्री शामिल है, SEBI फाइलिंग के अनुसार Rs 100-106 के प्राइस बैंड और 141 शेयरों के लॉट के साथ 30 दिसंबर को बंद होगा।",
-    "why_hi": "कंपनी अपना शुरुआती सार्वजनिक निर्गम ला रही है।",
-    "chips_hi": {
-      "IPO का आकार": "Rs 435 करोड़",
-      "प्राइस बैंड": "Rs 100-106",
-      "बंद होने की तारीख": "30 दिसंबर"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "NDL VENTURES",
-    "title": "NDL Ventures independent director Debabrata Sarkar resigns",
-    "summary": "Debabrata Sarkar resigned as an independent director of NDL Ventures on 29 December 2026, the company said, as it named five new directors and set a merger record date.",
-    "source": "Oquilia",
-    "published": "2026-12-30T03:46:00.963000+00:00",
-    "ago": "4h",
-    "impact": "Neutral",
-    "why": "Board changes have an unclear impact.",
-    "url": "https://www.oquilia.com/news/ndl-ventures-independent-director-debabrata-sarkar-resigns-board-recast",
-    "chips": {
-      "Resignation Date": "29 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "NDL Ventures independent director Debabrata Sarkar resigns as board is recast",
-    "src_summary": "Debabrata Sarkar resigned as an independent director of NDL Ventures on 29 December 2026, the company said, as it named five new directors and set a merger record date.",
-    "hi_tries": 0,
-    "title_hi": "NDL Ventures के स्वतंत्र निदेशक Debabrata Sarkar का इस्तीफा",
-    "summary_hi": "NDL Ventures ने बताया कि Debabrata Sarkar ने 29 December 2026 को कंपनी के स्वतंत्र निदेशक पद से इस्तीफा दे दिया है, क्योंकि कंपनी ने पांच नए निदेशकों की नियुक्ति की है और एक मर्जर रिकॉर्ड डेट तय की है।",
-    "why_hi": "बोर्ड में बदलाव का असर स्पष्ट नहीं है।",
-    "chips_hi": {
-      "इस्तीफे की तारीख": "29 December 2026"
-    },
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "SEBI orders online bond platforms to carry risk warning in ads from April 2027",
-    "summary": "SEBI has issued a new advertisement code for online bond platforms: from 8 April 2027, ads must warn that fixed returns are not guaranteed and give each bond's rating and yield.",
-    "source": "Oquilia",
-    "published": "2026-12-29T14:36:11.087000+00:00",
-    "ago": "2h",
-    "impact": "Neutral",
-    "why": "New ad rules for online bond platforms.",
-    "url": "https://www.oquilia.com/news/sebi-online-bond-platforms-advertisement-code-risk-warning",
-    "chips": {
-      "Date": "8 April 2027"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "SEBI orders online bond platforms to carry risk warning in ads from April 2027",
-    "src_summary": "SEBI has issued a new advertisement code for online bond platforms: from 8 April 2027, ads must warn that fixed returns are not guaranteed and give each bond's rating and yield.",
-    "hi_tries": 2,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Companies",
-    "tk": "COMPANIES",
-    "title": "Pramodini Medicare independent director Ajay Kumar Attaluri resigns",
-    "summary": "Ajay Kumar Attaluri has resigned as an independent director of Pramodini Medicare Limited, citing other professional pre-occupations, the company said in a filing on 29 December 2026.",
-    "source": "Oquilia",
-    "published": "2026-12-29T13:47:55.588000+00:00",
-    "ago": "3h",
-    "impact": "Neutral",
-    "why": "Routine board resignation has no fundamental impact.",
-    "url": "https://www.oquilia.com/news/pramodini-medicare-independent-director-ajay-kumar-attaluri-resigns",
-    "chips": {
-      "Date": "29 December 2026"
-    },
-    "trend": [
-      0.5,
-      0.55,
-      0.45,
-      0.5,
-      0.47,
-      0.52,
-      0.5
-    ],
-    "color": "B7791F",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Pramodini Medicare independent director Ajay Kumar Attaluri resigns",
-    "src_summary": "Ajay Kumar Attaluri has resigned as an independent director of Pramodini Medicare Limited, citing other professional pre-occupations, the company said in a filing on 29 December 2026.",
-    "title_hi": "Pramodini Medicare के स्वतंत्र निदेशक अजय कुमार अट्टालुरी ने दिया इस्तीफा",
-    "summary_hi": "Ajay Kumar Attaluri ने Pramodini Medicare Limited के स्वतंत्र निदेशक पद से अन्य पेशेवर व्यस्तताओं का हवाला देते हुए इस्तीफा दे दिया है, कंपनी ने 29 December 2026 को एक फाइलिंग में यह जानकारी दी।",
-    "why_hi": "सामान्य बोर्ड इस्तीफे का कोई असर नहीं।",
-    "chips_hi": {
-      "तारीख": "29 December 2026"
-    },
-    "hi_tries": 0,
-    "hi_ver": 2
-  },
-  {
-    "v": 3,
-    "cat": "Markets",
-    "tk": "MARKETS",
-    "title": "Solar Industries wins Rs 3,400 crore export orders for defence products",
-    "summary": "Solar Industries India Limited said in a filing that it and its subsidiary received Rs 3,400 crore of export orders for defence products from international clients, to be delivered over five years.",
-    "source": "Oquilia",
-    "published": "2026-12-29T13:47:32.539000+00:00",
-    "ago": "3h",
-    "impact": "Positive",
-    "why": "Large export order boosts revenue visibility.",
-    "url": "https://www.oquilia.com/news/solar-industries-wins-rs-3400-crore-export-orders-defence-products",
-    "chips": {
-      "Export Orders": "Rs 3,400 crore"
-    },
-    "trend": [
-      0.1,
-      0.25,
-      0.2,
-      0.5,
-      0.45,
-      0.8,
-      0.95
-    ],
-    "color": "0F766E",
-    "premium": false,
-    "verbatim": false,
-    "src_title": "Solar Industries wins Rs 3,400 crore export orders for defence products",
-    "src_summary": "Solar Industries India Limited said in a filing that it and its subsidiary received Rs 3,400 crore of export orders for defence products from international clients, to be delivered over five years.",
-    "title_hi": "Solar Industries को रक्षा उत्पादों के लिए Rs 3,400 करोड़ के निर्यात ऑर्डर मिले",
-    "summary_hi": "Solar Industries India Limited ने एक फाइलिंग में कहा कि उसे और उसकी सहायक कंपनी को अंतरराष्ट्रीय ग्राहकों से रक्षा उत्पादों के लिए Rs 3,400 करोड़ के निर्यात ऑर्डर मिले हैं, जिन्हें पांच साल में डिलीवर किया जाना है।",
-    "why_hi": "बड़ा निर्यात ऑर्डर राजस्व दृश्यता बढ़ाता है।",
-    "chips_hi": {
-      "निर्यात ऑर्डर": "Rs 3,400 करोड़"
-    },
-    "hi_tries": 0,
     "hi_ver": 2
   }
 ]
